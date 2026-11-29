@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-11-28": 44
+"2026-11-29": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -124,5 +124,53 @@
 "20261126180526-kolikova-maria": {
 "s": "Rečníčka kritizuje rozpravu o zločinoch z roku 2023, pretože niekto za ne bol odsúdený. Pýta sa, prečo sa o tom rozprávate, keď ona nevie o žiadnom odsúdení alebo trestnom stíhaní voči svojej osobe. Navrhuje, aby sa pozrela právna úprava v ostatných európskych krajinách, kde sa trestný čin prikrmovania volá Anfüttern.",
 "at": "2026-11-28"
+},
+"20261126180146-jarjabek-dusan": {
+"s": "Rečník kritizuje použitie výrazu \"prikrmovanie\" v právnickej terminológii a pýta sa, ako mohli niektorí poslanci odvodiť takýto výraz. Navrhuje, aby sa používala vhodnejšia terminológia a tvrdí, že použitie takéhoto výrazu je nedôstojné.",
+"at": "2026-11-29"
+},
+"20261126175803-mesterova-zuzana": {
+"s": "Rečníčka kritizuje postup vládnej koalície a tvrdí, že sa nachádzajú na mimoriadnej schôdzi, ktorú zvolala vládna koalícia, aby obmedzila legislatívnu činnosť opozície. Navrhuje, aby sa poslankyňa Plevíková zorientovala v čase a priestore a pýta sa, prečo predkladá škodlivý pozmeňujúci návrh, ktorý môže ukončiť trestné konanie poslanca vládnej koalície.",
+"at": "2026-11-29"
+},
+"20261126175559-grendel-gabor": {
+"s": "Rečník kritizuje vládnú koalíciu za neustále novelizáciu Trestného zákona a Trestného poriadku. Navrhuje, aby bola vypustená aj skutková podstata o popieraní výsledkov druhej svetovej vojny, pretože nikto bol dodnes za to obvinený ani obžalovaný. Pýta sa, prečo vládna koalícia chce teraz vypustiť paragraf o prikrmovaní, ktorý bol already zavedený pred tromi rokmi.",
+"at": "2026-11-29"
+},
+"20261126175201-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že ľudia sa zosmiešňujú sami návrhmi, ktoré podávajú ako poslanecké pozmeňujúce návrhy, osobitne, keď tieto návrhy sledujú jediný cieľ, a to pomôcť korupčníkom. Rečníčka kritizuje kvalitu podaného pozmeňujúceho návrhu a pýta sa, prečo je treba čakať 1,5 roka na jeho realizáciu.",
+"at": "2026-11-29"
+},
+"20261126174016-plevikova-zuzana": {
+"s": "Rečníčka tvrdí, že niektorí poslanci chcú obmedziť iný názor a kritizuje ich za to, že chcú regulovať sociálne siete a vypínať weby. Navrhuje, aby sa zrušil trestný čin ohýbania práva a prijímania nenáležitej výhody, pretože ich považuje za nejednoznačne formulované a zneužiteľné. Pýta sa, či je účelom návrhu ochrániť niektorých ľudí, ale tvrdí, že to nie je preukázaná skutočnosť.",
+"at": "2026-11-29"
+},
+"20261126173210-plevikova-zuzana": {
+"s": "Rečníčka kritizuje pani poslankyňu Števulovú, že sa sťažuje na právnické vzdelanie iných poslankyň a tým obmedzuje ich možnosť vyjadrovať sa k návrhom zákonov. Rečníčka navrhuje, aby sa každý poslanec mohol vyjadrovať k návrhom zákonov, bez ohľadu na jeho vzdelanie, a pýta sa, či môže podávať návrhy alebo nie.",
+"at": "2026-11-29"
+},
+"20261126172726-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý sa týka vypustenia trestného činu prikrmovania. Pýta sa, prečo minister spravodlivosti súhlasí s týmto návrhom a navrhuje, aby minister vystúpil a vysvetlil svoj postoj.",
+"at": "2026-11-29"
+},
+"20261126172219-jurik-beata": {
+"s": "Rečníčka kritizuje koaličných poslancov, ktorí odišli zo sály po kritike. Navrhuje, aby stiahli návrh zákona, ktorý zrušuje korupčný trestný čin prikrmovania, a tvrdí, že tento krok nie je žiadúci podľa smernice EÚ. Pýta sa, prečo sa zrušenie tohto trestného činu robí práve teraz, keď sú vedené trestné konania proti konkrétnym osobám.",
+"at": "2026-11-29"
+},
+"20261126165342-plavakova-lucia": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý ruší trestný čin prijatia nenáležitej výhody, a tvrdí, že jeho cieľom je pomôcť konkrétnym osobám, ktoré čelia obvineniam z tohto trestného činu. Navrhuje, aby sa návrh zákona odmietol, a pýta sa, či predkladateľka návrh konzultovala s akademickou obcou a orgánmi presadzovania práva. Rečníčka tiež upozorňuje, že návrh zákona je v rozpore s odporúčaniami OECD a smernicou EÚ.",
+"at": "2026-11-29"
+},
+"20261126165118-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že posunutie termínu je o 1,5 roka, čo môže spôsobiť problémy pri príprave trestných stíhaní. Kritizuje predkladateľov návrhu zákona, že nie sú odborníkmi v právnej oblasti a že predložili návrh bez odbornej prípravy a diskusie.",
+"at": "2026-11-29"
+},
+"20261126164915-kolikova-maria": {
+"s": "Rečníčka kritizuje pridanie trestného činu prikrmovania k návrhu zákona, ktorý má aj pozitívne časti, ako je restoratívna justícia. Navrhuje, aby bol nový trestný čin účinný čo najskôr, a pýta sa, prečo sa jeho účinnosť posúva o pol roka.",
+"at": "2026-11-29"
+},
+"20261126164708-matejickova-zuzana": {
+"s": "Rečníčka kritizuje štýl komunikácie niektorých kolegyň a tvrdí, že urážajú jej kolegyňu. Navrhuje, aby sa zamysleli nad svojim správaním a pýta sa, či majú city a emócie.",
+"at": "2026-11-29"
 }
 }
