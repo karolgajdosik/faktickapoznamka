@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-11-30": 22
+"2026-11-30": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -219,6 +219,54 @@
 },
 "20261126151054-matejickova-zuzana": {
 "s": "Rečníčka kritizuje postup OČTK a Úradu špeciálnej prokuratúry, kde pôsobil Daniel Lipšic. Navrhuje, aby sa pozornosť sústredila na nekalosti, ktoré sa udiali počas pôsobenia pani poslankyne Kolíkové vo vláde, a pýta sa, prečo sa o týchto veciach nehovorí.",
+"at": "2026-11-30"
+},
+"20261126141831-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona o justičných čakateľoch a tvrdí, že minister spravodlivosti prišiel s týmto návrhom bez dostatočného odôvodnenia. Navrhuje, aby sa skúmala potreba zaviesť justičných čakateľov a pýta sa, či je to naozaj najlepšie pre justíciu. Rečníčka tiež poukazuje na to, že minister spravodlivosti zrušil analytické centrum, ktoré poskytlovalo dôležité údaje o stave justície, a teraz nie je možné zhodnotiť, v akom stave sa justícia nachádza.",
+"at": "2026-11-30"
+},
+"20261126141231-susko-boris": {
+"s": "Rečník tvrdí, že cieľom nie je vytvorenie privilégií, ale zabezpečenie, aby v súdnictve pôsobili najlepší odborníci. Navrhuje, aby sa systém výberu sudcov založil na merite, kde môžu uspieť aj tí, ktorí majú právnické vzdelanie a skúsenosti z praxe. Kritizuje názor, že by sa malo z niekoho, kto nie je schopný zložiť advokátsku skúšku, robiť kvalitného sudcu.",
+"at": "2026-11-30"
+},
+"20261126114357-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona o znovuzavedení inštitútu justičného čakateľa, ktorý považuje za zlý a škodlivý. Navrhuje, aby o tomto návrhu zákona nebolo ďalej rokované, pretože si myslí, že táto právna úprava nejde zlepšiť alebo doplniť. Tvrdí, že systém justičných čakateľov bol v minulosti zneužívaný na rodinkárstvo a dosadzovanie svojich príbuzných a známych na sudcovské miesta. Pýta sa, komu toto pomôže a ako je možné robiť justičnú novelu na konci funkčného obdobia.",
+"at": "2026-11-30"
+},
+"20261126113843-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh ministra spravodlivosti a pýta sa, ako zabezpečí, aby sudcovia mali kvalifikovaných súdnych úradníkov. Navrhuje, aby sa zabezpečilo vzdelávanie a profesijný rast personálu sudcov, namiesto odberania im justičnej skúšky.",
+"at": "2026-11-30"
+},
+"20261126112517-dusenka-igor": {
+"s": "Rečník kritizuje návrh zákona o justičných čakateľoch, ktorý môže viesť k negatívnym dopadom na justíciu. Navrhuje, aby sa zmenil spôsob výberu justičných čakateľov, aby sa umožnilo účastníkom z rôznych právnických profesií. Pýta sa, prečo ministerstvo spravodlivosti nemá záujem o justičných čakateľov z iných právnických profesií, ako sú advokáti alebo notári.",
+"at": "2026-11-30"
+},
+"20261126112253-dostal-ondrej": {
+"s": "Rečník kritizuje argument, že systém nie je uzavretý, pretože zostáva možnosť otvorených výberových konaní. Navrhuje, aby sa zohľadnili skutočné možnosti uplatňovania tohto systému. Rečník tiež pýta sa, či by mal sudca, ktorý chce zostať advokátom, najprv absolvovať tri roky ako advokátsky koncipient, ak sa zohľadnia špecifiká advokátskeho povolania.",
+"at": "2026-11-30"
+},
+"20261126112050-dusenka-igor": {
+"s": "Rečník kritizuje návrh zaviesť inštitúciu justičných čakateľov a navrhuje, aby sa konali otvorené výberové konania na sudcov. Rečník pýta sa, prečo sa bojí nechať tieto konania, keďže justiční čakatelia budú mať výhodné postavenie. Rečník tiež kritizuje, že čestné vyhlásenia o väzbach na ľudí v justícii budú len na účely výberového konania a nie aj na ďalšie účely.",
+"at": "2026-11-30"
+},
+"20261126111904-plavakova-lucia": {
+"s": "Rečníčka kritizuje uzatvorenie justície a tvrdí, že novela umožňuje stať sa sudcom len justičným čakateľom. Navrhuje, aby sa umožnil vstup ľudí z iných právnických profesií do justície, a pýta sa, čo sa stalo s koncepciou pre vyšších súdnych úradníkov.",
+"at": "2026-11-30"
+},
+"20261126111712-mesterova-zuzana": {
+"s": "Rečníčka kritizuje ministra za jeho pohľad na výber súdnych úradníkov a navrhuje, aby sa vzdelávanie otvorilo aj pre vyšších súdnych úradníkov a advokátov. Tvrdí, že minister chce vytvoriť elitnú skupinu a pýta sa, aké školenie dostal na to, ako viesť rezort.",
+"at": "2026-11-30"
+},
+"20261126110712-susko-boris": {
+"s": "Rečník kritizuje názory, že nový systém justičných čakateľov môže ovplyvňovať súdne konanie a umožňuje rodinkárstvo. Navrhuje, aby sa justiční čakatelia cielene pripravovali na výkon sudcovského povolania a museli byť preskúšaní každý rok počas trojročného vzdelávania. Pýta sa, aký je rozdiel medzi dnešným vyšším súdnym úradníkom a justičným čakateľom, ktorý sa môže stať sudcom, a tvrdí, že nový systém je transparentnejší a zabezpečuje lepšiu prípravu budúcich sudcov.",
+"at": "2026-11-30"
+},
+"20261126103421-mesterova-zuzana": {
+"s": "Rečníčka kritizuje uzatvorenie justície a súdov pred možnosťou byť kvalitnejšími a odborne zdatnejšími. Navrhuje, aby sa otvorili výberové konania aj pre vyšších súdnych úradníkov, ktorí spĺňajú rovnaké parametre ako justiční čakatelia. Pýta sa, prečo sa má robiť červená čiaru medzi justičnými čakateľmi a vyššími súdnymi úradníkmi, keď majú rovnakú odbornú kvalitu a prax.",
+"at": "2026-11-30"
+},
+"20261126102002-plavakova-lucia": {
+"s": "Rečníčka kritizuje navrhovanú zmenu zákona, ktorá by opätovne uzatvorila justíciu a obnovenie vzťahov a fungovania, ako to bolo v minulosti. Rečníčka sa pýta, prečo je potrebná táto zmena a aké dáta ju podporujú, a tvrdí, že návrh zákona nemá žiadne odôvodnenie. Rečníčka tiež kritizuje spôsob menenia hodnotenia a rušenie transparentnosti a nezávislosti vo vzťahu k hodnoteniu. Navrhuje, aby boli predložené podklady, z ktorých vychádza táto zmena, a aby bola jasne odôvodnená.",
 "at": "2026-11-30"
 }
 }
