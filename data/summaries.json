@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-11-29": 22
+"2026-11-30": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -172,5 +172,53 @@
 "20261126164708-matejickova-zuzana": {
 "s": "Rečníčka kritizuje štýl komunikácie niektorých kolegyň a tvrdí, že urážajú jej kolegyňu. Navrhuje, aby sa zamysleli nad svojim správaním a pýta sa, či majú city a emócie.",
 "at": "2026-11-29"
+},
+"20261126164420-jurik-beata": {
+"s": "Rečníčka kritizuje návrh pozmeňujúci trestné kódexy, ktorý sa objavuje každý rok v zime. Navrhuje, aby sa pozrel na podobnosť s predchádzajúcim návrhom ministra školstva Druckerom, ktorý bol tiež kritizovaný. Pýta sa, čo by minister Migaľ povedal, keby bol prítomný, a tvrdí, že táto schôdza je ako ruská ruleta, pri ktorej je všetko alebo nič.",
+"at": "2026-11-30"
+},
+"20261126164217-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že by bolo jednoduchšie napísať do zákona, že korupcia sa na Slovensku nestíha. Kritizuje predkladateľov návrhu zákona, že pomoc korupčníkom je nastavená veľkolepo, a pýta sa, či im nevadí, že sa k návrhu zákona pridávajú pozmeňujúce návrhy.",
+"at": "2026-11-30"
+},
+"20261126161349-stevulova-zuzana": {
+"s": "Rečníčka kritizuje predložený pozmeňujúci návrh, ktorý podľa jej názoru pomáha korupčníkom a oslabuje trestné právo. Navrhuje, aby sa pozmeňujúci návrh odmietol, pretože jeho odôvodnenie je nejasné a nevyhovuje odporúčaniam OECD. Pýta sa, či sa o tomto pozmeňujúcom návrhu konzultovalo s generálnym prokurátorom alebo odborníkmi na trestné právo.",
+"at": "2026-11-30"
+},
+"20261126160808-majersky-frantisek": {
+"s": "Rečník kritizuje pozmeňujúci návrh zákona, ktorý môže zrušiť či oslabiť pôvodné znenie. Navrhuje, aby politici nemali užívať žiadne výhody, ako je prikrmovanie, a tvrdí, že by si mali platiť všetky výdaje sami. Pýta sa, ako môžu niektorí ľudia dostávať vysoké odmeny a či sa to vôbec týka aj ľudí, ktorí sú obvinení.",
+"at": "2026-11-30"
+},
+"20261126160608-kolikova-maria": {
+"s": "Rečníčka tvrdí, že trestný čin prikrmovania má zmysel, keďže sa začali trestné konania a môže sa predchádzať korupcii. Navrhuje, aby sa preskúmali darčeky a výhodné služby poskytované politikom, a kritizuje možnosť ich zneužitia. Pýta sa, či vláda nebojí, že zníženie štandardu boja proti korupcii môže byť vážny problém, najmä v súvislosti s Plánom obnovy a odolnosti.",
+"at": "2026-11-30"
+},
+"20261126160304-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh na zrušenie korupčného trestného činu prikrmovania, prijímanie a poskytovanie nenáležitej výhody. Navrhuje, aby sa najprv uskutočnila široká odborná debata o zjednotení korupčnej definície korupčnej trestnej činnosti, ako odporúča OECD. Tvrdí, že návrh je adresnou pomocou korupčníkom.",
+"at": "2026-11-30"
+},
+"20261126155043-susko-boris": {
+"s": "Rečník navrhuje vládny návrh zákona, ktorým sa mení a dopĺňa Trestný poriadok, a kritizuje súčasný stav trestného práva. Navrhuje zavedenie restoratívnej justície a harmonizáciu s európskymi trestnoprávnymi štandardami. Rečník tiež pýta sa, či je možné zabezpečiť ochranu práv poškodených osôb v trestnom konaní a navrhuje zavedenie nových skutkových podstat trestných činov, ako napríklad protiprávny odber vôd alebo neuzavretie skládky odpadov.",
+"at": "2026-11-30"
+},
+"20261126154021-susko-boris": {
+"s": "Rečník tvrdí, že systém justičných čakateľov nie je uzavretý, pretože bude možné sa stať sudcom aj cez výberové konanie. Navrhuje, aby justiční čakatelia mali prednosť pri výberoch, pretože budú cielene pripravovaní na výkon sudcovského povolania. Kritizuje systém vyšších súdnych úradníkov, ktorí môžu vykonávať svoju činnosť päť rokov a potom sa stať automaticky sudcami. Pýta sa, či je to čo chceme, aby sa ľudia bez skúseností stali sudcami.",
+"at": "2026-11-30"
+},
+"20261126153602-kolikova-maria": {
+"s": "Rečníčka kritizuje zrušenie možnosti započítania praxe vyššieho súdneho úradníka pri advokátskej skúške. Navrhuje, aby sa táto možnosť zachovala, pretože je nepochopiteľné, prečo by sa mala zrušiť. Pýta sa, prečo minister nezvyšoval dôvod zrušenia tejto možnosti kariérneho rastu.",
+"at": "2026-11-30"
+},
+"20261126151742-dostal-ondrej": {
+"s": "Rečník kritizuje argumentáciu pána ministra, ktorý tvrdí, že advokáti a prokurátori nevedia, ako to chodí na súdoch. Rečník tvrdí, že mnohí advokáti a prokurátori majú bohaté skúsenosti s prácou v súdnych sieňach a že ich poznanie fungovania súdov z inej perspektívy môže byť prínosom pre výkon funkcie sudcu. Rečník navrhuje, aby sa zohľadnil systém vstupu do jednotlivých právnických povolaní a prestupnosti medzi nimi, a pýta sa, či je rozumné požadovať od sudcov, ktorí sa chcú stať advokátmi, aby absolvovali advokátsku koncipientsku prax.",
+"at": "2026-11-30"
+},
+"20261126151513-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona a tvrdí, že nepomôže justícii. Navrhuje, aby sa vyberali najlepší kandidáti cez otvorené výberové konanie, a pýta sa, či je v poriadku, že minister môže viesť výberovú komisiu podľa vlastného uváženia.",
+"at": "2026-11-30"
+},
+"20261126151054-matejickova-zuzana": {
+"s": "Rečníčka kritizuje postup OČTK a Úradu špeciálnej prokuratúry, kde pôsobil Daniel Lipšic. Navrhuje, aby sa pozornosť sústredila na nekalosti, ktoré sa udiali počas pôsobenia pani poslankyne Kolíkové vo vláde, a pýta sa, prečo sa o týchto veciach nehovorí.",
+"at": "2026-11-30"
 }
 }
