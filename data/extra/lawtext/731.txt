@@ -1,0 +1,66 @@
+# Dôvodová správa
+Dôvodová správa
+Všeobecná časť
+Predkladá sa návrh zákona, ktorým sa dopĺňa zákon č. 566/2001 Z. z. o cenných papieroch a investičných službách a o zmene a doplnení niektorých zákonov (zákon o cenných papieroch) v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (ďalej len „návrh zákona“) na základe uznesenia vlády Slovenskej republiky č. 195/2024 zo dňa 3. apríla 2024 úloha B.11. Predloženie uvedeného návrhu zákona vyplýva tiež z Plánu legislatívnych úloh vlády Slovenskej republiky na rok 2025 – úloha č. 1 na mesiac február 2025.
+Nariadením Európskeho parlamentu a Rady (EÚ) 2023/2859 z 13. decembra 2023, ktorým sa zriaďuje jednotné európske miesto prístupu, ktoré poskytuje centralizovaný prístup k verejne dostupným informáciám týkajúcim sa finančných služieb, kapitálových trhov a udržateľnosti (Ú. v. EÚ L, 2023/2859, 20.12.2023) v platnom znení (ďalej len „nariadenie 2023/2859 v platnom znení“) sa vytvára jednotné európske miesto prístupu (ďalej len „ESAP“), ktoré by malo zabezpečovať verejnosti jednoduchý centralizovaný prístup k informáciám o subjektoch a ich produktoch, ktoré sa zverejňujú a týkajú sa finančných služieb, kapitálových trhov, udržateľnosti a rozmanitosti, ale nie k informáciám o uvádzaní na trh. Európsky orgán pre cenné papiere a trhy (ESMA) zriadi a bude prevádzkovať ESAP. ESAP by nemal vytvoriť žiadne nové požiadavky na zverejňovanie, pokiaľ ide o obsah, mal by skôr nadviazať na existujúce požiadavky na zverejňovanie uvedené v nariadení Európskeho parlamentu a Rady (EÚ) 2023/2869 z 13. decembra 2023, ktorým sa menia určité nariadenia, pokiaľ ide o zriadenie a fungovanie jednotného európskeho miesta prístupu (Ú. v. EÚ L, 2023/2869, 20.12.2023) (ďalej len „nariadenie 2023/2869“) a v smernici Európskeho parlamentu a Rady (EÚ) 2023/2864 z 13. decembra 2023, ktorou sa menia určité smernice, pokiaľ ide o zriadenie a fungovanie jednotného európskeho miesta prístupu (Ú. v. EÚ L, 2023/2864, 20.12.2023) (ďalej len „smernica (EÚ) 2023/2864“). 
+Cieľom návrhu zákona je transpozícia smernice (EÚ) 2023/2864 a implementácia niektorých ustanovení nariadenia (EÚ) 2023/2859 v platnom znení a nariadenia (EÚ) 2023/2869 na dosiahnutie riadneho a efektívneho fungovania ESAP.
+Prijatie navrhovaného zákona bude mať negatívny vplyv na podnikateľské prostredie, na rozpočet verejnej správy a pozitívny vplyv na informatizáciu spoločnosti. Návrh zákona nemá sociálne vplyvy, vplyvy na životné prostredie, na služby verejnej správy pre občana a nemá vplyvy ani na manželstvo, rodičovstvo a rodinu.
+Návrh zákona nebude predložený na vnútrokomunitárne pripomienkové konanie.
+Predložený návrh zákona je v súlade s Ústavou Slovenskej republiky, s ústavnými zákonmi, nálezmi ústavného súdu, inými zákonmi a ostatnými všeobecne záväznými právnymi predpismi Slovenskej republiky, s právom Európskej únie a s medzinárodnými zmluvami, ktorými je Slovenská republika viazaná.
+Doložka vybraných vplyvov
+Základné údaje
+Názov materiálu
+Návrh zákona, ktorým sa dopĺňa zákon č. 566/2001 Z. z. o cenných papieroch a investičných službách a o zmene a doplnení niektorých zákonov (zákon o cenných papieroch) v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony 
+Predkladateľ (a spolupredkladateľ)
+Ministerstvo financií Slovenskej republiky
+Charakter predkladaného materiálu
+☐
+Materiál nelegislatívnej povahy
+☒
+Materiál legislatívnej povahy
+☒
+Transpozícia/ implementácia práva EÚ
+V prípade transpozície/implementácie uveďte zoznam transponovaných/implementovaných predpisov:
+Smernica Európskeho parlamentu a Rady (EÚ) 2023/2864 z 13. decembra 2023, ktorou sa menia určité smernice, pokiaľ ide o zriadenie a fungovanie jednotného európskeho miesta prístupu (Ú. v. EÚ L, 2023/2864, 20.12.2023) v platnom znení.
+Termín začiatku a ukončenia PPK
+September-Október 2024
+Predpokladaný termín predloženia na pripomienkové konanie
+Október – November 2024
+Predpokladaný termín začiatku a ukončenia ZP** 
+Predpokladaný termín predloženia na rokovanie vlády SR*
+December 2024 – Január 2025
+Definovanie problému
+Uveďte základné problémy, ktoré sú dôvodom vypracovania predkladaného materiálu (dôvody majú presne poukázať na problém, ktorý existuje a je nutné ho predloženým materiálom riešiť).
+Nariadením Európskeho parlamentu a Rady (EÚ) 2023/2859 z 13. decembra 2023, ktorým sa zriaďuje jednotné európske miesto prístupu, ktoré poskytuje centralizovaný prístup k verejne dostupným informáciám týkajúcim sa finančných služieb, kapitálových trhov a udržateľnosti v platnom znení (ďalej len „nariadenie (EÚ) 2023/2859 v platnom znení“) sa vytvára jednotné európske miesto prístupu (ďalej len „ESAP“), ktoré by malo zabezpečovať verejnosti jednoduchý centralizovaný prístup k informáciám o subjektoch a ich produktoch, ktoré sa zverejňujú a týkajú sa finančných služieb, kapitálových trhov, udržateľnosti a rozmanitosti, ale nie k informáciám o uvádzaní na trh. Európsky orgán pre cenné papiere a trhy (ESMA) zriadi a bude prevádzkovať ESAP. ESAP by nemal vytvoriť žiadne nové požiadavky na zverejňovanie, pokiaľ ide o obsah, mal by skôr nadviazať na existujúce požiadavky na zverejňovanie uvedené v nariadení Európskeho parlamentu a Rady (EÚ) 2023/2869 z 13. decembra 2023, ktorým sa menia určité nariadenia, pokiaľ ide o zriadenie a fungovanie jednotného európskeho miesta prístupu (ďalej len „nariadenie (EÚ) 2023/2869“) a v smernici Európskeho parlamentu a Rady (EÚ) 2023/2864 z 13. decembra 2023, ktorou sa menia určité smernice, pokiaľ ide o zriadenie a fungovanie jednotného európskeho miesta prístupu (ďalej len „smernica (EÚ) 2023/2864“).
+Ciele a výsledný stav
+Uveďte hlavné ciele predkladaného materiálu (aký výsledný stav má byť prijatím materiálu dosiahnutý, pričom dosiahnutý stav musí byť odlišný od stavu popísaného v bode 2. Definovanie problému). 
+Cieľom je transpozícia smernice (EÚ) 2023/2864 a implementácia niektorých ustanovení nariadenia (EÚ) 2023/2859 v platnom znení a nariadenia (EÚ) 2023/2869.
+Cieľom navrhovaných úprav zákonov je zlepšiť kvalitu, porovnateľnosť a spoľahlivosť informácií, spôsob zasielania príslušných dokumentov do ESAP. Zadefinovanie jednotlivých orgánov zberu príslušných dokumentov. Cieľom ESAP je zriadenie centralizovaného elektronického prístupu verejnosti k informáciám o fyzických a právnických osobách, ktoré povinne zverejňujú dokumenty podľa práva EÚ a týkajú sa finančných služieb, kapitálových trhov, udržateľnosti a rozmanitosti (napr. účtovné závierky, výročné správy) alebo tieto dokumenty môžu byť zverejňované aj dobrovoľne.
+Dotknuté subjekty
+Uveďte subjekty, ktorých sa zmeny predkladaného materiálu dotknú priamo aj nepriamo: 
+vybrané účtovné jednotky podľa návrhu zákona (560 – vrátane bánk, obchodníkov s cennými papiermi, správcovských spoločností, burzy, doplnkových dôchodkových spoločností, poisťovní a zaisťovní a akciových spoločností prijatých na obchodovanie na regulovanom trhu):
+banky (23),
+obchodníci s cennými papiermi (27)
+správcovské spoločnosti (35)
+burza (1)
+doplnkové dôchodkové spoločnosti (4)
+poisťovne a zaisťovne (10)
+akciové spoločnosti prijaté na obchodovanie na regulovanom trhu (ide o rovnaké subjekty ako napr. banka a iné obchodné spoločnosti.)
+Alternatívne riešenia
+Aké alternatívne riešenia vedúce k stanovenému cieľu boli identifikované a posudzované pre riešenie definovaného problému?
+Nulový variant - uveďte dôsledky, ku ktorým by došlo v prípade nevykonania úprav v predkladanom materiáli a alternatívne riešenia/spôsoby dosiahnutia cieľov uvedených v bode 3.
+Alternatívne riešenia pri transpozícii smernice (EÚ) 2023/2864 neboli zvažované. Nulový variant nie je možné realizovať, nakoľko ide o transpozíciu smernice a v prípade nesplnenia povinnosti transpozície Európska komisia začne voči Slovenskej republike konanie o porušení podľa Zmluvy o fungovaní Európskej únie. 
+Vykonávacie predpisy
+Predpokladá sa prijatie/zmena vykonávacích predpisov?
+☐ Áno
+☒ Nie
+Ak áno, uveďte ktoré oblasti budú nimi upravené, resp. ktorých vykonávacích predpisov sa zmena dotkne:
+Transpozícia/implementácia práva EÚ 
+Uveďte, či v predkladanom návrhu právneho predpisu dochádza ku goldplatingu podľa tabuľky zhody, resp. či ku goldplatingu dochádza pri implementácii práva EÚ. 
+ ☐ Áno ☒ Nie
+Ak áno, uveďte, ktorých vplyvov podľa bodu 9 sa goldplating týka: 
+Preskúmanie účelnosti
+Uveďte termín, kedy by malo dôjsť k preskúmaniu účinnosti a účelnosti predkladaného materiálu.
+Uveďte kritériá, na základe ktorých bude preskúmanie vykonané.
+Podľa smernice (EÚ) 2023/2864 sa informácie, ktoré sa majú sprístupniť na ESAP, a orgány zberu údajov určené na zber týchto informácií by sa mohli prehodnotiť v rámci preskúmania uvedených odvetvových legislatívnych aktov Únie s cieľom zabezpečiť, aby ESAP poskytovalo účastníkom trhu jednoduchý centralizovaný prístup k potrebným informáciám a aby sa ESAP stalo referenčným bodom. Zatiaľ nie je stanovený presný dátum, do kedy má toto preskúmanie nastať.
+* vyplniť iba v prípade, ak materiál nie je zahrnutý do Plánu práce vlády Slovens

@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-02": 22
+"2026-12-02": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -315,6 +315,54 @@
 },
 "20261201141825-krajci-marek": {
 "s": "Rečník tvrdí, že rozpočet Slovenskej republiky na budúci rok nepredpokladá navýšenie financií v ambulantnom sektore. Navrhuje, aby sa pozmeňujúci návrh zákona podrobil dopadovej analýze, pretože môže mať nejaký dopad na rozpočet. Kritizuje fakt, že sa rieši otázka platenia testu na zdravotný stav žien, ktorý môže viesť k ďalším finančným nákladom pre ženy, a pýta sa, prečo sa túto otázku rieši práve teraz.",
+"at": "2026-12-02"
+},
+"20261201141322-vasecka-richard": {
+"s": "Rečník tvrdí, že najväčším poškodeným tejto vlády sú rodiny s deťmi a mladí ľudia, ktorí by si chceli založiť manželstvo a rodinu. Navrhuje, aby sa nepodporili pozmeňujúce návrhy, vrátane návrhu pani poslankyne Sabovej, ktorá navrhuje zaradiť do preplatených vecí zo zdravotného poistenia jedno vyšetrenie, a kritizuje tento návrh ako nezmysel.",
+"at": "2026-12-02"
+},
+"20261201140102-majersky-frantisek": {
+"s": "Rečník kritizuje navrhovaný zákon a tvrdí, že obsahuje prílepky, ktoré nesúvisia s pôvodným návrhom. Navrhuje, aby sa riešenie problému reprodukčných centier a podpory mladých famílií robilo cez iné opatrenia, ako je zlepšenie prorodinných politík a podpory mladých ľudí, aby zostali na Slovensku. Pýta sa, prečo sa o tejto veci nekomunikovalo na zdravotníckom výbore a prečo sa predkladajú pozmeňujúce návrhy deň pred hlasovaním.",
+"at": "2026-12-02"
+},
+"20261201115005-kolikova-maria": {
+"s": "Rečníčka kritizuje vládu za zrušenie trestného činu prikrmovania a tvrdí, že táto vláda nedokázala presvedčiť ľudí o pravdivosti príbehu manipulácie trestných konaní. Navrhuje, aby sa nešírila nenávistná politika cez premiéra a pýta sa, prečo sa vláda snaží zrušiť tento trestný čin.",
+"at": "2026-12-02"
+},
+"20261201114546-kratky-rastislav": {
+"s": "Rečník kritizuje koalíciu za novelu Trestného zákona, ktorá ruší korupčný trestný čin bez odbornej diskusie. Navrhuje, aby sa novelu stiahla, lebo môže urobiť dieru v zákone a umožniť oslavy tým, ktorých by sa to malo týkať. Rečník tiež spomína iný pozmeňujúci návrh, ktorý zasahuje do transpozície smernice a kritizuje vládu za neustále predkladané novely Trestného zákona, ktoré môžu pomáhať tým, ktorí nepodnikajú poctivo.",
+"at": "2026-12-02"
+},
+"20261201114205-jakab-julius": {
+"s": "Rečník kritizuje vládnú koalíciu za jej kroky, navrhuje, aby sa vyšetrili majetky všetkých poslancov a pýta sa, či vládni poslanci si uvedomujú, o čom hlasujú. Rečník tvrdí, že vládna koalícia ruší korupčný trestný čin práve v čase, keď sú jej členovia podozriví z tejto činnosti.",
+"at": "2026-12-02"
+},
+"20261201113739-mesterova-zuzana": {
+"s": "Rečníčka kritizuje návrh vládnej koalície na zrušenie trestného činu prikrmovania a navrhuje, aby sa tento návrh vyňal z hlasovania a prešetril. Tvrdí, že tento trestný čin má preventívnu funkciu a jeho zrušenie by bolo nevhodné, najmä v súvislosti s nedávnymi trestnými oznámeniami podanými proti niektorým poslancom.",
+"at": "2026-12-02"
+},
+"20261201113336-pollak-peter": {
+"s": "Rečník tvrdí, že Rómovia na Slovensku žijú už 750 rokov, no stále čakajú na pochopenie väčšinového obyvateľstva. Navrhuje, aby plénum Národnej rady vyjadrilo úprimnú sústrasť pozostalým obetiam požiaru v Koláčkove a držalo minútu ticha. Kritizuje, že v krajine sa dovolí, aby niektoré deti nevyrástli.",
+"at": "2026-12-02"
+},
+"20261201105232-stachura-peter": {
+"s": "Rečník tvrdí, že problém nevidí v potrebe hormónu, ale v tom, či má byť hradený z verejného zdravotného poistenia. Kritizuje tiež niektoré postupy v slovenskom zdravotníctve, ktoré sú podľa neho v rozporu s európskymi štandardmi. Navrhuje, aby sa zdravotníctvo riadilo štandardami, ktoré sú bežné vo svete.",
+"at": "2026-12-02"
+},
+"20261201105028-jurik-beata": {
+"s": "Rečníčka kritizuje názor, že sa jedná o prílepok, a tvrdí, že pozmeňujúci návrh dopĺňa katalóg výkonov. Navrhuje, aby sa na Slovensku zavedol komplexný reprodukčný zákon, podobne ako vo Francúzsku, kde je diagnostika a liečba neplodnosti regulovaná štátom a plne hradená. Pýta sa, či by nebolo dobré, keby sa podporila pôrodnosť a plodnosť pomocou dostupnej liečby neplodnosti.",
+"at": "2026-12-02"
+},
+"20261201104834-balaz-vladimir": {
+"s": "Rečník kritizuje emócie na začiatku predchádzajúceho vystúpenia a tvrdí, že návrh zákona sa týka poskytovania zdravotnej starostlivosti. Navrhuje, aby sa poslanci ujasnili o tom, o čom hlasujú, a pýta sa, ako bude jeho kolega rokovať s odbornými spoločnosťami. Rečník podporuje návrh zákona, pretože bez zoznamu výkonov sa nevieme pohnúť dopredu.",
+"at": "2026-12-02"
+},
+"20261201104403-marcinkova-vladimira": {
+"s": "Rečníčka kritizuje kontrolu zdravotníckych zariadení a pýta sa, prečo môže dôjsť k zneužívaniu darcovských kmeňových buniek z pupočníkovej krvi. Navrhuje, aby sa komplexne diskutovalo o kontrole dovozu a vývozu pohlavných buniek a činnosti Národnej transplantačnej organizácie.",
+"at": "2026-12-02"
+},
+"20261201101615-stachura-peter": {
+"s": "Rečník kritizuje spôsob, akým sa robí legislatíva, a tvrdí, že prílepky k zákonu boli predložené na poslednú chvíľu bez konzultácií s poslancami. Navrhuje, aby sa legislatíva robila transparentnejšie a s väčším zapojením poslancov. Pýta sa, prečo ministerstvo zdravotníctva nepredložilo žiadne zásadné riešenie problému ambulantného sektora, a kritizuje stav ambulantných zdravotných služieb na Slovensku.",
 "at": "2026-12-02"
 }
 }
