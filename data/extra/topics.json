@@ -49,11 +49,11 @@
   "listín",
   "odídencov",
   "pobytu",
+  "spracúvanie",
   "vozidla",
   "fatálne",
-  "záverom",
   "čurillovcov",
-  "vozidiel"
+  "záverom"
  ],
  "885": [
   "prihlášku",
@@ -74,7 +74,7 @@
   "zadovážiť"
  ],
  "1190": [
-  "baterkáreň",
+  "baterkárne",
   "generické",
   "batérií",
   "fabriku",
@@ -85,7 +85,7 @@
   "ozdravovať",
   "vrecák",
   "rodovej",
-  "potrat"
+  "suroviny"
  ],
  "1149": [
   "vydavateľstvo",
@@ -140,8 +140,8 @@
   "poradní",
   "opatrovanie",
   "posudkovej",
-  "záškoláctvo",
-  "tripartite"
+  "tripartite",
+  "besede"
  ],
  "1042": [
   "dieťati",
@@ -193,8 +193,8 @@
  ],
  "907": [
   "nezmluvných",
-  "eventuálne",
   "čakacie",
+  "eventuálne",
   "čakacích",
   "skrátka",
   "zaočkovať",
@@ -287,12 +287,12 @@
   "prístav",
   "prevode",
   "notárskej",
-  "deradikalizácii",
   "pokladám",
   "pomyslieť",
+  "deradikalizácii",
+  "majáky",
   "autorizácií",
-  "infožiadosti",
-  "limuzíny"
+  "infožiadosti"
  ],
  "689": [
   "piliera",
@@ -306,9 +306,9 @@
   "poľahčujúce",
   "priťažujúcich",
   "nepremlčateľné",
+  "judikát",
   "normotvorby",
   "ukladania",
-  "judikát",
   "nedbanlivosti",
   "dedičskej"
  ],
@@ -334,8 +334,8 @@
   "obranou",
   "žandárov",
   "obrannej",
-  "konverzie",
   "obranných",
+  "konverzie",
   "spojencov",
   "reputáciu",
   "aliancie"
@@ -358,7 +358,7 @@
   "nemýlim",
   "utajované",
   "prepadá",
-  "otváram"
+  "tlačou"
  ],
  "691": [
   "zaujmite",
@@ -437,7 +437,7 @@
   "západného",
   "honorárnych",
   "tranzitu",
-  "ratifikáciou",
+  "ratifikovala",
   "integračné",
   "federácie",
   "sankčného",
@@ -628,18 +628,18 @@
   "pedagogických"
  ],
  "1130": [
-  "občaniek",
   "prokorupčný",
+  "občaniek",
   "sudkyne",
-  "čakateľov",
   "občianky",
-  "zverili",
+  "čakateľov",
   "besedu",
+  "zverili",
   "osvojiť",
   "zniesť",
-  "neplatný",
-  "skutky",
-  "zvedavá"
+  "doručuje",
+  "kódexov",
+  "neplatný"
  ],
  "929": [
   "prihlášku",
@@ -783,9 +783,9 @@
   "vraveli",
   "operačné",
   "onkologických",
+  "liekov",
   "vystihol",
-  "zdržalo",
-  "pohotovosti"
+  "zdržalo"
  ],
  "1161": [
   "tlačou"
@@ -886,10 +886,10 @@
   "doktora",
   "politológ",
   "geniálny",
-  "doniesť",
+  "štúdium",
   "návratnosť",
-  "zadlženie",
-  "štúdium"
+  "doniesť",
+  "zadlženie"
  ],
  "1201": [
   "prírody"
@@ -900,13 +900,13 @@
   "menštruačné",
   "interrupcie",
   "stážista",
-  "sterilizácie",
   "želala",
+  "sterilizácie",
   "neplatené",
   "rodovo",
   "slabošské",
-  "násilie",
-  "redefinícia"
+  "redefinícia",
+  "očividne"
  ],
  "962": [
   "vdovský",
@@ -960,8 +960,8 @@
   "audítorov",
   "ohľadne",
   "zrovna",
-  "určenia",
   "určila",
+  "určenia",
   "neoznámili",
   "nezrovnalosti",
   "nebodaj",
@@ -980,8 +980,8 @@
   "trocha",
   "cirkevné",
   "sporenie",
-  "predaja",
-  "učiteľ"
+  "prorodinné",
+  "predaja"
  ],
  "1156": [],
  "61": [
@@ -1036,7 +1036,7 @@
   "komunizmu",
   "sviatok",
   "mŕtvych",
-  "totality",
+  "totalitné",
   "komunisti",
   "november",
   "pamäti"
@@ -1051,8 +1051,8 @@
   "zásobovania",
   "sieťových",
   "odídencov",
-  "adresnú",
   "ohlasovať",
+  "adresnú",
   "dodávky"
  ],
  "1115": [
@@ -1071,8 +1071,7 @@
   "vodovody",
   "omnoho",
   "národa",
-  "pamäti",
-  "vládli"
+  "pamäti"
  ],
  "1124": [
   "segregácie",
@@ -1081,8 +1080,8 @@
   "segregovaných",
   "logopédov",
   "sterilizácie",
-  "majority",
   "obvodov",
+  "majority",
   "mizogýnie",
   "menštruačné",
   "inklúzie",
@@ -1126,8 +1125,8 @@
   "telesné",
   "vyznania",
   "cirkvi",
-  "výsluchu",
-  "veriaci"
+  "veriaci",
+  "výsluchu"
  ],
  "1144": [
   "pastoračné",
@@ -1213,8 +1212,8 @@
   "ombudsman",
   "prídavky",
   "rómske",
-  "odoberať",
   "odobratie",
+  "odoberať",
   "ožobračovanie",
   "opatrovanie",
   "tlačou",
@@ -1226,13 +1225,13 @@
   "uistiť",
   "pozemkov",
   "priamych",
+  "troška",
   "vidieka",
   "platobnej",
   "platby",
   "zvierat",
   "pozemky",
-  "zásade",
-  "vyplatiť"
+  "zásade"
  ],
  "671": [
   "pozemkov",
@@ -1273,8 +1272,8 @@
   "sestra",
   "duchovných",
   "interrupcie",
-  "nekorektné",
   "sestry",
+  "nekorektné",
   "ambulancie",
   "zakazovať",
   "odborári",
@@ -1331,11 +1330,11 @@
   "čakačky",
   "anestéziologické",
   "hromadu",
+  "pôrodov",
   "jednodňovky",
   "salóny",
   "salónoch",
-  "recept",
-  "katalóg"
+  "recept"
  ],
  "1182": [
   "anestéziologické",
@@ -1343,13 +1342,13 @@
   "zotavovacie",
   "molekuly",
   "magnetickú",
+  "zakategorizuje",
   "klinickej",
   "rezonanciu",
   "jednodňovky",
   "magisterské",
   "paliatívnej",
-  "indikáciu",
-  "odstupňovaná"
+  "indikáciu"
  ],
  "147": [
   "manifestácie",
@@ -1485,16 +1484,18 @@
  "1176": [],
  "656": [],
  "1171": [
+  "látkach",
   "psychotropných",
+  "omamných",
   "gynekologickej",
   "liekov",
   "odborári",
   "memorandum",
+  "troška",
   "ambulancie",
   "duševné",
   "tvrdím",
-  "pozývam",
-  "vyšetrenie"
+  "pozývam"
  ],
  "1218": [],
  "1200": [],
@@ -1514,9 +1515,9 @@
   "čakateľov",
   "kontumačný",
   "čakatelia",
-  "anulované",
   "sudcovskej",
   "resocializácie",
+  "anulované",
   "notárskej",
   "zmeškanie",
   "justičnej",
@@ -1546,7 +1547,8 @@
   "probačných",
   "restoratívnej",
   "študijný",
-  "justície"
+  "justície",
+  "radikalizácie"
  ],
  "930": [],
  "1072": []

@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-11-30": 44
+"2026-12-02": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -268,5 +268,53 @@
 "20261126102002-plavakova-lucia": {
 "s": "Rečníčka kritizuje navrhovanú zmenu zákona, ktorá by opätovne uzatvorila justíciu a obnovenie vzťahov a fungovania, ako to bolo v minulosti. Rečníčka sa pýta, prečo je potrebná táto zmena a aké dáta ju podporujú, a tvrdí, že návrh zákona nemá žiadne odôvodnenie. Rečníčka tiež kritizuje spôsob menenia hodnotenia a rušenie transparentnosti a nezávislosti vo vzťahu k hodnoteniu. Navrhuje, aby boli predložené podklady, z ktorých vychádza táto zmena, a aby bola jasne odôvodnená.",
 "at": "2026-11-30"
+},
+"20261201164209-hlina-alojz": {
+"s": "Rečník tvrdí, že transpozícia a implementácia sú často zameniteľné pojmy, pričom implementácia je širší pojem, ktorý zahŕňa aj transpozíciu. Kritizuje návrh zákona o hnojivách, ktorý ruší pravidlo štyroch očí, teda kontrolu vykonávanú minimálne dvoma osobami, a navrhuje, aby sa tento návrh vysvetlil ľuďom, pretože môže byť rizikový. Pýta sa, či toto zrušenie pravidla štyroch očí bude platné len pre kontrolu hnojív alebo aj pre všetky kontroly.",
+"at": "2026-12-02"
+},
+"20261201163806-leso-boleslav": {
+"s": "Rečník informuje o uznesení Národnej rady č. 1628 a o prerokovaní vládneho návrhu zákona výborom pre pôdohospodárstvo a životné prostredie a ústavnoprávnym výborom. Navrhuje, aby Národná rada schválila predmetný návrh zákona s pozmeňujúcimi a doplňujúcimi návrhmi.",
+"at": "2026-12-02"
+},
+"20261201163437-takac-richard": {
+"s": "Rečník kritizuje poslanca Pročka, že zabudne čo sa roklovalo, a tvrdí, že zisk štátnych lesov je vyšší, ako uvádzal. Navrhuje, aby poslanci aspoň trošku rozumeli veci, o ktorej sa diskutuje. Rečník tiež kritizuje poslanca Hlinu, že jeho vyjadrenie nebolo relevantné k danému zákonu a navrhuje, aby sa zaoberal obsahom zákona.",
+"at": "2026-12-02"
+},
+"20261201163052-procko-jozef": {
+"s": "Rečník kritizuje postup predsedu výboru a tvrdí, že sa dopúšťa farizejstva. Navrhuje, aby sa zabezpečilo lepšie hospodárenie so štátnymi lesmi, pretože ich zisk je veľmi nízky v porovnaní s českými lesmi. Pýta sa, či je možné, aby české lesy boli 160-krát väčšie ako slovenské lesy, aby mohli mať taký vysoký zisk.",
+"at": "2026-12-02"
+},
+"20261201151209-majersky-frantisek": {
+"s": "Rečník tvrdí, že žiadna krajina v Európe neplatí danú vec z verejného poistenia. Navrhuje, aby sa daná téma diskutovala na zdravotníckom výbore, kde by sa mohli zúčastniť odborníci a pacientske organizácie. Kritizuje spôsob, akým bola daná téma pripravená a predložená, a pýta sa, prečo sa tak stalo.",
+"at": "2026-12-02"
+},
+"20261201151018-vasecka-richard": {
+"s": "Rečník kritizuje predkladanie pozmeňovakov na poslednú chvíľu a navrhuje, aby takéto veci prebiehali na zdravotníckom výbore. Pýta sa, či je vhodné riešiť takéto záležitosti v pléne Národnej rady, a tvrdí, že to nepriispieva ku kvalite diskusie.",
+"at": "2026-12-02"
+},
+"20261201150814-sasko-kamil": {
+"s": "Rečník tvrdí, že nič nebráni poslancom diskutovať o katalógu výkonov a kritizuje ich za neustále spomínanie čísla 1,5 milióna. Navrhuje, aby ženy dostali informáciu o ďalších odborníkoch, ktorí môžu poskytnúť informácie o reprodukčnom zdraví.",
+"at": "2026-12-02"
+},
+"20261201145328-stachura-peter": {
+"s": "Rečník kritizuje prílepkové návrhy k zákonu 576 a navrhuje, aby sa zohľadnili práva pacientov, ale aj rozpočtová zodpovednosť. Rečník tiež pýta sa, či niektoré pacientské organizácie sú napojené na súkromné skupiny a farmaceutické firmy, čo by mohlo ovplyvniť ich objektívnosť. Rečník tvrdí, že návrh na povinné vyšetrenie hormónu AMH pre ženy medzi 30. a 35. rokom života je neopodstatnený a môže spustiť lavínu ďalších vyšetrení.",
+"at": "2026-12-02"
+},
+"20261201145131-bitto-ciganikova-jana": {
+"s": "Rečníčka kritizuje návrh zákona, konkrétne informáciu, ktorú ženy dostanú na základe hormónu, a navrhuje, aby bol návrh zákona upravený. Tvrdí, že informácia môže byť zavádzajúca a že spoločnosti môžu ženy vystrašiť, aby získali čo najviac klientov. Pýta sa, prečo by mala mať centrum motiváciu, keď nemám reguláciu zákona.",
+"at": "2026-12-02"
+},
+"20261201144751-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že starostlivosť o reprodukčné zdravie pomáha pôrodnosti a kritizuje spochybňovanie tejto veci. Navrhuje, aby sa podporilo rozšírenie prístupu k asistovanej reprodukcii, ako to robia iné krajiny, a pýta sa, prečo by ženy mali riešiť potenciálne problémy, ak majú dostatok informácií o svojom reprodukčnom zdraví.",
+"at": "2026-12-02"
+},
+"20261201144546-sasko-kamil": {
+"s": "Rečník tvrdí, že znižovanie pôrodnosti je celoeurópsky problém a navrhuje, aby ženy dostali informáciu v rámci preventívnej prehliadky. Kritizuje výpočty poslankyne a pýta sa, či sa niektorí poslanci snažia hovoriť iba kvôli kritike vlády.",
+"at": "2026-12-02"
+},
+"20261201141825-krajci-marek": {
+"s": "Rečník tvrdí, že rozpočet Slovenskej republiky na budúci rok nepredpokladá navýšenie financií v ambulantnom sektore. Navrhuje, aby sa pozmeňujúci návrh zákona podrobil dopadovej analýze, pretože môže mať nejaký dopad na rozpočet. Kritizuje fakt, že sa rieši otázka platenia testu na zdravotný stav žien, ktorý môže viesť k ďalším finančným nákladom pre ženy, a pýta sa, prečo sa túto otázku rieši práve teraz.",
+"at": "2026-12-02"
 }
 }
