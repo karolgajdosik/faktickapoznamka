@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-03": 22
+"2026-12-03": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -411,6 +411,54 @@
 },
 "20261202144410-dubovicky-richard": {
 "s": "Rečník tvrdí, že opoziční poslanci čakali na vyjadrenie k dôležitým zákonom, ale koalícia ich úmyselne prepustila, aby sa mohli rokovať o inom zákone. Navrhuje, aby vládna koalícia nerobila takéto zmeny, kritizuje ich prístup a pýta sa, či si vôbec cenia prácu Národnej rady.",
+"at": "2026-12-03"
+},
+"20261202144205-vasecka-richard": {
+"s": "Rečník tvrdí, že schôdza bola zvolaná koalíciou na prebranie druhého čítania a že on a jeho kolegovia z školského výboru očakávali, že sa bude konať na konci schôdze. Navrhuje, aby sa lehoty dodržiavali, keďže to prispieva kvalite legislatívy, a kritizuje urýchlené konanie, ktoré môže mať negatívny vplyv na kvalitu. Pýta sa, či takéto riešenie vždy prispieva kvalite, najmä keď ide o záležitosti ako sú e-prihlášky do škôl.",
+"at": "2026-12-03"
+},
+"20261202142859-gazovicova-tina": {
+"s": "Rečníčka kritizuje chaos v Národnej rade a postup vlády pri tvorbe legislatívy. Navrhuje, aby sa riešila situácia v Malom Slovníku, kde deti nemajú kde chodiť do školy, a pýta sa, ako je možné, že štát nevie zabezpečiť nápravu. Rečníčka tiež tvrdí, že minister školstva by mal zabezpečiť, aby sa práva detí na vzdelanie porušovali.",
+"at": "2026-12-03"
+},
+"20261202142555-puskarova-paula": {
+"s": "Rečníčka predkladá spoločnú správu výborov Národnej rady Slovenskej republiky o výsledku prerokovania vládneho návrhu zákona, ktorým sa mení a dopĺňa školský zákon. Navrhuje, aby Národná rada hlasovala o návrhoch uvedených v správe, s výnimkou jedného bodu, ktorý odporúča vyňať na samostatné rokovanie a neschváliť. Rečníčka tiež informuje, že gestorský výbor odporúča schváliť vládny návrh zákona v znení pozmeňujúcich a doplňujúcich návrhov.",
+"at": "2026-12-03"
+},
+"20261202142227-drucker-tomas": {
+"s": "Rečník navrhuje novelu školského zákona, ktorá zahŕňa optimalizáciu siete základných škôl a úpravu individuálneho vzdelávania. Navrhuje sa tiež zavedenie pedagogického asistenta v materskej škole alebo v základnej škole a zvýšenie ochrany pedagogických zamestnancov pred neodborným zasahovaním. Rečník tiež kritizuje súčasný stav a navrhuje riešenia, ako napríklad zavedenie povinností vedúcich pedagogických zamestnancov a zodpovednosti riaditeľa za zabezpečenie hodnotenia pedagogických zamestnancov.",
+"at": "2026-12-03"
+},
+"20261202141726-gaspar-tibor": {
+"s": "Rečník kritizuje potrebu niektorých poslancov byť neustále riadení. Navrhuje, aby sa pristúpilo k ďalšiemu bodu programu, ktorý sa týka druhého čítania návrhu skupiny poslancov na vydanie ústavného zákona a ďalších zákonov. Pýta sa, prečo nie sú prítomní navrhovatelia a spravodajcovia k jednotlivým bodom programu, čo je dôvod, pre ktorý tieto body prepadajú na koniec poradia.",
+"at": "2026-12-03"
+},
+"20261202141415-vlcek-erik": {
+"s": "Rečník tvrdí, že je ohavné, ako sa o návrhu zákona hovorí, a navrhuje, aby sa sa vrátili k veci, prečo je návrh zákona podaný ako poslanecký. Navrhuje, aby sa pomoc poskytla paralympijským športovcom vytvorením centra a kritizuje spôsob, akým sa o návrhu hovorí, a pýta sa, prečo sa to robí pod Ministerstvom práce a nie pod Ministerstvom športu.",
+"at": "2026-12-03"
+},
+"20261202141200-procko-jozef": {
+"s": "Rečník kritizuje, že niektorí poslanci nepredstavili svoj návrh a nevyzdôvodnili ho. Navrhuje, aby sa poslanci postavili a zdôvodnili svoje návrhy, ako to robia pri zákonoch. Rečník tiež pýta sa, prečo niektorí poslanci nepredstavili svoj návrh a nechcú ho obhájiť.",
+"at": "2026-12-03"
+},
+"20261202140958-sipos-michal": {
+"s": "Rečník stotožňuje sa s predchádzajúcim vystúpením a podporuje zákony, ktoré pomáhajú športovcom na Slovensku. Navrhuje, aby predkladateľ zákona vysvetlil, ako konkrétnym spôsobom pomôže športovcom. Kritizuje nesystematický prístup k športu a tvrdí, že výsledky ministerstva športu za tri roky sú tristné. Pýta sa, kde je systematickosť a riešenia pre šport, ktoré boli sľúbené po zriadení ministerstva športu.",
+"at": "2026-12-03"
+},
+"20261202140759-nash-natalia": {
+"s": "Rečníčka kritizuje absenciu väčšiny predkladateľov návrhu zákona a tiež odmietanie pána Vlčeka vysvetliť podstatu návrhu. Navrhuje, aby návrh zákona bol vládny a bol riadne finančne vyhodnotený, a pýta sa, či cieľom je len zamestnať 25 ľudí.",
+"at": "2026-12-03"
+},
+"20261202140133-procko-jozef": {
+"s": "Rečník kritizuje ministra Huliaka, že nechce zabezpečiť rovnaké podmienky pre zdravotne oslabených športovcov. Navrhuje, aby sa podporil zákon, ktorý by im poskytol rovnaké práva ako zdravým športovcom, a tvrdí, že je smutné, že minister Huliak nemá záujem o túto problematiku.",
+"at": "2026-12-03"
+},
+"20261202115954-nash-natalia": {
+"s": "Rečníčka kritizuje Ministerstvo športu, že sa nedostatočne venuje strediskám pre zdravotne znevýhodnených športovcov. Navrhuje, aby poslanci, ktorí predložili návrh, vysvětlili jeho účel a pýta sa, prečo nie sú ochotní poskytnúť informácie o svojej iniciatíve.",
+"at": "2026-12-03"
+},
+"20261202115357-procko-jozef": {
+"s": "Rečník kritizuje návrh na vytvorenie centra pre zdravotne postihnutých športovcov pod ministerstvom iného ministra a navrhuje, aby bol tento projekt riadený ministerstvom športu. Pýta sa, prečo sa toto rozhodnutie urobilo a prečo minister športu v júni nesúhlasil s týmto návrhom, ale teraz súhlasí. Rečník tiež žiada vysvetlenie od predkladateľov návrhu, aby mu bola objasnena pravá príčina tohto rozhodnutia.",
 "at": "2026-12-03"
 }
 }

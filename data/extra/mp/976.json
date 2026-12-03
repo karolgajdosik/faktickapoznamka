@@ -282,6 +282,22 @@
     "2026-09-30"
    ],
    "reason": "iný dôvod (Rodinné dôvody)"
+  },
+  {
+   "from": "2026-11-19",
+   "to": "2026-11-19",
+   "days": [
+    "2026-11-19"
+   ],
+   "reason": "iný dôvod (Iné pracovné záležitosti)"
+  },
+  {
+   "from": "2026-11-27",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Iné pracovné záležitosti)"
   }
  ],
  "bills": [
@@ -747,5 +763,5 @@
   ],
   "userId": "Jana.Cigániková"
  },
- "at": "2026-11-25T23:11:43+00:00"
+ "at": "2026-12-03T11:02:14+00:00"
 }
