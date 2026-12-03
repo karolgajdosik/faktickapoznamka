@@ -624,30 +624,6 @@
  "interpellations": [],
  "trips": [],
  "offices": [],
- "declaration": {
-  "year": 2025,
-  "filed": "k 30. aprílu",
-  "function": "poslanec Národnej rady Slovenskej republiky",
-  "incomePublic": 51372,
-  "incomeOther": 0,
-  "employment": "nevykonávam",
-  "business": "nevykonávam",
-  "roles": [
-   "PREDSEDNÍČKA (ĽUDIA PROTI RASIZMU)"
-  ],
-  "realEstateCount": 2,
-  "realEstateKinds": {
-   "Bytový dom": 1,
-   "Zastavaná plocha a nádvorie": 1
-  },
-  "movablesCount": 0,
-  "movables": [],
-  "rights": [],
-  "obligations": [
-   "Americká hypotéka",
-   "Pôžička"
-  ],
-  "userId": "Irena.Bihariova"
- },
- "at": "2026-11-25T23:10:58+00:00"
+ "declaration": null,
+ "at": "2026-12-03T07:08:18+00:00"
 }

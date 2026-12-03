@@ -376,6 +376,14 @@
     "2026-11-20"
    ],
    "reason": "iný dôvod (Osobné dôvody)"
+  },
+  {
+   "from": "2026-11-26",
+   "to": "2026-11-26",
+   "days": [
+    "2026-11-26"
+   ],
+   "reason": "iný dôvod (Pracovné povinnosti v regióne)"
   }
  ],
  "bills": [
@@ -1176,5 +1184,5 @@
   "obligations": [],
   "userId": "Martina.Holeckovai"
  },
- "at": "2026-11-25T23:07:16+00:00"
+ "at": "2026-12-03T07:02:13+00:00"
 }

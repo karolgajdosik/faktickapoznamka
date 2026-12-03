@@ -392,6 +392,15 @@
  ],
  "amendments": [
   {
+   "date": "2026-11-26",
+   "by": "Lučanský, Adam",
+   "tlac": "1439",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4644"
+  },
+  {
    "date": "2026-05-29",
    "by": "Bartek, Michal",
    "tlac": "1227",
@@ -538,5 +547,5 @@
   ],
   "userId": "Marek.Bartek"
  },
- "at": "2026-11-25T23:08:42+00:00"
+ "at": "2026-12-03T07:04:16+00:00"
 }

@@ -1,5 +1,399 @@
 [
  {
+  "id": 177,
+  "name": "Výbor NR SR pre hospodárske záležitosti",
+  "members": [
+   {
+    "mpId": "879",
+    "role": "predseda"
+   },
+   {
+    "mpId": "1190",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1152",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "966",
+    "role": "člen"
+   },
+   {
+    "mpId": "1188",
+    "role": "člen"
+   },
+   {
+    "mpId": "1204",
+    "role": "člen"
+   },
+   {
+    "mpId": "1217",
+    "role": "členka"
+   },
+   {
+    "mpId": "293",
+    "role": "člen"
+   },
+   {
+    "mpId": "1163",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1115",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1177",
+    "role": "náhradník"
+   },
+   {
+    "mpId": "1127",
+    "role": "náhradník"
+   }
+  ]
+ },
+ {
+  "id": 178,
+  "name": "Výbor NR SR pre pôdohospodárstvo a životné prostredie",
+  "members": [
+   {
+    "mpId": "1150",
+    "role": "predseda"
+   },
+   {
+    "mpId": "1187",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1118",
+    "role": "podpredsedníčka"
+   },
+   {
+    "mpId": "1179",
+    "role": "člen"
+   },
+   {
+    "mpId": "1170",
+    "role": "člen"
+   },
+   {
+    "mpId": "671",
+    "role": "člen"
+   },
+   {
+    "mpId": "1200",
+    "role": "člen"
+   },
+   {
+    "mpId": "1054",
+    "role": "člen"
+   },
+   {
+    "mpId": "1120",
+    "role": "člen"
+   },
+   {
+    "mpId": "1159",
+    "role": "overovateľka"
+   },
+   {
+    "mpId": "859",
+    "role": "náhradník"
+   },
+   {
+    "mpId": "1177",
+    "role": "náhradník"
+   }
+  ]
+ },
+ {
+  "id": 179,
+  "name": "Výbor NR SR pre verejnú správu a regionálny rozvoj",
+  "members": [
+   {
+    "mpId": "233",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "961",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1195",
+    "role": "člen"
+   },
+   {
+    "mpId": "929",
+    "role": "člen"
+   },
+   {
+    "mpId": "36",
+    "role": "člen"
+   },
+   {
+    "mpId": "1037",
+    "role": "člen"
+   },
+   {
+    "mpId": "1173",
+    "role": "člen"
+   },
+   {
+    "mpId": "1065",
+    "role": "člen"
+   },
+   {
+    "mpId": "1189",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1019",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1187",
+    "role": "náhradník"
+   },
+   {
+    "mpId": "1129",
+    "role": "náhradníčka"
+   }
+  ]
+ },
+ {
+  "id": 180,
+  "name": "Výbor NR SR pre sociálne veci",
+  "members": [
+   {
+    "mpId": "689",
+    "role": "predseda"
+   },
+   {
+    "mpId": "1210",
+    "role": "podpredsedníčka"
+   },
+   {
+    "mpId": "962",
+    "role": "podpredsedníčka"
+   },
+   {
+    "mpId": "1224",
+    "role": "členka"
+   },
+   {
+    "mpId": "1081",
+    "role": "členka"
+   },
+   {
+    "mpId": "1037",
+    "role": "člen"
+   },
+   {
+    "mpId": "1223",
+    "role": "člen"
+   },
+   {
+    "mpId": "1211",
+    "role": "členka"
+   },
+   {
+    "mpId": "1196",
+    "role": "členka"
+   },
+   {
+    "mpId": "1186",
+    "role": "členka"
+   },
+   {
+    "mpId": "1161",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1141",
+    "role": "overovateľka"
+   },
+   {
+    "mpId": "1195",
+    "role": "náhradník"
+   },
+   {
+    "mpId": "1146",
+    "role": "náhradníčka"
+   }
+  ]
+ },
+ {
+  "id": 181,
+  "name": "Výbor NR SR pre zdravotníctvo",
+  "members": [
+   {
+    "mpId": "871",
+    "role": "predseda"
+   },
+   {
+    "mpId": "1123",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "891",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1172",
+    "role": "člen"
+   },
+   {
+    "mpId": "1169",
+    "role": "člen"
+   },
+   {
+    "mpId": "907",
+    "role": "člen"
+   },
+   {
+    "mpId": "1199",
+    "role": "člen"
+   },
+   {
+    "mpId": "1184",
+    "role": "člen"
+   },
+   {
+    "mpId": "1087",
+    "role": "člen"
+   },
+   {
+    "mpId": "1147",
+    "role": "člen"
+   },
+   {
+    "mpId": "1177",
+    "role": "člen"
+   },
+   {
+    "mpId": "976",
+    "role": "overovateľka"
+   },
+   {
+    "mpId": "705",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1182",
+    "role": "náhradník"
+   }
+  ]
+ },
+ {
+  "id": 182,
+  "name": "Výbor NR SR pre obranu a bezpečnosť",
+  "members": [
+   {
+    "mpId": "1214",
+    "role": "predseda"
+   },
+   {
+    "mpId": "1207",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "910",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1119",
+    "role": "členka"
+   },
+   {
+    "mpId": "1154",
+    "role": "člen"
+   },
+   {
+    "mpId": "1170",
+    "role": "člen"
+   },
+   {
+    "mpId": "1032",
+    "role": "člen"
+   },
+   {
+    "mpId": "1150",
+    "role": "člen"
+   },
+   {
+    "mpId": "1186",
+    "role": "členka"
+   },
+   {
+    "mpId": "762",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1117",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1216",
+    "role": "náhradný"
+   }
+  ]
+ },
+ {
+  "id": 183,
+  "name": "Zahraničný výbor NR SR",
+  "members": [
+   {
+    "mpId": "873",
+    "role": "predseda"
+   },
+   {
+    "mpId": "931",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1075",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1172",
+    "role": "člen"
+   },
+   {
+    "mpId": "785",
+    "role": "člen"
+   },
+   {
+    "mpId": "1032",
+    "role": "člen"
+   },
+   {
+    "mpId": "1194",
+    "role": "členka"
+   },
+   {
+    "mpId": "1208",
+    "role": "členka"
+   },
+   {
+    "mpId": "1222",
+    "role": "overovateľka"
+   },
+   {
+    "mpId": "733",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1207",
+    "role": "náhradník"
+   },
+   {
+    "mpId": "1178",
+    "role": "náhradník"
+   }
+  ]
+ },
+ {
   "id": 184,
   "name": "Výbor NR SR pre vzdelávanie, vedu, mládež, šport a cestovný ruch",
   "members": [

@@ -85,7 +85,7 @@
   "ozdravovať",
   "vrecák",
   "rodovej",
-  "suroviny"
+  "potrat"
  ],
  "1149": [
   "vydavateľstvo",
@@ -111,8 +111,8 @@
   "kšeftovať",
   "odporný",
   "odporná",
-  "spytoval",
   "súdruhovia",
+  "spytoval",
   "ačohentizmus"
  ],
  "761": [
@@ -126,8 +126,8 @@
   "prideľuje",
   "uznášať",
   "postúpení",
-  "prihlášku",
-  "obedňajšej"
+  "obedňajšej",
+  "prihlášku"
  ],
  "940": [
   "aktivačné",
@@ -152,9 +152,9 @@
   "detských",
   "preznačia",
   "rodiča",
-  "doktora",
   "ľudskoprávnom",
   "účelová",
+  "doktora",
   "tehotenstva"
  ],
  "779": [
@@ -193,8 +193,8 @@
  ],
  "907": [
   "nezmluvných",
-  "čakacie",
   "eventuálne",
+  "čakacie",
   "čakacích",
   "skrátka",
   "zaočkovať",
@@ -245,9 +245,9 @@
   "čakateľov",
   "hanebnú",
   "jubilejné",
+  "notárskej",
   "hanebná",
   "väzenstva",
-  "notárskej",
   "mediačných",
   "kroviny"
  ],
@@ -270,10 +270,10 @@
   "rekodifikácii",
   "transrodových",
   "kolidujú",
-  "ohavné",
   "telesných",
   "oberáte",
   "telesné",
+  "ohavné",
   "žalobami",
   "priťažujúcich",
   "senátov",
@@ -350,7 +350,7 @@
   "prihlášku",
   "vyhlasujem",
   "nebaví",
-  "netuším",
+  "netušíme",
   "neprihlásil",
   "reakciou",
   "snemovni",
@@ -385,8 +385,8 @@
   "výsadbu",
   "chlapík",
   "vyrúbať",
-  "motajú",
-  "hrozne"
+  "hrozne",
+  "motajú"
  ],
  "862": [
   "surogátne",
@@ -429,8 +429,8 @@
   "mediačných",
   "dovolanie",
   "očividne",
-  "určenia",
   "probačných",
+  "určenia",
   "zjavné"
  ],
  "238": [
@@ -445,7 +445,7 @@
   "konzulárnych",
   "prekrúcať",
   "veľvyslanec",
-  "izolovaný"
+  "izolované"
  ],
  "1158": [
   "kmeňové",
@@ -510,7 +510,7 @@
   "určitým",
   "štadión",
   "ničíte",
-  "krajské"
+  "nijakým"
  ],
  "1125": [
   "splátky",
@@ -633,8 +633,8 @@
   "sudkyne",
   "občianky",
   "čakateľov",
-  "besedu",
   "zverili",
+  "besedu",
   "osvojiť",
   "zniesť",
   "doručuje",
@@ -883,8 +883,8 @@
   "cyklotrasy",
   "kasína",
   "prorastové",
-  "doktora",
   "politológ",
+  "doktora",
   "geniálny",
   "štúdium",
   "návratnosť",
@@ -923,7 +923,6 @@
   "doktora"
  ],
  "732": [
-  "nerozprávajte",
   "odškodnenie"
  ],
  "1211": [
@@ -949,7 +948,7 @@
   "dvojkoľajnosť",
   "cirkevné",
   "veriteľa",
-  "učiteľa"
+  "výchovno"
  ],
  "879": [],
  "1153": [
@@ -972,6 +971,7 @@
  "861": [
   "nedeľa",
   "katolík",
+  "exkurziu",
   "nedele",
   "potrat",
   "maloobchode",
@@ -980,8 +980,7 @@
   "trocha",
   "cirkevné",
   "sporenie",
-  "prorodinné",
-  "predaja"
+  "prorodinné"
  ],
  "1156": [],
  "61": [
@@ -1036,7 +1035,7 @@
   "komunizmu",
   "sviatok",
   "mŕtvych",
-  "totalitné",
+  "totality",
   "komunisti",
   "november",
   "pamäti"
@@ -1080,15 +1079,16 @@
   "segregovaných",
   "logopédov",
   "sterilizácie",
+  "homogénne",
   "obvodov",
   "majority",
   "mizogýnie",
-  "menštruačné",
-  "inklúzie",
-  "ročníkov"
+  "ročníkov",
+  "inklúzie"
  ],
  "1212": [
   "atletické",
+  "paralympijský",
   "záložne",
   "trénerov",
   "telesnej",
@@ -1097,9 +1097,8 @@
   "futbale",
   "lotériová",
   "folklór",
-  "športe",
   "telocvične",
-  "zväzom"
+  "športe"
  ],
  "1152": [
   "prorastové",
@@ -1109,8 +1108,8 @@
   "tuzemsku",
   "daňovníka",
   "odpočítateľnej",
-  "určenia",
   "obecnej",
+  "určenia",
   "položku",
   "francúzskej"
  ],
@@ -1172,8 +1171,8 @@
   "rafinériu",
   "ratingy",
   "tárate",
-  "prirážky",
-  "pásiem"
+  "pásiem",
+  "prirážky"
  ],
  "1214": [
   "vojaka",
@@ -1188,7 +1187,8 @@
  ],
  "1175": [],
  "1193": [
-  "neoznámili"
+  "neoznámili",
+  "určila"
  ],
  "891": [],
  "1137": [
@@ -1212,8 +1212,8 @@
   "ombudsman",
   "prídavky",
   "rómske",
-  "odobratie",
   "odoberať",
+  "odobratie",
   "ožobračovanie",
   "opatrovanie",
   "tlačou",
@@ -1234,6 +1234,7 @@
   "zásade"
  ],
  "671": [
+  "lesníckej",
   "pozemkov",
   "určila"
  ],
@@ -1302,8 +1303,8 @@
   "výskumných",
   "akreditáciu",
   "vysokoškolského",
-  "jednorodičovských",
   "určila",
+  "jednorodičovských",
   "horizonte",
   "profesor",
   "akademickej"
@@ -1450,8 +1451,8 @@
   "školami",
   "podporné",
   "školskej",
-  "platových",
   "normatív",
+  "platových",
   "vyučovania"
  ],
  "966": [
@@ -1474,8 +1475,8 @@
   "rehabilitačné",
   "opatrovanie",
   "jednorodičovských",
-  "stredisko",
   "peňažný",
+  "stredisko",
   "motorové",
   "ambulancie",
   "pomôcky",

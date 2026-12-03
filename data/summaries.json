@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-02": 44
+"2026-12-03": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -364,5 +364,53 @@
 "20261201101615-stachura-peter": {
 "s": "Rečník kritizuje spôsob, akým sa robí legislatíva, a tvrdí, že prílepky k zákonu boli predložené na poslednú chvíľu bez konzultácií s poslancami. Navrhuje, aby sa legislatíva robila transparentnejšie a s väčším zapojením poslancov. Pýta sa, prečo ministerstvo zdravotníctva nepredložilo žiadne zásadné riešenie problému ambulantného sektora, a kritizuje stav ambulantných zdravotných služieb na Slovensku.",
 "at": "2026-12-02"
+},
+"20261202175749-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý uzatvára súdnu sústavu a bráni vstupu kvalitných právnika z iných právnických profesií. Navrhuje, aby sa zachoval otvorený výberový proces, ktorý umožňuje uchádzať sa o miesto sudcu každému profesionálovi s justičnou, advokátskou, notárskou alebo prokurátorskou skúškou. Pýta sa, prečo sa chce zrušiť výber najlepšieho z najlepších a prečo sa chce uzatvoriť súdna sústava len pre tých, ktorí už sú v nej.",
+"at": "2026-12-03"
+},
+"20261202173740-dostal-ondrej": {
+"s": "Rečník tvrdí, že ministerstvo vnútra presadilo ustanovenie, ktoré obmedzuje novinársku výnimku v zákone na ochranu osobných údajov, konkrétne tým, že zamedzuje jej použitie v situácii, keď je porušená prezumpcia neviny. Navrhuje, aby poslanci hlasovali proti tomuto zákonu, pretože táto zmena nie je potrebná a je účelovo daná, aby sa mohli vládni politici brániť kritike zo strany médií.",
+"at": "2026-12-03"
+},
+"20261202172002-plevikova-zuzana": {
+"s": "Rečníčka tvrdí, že má právo sa prihlásiť do rozpravy v treťom čítaní a kritizuje osočné poznámky opozície. Navrhuje, aby sa pozmeňujúci návrh, ktorý podala, bol schválený, pretože nie je prílepkom, ale nutné úpravou trestného zákona.",
+"at": "2026-12-03"
+},
+"20261202165301-puskarova-paula": {
+"s": "Rečníčka tvrdí, že po konzultáciách a diskusii na školskom výbore navrhuje pozmeňujúci a doplňujúci návrh zákona. Navrhuje, aby sa znížil normatívny príspevok o 20 % pre materské školy alebo základné školy, ktoré nedodržali podmienky prednostného prijímania detí alebo žiakov. Navrhuje tiež, aby sa bod 58 spoločnej správy vyňal na samostatné hlasovanie.",
+"at": "2026-12-03"
+},
+"20261202164514-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že návrh zákona by už nemal byť predmetom dlhých diskusií v Národnej rade. Navrhuje, aby sa pedagogický asistent nevyznačoval medzi všeobecné podporné opatrenia, pretože by sa mal poskytovať každému dieťaťu, ktoré o to požiada, ale aktuálny rozpočet to neumožňuje. Kritizuje návrh vlády, ktorý obmedzuje možnosť opätovného povolenia individuálneho učebného plánu, a navrhuje, aby toto obmedzenie platilo iba na jeden školský rok.",
+"at": "2026-12-03"
+},
+"20261202163246-kosova-ingrid": {
+"s": "Rečníčka navrhuje pozmeňujúci a doplňujúci návrh k vládnemu návrhu zákona o výchove a vzdelávaní, ktorý sa týka úprav v školskom zákone. Navrhuje úpravu jednotlivých ustanovení zákona, ako napríklad vypustenie alebo doplnenie určitých bodov, a tiež úpravu ustanovení o vzdelávaní žiakov zo sociálne znevýhodňujúceho prostredia.",
+"at": "2026-12-03"
+},
+"20261202153023-horecky-jan": {
+"s": "Rečník tvrdí, že komunikoval osobne s ministrom a ľuďmi zodpovednými za prípravu noviel školských zákonov a že výsledkom tejto komunikácie bolo prijatie niektorých pozmeňujúcich návrhov na výbore. Navrhuje, aby sa venoval veciam, ktoré sú dôležité pre dieťa, jeho duševné zdravie a kvalitu vzdelávania. Kritizuje tie veci, ktoré by bolo lepšie nerobiť alebo robiť inak, a pýta sa, či sa môžu niektoré veci zlepšiť.",
+"at": "2026-12-03"
+},
+"20261202152751-kosova-ingrid": {
+"s": "Rečníčka tvrdí, že rodičia majú byť informovaní o tom, čo sa deti učia a ako sa učia, ale nemôžu rozhodovať o obsahu vzdelávania. Navrhuje, aby škola intenzívnejšie spolupracovala s rodičmi, kritizuje však situáciu, keď rodičia chcú rozhodovať o tom, čo sa deti majú učiť. Pýta sa, či informovanosť rodičov netrápi poslancov.",
+"at": "2026-12-03"
+},
+"20261202152057-vasecka-richard": {
+"s": "Rečník tvrdí, že výraz o neutralite nie je najšťastnejší a môže vyvolať otázniky. Navrhuje, aby rodičia mali informáciu o činnostiach školy, ako je tomu v prípade exkurzií alebo citlivých tém, a kritizuje situácie, kde rodičia nie sú informovaní.",
+"at": "2026-12-03"
+},
+"20261202151853-luscikova-darina": {
+"s": "Rečníčka kritizuje pojem politická a ideologická neutralita, tvrdí, že môže viesť k nedorozumeniam a zneužívaniu zo strany rodičov a vedenia. Navrhuje, aby sa zohľadnil prípad zo školy v Poprade, kde bola škôlka perzekvovaná za zverejnenie obrázku s dúhou, a pýta sa, či je normálne, že sa škôlka ospravedlňuje za takýto obrázok.",
+"at": "2026-12-03"
+},
+"20261202145017-kosova-ingrid": {
+"s": "Rečníčka kritizuje spôsob, akým sa v Národnej rade SR krivia legislatívne procesy a ako sa degraduje odbornosť. Navrhuje, aby sa z zákona vypustil princíp ideologickej a politickej neutrality, pretože nie je jasne definovaný a môže vytvárať právnu neistotu pre riaditeľov a učiteľov. Rečníčka tiež navrhuje, aby štátne orgány, ktoré v školách robia preventívne aktivity, museli postupovať v súlade s výkonovými a obsahovými štandardami výchovného poradenstva.",
+"at": "2026-12-03"
+},
+"20261202144410-dubovicky-richard": {
+"s": "Rečník tvrdí, že opoziční poslanci čakali na vyjadrenie k dôležitým zákonom, ale koalícia ich úmyselne prepustila, aby sa mohli rokovať o inom zákone. Navrhuje, aby vládna koalícia nerobila takéto zmeny, kritizuje ich prístup a pýta sa, či si vôbec cenia prácu Národnej rady.",
+"at": "2026-12-03"
 }
 }
