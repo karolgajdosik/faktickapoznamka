@@ -1,0 +1,183 @@
+# Dôvodová správa
+Dôvodová správa
+A. Všeobecná časť
+Návrh zákona, ktorým sa mení a dopĺňa zákon č. 609/2007 Z. z. o spotrebnej dani z elektriny, uhlia a zemného plynu a o zmene a doplnení zákona č. 98/2004 Z. z. o spotrebnej dani z minerálneho oleja v znení neskorších predpisov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (ďalej len „návrh zákona“) sa predkladá na základe Plánu legislatívnych úloh vlády SR na september – december 2020, schváleného uznesením vlády SR č. 547/2020 z 9.9.2020.
+Cieľom návrhu zákona je:
+znížiť administratívnu záťaž zjednodušením procesu registrácie pre oprávnených spotrebiteľov, ktorí sú už registrovaní ako platitelia dane,
+v nadväznosti na elektronizáciu komunikácie medzi jednotlivými subjektmi a správcom dane zrušiť povinnosť preukazovať sa povoleniami a osvedčeniami o registrácii,
+prispôsobiť právnu úpravu zdieľania elektriny aktuálnym trendom v oblasti energetickej politiky,
+vypustiť osobitné ustanovenie pre stlačený zemný plyn § 39a, pretože súčasne platná smernica Rady 2003/96/ES o reštrukturalizácii právneho rámca spoločenstva pre zdaňovanie energetických výrobkov a elektriny v platnom znení nerozlišuje daňovú diferenciáciu pre stlačený zemný plyn (CNG) a skvapalnený zemný plyn (LNG). Predmetom dane by bol zemný plyn ako taký, a to bez ohľadu na to, či sa ako pohonná látka alebo palivo bude používať v stlačenej forme ako (CNG) alebo v skvapalnenej forme ako (LNG).
+Tento zákon nadobúda účinnosť 1. mája 2025 okrem čl. I bodov 1 až 49, 51 až 53, čl. II bodu 3 a čl. III bodov 1 až 4, ktoré nadobúdajú účinnosť 1. júla 2025.
+Predkladaný návrh zákona je v súlade s Ústavou Slovenskej republiky, ústavnými zákonmi a inými právnymi predpismi, s nálezmi Ústavného súdu Slovenskej republiky, medzinárodnými zmluvami a dokumentmi, ktorými je Slovenská republika viazaná, ako aj v súlade s právom Európskej únie.
+Predpokladané vplyvy na rozpočet verejnej správy, podnikateľské prostredie a na informatizáciu spoločnosti sú vyjadrené v doložke vybraných vplyvov. Návrh zákona nemá vplyvy na rozpočty obcí a rozpočty vyšších územných celkov, nemá sociálne vplyvy, nemá vplyvy na životné prostredie, ani na služby verejnej správy pre občana a na manželstvo, rodičovstvo a rodinu. 
+Návrh zákona nie je predmetom vnútrokomunitárneho pripomienkového konania.
+Doložka vybraných vplyvov
+Základné údaje
+Názov materiálu
+Návrh zákona, ktorým sa mení a dopĺňa zákon č. 609/2007 Z. z. o spotrebnej dani z elektriny, uhlia a zemného plynu a o zmene a doplnení zákona č. 98/2004 Z. z. o spotrebnej dani z minerálneho oleja v znení neskorších predpisov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony
+Predkladateľ (a spolupredkladateľ)
+Ministerstvo financií Slovenskej republiky
+Charakter predkladaného materiálu
+☐
+Materiál nelegislatívnej povahy
+☒
+Materiál legislatívnej povahy
+☒
+Transpozícia/ implementácia práva EÚ
+SMERNICA RADY 2003/96/ES z 27. októbra 2003 o reštrukturalizácii právneho rámca spoločenstva pre zdaňovanie energetických výrobkov a elektriny v platnom znení (Mimoriadne vydanie Ú. v. EÚ, kap. 9/zv. 1; Ú. v. EÚ L 283, 31.10.2003).
+SMERNICA RADY (EÚ) 2020/262 z 19. decembra 2019, ktorou sa ustanovuje všeobecný systém spotrebných daní (Ú. V. EÚ L 58, 27.2.2020).
+Termín začiatku a ukončenia PPK
+Jún 2022
+Predpokladaný termín predloženia na pripomienkové konanie
+November 2024
+Predpokladaný termín začiatku a ukončenia ZP** 
+December 2024
+Predpokladaný termín predloženia na rokovanie vlády SR*
+December 2024
+Definovanie problému
+Cieľom návrhu zákona je: 
+-znížiť administratívnu záťaž zjednodušením procesu registrácie pre oprávnených spotrebiteľov, ktorí sú už registrovaní ako platitelia dane,
+-v nadväznosti na elektronizáciu komunikácie medzi jednotlivými subjektmi a správcom dane zrušiť povinnosť preukazovať sa povoleniami a osvedčeniami o registrácii,
+-prispôsobiť právnu úpravu zdieľania elektriny aktuálnym trendom v oblasti energetickej politiky,
+-vypustiť osobitné ustanovenie pre stlačený zemný plyn § 39a, pretože súčasne platná smernica Rady 2003/96/ES o reštrukturalizácii právneho rámca spoločenstva pre zdaňovanie energetických výrobkov a elektriny v platnom znení nerozlišuje daňovú diferenciáciu pre stlačený zemný plyn (CNG) a skvapalnený zemný plyn (LNG). Predmetom dane by bol zemný plyn ako taký, a to bez ohľadu na to, či sa ako pohonná látka alebo palivo bude používať v stlačenej forme ako (CNG) alebo v skvapalnenej forme ako (LNG).
+Ciele a výsledný stav
+Legislatívne úpravy sú zamerané najmä na znižovanie administratívnej záťaže a zjednodušenie procesu registrácie pre oprávnených spotrebiteľov, ktorí sú už registrovaní ako platitelia dane. V nadväznosti na elektronizáciu komunikácie medzi jednotlivými subjektmi a správcom dane je cieľom zrušiť povinnosť preukazovať sa povoleniami a osvedčeniami o registrácii subjektov. Vypúšťa sa osobitné ustanovenie pre stlačený zemný plyn (CNG).
+Dotknuté subjekty
+Podnikateľské subjekty, ktoré obchodujú s elektrinou, uhlím a zemným plynom podľa zákona č. 609/2007 Z. z. o spotrebnej dani z elektriny, uhlia a zemného plynu v znení neskorších predpisov. 
+Alternatívne riešenia
+Možným alternatívnym riešením je zachovanie pôvodného znenia zákona. Predpokladá sa, že neprijatím návrhu zákona ustanovenia, ktoré sú na základe poznatkov z aplikačnej praxe problematické, nebudú upravené.
+Vykonávacie predpisy
+Predpokladá sa prijatie/zmena vykonávacích predpisov?
+☐ Áno
+☒ Nie
+Ak áno, uveďte ktoré oblasti budú nimi upravené, resp. ktorých vykonávacích predpisov sa zmena dotkne:
+Transpozícia/implementácia práva EÚ 
+Uveďte, či v predkladanom návrhu právneho predpisu dochádza ku goldplatingu podľa tabuľky zhody, resp. či ku goldplatingu dochádza pri implementácii práva EÚ. 
+ ☐ Áno ☒ Nie
+Ak áno, uveďte, ktorých vplyvov podľa bodu 9 sa goldplating týka: 
+Preskúmanie účelnosti
+Vzhľadom na nedostupnosť údajov nie je možné určiť dátum preskúmania účelnosti. Ministerstvo financií Slovenskej republiky preskúma účelnosť návrhu zákona na základe podnetov orgánov finančnej správy vykonávajúcich správu daní a na základe podnetov subjektov podnikajúcich v energetike v súlade s bodom 10. Jednotnej metodiky na posudzovanie vybraných vplyvov (Ex post hodnotenie).
+* vyplniť iba v prípade, ak materiál nie je zahrnutý do Plánu práce vlády Slovenskej republiky alebo Plánu legislatívnych úloh vlády Slovenskej republiky. 
+** vyplniť iba v prípade, ak sa záverečné posúdenie vybraných vplyvov uskutočnilo v zmysle bodu 9.1. jednotnej metodiky.
+*** posudzovanie sa týka len zmien v I. a II. pilieri univerzálneho systému dôchodkového zabezpečenia s identifikovaným dopadom od 0,1 % HDP (vrátane) na dlhodobom horizonte.
+Vybrané vplyvy materiálu
+Vplyvy na rozpočet verejnej správy
+☐
+Pozitívne
+☐
+Žiadne
+☒
+Negatívne
+ z toho rozpočtovo zabezpečené vplyvy, 
+ v prípade identifikovaného negatívneho 
+ vplyvu
+☒
+Áno
+☐
+Nie
+☐
+Čiastočne
+v tom vplyvy na rozpočty obcí a vyšších územných celkov
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+z toho rozpočtovo zabezpečené vplyvy,
+v prípade identifikovaného negatívneho vplyvu
+☐
+Áno
+☐
+Nie
+☐
+Čiastočne
+Vplyv na dlhodobú udržateľnosť verejných financií v prípade vybraných opatrení ***
+☐
+Áno
+☐
+Nie
+Vplyvy na limit verejných výdavkov
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+Vplyvy na podnikateľské prostredie
+☒
+Pozitívne
+☐
+Žiadne
+☒
+Negatívne
+ z toho vplyvy na MSP
+☐
+Pozitívne
+☐
+Žiadne
+☐
+Negatívne
+ Mechanizmus znižovania byrokracie 
+ a nákladov sa uplatňuje:
+☒
+Áno
+☐
+Nie
+Sociálne vplyvy
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+Vplyvy na životné prostredie
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+Materiál je posudzovaný podľa zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov
+☐
+Áno
+☐
+Nie
+Vplyvy na informatizáciu spoločnosti
+☒
+Pozitívne
+☐
+Žiadne
+☐
+Negatívne
+Vplyvy na služby verejnej správy pre občana, z toho
+ vplyvy služieb verejnej správy na občana
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+ vplyvy na procesy služieb vo verejnej správe
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+Vplyvy na manželstvo, rodičovstvo a rodinu
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+Poznámky
+Verejnosť bola o príprave návrhu zákona informovaná prostredníctvom predbežnej informácie zverejnenej v informačnom systéme verejnej správy Slov-Lex (PI/2020/34) od 28. februára 2020 do 16. marca 2020. V najbližšom období sa nepredpokladá významný pozitívny vplyv zavedenia zdanenia zemného plynu (LNG a BioLNG) ako pohonnej látky a paliva na výrobu tepla na daňové príjmy, pričom tento vplyv je považovaný za marginálny, resp. zanedbateľný. Navrhované úpravy pre zemný plyn (LNG a BioLNG) nie je možné presne kvantifikovať z dôvodu nedostupnosti relevantných údajov. 
+Kontakt na spracovateľa
+Ministerstvo financií Slovenskej republiky, Sekcia daňová a colná, Odbor nepriamych daní,
+Oddelenie spotrebných daní, Štefanovičova 5, 817 82 Bratislava 15
+RNDr. Martina Hičáková; e-mail: martina.hicakova@mfsr.sk; tel: 02/ 5958 5490
+Ing. Zuzana Füleová; e-mail: zuzana.fuleova@mfsr.sk; tel: 02/ 5958 3492
+Zdroje
+Inštitút finan

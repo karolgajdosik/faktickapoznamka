@@ -66,6 +66,14 @@
     "2025-12-04"
    ],
    "reason": "iný dôvod (Vážne rodinné dôvody)"
+  },
+  {
+   "from": "2026-11-25",
+   "to": "2026-11-25",
+   "days": [
+    "2026-11-25"
+   ],
+   "reason": "iný dôvod (Rodinné dôvody)"
   }
  ],
  "bills": [
@@ -288,6 +296,15 @@
  ],
  "amendments": [
   {
+   "date": "2026-12-02",
+   "by": "Galek, Karol",
+   "tlac": "1474",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 251/2012 Z. z. o energetike a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4651"
+  },
+  {
    "date": "2025-09-09",
    "by": "Galek, Karol",
    "tlac": "817",
@@ -355,5 +372,5 @@
   ],
   "userId": "Karol.Galek"
  },
- "at": "2026-11-25T23:28:13+00:00"
+ "at": "2026-12-04T22:10:55+00:00"
 }

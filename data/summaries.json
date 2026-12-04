@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-04": 44
+"2026-12-04": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -555,6 +555,30 @@
 },
 "20261203162325-kiss-stefan": {
 "s": "Rečník kritizuje vládu za zavádzanie transakčnej dane, ktorá bola podľa neho chybným rozhodnutím. Navrhuje, aby táto daň bola zrušená, ale nie v roku 2028, ako sa plánuje, ale čo najskôr. Pýta sa, prečo vláda robí takéto rozhodnutia, ktoré môžu spôsobiť škody slovenskej ekonomike a občanom.",
+"at": "2026-12-04"
+},
+"20261203160558-viskupic-marian": {
+"s": "Rečník kritizuje predchádzajúce vystúpenie kolegu Lučanského, ktorý sa vyjadril o znižovaní daní a pomoci podnikateľskému prostrediu. Rečník tvrdí, že Lučanský a jeho strana hlasovali za zvýšenie daní a zavedenie nových daňových sadzieb, čo je v rozpore s ich súčasnými tvrdeniami. Rečník navrhuje zrušiť transakčnú daň ku koncu roku 2026 a pýta sa, prečo Lučanský a jeho strana chcú túto daň zrušiť až ku koncu roku 2027.",
+"at": "2026-12-04"
+},
+"20261203160226-macicova-zdenka": {
+"s": "Rečníčka tvrdí, že výbor pre financie a rozpočet podáva spoločnú správu výborov Národnej rady o prerokovaní návrhu zákona. Navrhuje, aby Národná rada schválila návrh zákona s pozmeňujúcimi a doplňujúcimi návrhy.",
+"at": "2026-12-04"
+},
+"20261203155843-lucansky-adam": {
+"s": "Rečník tvrdí, že cieľom parlamentnej tlače 1262 je podporiť zamestnanecké bývanie a znížiť daňové zaťaženie slovenských podnikateľov. Navrhuje skrátiť dobu daňového odpisovania podnikových bytov zo 40 rokov na 6 rokov a zrušiť daň z finančných transakcií od 1. januára 2028. Rečník tiež navrhuje oslobodenie príjmov fyzických osôb z prevodu obchodných podielov po uplynutí päťročného časového testu.",
+"at": "2026-12-04"
+},
+"20261203155235-sipos-michal": {
+"s": "Rečník tvrdí, že sa ukáže, či vládna koalícia vážne podporuje rodiny s deťmi. Navrhuje, aby sa podporil pozmeňujúci návrh, ktorý zabezpečí daňový bonus pre rodiny s deťmi, a pýta sa, ako vládna koalícia bude hlasovať o tomto návrhu.",
+"at": "2026-12-04"
+},
+"20261203154850-lackovic-marek": {
+"s": "Rečník tvrdí, že poslankyňa nemá úplne správne informácie a navrhuje, aby sa veci pred ich predložením prerokovali s dotknutými stranami. Kritizuje nedostatočnú zábezpeku zo strany Ministerstva financií a pýta sa, aká je pravda v tejto veci.",
+"at": "2026-12-04"
+},
+"20261203154535-petrik-simona": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý má za cieľ zvýšiť pôrodnosť a pomáhať rodinám s viacerými deťmi. Pýta sa, ako môže odpustenie dane z príjmu žienám s štyrmi a viac deťmi zvýšiť pôrodnosť, keďže tieto ženy už majú deti a pravdepodobne ich nebudú mať viac. Navrhuje, aby sa skúmali príjmy rodín, ktorým sa má pomáhať, aby sa zabránilo pomoci vysokopríjmovým rodinám, ktoré ju nepotrebujú.",
 "at": "2026-12-04"
 }
 }
