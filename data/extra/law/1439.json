@@ -1,6 +1,6 @@
 {
- "state": "II. čítanie",
- "stateNote": "NZ postúpil do II. čítania",
+ "state": "Redakcia",
+ "stateNote": "NZ postúpil do redakcie",
  "delivered": "2026-08-27",
  "submitter": "vláda (Ministerstvo spravodlivosti SR)",
  "gestor": "Ústavnoprávny výbor NR SR",
@@ -8,20 +8,20 @@
  "zbierka": null,
  "stages": [
   {
-   "stage": "II. čítanie",
-   "text": "(NZ postúpil do II. čítania) grafické znázornenie procesu Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony Novela zákona, parlamentná tlač 1439 Dátum doručenia: 27. 8. 2026 Navrhovateľ: vláda (Ministerstvo spr",
-   "result": "Zapísané rozhodnutie predsedu NR SR"
-  },
-  {
    "stage": "I. čítanie",
    "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1713 zo dňa 11. 11. 2026. NR SR uznesením rozhodla o výboroch Výbor NR SR pre pôdohospodárstvo a životné prostredie a Ústavnoprávny výbor NR SR s lehotou na prerokovanie 17. 11. 2026. NR SR uznesením rozhodla o gestorskom výbore Ústavnoprávny výbor NR SR s lehoto",
    "result": "Príprava informácie k NZ."
   },
   {
    "stage": "II. čítanie",
-   "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1713 zo dňa 11. 11. 2026 Pozmeňujúce a doplňujúce návrhy: 26. 11. 2026 Lučanský, Adam Detail návrhu 9_1439-Adam Lucansky (307 KB) 26. 11. 2026 Čavojová, Marcela Detail návrhu 9_1439-Marcela Cavojova (231 KB) 26. 11. 2026 Plaváková, Lucia Detail návrhu 9_1439-Luci",
-   "result": null
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR dňa 2. 12. 2026. Pozmeňujúce a doplňujúce návrhy: 26. 11. 2026 19:01 Lučanský, Adam Detail návrhu 9_1439-Adam Lucansky (307 KB) 26. 11. 2026 19:01 Čavojová, Marcela Detail návrhu 9_1439-Marcela Cavojova (231 KB) 26. 11. 2026 19:01 Plaváková, Lucia Detail návrhu 9_1439-Lucia Plava",
+   "result": "NZ postúpil do III. čítania."
+  },
+  {
+   "stage": "III. čítanie",
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR, uznesenie číslo 1746 zo dňa 2. 12. 2026",
+   "result": "NZ postupuje do redakcie."
   }
  ],
- "at": "2026-11-30T22:01:29+00:00"
+ "at": "2026-12-04T08:11:34+00:00"
 }
