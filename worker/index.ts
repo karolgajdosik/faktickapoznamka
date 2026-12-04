@@ -89,7 +89,7 @@ async function unsubscribe(url: URL, env: Env) {
 
 // GitHub delays or drops scheduled workflows under load; free Cloudflare Cron Triggers start them on time instead.
 // One hourly cron (the free plan allows only a few per account) decides what to start, in UTC:
-//   update.yml      every hour 7–20 on weekdays, once at 5 h every day
+//   update.yml      every hour 6–21 on weekdays (7–22 h in Bratislava), once at 5 h every day
 //   statistiky.yml  Monday 6 h (traffic report to the operator)
 //   newsletter.yml  Monday 7 h (subscribers), after the 5 h data update
 // GitHub's own schedules stay as a fallback; the Monday e-mails skip a run that already went out.
@@ -97,7 +97,7 @@ const REPO = "karolgajdosik/faktickapoznamka";
 function due(d: Date): string[] {
   const h = d.getUTCHours(), wd = d.getUTCDay(); // 0 = Sunday
   const out: string[] = [];
-  if ((wd >= 1 && wd <= 5 && h >= 7 && h <= 20) || h === 5) out.push("update.yml");
+  if ((wd >= 1 && wd <= 5 && h >= 6 && h <= 21) || h === 5) out.push("update.yml");
   if (wd === 1 && h === 6) out.push("statistiky.yml");
   if (wd === 1 && h === 7) out.push("newsletter.yml");
   return out;
