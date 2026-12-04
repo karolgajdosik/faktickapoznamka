@@ -64,9 +64,26 @@
     "2026-11-04"
    ],
    "reason": "iný dôvod (Plánovaná pracovná cesta)"
+  },
+  {
+   "from": "2026-11-26",
+   "to": "2026-11-26",
+   "days": [
+    "2026-11-26"
+   ],
+   "reason": "iný dôvod (Plánovaná pracovná cesta)"
   }
  ],
  "bills": [
+  {
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Ingrid KOSOVEJ, Tiny GAŽOVIČOVEJ, Jána HORECKÉHO a Gabriela PAĽU na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu práva na vzdelanie detí z obce Malý Slivník a k vykonaniu poslaneckého prieskumu",
+   "tlac": "1598",
+   "state": "Rozhodnutie predsedu NR SR",
+   "delivered": "2026-12-02",
+   "approved": null,
+   "sponsors": "T. Gažovičová, J. Horecký, I. Kosová, G. Paľa",
+   "category": "Iný typ"
+  },
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Jurajovi BLANÁROVI, poverenému riadením Ministerstva zahraničných vecí a európskych záležitostí Slovenskej republiky",
    "tlac": "1589",
@@ -421,6 +438,24 @@
  ],
  "amendments": [
   {
+   "date": "2026-12-02",
+   "by": "Kosová, Ingrid",
+   "tlac": "1449",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4658"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "Gažovičová, Tina",
+   "tlac": "1449",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4659"
+  },
+  {
    "date": "2026-11-23",
    "by": "Bihariová, Irena",
    "tlac": "1448",
@@ -524,7 +559,7 @@
   {
    "id": "4034",
    "title": "vo veci rámcových zmlúv pre spoločnosti EDULAB n. o. a Dr. Josef Raabe Slovensko, s. r. o. uzavretej dňa 31. augusta 2026",
-   "state": "Príjem odpovede na interpeláciu",
+   "state": "Rokovanie o interpelácii",
    "date": "2026-10-01",
    "to": "Drucker, Tomáš"
   },
@@ -573,33 +608,6 @@
  ],
  "trips": [],
  "offices": [],
- "declaration": {
-  "year": 2025,
-  "filed": "k 30. aprílu",
-  "function": "poslanec Národnej rady Slovenskej republiky",
-  "incomePublic": 49380,
-  "incomeOther": 0,
-  "employment": "MINISTERSTVO ŠKOLSTVA, VÝSKUMU, VÝVOJA A MLÁDEŽE SR",
-  "business": "nevykonávam",
-  "roles": [
-   "ČLENKA KOMISIE (KOMISIA PRE VZDELÁVANIE, MLÁDEŽ A ŠPORT MIESTNY ÚRAD STARÉ MESTO)"
-  ],
-  "realEstateCount": 4,
-  "realEstateKinds": {
-   "Ostatná plocha": 1,
-   "Byt": 1,
-   "Garáž": 1,
-   "Rodinný dom": 1
-  },
-  "movablesCount": 1,
-  "movables": [
-   "Osobné vozidlo"
-  ],
-  "rights": [],
-  "obligations": [
-   "Hypotekárny úver"
-  ],
-  "userId": "Tina.Gazovicova"
- },
- "at": "2026-11-25T23:32:33+00:00"
+ "declaration": null,
+ "at": "2026-12-04T23:38:38+00:00"
 }

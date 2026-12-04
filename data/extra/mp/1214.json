@@ -235,6 +235,51 @@
  ],
  "amendments": [
   {
+   "date": "2026-11-26",
+   "by": "Plevíková, Zuzana",
+   "tlac": "1438",
+   "title": "Vládny návrh zákona o justičných čakateľoch a o zmene a doplnení niektorých zákonov",
+   "session": 66,
+   "voteId": null,
+   "id": "4632"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "Plevíková, Zuzana",
+   "tlac": "1439",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4633"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "Plevíková, Zuzana",
+   "tlac": "1461",
+   "title": "Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti s ústavnými zmenami",
+   "session": 66,
+   "voteId": null,
+   "id": "4639"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "Plevíková, Zuzana",
+   "tlac": "1444",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 513/1991 Zb. Obchodný zákonník v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4640"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "Plevíková, Zuzana",
+   "tlac": "1460",
+   "title": "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
+   "session": 66,
+   "voteId": null,
+   "id": "4641"
+  },
+  {
    "date": "2026-10-15",
    "by": "Glück, Richard",
    "tlac": "1314",
@@ -387,5 +432,5 @@
   ],
   "userId": "Richard.Gluck"
  },
- "at": "2026-11-25T23:33:59+00:00"
+ "at": "2026-12-04T23:41:51+00:00"
 }
