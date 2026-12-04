@@ -24,7 +24,7 @@ jobs:
         env: { BREVO: "${{ secrets.BREVO_API_KEY }}" }
         run: printf '%s' "$BREVO" | npx wrangler secret put BREVO_API_KEY
       - name: Worker secret GH_DISPATCH_TOKEN
-        env: { GHT: "${{ secrets.GH_DISPATCH_TOKEN }}" }
+        env: { GHT: "${{ secrets.GH_DISPATCH_TOKEN || secrets.GH_DISPATH_TOKEN }}" }
         run: |
           if [ -z "$GHT" ]; then echo "::warning::GitHub secret GH_DISPATCH_TOKEN is not set"; exit 0; fi
           printf '%s' "$GHT" | npx wrangler secret put GH_DISPATCH_TOKEN
