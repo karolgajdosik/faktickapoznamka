@@ -21,10 +21,21 @@ jobs:
       STATISTIKY_EMAIL: ${{ secrets.STATISTIKY_EMAIL }}
       GH_TOKEN: ${{ github.token }}
     steps:
+      - name: Skip if this week's run already went out
+        id: dup
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          since=$(date -u -d '-20 hours' +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/statistiky.yml/runs?status=success&created=>=$since" \
+            -q '[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.display_title | test("skúška") | not)] | length')
+          echo "skip=$([ "${n:-0}" -gt 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          [ "${n:-0}" -gt 0 ] && echo "::notice::Already sent in the last 20 hours, skipping." || true
       - uses: actions/checkout@v5
+        if: steps.dup.outputs.skip != 'true'
         with: { sparse-checkout: "scripts\ndata/mps.json\ndata/votes", fetch-depth: 1 }
       - uses: actions/setup-python@v6
+        if: steps.dup.outputs.skip != 'true'
         with: { python-version: "3.12" }
-      - run: pip install requests
       - name: Štatistiky za posledný týždeň → e-mail
-        run: python scripts/statistiky_tyzden.py
+        if: steps.dup.outputs.skip != 'true'
+        run: pip install requests && python scripts/statistiky_tyzden.py

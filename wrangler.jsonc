@@ -15,6 +15,8 @@
   // v1 created the former WebSocket notifier, v2 removes it (replaced by the client-side version check).
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Updates"] }, { "tag": "v2", "deleted_classes": ["Updates"] }],
   "observability": { "enabled": true },
+  // free Cron Triggers that start the GitHub workflows on time (see CRON in worker/index.ts)
+  "triggers": { "crons": ["23 7-20 * * 1-5", "23 5 * * *", "7 6 * * 1", "17 7 * * 1"] },
   // newsletter subscribers (double opt-in), see worker/index.ts and scripts/newsletter.py
   "kv_namespaces": [{ "binding": "ODBER", "id": "1021f266cc084725846f34ca7716d352" }]
 }

@@ -7,7 +7,7 @@
 //   GET  /api/odber/potvrdit?t=token                     → confirms (or applies a pending change of followed MPs)
 //   GET  /api/odber/zrusit?t=token                       → deletes the subscription
 // KV keys: e:<email> = Sub, t:<token> = <email>. Nothing else is stored; no IP addresses.
-interface Env { ASSETS: Fetcher; ODBER?: KVNamespace; BREVO_API_KEY?: string; MAIL_FROM?: string }
+interface Env { ASSETS: Fetcher; ODBER?: KVNamespace; BREVO_API_KEY?: string; MAIL_FROM?: string; GH_DISPATCH_TOKEN?: string }
 interface Sub { s: "pending" | "ok"; t: string; f: string[]; pf?: string[]; c: string; ok?: string }
 
 const SITE = "https://faktickapoznamka.sk";
@@ -87,7 +87,33 @@ async function unsubscribe(url: URL, env: Env) {
   return back("zrusene");
 }
 
+// GitHub delays or drops scheduled workflows under load; free Cloudflare Cron Triggers start them on time instead.
+// Each cron (wrangler.jsonc "triggers") dispatches one workflow through the GitHub API. GitHub's own schedules stay as a fallback;
+// the workflows skip a run that already happened (newsletter, weekly stats) and data updates are idempotent.
+const REPO = "karolgajdosik/faktickapoznamka";
+const CRON: Record<string, string> = {
+  "23 7-20 * * 1-5": "update.yml",   // hourly on weekdays (UTC)
+  "23 5 * * *": "update.yml",        // daily
+  "7 6 * * 1": "statistiky.yml",     // Monday traffic report to the operator
+  "17 7 * * 1": "newsletter.yml",    // Monday newsletter to subscribers
+};
+
+async function dispatch(env: Env, workflow: string) {
+  if (!env.GH_DISPATCH_TOKEN) { console.log("GH_DISPATCH_TOKEN missing"); return; }
+  const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${workflow}/dispatches`, {
+    method: "POST",
+    headers: { authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, accept: "application/vnd.github+json", "x-github-api-version": "2022-11-28", "user-agent": "faktickapoznamka-cron", "content-type": "application/json" },
+    body: JSON.stringify({ ref: "main", ...(workflow === "newsletter.yml" ? { inputs: { dry_run: false } } : {}) }),
+  });
+  console.log(`dispatch ${workflow}: ${r.status}`);
+  if (!r.ok) throw new Error(`GitHub ${r.status}: ${(await r.text()).slice(0, 200)}`);
+}
+
 export default {
+  async scheduled(event: ScheduledController, env: Env, ctx: ExecutionContext) {
+    const wf = CRON[event.cron];
+    if (wf) ctx.waitUntil(dispatch(env, wf));
+  },
   async fetch(req: Request, env: Env) {
     const url = new URL(req.url);
     if (url.hostname.startsWith("www.")) {

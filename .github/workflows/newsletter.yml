@@ -1,11 +1,12 @@
 name: Týždeň v parlamente – e-mail odberateľom
+run-name: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && 'E-mail odberateľom (skúška, nič sa neposiela)' || 'E-mail odberateľom' }}
 on:
   schedule:
     - cron: "17 7 * * 1"  # pondelok 8:17 SEČ (9:17 SELČ), po rannej aktualizácii dát
   workflow_dispatch:
     inputs:
       dry_run: { description: "Iba zostaviť, neposielať", type: boolean, default: true }
-permissions: { contents: read }
+permissions: { contents: read, actions: read }
 concurrency: { group: newsletter, cancel-in-progress: false }
 jobs:
   send:
@@ -18,9 +19,20 @@ jobs:
       NEWSLETTER_FROM: ${{ secrets.STATISTIKY_ODOSIELATEL }}
       DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '' }}
     steps:
+      - name: Skip if this week's run already went out
+        id: dup
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          since=$(date -u -d '-20 hours' +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/newsletter.yml/runs?status=success&created=>=$since" \
+            -q '[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.display_title | test("skúška") | not)] | length')
+          echo "skip=$([ "${n:-0}" -gt 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          [ "${n:-0}" -gt 0 ] && echo "::notice::Already sent in the last 20 hours, skipping." || true
       - uses: actions/checkout@v5
+        if: steps.dup.outputs.skip != 'true' || env.DRY_RUN == '1'
         with: { fetch-depth: 1 }
       - uses: actions/setup-python@v6
+        if: steps.dup.outputs.skip != 'true' || env.DRY_RUN == '1'
         with: { python-version: "3.12" }
-      - run: pip install requests
-      - run: python scripts/newsletter.py
+      - if: steps.dup.outputs.skip != 'true' || env.DRY_RUN == '1'
+        run: pip install requests && python scripts/newsletter.py
