@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-04": 22
+"2026-12-04": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -507,6 +507,54 @@
 },
 "20261202104946-procko-jozef": {
 "s": "Rečník tvrdí, že slovenské lesy potrebujú záchranu a kritizuje plán vytvoriť Slovenskú lesnícku komoru, ktorú považuje za zbytočnú. Navrhuje, aby sa štát venoval skutočnej záchrane lesov namiesto vytvárania nových inštitúcií, a pýta sa, prečo by mal štát vytvárať komoru, ktorá nemá žiadne opodstatnenie.",
+"at": "2026-12-04"
+},
+"20261203171350-farkasovsky-karol": {
+"s": "Rečník kritizuje opozičné výstupy plné nevraživosti a nenávisti. Navrhuje, aby sa opoziční poslanci zaoberali vecnými stanoviskami a komunikovali profesionálne. Rečník pýta sa, čo prinesie navýšenie finančných prostriedkov pre Tlačovú agentúru Slovenskej republiky a tvrdí, že to môže priniesť vyššiu kvalitu spravodajstva, stabilizáciu novinárov a viac informácií o chode štátu.",
+"at": "2026-12-04"
+},
+"20261203170926-michelko-roman": {
+"s": "Rečník tvrdí, že všetky verejnoprávne inštitúcie sú vytvárané parlamentom a pýta sa, ktorú inštitúciu by malo ísť iným spôsobom. Rečník kritizuje výpady súvisiace s jeho údajnou prácou v STV a tvrdí, že nikdy v nej nepracoval.",
+"at": "2026-12-04"
+},
+"20261203170439-procko-jozef": {
+"s": "Rečník kritizuje poslanca Michelka a jeho postoj k vládnnej koalícii. Navrhuje, aby sa pozornejšie pozrel na fungovanie TASR a jej správnej rady, ktorú volí Národná rada Slovenskej republiky, a pýta sa, či je táto inštitúcia naozaj nezávislá.",
+"at": "2026-12-04"
+},
+"20261203170017-kleinert-dana": {
+"s": "Rečníčka tvrdí, že kritizovali proces navýšenia financií pre STVR, pretože neboli informovaní o konkrétnom pláne ich využitia. Navrhuje, aby bolo zabezpečené financovanie STVR z iných zdrojov než z rozpočtu. Kritizuje tiež zrušenie koncesionárskych poplatkov a následné nezavedenie nového modelu financovania STVR.",
+"at": "2026-12-04"
+},
+"20261203165242-michelko-roman": {
+"s": "Rečník tvrdí, že návrh zákona o financovaní verejnoprávnych inštitúcií bol konštruktívne diskutovaný na výbore a že jediná výhrada bola tá, že mal byť vládny návrh zákona. Navrhuje, aby sa financovanie týchto inštitúcií naviazalo na rast HDP, aby sa zabezpečila automatická valorizácia ich rozpočtu. Kritizuje postup minulých ministrov, ktorí zrušili koncesionárske poplatky a nezabezpečili stabilné financovanie verejnoprávnych médií. Pýta sa, či je možné nájsť nejakú inú výhradu proti návrhu zákona okrem procedúry.",
+"at": "2026-12-04"
+},
+"20261203164538-kleinert-dana": {
+"s": "Rečníčka kritizuje legislatívny proces návrhu zákona, ktorý má finančne podporiť Tlačovú agentúru Slovenskej republiky. Navrhuje, aby sa pred finančnou podporou uskutočnila vážna diskusia a analýza potrieb agentúry. Pýta sa, prečo sa navrhuje zvýšiť financovanie agentúry, a kritizuje absenciu analýz a rozborov, ktoré by toto rozhodnutie podporili.",
+"at": "2026-12-04"
+},
+"20261203164308-michelko-roman": {
+"s": "Rečník navrhuje, aby Národná rada prerokovala spoločnú správu výborov o návrhu zákona na vydanie zákona, ktorým sa mení a dopĺňa zákon o Tlačovej agentúre Slovenskej republiky. Navrhuje, aby Národná rada schválila uvedený návrh zákona, ktorý bol odporúčaný výborom pre kultúru a médiá, ústavnoprávnym výborom a výborom pre financie, rozpočet.",
+"at": "2026-12-04"
+},
+"20261203163834-farkasovsky-karol": {
+"s": "Rečník tvrdí, že Tlačová agentúra Slovenskej republiky (TASR) je inštitúciou, ktorá zodpovedá kritériám objektívnosti, profesionality, zodpovednosti a dôveryhodnosti. Navrhuje, aby sa finančné zabezpečenie TASR stabilizovalo zmenou percentuálneho ukazovateľa hrubého domáceho produktu zo 0,291 % na 0,600 %, čo by malo posilniť finančné zabezpečenie služieb vo verejnom záujme, ktoré tlačová agentúra vykonáva.",
+"at": "2026-12-04"
+},
+"20261203163336-hanuliakova-jana": {
+"s": "Rečníčka kritizuje vlády Roberta Fica, že úplne zabrzdili rozvoj a absentovali reformy potrebné pre 21. storočie. Navrhuje, aby sa vláda zaujímala o skutočné problémy ľudí na Slovensku, a nie len o vyvolených.",
+"at": "2026-12-04"
+},
+"20261203163135-procko-jozef": {
+"s": "Rečník kritizuje vládnú garnitúru a tvrdí, že jej členovia sa nestarajú o bežných ľudí, ale len o seba. Navrhuje, aby sa poslanci zamerali na reálnu pomoc podnikateľom a živnostníkom, namiesto toho, aby sa len rozprávali o svojich zásluhách.",
+"at": "2026-12-04"
+},
+"20261203162933-kleinert-dana": {
+"s": "Rečníčka tvrdí, že vlády Roberta Fica boli katastrofou pre malý a stredný podnikateľský sektor. Navrhuje, aby sa zmenilo podnikateľské prostredie, ktoré by bolo predvídateľné a férové, a kritizuje straty, ktoré spôsobili vlády a strana Slovenská národná strana. Pýta sa, dokedy chce opozícia ťahať súčasnú situáciu.",
+"at": "2026-12-04"
+},
+"20261203162325-kiss-stefan": {
+"s": "Rečník kritizuje vládu za zavádzanie transakčnej dane, ktorá bola podľa neho chybným rozhodnutím. Navrhuje, aby táto daň bola zrušená, ale nie v roku 2028, ako sa plánuje, ale čo najskôr. Pýta sa, prečo vláda robí takéto rozhodnutia, ktoré môžu spôsobiť škody slovenskej ekonomike a občanom.",
 "at": "2026-12-04"
 }
 }
