@@ -142,7 +142,11 @@ def subscribers():
     keys, cursor = [], None
     while True:
         r = requests.get(f"{base}/keys", headers=h, params={"prefix": "e:", "limit": 1000, **({"cursor": cursor} if cursor else {})}, timeout=30)
-        r.raise_for_status(); d = r.json()
+        if r.status_code != 200:
+            v = requests.get("https://api.cloudflare.com/client/v4/user/tokens/verify", headers=h, timeout=30).json()
+            raise SystemExit(f"KV read failed: HTTP {r.status_code} {r.text[:300]} | token verify: {str(v)[:300]}\n"
+                             "The CF_API_TOKEN needs Account > Workers KV Storage > Read for this account.")
+        d = r.json()
         keys += [k["name"] for k in d["result"]]
         cursor = (d.get("result_info") or {}).get("cursor")
         if not cursor: break
