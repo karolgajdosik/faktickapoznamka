@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-05": 22
+"2026-12-05": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -627,6 +627,54 @@
 },
 "20261203145228-kubanek-stanislav": {
 "s": "Rečník podporuje návrh zákona o príspevku športovému reprezentantovi, pretože sa týka ľudí, ktorí pre Slovenskú republiku urobili niečo výnimočné. Navrhuje, aby štát pristupoval k týmto športovcom podľa jednotných a transparentných pravidiel a aby príspevok bol vnímaný ako prejav spoločenského uznania a úcty štátu voči ľuďom, ktorí dosiahli výnimočné výsledky.",
+"at": "2026-12-05"
+},
+"20261203145042-dej-david": {
+"s": "Rečník tvrdí, že systém finančnej podpory športovcov bol doteraz adresný, ale právnou úpravou sa zmení na plošnú rozdávačku peňazí. Navrhuje, aby príspevky boli finančne udržateľné a spravodlivé, a pýta sa, či je rozdávanie stoviek eur mesačne športovcom a športovkyniam, ktorí to nepotrebujú, wirklich efektívne.",
+"at": "2026-12-05"
+},
+"20261203144559-tittel-dusan": {
+"s": "Rečník navrhuje rozšíriť okruh oprávnených osôb o reprezentantov Československej republiky a iných štátov, ktorí získali na majstrovstvách Európy striebornú alebo bronzovú medailu. Navrhuje tiež zosúladiť právnu úpravu príspevku športovému reprezentantovi s judikatúrou Súdneho dvora Európskej únie, aby sa nárok na poskytovanie tohto príspevku vzťahoval aj na štátnych príslušníkov iných členských štátov Európskej únie.",
+"at": "2026-12-05"
+},
+"20261203144213-vlcek-erik": {
+"s": "Rečník tvrdí, že výbor pre vzdelávanie, vedu, mládež, šport a cestovný ruch ako gestorský výbor podáva spoločnú správu výborov Národnej rady Slovenskej republiky o výsledku prerokovania návrhu poslancov. Navrhuje, aby Národná rada schválila návrh zákona s pozmeňujúcimi a doplňujúcimi návrhmi uvedenými v spoločnej správe.",
+"at": "2026-12-05"
+},
+"20261203143559-dej-david": {
+"s": "Rečník kritizuje návrh zákona, ktorý umožňuje skrátiť volebné obdobie referendom, a tvrdí, že je to účelové. Navrhuje, aby sa pozrelo na predchádzajúce návrhy zákonov, ktorými sa chcelo predlžovať volebné obdobie, a pýta sa, prečo bola zrušená možnosť voliť poštou zo zahraničia.",
+"at": "2026-12-05"
+},
+"20261203143214-zahorcak-viliam": {
+"s": "Rečník predkladá spoločnú správu výborov Národnej rady Slovenskej republiky o prerokovaní návrhu zákona, ktorý mení zákon o podmienkach výkonu volebného práva. Navrhuje, aby Národná rada Slovenskej republiky schválila návrh zákona, pretože oba určené výbory ho odporúčili schváliť.",
+"at": "2026-12-05"
+},
+"20261203142815-cellar-miroslav": {
+"s": "Rečník tvrdí, že predkladá návrh ústavného zákona, ktorým sa mení Ústava Slovenskej republiky a zavádza sa inštitút referenda, aby bolo možné skrátiť funkčné obdobie Národnej rady Slovenskej republiky. Navrhuje, aby referendum nemohlo byť konané počas prvých 12 mesiacov a posledných 12 mesiacov volebného obdobia a aby podpisy pod petíciu museli byť zozbierané v priebehu šiestich mesiacov.",
+"at": "2026-12-05"
+},
+"20261203141532-kamenicky-ladislav": {
+"s": "Rečník tvrdí, že opozícia šíri demagógiu a klamstvá o novom zákone a kritizuje ich za osobné útoky. Navrhuje, aby sa opozícia zamerala na skutočné problémy a spolupracovala na ich riešení, namiesto šírenia lží a strachu medzi občanmi.",
+"at": "2026-12-05"
+},
+"20261203141407-jakab-julius": {
+"s": "Rečník tvrdí, že vláda Roberta Fica číslo 4 je najhoršia pandémia na Slovensku. Navrhuje, aby minister Kamenický využil záverečné slovo na vysvetlenie svojich názorov na infláciu, deficity a zadlžovanie Slovenska, ale kritizuje jeho schopnosť riadiť krajinu a ekonomiku. Pýta sa, či minister Kamenický bude schopný povedať niečo nové a podstatné.",
+"at": "2026-12-05"
+},
+"20261203141206-procko-jozef": {
+"s": "Rečník tvrdí, že po jeho predchádzajúcom vystúpení dostal viaceré správy od podnikateľov, ktorí sa rozhodli opustiť Slovensko a presunúť svoje podnikanie do zahraničia. Rečník kritizuje vládu, že zdiera a vykorisťuje podnikateľov, a navrhuje, aby sa zmenil jej postup voči nim, pretože súčasné opatrenia ich odrazujú od podnikania na Slovensku.",
+"at": "2026-12-05"
+},
+"20261203140748-jakab-julius": {
+"s": "Rečník kritizuje ministra financií Kamenického, že sa bojí diskusie a predstavuje sa len s negatívnymi faktami o predchádzajúcej vláde. Navrhuje, aby sa pozreli na deficity, ktoré robí minister Kamenický, a tvrdí, že zvýšil dane a poplatky, ale neušetril ani jedno euro a neznižoval deficit. Rečník tiež kritizuje zákon o e-faktúre, ktorý podľa neho bude škodiť podnikateľom a živnostníkom, a pýta sa, prečo sa vláda sústreďuje na pokutovanie malých živnostníkov, kým veľkým daňovým podvodníkom pomáhajú znižovať trestné sadzby.",
+"at": "2026-12-05"
+},
+"20261203140111-dusenka-igor": {
+"s": "Rečník tvrdí, že navrhovaná zmena zákona nie je dostatočne odôvodnená a môže negatívne ovplyvniť takmer milión subjektov. Navrhuje, aby sa zmena zákona realizovala v roku 2030, ako je naplánované, a nie o tri roky skôr, ako navrhuje vládna koalícia. Kritizuje tiež spôsob, akým sa v minulosti rozdávali dotácie na Ministerstve financií, a pýta sa, prečo by mal byť minister Kamenický oprávnený hovoriť o boji s daňovými únikmi, keď v minulosti bol súčasťou vlády, ktorá rozhadzovala peniaze nekontrolovane.",
+"at": "2026-12-05"
+},
+"20261203115316-procko-jozef": {
+"s": "Rečník tvrdí, že táto vláda je hrobár slovenských podnikateľov a kritizuje jej rozhodnutia, ktoré podľa neho poškodzujú podnikateľov. Navrhuje, aby sa vláda zamerala na pomoc podnikateľom namiesto zavádzania nových povinností a daní, a pýta sa, komu vlastne pomáhajú zmeny v legislatíve.",
 "at": "2026-12-05"
 }
 }
