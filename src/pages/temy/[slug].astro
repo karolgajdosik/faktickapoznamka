@@ -2,7 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import VoteList from "../../components/VoteList.astro";
 import { TEMY, votesByTema, clubsOnTema, type Tema } from "../../lib/temy";
-import { isFinal, clubColor, lawTitle, shortTitle, resultText, resultCls, fmtShort, plural } from "../../lib/data";
+import { isFinal, clubColor, lawTitle, shortTitle, resultText, resultCls, fmtShort, plural, lawHref } from "../../lib/data";
 export function getStaticPaths() { return TEMY.map((t) => ({ params: { slug: t.slug }, props: { t } })); }
 const { t } = Astro.props as { t: Tema };
 const vs = votesByTema.get(t.slug)!;
@@ -41,7 +41,7 @@ const cl = clubsOnTema(t.slug);
     <ul class="wk-laws">
       {finals.slice(0, 40).map((v) => (
         <li><span class={`pill ${resultCls(v)}`}>{resultText(v)}</span>
-          <a href={v.tlac ? `/zakony/${v.tlac}/` : `/hlasovania/${v.id}/`}>{shortTitle(lawTitle(v.title), 190)}</a>
+          <a href={v.tlac ? lawHref(v.tlac) : `/hlasovania/${v.id}/`}>{shortTitle(lawTitle(v.title), 190)}</a>
           <small>{fmtShort(v.datetime)} · <a href={`/hlasovania/${v.id}/`}>{v.counts.Z} za, {v.counts.P} proti</a></small></li>
       ))}
     </ul>

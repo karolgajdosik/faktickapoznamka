@@ -224,7 +224,7 @@ dialog.mp::backdrop { background: rgba(5, 8, 15, .7); backdrop-filter: blur(6px)
 .scard:hover { color: inherit; box-shadow: 0 0 0 1px var(--line-2), 0 10px 30px -12px rgba(0,0,0,.6); }
 .scard h3 { margin: 0 0 .15rem; font-size: var(--step-1); }
 .scard .when { color: var(--muted); font-size: var(--step--1); margin: 0 0 .9rem; }
-.scard .nums { display: flex; gap: 1.2rem; font-size: var(--step--1); color: var(--muted); }
+.scard .nums { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; font-size: var(--step--1); color: var(--muted); }
 .scard .nums b { display: block; color: var(--text); font-size: var(--step-1); }
 .spark { display: flex; gap: 2px; height: 1.6rem; align-items: flex-end; margin: .9rem 0 0; }
 .spark span { flex: 1; border-radius: 2px; background: var(--c); height: var(--h); min-width: 2px; opacity: .9; }

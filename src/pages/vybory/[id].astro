@@ -2,7 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Ava from "../../components/Ava.astro";
 import { committees } from "../../lib/extra";
-import { mpById, clubColor, laws, type Mp } from "../../lib/data";
+import { mpById, clubColor, laws, type Mp, lawHref } from "../../lib/data";
 import { lawProcess } from "../../lib/extra";
 export function getStaticPaths() { return committees.map((c) => ({ params: { id: String(c.id) }, props: { c } })); }
 const { c } = Astro.props as { c: (typeof committees)[number] };
@@ -23,7 +23,7 @@ const gestor = laws.filter((l) => lawProcess.get(l.tlac)?.gestor === c.name).sor
   </ul>
   {gestor.length > 0 && (<>
     <div class="section-head"><h2>Gestorský výbor pre</h2></div>
-    <ul class="laws">{gestor.map((l) => <li><a href={`/zakony/${l.tlac}/`}>{l.title}</a> <small class="muted">tlač {l.tlac}, {l.status}</small></li>)}</ul>
+    <ul class="laws">{gestor.map((l) => <li><a href={lawHref(l.tlac)}>{l.title}</a> <small class="muted">tlač {l.tlac}, {l.status}</small></li>)}</ul>
   </>)}
   <p><a class="more" href={`https://www.nrsr.sk/web/Default.aspx?sid=vybory/vybor&ID=${c.id}`} rel="noopener">Výbor na nrsr.sk</a></p>
 </Base>

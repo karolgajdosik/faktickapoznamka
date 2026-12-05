@@ -184,6 +184,9 @@ export const laws: Law[] = (() => {
   }).sort((a, b) => b.last.localeCompare(a.last));
 })();
 export const lawByTlac = new Map(laws.map((l) => [l.tlac, l]));
+/** Our law page when it exists (a print with votes); otherwise the print on nrsr.sk, so no link ends in a 404. */
+export const lawHref = (tlac: string | number) =>
+  lawByTlac.has(String(tlac)) ? `/zakony/${tlac}/` : `https://www.nrsr.sk/web/Default.aspx?sid=zakony/cpt&ZakZborID=13&CisObdobia=9&ID=${tlac}`;
 
 /* ---------- sessions ---------- */
 export interface Session { n: number; votes: Vote[]; days: string[]; from: string; to: string; passed: number; failed: number; attendance: number }

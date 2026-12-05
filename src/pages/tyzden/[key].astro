@@ -5,7 +5,7 @@ import VoteList from "../../components/VoteList.astro";
 import Ava from "../../components/Ava.astro";
 import Odber from "../../components/Odber.astro";
 import { weeks, weekLabel, margin, type Week } from "../../lib/weeks";
-import { pct, fmtDur, plural, voteContext, voteHeadline, shortTitle, resultText, resultCls, lawTitle } from "../../lib/data";
+import { pct, fmtDur, plural, voteContext, voteHeadline, shortTitle, resultText, resultCls, lawTitle, lawHref } from "../../lib/data";
 export function getStaticPaths() { return weeks.map((w, i) => ({ params: { key: w.key }, props: { w, newer: weeks[i - 1] ?? null, older: weeks[i + 1] ?? null } })); }
 const { w, newer, older } = Astro.props as { w: Week; newer: Week | null; older: Week | null };
 const label = weekLabel(w);
@@ -32,7 +32,7 @@ const desc = `Parlament v týždni ${label}: ${w.votes.length} ${plural(w.votes.
       {w.finals.map((v) => (
         <li>
           <span class={`pill ${resultCls(v)}`}>{resultText(v)}</span>
-          <a href={v.tlac ? `/zakony/${v.tlac}/` : `/hlasovania/${v.id}/`}>{shortTitle(lawTitle(v.title), 190)}</a>
+          <a href={v.tlac ? lawHref(v.tlac) : `/hlasovania/${v.id}/`}>{shortTitle(lawTitle(v.title), 190)}</a>
           <small><a href={`/hlasovania/${v.id}/`}>{v.counts.Z} za, {v.counts.P} proti, {v.counts["?"]} sa zdržalo</a></small>
         </li>
       ))}
