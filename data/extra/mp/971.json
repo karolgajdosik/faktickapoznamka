@@ -236,6 +236,22 @@
     "2026-11-19"
    ],
    "reason": "iný dôvod (Osobné dôvody)"
+  },
+  {
+   "from": "2026-11-20",
+   "to": "2026-11-20",
+   "days": [
+    "2026-11-20"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti)"
+  },
+  {
+   "from": "2026-11-27",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti)"
   }
  ],
  "bills": [
@@ -591,7 +607,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Mariána VISKUPIČA a Branislava GRÖHLlNGA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 222/2004 Z. z. o dani z pridanej hodnoty vznení neskorších predpisov",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Mariána VISKUPIČA a Branislava GRÖHLlNGA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 222/2004 Z. z. o dani z pridanej hodnoty v znení neskorších predpisov",
    "tlac": "38",
    "state": "Uzavretá úloha",
    "delivered": "2023-11-13",
@@ -633,5 +649,5 @@
   ],
   "userId": "Branislav.Gröhling"
  },
- "at": "2026-11-25T23:36:56+00:00"
+ "at": "2026-12-05T05:37:50+00:00"
 }

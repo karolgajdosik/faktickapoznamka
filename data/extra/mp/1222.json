@@ -44,6 +44,15 @@
  ],
  "bills": [
   {
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Michala ŠIMEČKU, Lucie PLAVÁKOVEJ a Gréty GREGOROVEJ na prijatie uznesenia Národnej rady Slovenskej republiky k Medzinárodnému dňu boja proti násiliu na ženách",
+   "tlac": "1594",
+   "state": "Rozhodnutie predsedu NR SR",
+   "delivered": "2026-11-25",
+   "approved": null,
+   "sponsors": "G. Gregorová, B. Jurík, L. Plaváková, M. Šimečka",
+   "category": "Iný typ"
+  },
+  {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Jurajovi BLANÁROVI, poverenému riadením Ministerstva zahraničných vecí a európskych záležitostí Slovenskej republiky",
    "tlac": "1589",
    "state": "Rokovanie NR SR",
@@ -173,6 +182,13 @@
  "amendments": [],
  "interpellations": [
   {
+   "id": "4067",
+   "title": "vo veci stravovania detí v centrách pre deti a rodiny",
+   "state": "Príjem odpovede na interpeláciu",
+   "date": "2026-12-02",
+   "to": "Tomáš, Erik"
+  },
+  {
    "id": "4036",
    "title": "vo veci kapacity, dostupnosti a dopytu po ubytovaní na vysokoškolských internátoch",
    "state": "Rokovanie o interpelácii",
@@ -255,5 +271,5 @@
   "obligations": [],
   "userId": "Greta.Gregorova"
  },
- "at": "2026-11-25T23:35:24+00:00"
+ "at": "2026-12-05T05:31:54+00:00"
 }

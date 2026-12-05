@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-04": 60
+"2026-12-05": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -580,5 +580,53 @@
 "20261203154535-petrik-simona": {
 "s": "Rečníčka kritizuje návrh zákona, ktorý má za cieľ zvýšiť pôrodnosť a pomáhať rodinám s viacerými deťmi. Pýta sa, ako môže odpustenie dane z príjmu žienám s štyrmi a viac deťmi zvýšiť pôrodnosť, keďže tieto ženy už majú deti a pravdepodobne ich nebudú mať viac. Navrhuje, aby sa skúmali príjmy rodín, ktorým sa má pomáhať, aby sa zabránilo pomoci vysokopríjmovým rodinám, ktoré ju nepotrebujú.",
 "at": "2026-12-04"
+},
+"20261203153946-lackovic-marek": {
+"s": "Rečník navrhuje, aby sa zohľadnil dopad návrhu na rozpočty obcí a miest. Rečník kritizuje, že návrh môže spôsobiť výpadok financií v obciach a mestách a pýta sa, z čoho sa táto výdajová položka zaplatí.",
+"at": "2026-12-05"
+},
+"20261203153657-macicova-zdenka": {
+"s": "Rečníčka tvrdí, že Výbor pre financie a rozpočet podáva Národnej rade spoločnú správu výborov o výsledku prerokovania návrhu zákona na vydanie zákona, ktorým sa mení a dopĺňa zákon o dani z príjmov. Navrhuje, aby Národná rada návrh zákona ako celok schváliť, a odporúča hlasovať o pozmeňujúcich a doplňujúcich návrhoch.",
+"at": "2026-12-05"
+},
+"20261203153244-macicova-zdenka": {
+"s": "Rečníčka predkladá spoločnú správu výborov Národnej rady Slovenskej republiky o prerokovaní návrhu zákona, ktorým sa mení zákon o príspevku pri narodení dieťaťa. Navrhuje, aby Národná rada schválila návrh zákona, a informuje o výsledku rokovania výborov.",
+"at": "2026-12-05"
+},
+"20261203152918-procko-jozef": {
+"s": "Rečník kritizuje predchádzajúce vystúpenie a tvrdí, že rozumie športu, pretože sa mu venoval 16 rokov. Navrhuje, aby sa peniaze z Tiposu použili na podporu športovcov, ktorých je na Slovensku státisíce a ktorí nemajú dostatočnú podporu. Pýta sa, prečo sa peniaze neužívajú na podporu športu, alebo prečo sa nepodporujú športovci, ktorí si to zaslúžia.",
+"at": "2026-12-05"
+},
+"20261203151619-procko-jozef": {
+"s": "Rečník kritizuje postup niektorých politikov voči športovcom, ktorí sa vyjadrili proti vláde. Pýta sa, prečo sa niektorí športovci, ktorí podporili vládu, môžu tešiť zvláštnej pozornosti, zatiaľ čo iní, ktorí sa vyjadrili proti vláde, sú kritizovaní. Navrhuje, aby sa podporovali mladí športovci a aby sa do športu investovali peniaze, ktoré sú teraz vyplácané štátnym tajomníkom a iným funkcionárom.",
+"at": "2026-12-05"
+},
+"20261203151320-sedlak-justin": {
+"s": "Rečník tvrdí, že má štatistiku slovenských športovcov, ktorí získali medaily na majstrovstvách Európy. Navrhuje, aby sa prispelo ich dôchodku sumou 150 a 100 eur, pretože si to zaslúžia. Pýta sa, či je možné im takto prispieť, a kritizuje súčasný stav, v ktorom tito športovci môžu mať nízke dôchodky.",
+"at": "2026-12-05"
+},
+"20261203151103-srobova-veronika": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý podľa nej nie je rozpočtovo zodpovedný a tvrdí, že štátna kasa nemá voľné peniaze na jeho realizáciu. Pýta sa, čo urobili strany, ktoré podporujú návrh zákona, za systémovú podporu športu v minulosti, najmä v oblasti podpory detí zo sociálnych slabších skupín.",
+"at": "2026-12-05"
+},
+"20261203150838-jurik-beata": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý podľa nej mení adresné príspevky pre športovcov na plošné. Pýtala sa, či je vhodné robiť také zmeny, keď pôvodný cieľ bol podporovať športovcov v socioekonomicky znevýhodnenej situácii. Rečníčka tiež vyjadruje sklamanie nad tým, že niektorí poslanci, vrátane bývalých profesionálnych športovcov, hlasovali za obmedzenie voľby poštou zo zahraničia, čo podľa nej oberalo športovcov o ich ústavné právo rozhodnúť o budúcnosti krajiny.",
+"at": "2026-12-05"
+},
+"20261203150605-tittel-dusan": {
+"s": "Rečník tvrdí, že ho prekvapuje nevedomosť kolegov poslancov z Progresívneho Slovenska ohľadom zákona prijatého v roku 2015, ktorý sa týka doplatku dôchodku športovcom. Navrhuje, aby sa podporilo riešenie systému, ktoré by umožnilo športovcom, ktorí boli úspešní na majstrovstvách sveta a Európy, dostať doplatok k ich dôchodku, a kritizuje hejty a nenávisť v tejto debáte.",
+"at": "2026-12-05"
+},
+"20261203150238-sedlak-justin": {
+"s": "Rečník kritizuje súčasnú situáciu, keď sa zabúda na športovcov, ktorí reprezentovali Slovensko a Československo. Navrhuje, aby sa venovala pozornosť týmto športovcom, ktorí dosiahli úspechy a teraz sú v dôchodkovom veku. Pýta sa, či je možné jednoducho zabudnúť na tých, ktorí priniesli úspechy slovenskému a československému športu.",
+"at": "2026-12-05"
+},
+"20261203150036-kiss-stefan": {
+"s": "Rečník kritizuje vystúpenie predchádzajúceho rečníka a pýta sa, či môže reagovať na jeho prejav. Navrhuje, aby sa rečníci vyjadrovali s úctou a primeranosťou, a pýta sa, odkiaľ chcú zobrať peniaze na opatrenia, ktoré predkladajú.",
+"at": "2026-12-05"
+},
+"20261203145228-kubanek-stanislav": {
+"s": "Rečník podporuje návrh zákona o príspevku športovému reprezentantovi, pretože sa týka ľudí, ktorí pre Slovenskú republiku urobili niečo výnimočné. Navrhuje, aby štát pristupoval k týmto športovcom podľa jednotných a transparentných pravidiel a aby príspevok bol vnímaný ako prejav spoločenského uznania a úcty štátu voči ľuďom, ktorí dosiahli výnimočné výsledky.",
+"at": "2026-12-05"
 }
 }
