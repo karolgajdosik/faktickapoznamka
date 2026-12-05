@@ -49,8 +49,14 @@ def main():
     print(f"sessions: {len(sessions)}, scanning {todo}", flush=True)
 
     saved = 0
+    # what nrsr.sk lists per session, for the data check in watchdog.py (votes without per-MP data are recorded as skipped)
+    check_f = DATA / "check.json"
+    check = json.loads(check_f.read_text()) if check_f.exists() else {"sessions": {}}
+    check_before = json.dumps(check, sort_keys=True)
     for sess in todo:
         ids = nrsr.session_vote_ids(sess, TERM)
+        entry = check["sessions"].setdefault(str(sess), {"nrsr": 0, "skipped": []})
+        entry["nrsr"] = len(ids)
         new = [i for i in ids if i not in known]
         print(f"session {sess}: {len(ids)} votes, {len(new)} new", flush=True)
         for vid in new:
@@ -59,6 +65,7 @@ def main():
             if not r.ok and nrsr.is_challenge(r.url, r.text): sys.exit("Blocked by nrsr.sk bot check, stopping")
             v = parse.parse_vote(r.text, vid) if r.ok else None
             if not v or not v["datetime"]:
+                if r.ok and vid not in entry["skipped"]: entry["skipped"].append(vid)
                 print(f"{vid}: no per-MP data (secret or non-electronic vote?)", flush=True); continue
             for pid, m in v.pop("_mps").items():
                 display, sn = parse.sort_name(m["rawName"])
@@ -71,6 +78,8 @@ def main():
         if sess not in latest: done.add(sess)
         meta["sessionsDone"] = sorted(done)
     save(mps, meta)
+    if json.dumps(check, sort_keys=True) != check_before:   # write only on change
+        check_f.write_text(json.dumps(check, ensure_ascii=False, indent=1, sort_keys=True))
     print(f"saved {saved} votes")
 
     # Older files saved before we stored per-vote clubs and the vote detail line: refetch gradually.

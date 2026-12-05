@@ -4,6 +4,7 @@ import MpCard from "../../components/MpCard.astro";
 import VoteList from "../../components/VoteList.astro";
 import MpExtra from "../../components/MpExtra.astro";
 import MpTemy from "../../components/MpTemy.astro";
+import MpTrend from "../../components/MpTrend.astro";
 import { mps, formerMps, votes, mpStats, pct, type Mp } from "../../lib/data";
 export function getStaticPaths() { return [...mps, ...formerMps].map((m) => ({ params: { id: m.id }, props: { m } })); }
 const { m } = Astro.props as { m: Mp };
@@ -13,6 +14,7 @@ const history = votes.filter((v) => v.votes[m.id]).slice(0, 30);
 <Base index ogImage={`/og/poslanec/${m.id}.png`} title={m.name} description={`${m.name} (${m.club}): účasť na hlasovaniach ${pct(s.attendance)}, súlad s klubom ${pct(s.loyalty)}.`}>
   <MpCard m={m} />
   <MpExtra m={m} />
+  <MpTrend id={m.id} />
   <MpTemy id={m.id} />
   <div class="section-head"><h2>Posledné hlasovania</h2></div>
   <VoteList items={history} />

@@ -1,4 +1,4 @@
-name: Worker – nastavenie (odber, časovač)
+name: Worker – nastavenie (odber, časovač, upozornenia)
 # Creates the KV namespace for newsletter subscribers (if missing) and stores Worker secrets: the Brevo key and the GitHub token the cron dispatcher uses.
 on: workflow_dispatch
 permissions: { contents: read }
@@ -18,7 +18,7 @@ jobs:
           find() { npx wrangler kv namespace list 2>/dev/null | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const a=JSON.parse(s.slice(s.indexOf("[")));const n=a.find(x=>/faktickapoznamka-odber/.test(x.title));console.log(n?n.id:"")})'; }
           id=$(find)
           if [ -z "$id" ]; then npx wrangler kv namespace create faktickapoznamka-odber; id=$(find); fi
-          echo "ODBER_KV_ID=$id"
+          echo "ODBER_KV_ID=$id" >> $GITHUB_ENV
           echo "### KV namespace id: \`$id\`" >> $GITHUB_STEP_SUMMARY
       - name: Worker secret BREVO_API_KEY
         env: { BREVO: "${{ secrets.BREVO_API_KEY }}" }
@@ -28,3 +28,18 @@ jobs:
         run: |
           if [ -z "$GHT" ]; then echo "::warning::GitHub secret GH_DISPATCH_TOKEN is not set"; exit 0; fi
           printf '%s' "$GHT" | npx wrangler secret put GH_DISPATCH_TOKEN
+      - name: VAPID keys for browser push (created once, never overwritten)
+        run: |
+          if npx wrangler kv key get vapid:public --namespace-id "$ODBER_KV_ID" --remote 2>/dev/null | grep -q '^B'; then echo "VAPID keys already exist"; exit 0; fi
+          node -e '
+            const { subtle } = globalThis.crypto;
+            (async () => {
+              const k = await subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
+              const j = await subtle.exportKey("jwk", k.privateKey);
+              const raw = Buffer.from(await subtle.exportKey("raw", k.publicKey)).toString("base64url");
+              require("fs").writeFileSync("/tmp/vpub", raw); require("fs").writeFileSync("/tmp/vpriv", j.d);
+            })();'
+          npx wrangler kv key put vapid:public --path /tmp/vpub --namespace-id "$ODBER_KV_ID" --remote
+          npx wrangler kv key put vapid:private --path /tmp/vpriv --namespace-id "$ODBER_KV_ID" --remote
+          rm -f /tmp/vpub /tmp/vpriv
+          echo "### VAPID keys created" >> $GITHUB_STEP_SUMMARY

@@ -66,6 +66,9 @@ jobs:
         continue-on-error: true
         env: { CF_API_TOKEN: "${{ secrets.CF_API_TOKEN }}", CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}" }
         run: timeout 20m python scraper/summarize.py
+      - name: Push notifications
+        env: { CF_API_TOKEN: "${{ secrets.CF_API_TOKEN }}", CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}" }
+        run: timeout 5m python scripts/push.py
       - name: Commit data
         id: commit
         run: |

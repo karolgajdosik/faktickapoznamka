@@ -7,6 +7,12 @@ import Odber from "../components/Odber.astro";
   <h1>Sledujem</h1>
   <p class="meta-line">Zoznam je uložený iba v tomto prehliadači.</p>
   <div style="margin-top:1.25rem"><FollowedList always /></div>
+  <section class="rss-box push-box" id="push-box" hidden>
+    <h2>Upozornenia v prehliadači</h2>
+    <p>Keď sledovaný poslanec vystúpi v pléne alebo zahlasuje inak ako väčšina jeho klubu, prehliadač vám pošle upozornenie (najviac raz za hodinu, súhrnne). Uloží sa iba technická adresa pre upozornenia a zoznam sledovaných poslancov, bez e-mailu a mena.</p>
+    <button type="button" class="follow" id="push-btn">Zapnúť upozornenia</button>
+    <p class="push-msg" id="push-msg" role="status"></p>
+  </section>
   <Odber />
   <section class="rss-box" id="rss-box" hidden>
     <h2>Novinky do čítačky</h2>
@@ -16,9 +22,20 @@ import Odber from "../components/Odber.astro";
 </Base>
 
 <script>
+  import { enablePush, disablePush, pushOn, pushSupported } from "../lib/push-client";
+  const pbox = document.getElementById("push-box")!, pbtn = document.getElementById("push-btn") as HTMLButtonElement, pmsg = document.getElementById("push-msg")!;
+  const pdraw = () => { const on = pushOn(); pbtn.textContent = on ? "Vypnúť upozornenia" : "Zapnúť upozornenia"; pbtn.setAttribute("aria-pressed", String(on)); };
+  pdraw();
+  if (!pushSupported()) pmsg.textContent = /iPhone|iPad/.test(navigator.userAgent) ? "Na iPhone fungujú upozornenia iba po pridaní stránky na plochu (Zdieľať → Pridať na plochu)." : "";
+  pbtn.addEventListener("click", async () => {
+    pbtn.disabled = true; pmsg.textContent = "";
+    try { if (pushOn()) { await disablePush(); pmsg.textContent = "Upozornenia sú vypnuté."; } else { await enablePush(); pmsg.textContent = "Hotovo. Upozornenie príde pri najbližšej novinke."; } }
+    catch (e) { pmsg.textContent = (e as Error).message; }
+    pbtn.disabled = false; pdraw();
+  });
   const read = (): string[] => { try { return JSON.parse(localStorage.getItem("fp-follow") || "[]"); } catch { return []; } };
   const box = document.getElementById("rss-box")!;
-  const sync = () => { box.hidden = read().length === 0; };
+  const sync = () => { box.hidden = pbox.hidden = read().length === 0; };
   sync(); document.addEventListener("fp:sync-follow", sync); document.addEventListener("click", () => setTimeout(sync, 0));
   document.getElementById("opml")!.addEventListener("click", async () => {
     const ids = read(); if (!ids.length) return;
@@ -37,4 +54,6 @@ import Odber from "../components/Odber.astro";
   .rss-box h2 { margin: 0 0 .4rem; font-size: var(--step-1); }
   .rss-box p { margin: 0 0 .8rem; color: var(--muted); }
   .rss-box .follow { margin: 0; }
+  .push-msg { margin: .6rem 0 0 !important; font-size: var(--step--1); }
+  .push-msg:empty { display: none; }
 </style>

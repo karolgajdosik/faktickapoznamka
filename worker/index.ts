@@ -114,6 +114,33 @@ async function dispatch(env: Env, workflow: string) {
   if (!r.ok) throw new Error(`GitHub ${r.status}: ${(await r.text()).slice(0, 200)}`);
 }
 
+// Web Push subscriptions (news about followed MPs). KV: p:<sha256(endpoint)> = {s: PushSubscription JSON, f: [mp ids], c}.
+// The VAPID key pair lives in KV (vapid:public / vapid:private), created once by the setup workflow.
+async function pushKey(env: Env) {
+  const k = await env.ODBER?.get("vapid:public");
+  return k ? json({ key: k }) : json({ error: "Upozornenia zatiaľ nie sú zapnuté." }, 503);
+}
+const sha = async (s: string) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))].map((b) => b.toString(16).padStart(2, "0")).join("");
+async function pushSave(req: Request, env: Env) {
+  const kv = env.ODBER; if (!kv) return json({ ok: false }, 503);
+  let b: { sub?: { endpoint?: string; keys?: { p256dh?: string; auth?: string } }; follows?: unknown };
+  try { b = await req.json(); } catch { return json({ ok: false }, 400); }
+  const ep = b.sub?.endpoint ?? "";
+  if (!/^https:\/\/[^\s]{10,600}$/.test(ep) || !b.sub?.keys?.p256dh || !b.sub?.keys?.auth) return json({ ok: false, error: "Neplatné prihlásenie." }, 400);
+  if (await limited(req)) return json({ ok: false, error: "Príliš veľa pokusov." }, 429);
+  const follows = (Array.isArray(b.follows) ? b.follows : []).map(String).filter((x) => /^\d{1,6}$/.test(x)).slice(0, 50);
+  const key = `p:${await sha(ep)}`;
+  if (!follows.length) { await kv.delete(key); return json({ ok: true, removed: true }); }
+  await kv.put(key, JSON.stringify({ s: { endpoint: ep, keys: { p256dh: b.sub.keys.p256dh, auth: b.sub.keys.auth } }, f: follows, c: new Date().toISOString() }));
+  return json({ ok: true });
+}
+async function pushDelete(req: Request, env: Env) {
+  const kv = env.ODBER; if (!kv) return json({ ok: false }, 503);
+  let b: { endpoint?: string }; try { b = await req.json(); } catch { return json({ ok: false }, 400); }
+  if (b.endpoint) await kv.delete(`p:${await sha(b.endpoint)}`);
+  return json({ ok: true });
+}
+
 export default {
   async scheduled(event: ScheduledController, env: Env, ctx: ExecutionContext) {
     ctx.waitUntil(Promise.all(due(new Date(event.scheduledTime)).map((wf) => dispatch(env, wf))));
@@ -125,6 +152,9 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
     if (url.pathname === "/api/odber" && req.method === "POST") return subscribe(req, env);
+    if (url.pathname === "/api/push/key") return pushKey(env);
+    if (url.pathname === "/api/push" && req.method === "POST") return pushSave(req, env);
+    if (url.pathname === "/api/push" && req.method === "DELETE") return pushDelete(req, env);
     if (url.pathname === "/api/odber/potvrdit") return confirm(url, env);
     if (url.pathname === "/api/odber/zrusit") {
       // one-click unsubscribe (RFC 8058) posts here; a GET from the e-mail link works too

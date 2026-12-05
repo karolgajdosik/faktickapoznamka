@@ -68,3 +68,23 @@ self.addEventListener("fetch", (e) => {
   const html = req.mode === "navigate" || (req.headers.get("accept") || "").includes("text/html");
   if (html || url.pathname.endsWith(".json")) e.respondWith(networkFirst(e));
 });
+
+// Web Push: news about followed MPs (sent by scripts/push.py after a data update). Payload: {title, body, url, tag}.
+self.addEventListener("push", (e) => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch { d = { body: e.data && e.data.text() }; }
+  e.waitUntil(self.registration.showNotification(d.title || "faktická poznámka", {
+    body: d.body || "", tag: d.tag || "fp", renotify: true, data: { url: d.url || "/sledujem/" },
+    icon: "/icon-192.png", badge: "/icon-192.png", lang: "sk",
+  }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || "/sledujem/", self.location.origin).href;
+  e.waitUntil((async () => {
+    for (const c of await self.clients.matchAll({ type: "window", includeUncontrolled: true })) {
+      if ("focus" in c) { await c.navigate(url).catch(() => {}); return c.focus(); }
+    }
+    return self.clients.openWindow(url);
+  })());
+});

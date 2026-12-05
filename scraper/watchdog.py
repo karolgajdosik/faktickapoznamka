@@ -53,6 +53,26 @@ g = extra.get("globalAt")
 if g and now - dt.datetime.fromisoformat(g) > dt.timedelta(days=3):
     problems.append(f"Doplnkové dáta (výbory, zmeny, program) sa neobnovili od {g[:10]}.")
 
+# data check: every vote's totals match its per-MP list, and every session has all votes nrsr.sk lists
+by_session = {}
+for f in glob.glob(str(D / "votes" / "*.json")):
+    try:
+        v = json.loads(Path(f).read_text(encoding="utf-8"))
+    except Exception:
+        continue
+    by_session[str(v.get("session"))] = by_session.get(str(v.get("session")), 0) + 1
+    tally = {}
+    for c in v["votes"].values(): tally[c] = tally.get(c, 0) + 1
+    if any(tally.get(k, 0) != v["counts"].get(k, 0) for k in "ZP?N0"):
+        problems.append(f"Hlasovanie {v['id']}: súčty hlasov nesedia so zoznamom poslancov.")
+chk = D / "check.json"
+if chk.exists():
+    for s, e in json.loads(chk.read_text(encoding="utf-8"))["sessions"].items():
+        want = e["nrsr"] - len(e.get("skipped", []))
+        have = by_session.get(s, 0)
+        if have < want:
+            problems.append(f"{s}. schôdza: nrsr.sk eviduje {want} hlasovaní s menovitým zoznamom, my máme {have}.")
+
 mps = load("mps.json")
 if len(mps) < 140:
     problems.append(f"Zoznam poslancov má iba {len(mps)} záznamov.")

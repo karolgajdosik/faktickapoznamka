@@ -1,0 +1,88 @@
+---
+// Bills currently moving through parliament, as a board by stage of the legislative process (state from nrsr.sk).
+import Base from "../../layouts/Base.astro";
+import { laws, fmtShort, shortTitle, plural, type Law } from "../../lib/data";
+import { lawProcess } from "../../lib/extra";
+
+const now = Date.now(), day = 864e5;
+const deadline = (texts: string[]) => {
+  for (const t of texts) { const m = t.match(/gestorsk\S* výbore[^.]*?s lehotou na prerokovanie (\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/) ?? t.match(/s lehotou na prerokovanie (\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/);
+    if (m) return `${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}`; }
+  return null;
+};
+type Card = { l: Law; state: string; gestor: string | null; submitter: string | null; delivered: string | null; due: string | null; returned: boolean };
+const cols: { key: string; title: string; desc: string; items: Card[] }[] = [
+  { key: "prve", title: "Prvé čítanie", desc: "Návrh je zaradený do programu, parlament rozhoduje, či ho posunie do výborov.", items: [] },
+  { key: "vybory", title: "Vo výboroch", desc: "Druhé čítanie: návrh prerokúvajú výbory, potom ide späť do pléna.", items: [] },
+  { key: "plenum", title: "Pred záverečným hlasovaním", desc: "Druhé a tretie čítanie v pléne, pozmeňujúce návrhy a hlasovanie o celom návrhu.", items: [] },
+  { key: "schvalene", title: "Schválené, čaká na Zbierku", desc: "Parlament zákon schválil; nasleduje podpis prezidenta a vyhlásenie v Zbierke zákonov.", items: [] },
+];
+let stalled = 0;
+for (const l of laws) {
+  const p = lawProcess.get(l.tlac); if (!p) continue;
+  const age = (now - Date.parse(l.last)) / day;
+  const c: Card = { l, state: p.state, gestor: p.gestor?.replace(/^Výbor NR SR pre /, "").replace(/^(\p{Ll})/u, (x) => x.toUpperCase()) ?? null, submitter: p.submitter, delivered: p.delivered, due: deadline(p.stages.map((s) => s.text)), returned: p.returnedByPresident };
+  if (/^(Evidencia|Stanovisko)/.test(p.state)) { if (l.status === "v procese") cols[0].items.push(c); }
+  else if (/II\. čítanie|Rokovanie (gestorského )?výboru/.test(p.state)) { if (age < 365) cols[1].items.push(c); else stalled++; }
+  else if (/Rokovanie NR SR|III\. čítanie/.test(p.state)) { if (age < 365) cols[2].items.push(c); else stalled++; }
+  else if (p.state === "Redakcia" && !p.zbierka && l.finalVote?.passed && age < 45) cols[3].items.push(c);
+}
+for (const c of cols) c.items.sort((a, b) => (a.due ?? "9").localeCompare(b.due ?? "9") || b.l.last.localeCompare(a.l.last));
+const total = cols.reduce((s, c) => s + c.items.length, 0);
+const who = (s: string | null) => !s ? "" : /^vláda/.test(s) ? s.replace(/^vláda \((.*)\)$/, "vláda · $1") : /^poslanci/.test(s) ? "poslanci" : s;
+const fmtD = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("sk-SK", { day: "numeric", month: "numeric", year: "numeric", timeZone: "UTC" });
+---
+<Base title="Zákony v procese" description={`Čo sa práve pripravuje v NR SR: ${total} návrhov zákonov podľa fázy legislatívneho procesu, s výbormi a lehotami.`}>
+  <p class="meta-line"><a href="/zakony/">Zákony a návrhy</a></p>
+  <h1>Zákony v procese</h1>
+  <p class="meta-line">{total} {plural(total, "návrh", "návrhy", "návrhov")}, o ktorých parlament už rokoval a ešte nie sú hotové. Stav podľa nrsr.sk, obnovuje sa denne.</p>
+
+  <nav class="lp-tabs" aria-label="Fázy">
+    {cols.map((c) => <a href={`#${c.key}`}>{c.title} <b>{c.items.length}</b></a>)}
+  </nav>
+
+  <div class="lp-board">
+    {cols.map((c) => (
+      <section class="lp-col" id={c.key}>
+        <header><h2>{c.title} <span>{c.items.length}</span></h2><p>{c.desc}</p></header>
+        {c.items.length === 0 && <p class="muted lp-empty">Momentálne nič.</p>}
+        {c.items.map((x) => (
+          <a class="lp-card" href={`/zakony/${x.l.tlac}/`}>
+            <span class="lp-top"><span class="lp-tl">tlač {x.l.tlac}</span><span class="lp-kind">{x.l.kind}</span>{x.returned && <span class="pill no">vrátil prezident</span>}</span>
+            <b>{shortTitle(x.l.title, 150)}</b>
+            <small>
+              {who(x.submitter)}
+              {x.gestor && <><br />gestorský výbor: {x.gestor}</>}
+              {x.due && c.key === "vybory" && <><br /><span class:list={["lp-due", { late: Date.parse(x.due) < now }]}>lehota výborov {fmtD(x.due)}</span></>}
+              <br />posledná aktivita {fmtShort(x.l.last)}
+            </small>
+          </a>
+        ))}
+      </section>
+    ))}
+  </div>
+  {stalled > 0 && <p class="note">{stalled} {plural(stalled, "ďalší návrh", "ďalšie návrhy", "ďalších návrhov")} vo výboroch alebo v pléne nemá viac ako rok žiadnu aktivitu, preto ich tu nezobrazujeme.</p>}
+  <p class="note">Zobrazujeme návrhy, o ktorých sa v pléne už rokovalo alebo hlasovalo. Úplnú evidenciu všetkých tlačí vedie NR SR na nrsr.sk.</p>
+</Base>
+<style is:global>
+  .lp-tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1.25rem 0; }
+  .lp-tabs a { padding: .35rem .8rem; border-radius: 999px; border: 1px solid var(--line-2); text-decoration: none; color: var(--text); font-size: var(--step--1); }
+  .lp-tabs a b { color: var(--accent); }
+  .lp-board { display: grid; grid-template-columns: repeat(4, minmax(15rem, 1fr)); gap: 1rem; align-items: start; }
+  .lp-col { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: .9rem; display: grid; gap: .6rem; scroll-margin-top: 5rem; }
+  .lp-col header h2 { font-size: var(--step-0); margin: 0; display: flex; justify-content: space-between; }
+  .lp-col header h2 span { color: var(--accent); }
+  .lp-col header p { margin: .2rem 0 0; color: var(--muted); font-size: var(--step--2); }
+  .lp-card { display: grid; gap: .3rem; padding: .7rem .8rem; border-radius: var(--r-sm); background: var(--bg); border: 1px solid var(--line); text-decoration: none; color: var(--text); }
+  .lp-card:hover { border-color: var(--accent); }
+  .lp-card b { font-size: var(--step--1); line-height: 1.35; }
+  .lp-card small { color: var(--muted); font-size: var(--step--2); line-height: 1.5; }
+  .lp-top { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; font-size: var(--step--2); }
+  .lp-tl { font-weight: 800; color: var(--accent); }
+  .lp-kind { color: var(--muted); }
+  .lp-due { font-weight: 700; color: var(--text); }
+  .lp-due.late { color: var(--muted); }
+  .lp-empty { margin: 0; }
+  @media (max-width: 1100px) { .lp-board { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .lp-board { grid-template-columns: 1fr; } }
+</style>

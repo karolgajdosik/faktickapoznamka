@@ -1,0 +1,114 @@
+---
+// "My MP": type a municipality, see the MPs who live there, in its district and in its region.
+import Base from "../../layouts/Base.astro";
+---
+<Base title="Môj poslanec" description="Zadajte obec a pozrite sa, ktorí poslanci NR SR v nej, vo vašom okrese a kraji bývajú, ako často hlasujú a s kým.">
+  <h1>Môj poslanec</h1>
+  <p class="meta-line">Do Národnej rady sa volí v jednom celoslovenskom obvode, takže „váš“ poslanec je ten, kto žije vo vašej obci, okrese alebo kraji.</p>
+
+  <div class="mp-find">
+    <label for="mp-q">Vaša obec alebo mesto</label>
+    <div class="mp-combo">
+      <input id="mp-q" type="search" autocomplete="off" placeholder="napr. Prievidza, Šaľa, Kozárovce…" role="combobox" aria-expanded="false" aria-controls="mp-list" />
+      <ul id="mp-list" role="listbox" hidden></ul>
+    </div>
+  </div>
+
+  <div id="mp-out" aria-live="polite"></div>
+  <p class="note">Bydlisko poslancov uvádza NR SR. Pri obciach s rovnakým názvom vyberte zo zoznamu tú správnu podľa okresu. Zoznam obcí podľa nariadenia vlády č. 258/1996 Z. z.</p>
+</Base>
+
+<script>
+  type P = { id: string; n: string; c: string; col: string; p: string | null; i: string; obec: string | null; okres: string | null; kraj: string | null; att: number | null; loy: number | null };
+  const $ = (id: string) => document.getElementById(id)!;
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+  const fold = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const pc = (v: number | null) => (v == null ? "–" : `${Math.round(v * 100)} %`);
+  const d = await fetch("/moj-poslanec/data.json").then((r) => r.json()) as { obce: [string, number][]; okresy: [string, string][]; people: P[] };
+  const obce = d.obce.map(([n, oi]) => ({ n, okres: d.okresy[oi][0], kraj: d.okresy[oi][1], f: fold(n) }));
+  const q = $("mp-q") as HTMLInputElement, list = $("mp-list");
+  let hits: typeof obce = [], act = 0;
+
+  const card = (p: P) => `<a class="mp-card" href="/poslanci/${p.id}/" style="--club:${p.col}">
+      <span class="mp-ava">${p.p ? `<img src="${p.p}" alt="" width="56" height="56" loading="lazy">` : esc(p.i)}</span>
+      <span class="mp-who"><b>${esc(p.n)}</b><small>${esc(p.c)}${p.obec ? ` · ${esc(p.obec)}` : ""}</small>
+      <span class="mp-nums"><span>účasť <b>${pc(p.att)}</b></span><span>s klubom <b>${pc(p.loy)}</b></span></span></span></a>`;
+  const group = (title: string, ps: P[], empty: string) => `<section class="mp-grp"><h2>${title} <span class="muted">${ps.length}</span></h2>${ps.length ? `<div class="mp-cards">${ps.map(card).join("")}</div>` : `<p class="muted">${empty}</p>`}</section>`;
+
+  function show(o: { n: string; okres: string; kraj: string } | null, kraj?: string) {
+    const by = (k: keyof P, v: string) => d.people.filter((p) => p[k] === v).sort((a, b) => a.n.localeCompare(b.n, "sk"));
+    let html = "";
+    if (o) {
+      const inObec = by("obec", o.n).filter((p) => p.okres === o.okres);
+      const inOkres = by("okres", o.okres).filter((p) => !inObec.includes(p));
+      const inKraj = by("kraj", o.kraj).filter((p) => !inObec.includes(p) && !inOkres.includes(p));
+      html = `<p class="mp-place"><b>${esc(o.n)}</b> · okres ${esc(o.okres)} · ${esc(o.kraj)} kraj</p>`
+        + group(`<span>Bývajú v obci</span> ${esc(o.n)}`, inObec, "V tejto obci nebýva žiadny poslanec.")
+        + group(`<span>Ďalší z okresu</span> ${esc(o.okres)}`, inOkres, "Z okresu nie je žiadny ďalší poslanec.")
+        + group(`<span>Ďalší z kraja</span> ${esc(o.kraj)}`, inKraj, "Z kraja nie je žiadny ďalší poslanec.");
+      const u = new URL(location.href); u.searchParams.set("obec", o.n); u.searchParams.set("okres", o.okres); history.replaceState(null, "", u);
+    } else if (kraj) {
+      html = group(`${esc(kraj)} kraj`, by("kraj", kraj), "Z kraja nie je žiadny poslanec.");
+    }
+    html += `<p class="mp-more"><a href="/kraje/">Porovnanie krajov</a> · <a href="/porovnanie/">Porovnať dvoch poslancov</a></p>`;
+    $("mp-out").innerHTML = html;
+  }
+
+  const draw = () => {
+    const t = fold(q.value.trim());
+    if (t.length < 2) { list.hidden = true; q.setAttribute("aria-expanded", "false"); return; }
+    hits = obce.filter((o) => o.f.startsWith(t)).concat(obce.filter((o) => !o.f.startsWith(t) && o.f.includes(t))).slice(0, 12);
+    act = 0;
+    list.innerHTML = hits.map((o, i) => `<li role="option" id="mp-o-${i}" aria-selected="${i === act}" data-i="${i}">${esc(o.n)}<small>okres ${esc(o.okres)}</small></li>`).join("") || `<li class="muted">Obec sme nenašli</li>`;
+    list.hidden = false; q.setAttribute("aria-expanded", "true");
+  };
+  const pick = (i: number) => { const o = hits[i]; if (!o) return; q.value = o.n; list.hidden = true; q.setAttribute("aria-expanded", "false"); show(o); };
+  q.addEventListener("input", draw); q.addEventListener("focus", draw);
+  q.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { act = Math.max(0, Math.min(hits.length - 1, act + (e.key === "ArrowDown" ? 1 : -1))); list.querySelectorAll("li").forEach((li, i) => li.setAttribute("aria-selected", String(i === act))); q.setAttribute("aria-activedescendant", `mp-o-${act}`); e.preventDefault(); }
+    else if (e.key === "Enter") { pick(act); e.preventDefault(); }
+    else if (e.key === "Escape") list.hidden = true;
+  });
+  list.addEventListener("mousedown", (e) => { const li = (e.target as Element).closest<HTMLElement>("[data-i]"); if (li) { e.preventDefault(); pick(+li.dataset.i!); } });
+  q.addEventListener("blur", () => setTimeout(() => (list.hidden = true), 120));
+
+  // region shortcut chips
+  const kraje = [...new Set(d.okresy.map((o) => o[1]))].sort((a, b) => a.localeCompare(b, "sk"));
+  const chips = document.createElement("div"); chips.className = "mp-kraje";
+  chips.innerHTML = kraje.map((k) => `<button type="button" data-k="${esc(k)}">${esc(k)}</button>`).join("");
+  document.querySelector(".mp-find")!.after(chips);
+  chips.addEventListener("click", (e) => { const b = (e.target as Element).closest<HTMLElement>("[data-k]"); if (b) { q.value = ""; show(null, b.dataset.k!); } });
+
+  // restore from URL
+  const u = new URL(location.href), on = u.searchParams.get("obec"), ok = u.searchParams.get("okres");
+  const start = on ? obce.find((o) => o.n === on && (!ok || o.okres === ok)) : null;
+  if (start) { q.value = start.n; show(start); }
+</script>
+
+<style is:global>
+  .mp-find { display: grid; gap: .4rem; margin: 1.5rem 0 .75rem; max-width: 34rem; }
+  .mp-find label { font-weight: 700; }
+  .mp-combo { position: relative; }
+  #mp-q { width: 100%; font: inherit; font-size: var(--step-1); padding: .75rem 1.1rem; border-radius: 999px; border: 1px solid var(--line-2); background: var(--bg); color: var(--text); }
+  #mp-q:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  #mp-list { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + .3rem); margin: 0; padding: .3rem; list-style: none; background: var(--panel); border: 1px solid var(--line-2); border-radius: var(--r); box-shadow: 0 12px 32px rgba(0,0,0,.25); max-height: 22rem; overflow: auto; }
+  #mp-list li { padding: .5rem .7rem; border-radius: var(--r-sm); cursor: pointer; display: flex; justify-content: space-between; gap: 1rem; }
+  #mp-list li[aria-selected="true"], #mp-list li[data-i]:hover { background: var(--panel-2); }
+  #mp-list small { color: var(--muted); }
+  .mp-kraje { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1.5rem; }
+  .mp-kraje button { font: inherit; font-size: var(--step--1); padding: .3rem .8rem; border-radius: 999px; border: 1px solid var(--line-2); background: var(--panel); color: var(--text); cursor: pointer; }
+  .mp-kraje button:hover { border-color: var(--accent); color: var(--accent); }
+  .mp-place { font-size: var(--step-1); margin: .5rem 0 0; }
+  .mp-grp { margin-top: 1.5rem; }
+  .mp-grp h2 { font-size: var(--step-0); margin: 0 0 .6rem; }
+  .mp-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: .6rem; }
+  .mp-card { display: flex; gap: .75rem; align-items: center; padding: .75rem .9rem; border-radius: var(--r); background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--club); text-decoration: none; color: var(--text); }
+  .mp-card:hover { border-color: var(--accent); border-left-color: var(--club); }
+  .mp-ava { flex: none; width: 56px; height: 56px; border-radius: 50%; overflow: hidden; display: grid; place-items: center; background: var(--panel-2); font-weight: 800; color: var(--muted); }
+  .mp-ava img { width: 100%; height: 100%; object-fit: cover; }
+  .mp-who { display: grid; gap: .1rem; min-width: 0; }
+  .mp-who small { color: var(--muted); font-size: var(--step--1); }
+  .mp-nums { display: flex; gap: .9rem; font-size: var(--step--2); color: var(--muted); margin-top: .2rem; }
+  .mp-nums b { color: var(--text); font-variant-numeric: tabular-nums; }
+  .mp-more { margin-top: 1.5rem; }
+</style>

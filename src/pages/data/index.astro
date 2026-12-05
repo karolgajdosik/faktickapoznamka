@@ -1,7 +1,12 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { tables } from "../../lib/opendata";
-import { meta } from "../../lib/data";
+import { meta, votes } from "../../lib/data";
+const chk = Object.values(import.meta.glob<{ default: { sessions: Record<string, { nrsr: number; skipped?: string[] }> } }>("../../../data/check.json", { eager: true }))[0]?.default;
+const bySession = new Map<string, number>(); for (const v of votes) bySession.set(String(v.session), (bySession.get(String(v.session)) ?? 0) + 1);
+const consistent = votes.every((v) => { const t: Record<string, number> = {}; for (const c of Object.values(v.votes)) t[c] = (t[c] ?? 0) + 1; return (["Z", "P", "?", "N", "0"] as const).every((k) => (t[k] ?? 0) === (v.counts[k] ?? 0)); });
+const checked = chk ? Object.entries(chk.sessions) : [];
+const complete = checked.filter(([s, e]) => (bySession.get(s) ?? 0) >= e.nrsr - (e.skipped?.length ?? 0)).length;
 const ts = tables();
 const nf = (n: number) => n.toLocaleString("sk-SK");
 ---
@@ -30,6 +35,13 @@ const nf = (n: number) => n.toLocaleString("sk-SK");
     ))}
   </div>
 
+  <div class="section-head"><h2>Kontrola správnosti</h2></div>
+  <div class="panel pad od-check">
+    <p><span class:list={["od-ok", { bad: !consistent }]}>{consistent ? "✓" : "!"}</span> Pri {votes.length.toLocaleString("sk-SK")} hlasovaniach {consistent ? "sedia" : "nesedia všade"} súčty hlasov (za, proti, zdržal sa, nehlasoval, neprítomný) s menovitým zoznamom poslancov.</p>
+    {checked.length > 0 && <p><span class:list={["od-ok", { bad: complete < checked.length }]}>{complete === checked.length ? "✓" : "!"}</span> Pri {complete} z {checked.length} kontrolovaných schôdzí máme všetky hlasovania, ktoré na nrsr.sk evidujú s menovitým zoznamom.</p>}
+    <p class="muted">Kontrola prebieha pri každej aktualizácii; pri nezhode dostane prevádzkovateľ upozornenie. Ak nájdete chybu, napíšte na <a href="mailto:kontakt@faktickapoznamka.sk">kontakt@faktickapoznamka.sk</a>.</p>
+  </div>
+
   <div class="section-head"><h2>Ako dáta použiť</h2></div>
   <div class="od-how">
     <p><b>Kódovanie a oddeľovač:</b> CSV súbory sú v UTF-8 a stĺpce oddeľuje čiarka. V Exceli ich otvorte cez Údaje → Z textu/CSV, aby sa správne načítala diakritika, alebo použite priamo súbor .xlsx. Google Sheets ich načíta bez nastavovania.</p>
@@ -54,6 +66,9 @@ const nf = (n: number) => n.toLocaleString("sk-SK");
   .od-cols th, .od-cols td { text-align: left; padding: .35rem 1.1rem; border-top: 1px solid var(--line); vertical-align: top; }
   .od-cols th { color: var(--muted); font-weight: 600; }
   .od-how { max-width: 46rem; }
+  .od-check p { margin: 0 0 .5rem; }
+  .od-ok { display: inline-grid; place-items: center; width: 1.3rem; height: 1.3rem; border-radius: 50%; background: var(--za); color: #fff; font-weight: 800; font-size: .8rem; margin-right: .4rem; }
+  .od-ok.bad { background: var(--proti); }
   .od-how p { margin: 0 0 .9rem; }
   @media (max-width: 640px) { .od-item summary { grid-template-columns: 1fr auto; } .od-n { display: none; } }
 </style>

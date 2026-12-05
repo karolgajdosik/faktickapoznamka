@@ -7,7 +7,8 @@ const { id, name } = Astro.props;
   <a class="rss" href={id ? `/poslanci/${id}/rss.xml` : undefined} title="RSS kanál vystúpení a hlasovaní proti klubu">RSS</a>
 </span>
 <script>
-  // Followed MPs live only in this browser (localStorage); nothing is sent anywhere.
+  // Followed MPs live in this browser (localStorage). Only if the reader turned on push notifications is the list sent to the Worker.
+  import { syncPush } from "../lib/push-client";
   const KEY = "fp-follow";
   const read = (): string[] => { try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; } };
   const write = (ids: string[]) => { try { localStorage.setItem(KEY, JSON.stringify(ids)); } catch {} };
@@ -15,7 +16,7 @@ const { id, name } = Astro.props;
   document.addEventListener("click", (e) => {
     const b = (e.target as Element).closest<HTMLButtonElement>("[data-follow]"); if (!b) return;
     const f = read(), id = b.dataset.follow!;
-    write(f.includes(id) ? f.filter((x) => x !== id) : [...f, id]); sync();
+    write(f.includes(id) ? f.filter((x) => x !== id) : [...f, id]); sync(); syncPush();
   });
   sync(); document.addEventListener("fp:sync-follow", sync);
 </script>

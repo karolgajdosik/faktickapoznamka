@@ -1,0 +1,104 @@
+---
+// Attendance and agreement with the club, month by month: one line chart (both are shares, one 0–100 % axis),
+// direct labels at the line ends, hover tooltip, and the same numbers in a table.
+import { monthly } from "../lib/trend";
+interface Props { id: string }
+const pts = monthly(Astro.props.id).filter((p) => p.n >= 5);
+const W = 720, H = 220, L = 38, R = 92, T = 14, B = 28;
+const x = (i: number) => L + (pts.length > 1 ? (i * (W - L - R)) / (pts.length - 1) : (W - L - R) / 2);
+const y = (v: number) => T + (1 - v) * (H - T - B);
+const path = (k: "att" | "loy") => { let d = "", pen = false; pts.forEach((p, i) => { const v = p[k]; if (v == null) { pen = false; return; } d += `${pen ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`; pen = true; }); return d; };
+const last = (k: "att" | "loy") => { for (let i = pts.length - 1; i >= 0; i--) if (pts[i][k] != null) return { i, v: pts[i][k]! }; return null; };
+const mon = (m: string) => new Date(m + "-15T12:00:00Z").toLocaleDateString("sk-SK", { month: "short", year: "2-digit", timeZone: "UTC" });
+const monLong = (m: string) => new Date(m + "-15T12:00:00Z").toLocaleDateString("sk-SK", { month: "long", year: "numeric", timeZone: "UTC" });
+const pc = (v: number | null) => (v == null ? "–" : `${Math.round(v * 100)} %`);
+const la = last("att"), ll = last("loy");
+// keep the two end labels apart
+let ya = la ? y(la.v) : 0, yl = ll ? y(ll.v) : 0;
+if (la && ll && Math.abs(ya - yl) < 14) { if (ya <= yl) { ya -= 7; yl += 7; } else { ya += 7; yl -= 7; } }
+// January of each year plus both ends; drop a tick that would sit closer than 56 px to the previous one (keep the last).
+const ticks = pts.map((p, i) => ({ i, p })).filter(({ p, i }) => p.m.endsWith("-01") || i === 0 || i === pts.length - 1)
+  .reduce((acc: { i: number; p: (typeof pts)[number] }[], t) => {
+    const prev = acc[acc.length - 1];
+    if (prev && x(t.i) - x(prev.i) < 56) { if (t.i === pts.length - 1) acc[acc.length - 1] = t; return acc; }
+    acc.push(t); return acc;
+  }, []);
+---
+{pts.length >= 3 && (
+  <section class="tr-box">
+    <div class="section-head"><h2>Vývoj v čase</h2><span class="muted" style="font-size:var(--step--1)">po mesiacoch, v ktorých sa hlasovalo</span></div>
+    <div class="panel pad tr-panel">
+      <div class="tr-legend"><span><i class="tr-k s1"></i>Účasť na hlasovaniach</span><span><i class="tr-k s2"></i>Súlad s väčšinou klubu</span></div>
+      <div class="tr-chart" data-pts={JSON.stringify(pts.map((p) => [monLong(p.m), pc(p.att), pc(p.loy), p.n]))}>
+        <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Účasť a súlad s klubom po mesiacoch; hodnoty sú v tabuľke pod grafom.">
+          {[0, .25, .5, .75, 1].map((g) => <g><line class="tr-grid" x1={L} x2={W - R} y1={y(g)} y2={y(g)} /><text class="tr-ax" x={L - 6} y={y(g) + 4} text-anchor="end">{g * 100} %</text></g>)}
+          {ticks.map(({ i, p }) => <text class="tr-ax" x={x(i)} y={H - 8} text-anchor={i === 0 ? "start" : i === pts.length - 1 ? "end" : "middle"}>{mon(p.m)}</text>)}
+          <line class="tr-cross" x1="0" x2="0" y1={T} y2={H - B} />
+          <path class="tr-line s1" d={path("att")} />
+          <path class="tr-line s2" d={path("loy")} />
+          {la && <text class="tr-end" x={x(la.i) + 8} y={ya + 4}>{pc(la.v)} účasť</text>}
+          {ll && <text class="tr-end" x={x(ll.i) + 8} y={yl + 4}>{pc(ll.v)} s klubom</text>}
+          <circle class="tr-dot s1" r="4.5" cx="-20" cy="-20" />
+          <circle class="tr-dot s2" r="4.5" cx="-20" cy="-20" />
+          <rect class="tr-hit" x={L} y={T} width={W - L - R} height={H - T - B} />
+        </svg>
+        <div class="tr-tip" role="tooltip" hidden></div>
+      </div>
+      <details class="tr-table"><summary>Zobraziť hodnoty v tabuľke</summary>
+        <table><thead><tr><th>Mesiac</th><th>Účasť</th><th>Súlad s klubom</th><th>Hlasovaní</th></tr></thead>
+          <tbody>{pts.slice().reverse().map((p) => <tr><td>{monLong(p.m)}</td><td>{pc(p.att)}</td><td>{pc(p.loy)}</td><td>{p.n}</td></tr>)}</tbody></table>
+      </details>
+      <p class="note" style="margin:.5rem 0 0">Súlad s klubom: podiel hlasov, v ktorých hlasoval rovnako ako väčšina jeho klubu (len keď bol prítomný). Štatistický výpočet, nie hodnotenie.</p>
+    </div>
+  </section>
+)}
+<script>
+  document.querySelectorAll<HTMLElement>(".tr-chart").forEach((box) => {
+    const pts = JSON.parse(box.dataset.pts!) as [string, string, string, number][];
+    const svg = box.querySelector("svg")!, hit = svg.querySelector<SVGRectElement>(".tr-hit")!, tip = box.querySelector<HTMLElement>(".tr-tip")!;
+    const cross = svg.querySelector<SVGLineElement>(".tr-cross")!, dots = svg.querySelectorAll<SVGCircleElement>(".tr-dot");
+    const L = +hit.getAttribute("x")!, Wp = +hit.getAttribute("width")!, T = +hit.getAttribute("y")!, Hp = +hit.getAttribute("height")!;
+    const yOf = (s: string) => (s === "–" ? null : T + (1 - parseInt(s) / 100) * Hp);
+    const move = (clientX: number) => {
+      const r = svg.getBoundingClientRect(), vx = ((clientX - r.left) / r.width) * svg.viewBox.baseVal.width;
+      const i = Math.max(0, Math.min(pts.length - 1, Math.round(((vx - L) / Wp) * (pts.length - 1))));
+      const cx = L + (pts.length > 1 ? (i * Wp) / (pts.length - 1) : Wp / 2);
+      cross.setAttribute("x1", String(cx)); cross.setAttribute("x2", String(cx)); cross.style.opacity = "1";
+      [pts[i][1], pts[i][2]].forEach((s, k) => { const yy = yOf(s); dots[k].setAttribute("cx", String(yy == null ? -20 : cx)); dots[k].setAttribute("cy", String(yy ?? -20)); });
+      tip.innerHTML = `<b>${pts[i][0]}</b><span><i class="tr-k s1"></i>účasť ${pts[i][1]}</span><span><i class="tr-k s2"></i>s klubom ${pts[i][2]}</span><small>${pts[i][3]} hlasovaní</small>`;
+      tip.hidden = false;
+      const px = (cx / svg.viewBox.baseVal.width) * r.width;
+      tip.style.left = `${Math.min(Math.max(px, 70), r.width - 70)}px`;
+    };
+    const hide = () => { tip.hidden = true; cross.style.opacity = "0"; dots.forEach((d) => { d.setAttribute("cx", "-20"); }); };
+    hit.addEventListener("pointermove", (e) => move(e.clientX));
+    hit.addEventListener("pointerdown", (e) => move(e.clientX));
+    hit.addEventListener("pointerleave", hide);
+  });
+</script>
+<style is:global>
+  .tr-box { margin-top: 1rem; }
+  .tr-panel { --s1: #257de0; --s2: #f47230; }
+  :root:not([data-theme="light"]) .tr-panel { --s1: #338ced; --s2: #e76624; }
+  @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .tr-panel { --s1: #257de0; --s2: #f47230; } }
+  .tr-legend { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: var(--step--1); color: var(--muted); margin-bottom: .4rem; }
+  .tr-k { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: .4rem; }
+  .tr-k.s1 { background: var(--s1); } .tr-k.s2 { background: var(--s2); }
+  .tr-chart { position: relative; }
+  .tr-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .tr-grid { stroke: var(--line); stroke-width: 1; }
+  .tr-ax { fill: var(--muted); font-size: 11px; }
+  .tr-line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .tr-line.s1 { stroke: var(--s1); } .tr-line.s2 { stroke: var(--s2); }
+  .tr-end { fill: var(--text); font-size: 12px; font-weight: 700; }
+  .tr-dot { stroke: var(--panel); stroke-width: 2; } .tr-dot.s1 { fill: var(--s1); } .tr-dot.s2 { fill: var(--s2); }
+  .tr-cross { stroke: var(--line-2); stroke-width: 1; opacity: 0; }
+  .tr-hit { fill: transparent; cursor: crosshair; touch-action: pan-y; }
+  .tr-tip { position: absolute; top: 0; transform: translateX(-50%); pointer-events: none; display: grid; gap: .1rem; padding: .45rem .6rem; border-radius: var(--r-sm); background: var(--bg); border: 1px solid var(--line-2); box-shadow: 0 8px 24px rgba(0,0,0,.25); font-size: var(--step--2); white-space: nowrap; color: var(--text); }
+  .tr-tip small { color: var(--muted); }
+  .tr-table { margin-top: .6rem; font-size: var(--step--1); }
+  .tr-table summary { cursor: pointer; color: var(--accent); font-weight: 650; }
+  .tr-table table { width: 100%; border-collapse: collapse; margin-top: .4rem; font-variant-numeric: tabular-nums; }
+  .tr-table th, .tr-table td { text-align: left; padding: .3rem .5rem; border-top: 1px solid var(--line); }
+  .tr-table th { color: var(--muted); font-weight: 600; }
+</style>

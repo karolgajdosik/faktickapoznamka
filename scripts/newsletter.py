@@ -45,9 +45,12 @@ def build_week(today: dt.date):
         if mon <= day(v["datetime"]) <= sun: votes.append(v)
     votes.sort(key=lambda v: v["datetime"])
     speeches = []
+    by_key = {re.sub(r"\s+", " ", m["sortName"].replace(",", "")).strip().lower(): i for i, m in mps.items()}
     for f in (D / "speeches").glob("*.json"):
         for s in json.loads(f.read_text(encoding="utf-8")):
-            if s.get("start") and mon <= day(s["start"]) <= sun and s.get("kind") != "Vstup predsedajúceho": speeches.append(s)
+            if s.get("start") and mon <= day(s["start"]) <= sun and s.get("kind") != "Vstup predsedajúceho":
+                s["mpId"] = by_key.get(re.sub(r"\s+", " ", s["speaker"].replace(",", "")).strip().lower())
+                speeches.append(s)
     return mon, sun, mps, votes, speeches
 
 def club_majority(v, mps):
