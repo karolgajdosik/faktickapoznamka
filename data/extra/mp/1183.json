@@ -78,6 +78,15 @@
  ],
  "bills": [
   {
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Ingrid KOSOVEJ, Tiny GAŽOVIČOVEJ, Jána HORECKÉHO a Gabriela PAĽU na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu práva na vzdelanie detí z obce Malý Slivník a k vykonaniu poslaneckého prieskumu",
+   "tlac": "1598",
+   "state": "Rozhodnutie predsedu NR SR",
+   "delivered": "2026-12-02",
+   "approved": null,
+   "sponsors": "T. Gažovičová, J. Horecký, I. Kosová, G. Paľa",
+   "category": "Iný typ"
+  },
+  {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k postoju slovenských poslancov Európskeho parlamentu k návratu násilne deportovaných ukrajinských detí",
    "tlac": "1590",
    "state": "Rozhodnutie predsedu NR SR",
@@ -421,6 +430,15 @@
   }
  ],
  "amendments": [
+  {
+   "date": "2026-12-02",
+   "by": "Horecký, Ján",
+   "tlac": "1449",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4657"
+  },
   {
    "date": "2026-11-24",
    "by": "Horecký, Ján",
@@ -771,5 +789,5 @@
   ],
   "userId": "Jan.Hvorecky"
  },
- "at": "2026-11-25T23:43:12+00:00"
+ "at": "2026-12-05T22:43:01+00:00"
 }

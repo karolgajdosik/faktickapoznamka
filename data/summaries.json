@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-05": 44
+"2026-12-05": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -675,6 +675,30 @@
 },
 "20261203115316-procko-jozef": {
 "s": "Rečník tvrdí, že táto vláda je hrobár slovenských podnikateľov a kritizuje jej rozhodnutia, ktoré podľa neho poškodzujú podnikateľov. Navrhuje, aby sa vláda zamerala na pomoc podnikateľom namiesto zavádzania nových povinností a daní, a pýta sa, komu vlastne pomáhajú zmeny v legislatíve.",
+"at": "2026-12-05"
+},
+"20261203114853-procko-jozef": {
+"s": "Rečník kritizuje postup niektorých politikov, tvrdí, že oni zaviedli transakčnú daň, ktorá ubližuje podnikateľom. Navrhuje, aby sa tieto osoby priznali k chybe a zrušili túto daň, pýta sa, prečo sa tak nestalo.",
+"at": "2026-12-05"
+},
+"20261203114529-kiss-stefan": {
+"s": "Rečník kritizuje ministra financií za jeho reakcie na kolegov a žiada sa k nemu vyslovil k úspešným projektom. Navrhuje, aby minister vysvetlil, čo sa stalo s konsolidáciou, samosprávmi, výberom daní, porovnávačom cien a transakčnou daňou. Pýta sa, ako minister hodnotí úspešnosť týchto projektov a ako sa má k ich zrušeniu.",
+"at": "2026-12-05"
+},
+"20261203114345-lackovic-marek": {
+"s": "Rečník kritizuje vládu za jej reakcie na rôzne problémy, ako sú nedobudované vodovody a kanalizácie, diaľnice a železničné trate. Navrhuje, aby sa vláda venovala problémom ľudí, samosprávy a podnikateľov, a pýta sa, či vláda kráča po správnej ceste za prosperitou Slovenska.",
+"at": "2026-12-05"
+},
+"20261203114024-luscikova-darina": {
+"s": "Rečníčka kritizuje vládu za chaos v rozpočtovaní a plánovaní budúceho roka v mestách a obciach. Navrhuje, aby sa vláda sústredila na elektronizáciu procesov vo verejnej správe, čo sa jej podľa jej názoru nepodarilo doteraz. Pýta sa, prečo je vláda zameraná na digitalizáciu malých podnikateľov, kým sama nedokázala digitalizovať vlastné procesy.",
+"at": "2026-12-05"
+},
+"20261203113821-grendel-gabor": {
+"s": "Rečník tvrdí, že parlament často zabíja čas návrhmi, ktoré nepomáhajú obyčajným ľuďom, ale venuje sa veciam ako zrušenie trestného činu prikrmovania alebo zrušeniu voľby poštou. Navrhuje, aby sa parlament venoval zlepšeniu životnej úrovne obyčajných ľudí namiesto pomoci obvineným a obžalovaným osobám. Kritizuje prezidenta Petra Pellegriniho za dvojaký meter, keďže vráti parlamentu návrh na zrušenie trestného činu prikrmovania, ale podporil zrušenie voľby poštou. Pýta sa, či návrh na zrušenie voľby poštou tiež nesrší účelovosťou.",
+"at": "2026-12-05"
+},
+"20261203113617-dusenka-igor": {
+"s": "Rečník kritizuje vládu za nedokončený zákon a tvrdí, že jej riešenia sú nedomyslené a zbytočné. Navrhuje, aby sa vláda zamerala na boj proti daňovým únikom, ktoré sa len prehlbovali, a pýta sa, či je porovnávač cien potravín vážnym riešením pre ľudí, ktorí chcú šetriť.",
 "at": "2026-12-05"
 }
 }
