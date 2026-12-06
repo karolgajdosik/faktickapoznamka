@@ -1,0 +1,181 @@
+---
+// Monolit: the whole term as one 3D object (WebGL2). The cross-section is the plenary hall, the length is time.
+import Base from "../../layouts/Base.astro";
+import { monolitFacts as f } from "../../lib/monolit-data";
+const nf = new Intl.NumberFormat("sk-SK");
+const d = (iso?: string) => (iso ? new Date(iso).toLocaleDateString("sk-SK", { day: "numeric", month: "numeric", year: "numeric", timeZone: "Europe/Bratislava" }) : "");
+---
+<Base title="Monolit: volebné obdobie v 3D" wide description={`Celé volebné obdobie v jednom objekte: ${nf.format(f.votes)} hlasovaní, 150 kresiel, ${f.mps} poslancov. Prierez je sála NR SR, dĺžka je čas.`}>
+  <div class="mo-shell">
+  <section class="mo-stage" id="mo-stage" tabindex="0" aria-label="Monolit volebného obdobia. Šípky vľavo a vpravo posúvajú rez o jedno hlasovanie, Page Up a Page Down o rokovací deň, plus a mínus približujú.">
+    <canvas id="mo-canvas" role="img" aria-label={`Trojrozmerný objekt: 150 kresiel sály ako tyče v čase, ${nf.format(f.votes)} hlasovaní. Farba je klub, svetlé miesta sú hlasy proti vlastnému klubu, medzery sú neprítomnosť.`}></canvas>
+    <div class="mo-labels" id="mo-labels" aria-hidden="true" translate="no"></div>
+    <header class="mo-intro">
+      <h1>Monolit</h1>
+      <p>Celé volebné obdobie v jednom objekte. Prierez je sála so 150 kreslami, dĺžka je čas: {nf.format(f.votes)} hlasovaní od {d(f.first)}.</p>
+    </header>
+    <div class="mo-hud" aria-live="off">
+      <div class="mo-hud-date" id="mo-hud-date">{d(f.last)}</div>
+      <div class="mo-hud-sub" id="mo-hud-sub"></div>
+    </div>
+    <div class="mo-views" role="group" aria-label="Pohľad">
+      <button type="button" id="mo-reset">Šikmo</button>
+      <button type="button" id="mo-front">Spredu</button>
+      <button type="button" id="mo-overview">Celé obdobie</button>
+    </div>
+    <div class="mo-tip" id="mo-tip" hidden></div>
+    <p class="mo-status" id="mo-status" role="status">Skladám {nf.format(f.votes)} hlasovaní…</p>
+    <p class="mo-nogl">Tento prehliadač nevie zobraziť 3D (WebGL2). Hlasovania môžete prechádzať posúvačom nižšie.</p>
+  </section>
+
+    <aside class="mo-panel" aria-live="polite" aria-label="Hlasovanie v reze">
+      <p class="mo-p-date"><span id="mo-p-date"></span><span class="muted" id="mo-p-meta"></span></p>
+      <h2 id="mo-p-head"></h2>
+      <p class="mo-p-ctx" id="mo-p-ctx"></p>
+      <p class="mo-p-res"><span id="mo-p-res"></span> <a id="mo-p-link" href="/hlasovania/">Detail hlasovania</a></p>
+      <div class="mo-bar" id="mo-p-bar" aria-hidden="true"></div>
+      <p class="mo-nums" id="mo-p-nums"></p>
+      <h3>Proti vlastnému klubu <span id="mo-p-reb-n"></span></h3>
+      <ul class="mo-reb" id="mo-p-reb"></ul>
+    </aside>
+  </div>
+
+  <div class="mo-strip">
+    <canvas id="mo-strip" aria-hidden="true"></canvas>
+    <input type="range" id="mo-range" min="0" max="0" step="1" value="0" aria-label="Čas: vyberte hlasovanie" />
+  </div>
+  <p class="mo-strip-note">Časová os celého obdobia. Výška čiar je počet hlasov proti vlastnému klubu v hlasovaní.</p>
+
+  <div class="mo-tools">
+    <div class="mo-seg" role="group" aria-label="Farby">
+      <button type="button" data-mode="club" aria-pressed="true">Súlad s klubom</button>
+      <button type="button" data-mode="vote" aria-pressed="false">Ako hlasovali</button>
+    </div>
+    <div class="mo-find">
+      <label for="mo-find">Zvýrazniť poslanca</label>
+      <input id="mo-find" list="mo-mps" type="search" autocomplete="off" placeholder="Meno poslanca" />
+      <datalist id="mo-mps"></datalist>
+    </div>
+    <button type="button" class="mo-play" id="mo-play" aria-pressed="false">Prehrať obdobie</button>
+  </div>
+  <p class="mo-found" id="mo-found" hidden></p>
+  <div class="mo-legend" id="mo-legend"></div>
+  <div class="mo-stories" id="mo-stories" aria-label="Významné hlasovania"></div>
+
+  <section class="mo-how">
+    <h2>Ako Monolit čítať</h2>
+    <div class="mo-how-grid">
+      <p><strong>Prierez je sála.</strong> Kreslá sú rozložené ako na úvodnej stránke: kluby podľa veľkosti, nie podľa politickej orientácie. Keď poslanec odíde (napríklad do vlády), náhradník zaujme jeho kreslo, takže tyč pokračuje.</p>
+      <p><strong>Dĺžka je čas.</strong> Každé hlasovanie je vrstva hrubá zlomok milimetra, hlasovania jedného dňa tvoria blok. Medzera medzi blokmi rastie s počtom dní bez hlasovania, preto sú letné prestávky vidieť ako zlomy.</p>
+      <p><strong>Farba je priemer, nie odhad.</strong> Z diaľky každý bod tyče ukazuje presný podiel hlasov, ktoré naň pripadnú. Po priblížení sa rozpadne na jednotlivé hlasovania. Spolu {nf.format(f.rebels)} hlasov proti vlastnému klubu za celé obdobie.</p>
+    </div>
+    <p class="muted">Ovládanie: ťahaním otáčate, kolieskom alebo dvoma prstami približujete, kliknutím na tyč presuniete rez na dané hlasovanie. Klávesnica: šípky, Page Up/Down, Home/End, plus a mínus. Rovnaké dáta sú dostupné aj ako <a href="/data/">otvorené dáta</a> a v <a href="/hlasovania/">zozname hlasovaní</a>.</p>
+  </section>
+</Base>
+
+<script>
+  import { start } from "../../lib/monolit/app";
+  start();
+</script>
+
+<style is:global>
+  main.wide-wrap:has(.mo-shell) { padding-top: 0; }
+  .mo-intro { position: absolute; left: clamp(1rem, 3vw, 2.5rem); top: clamp(1rem, 2.6vw, 2rem); max-width: 30rem; pointer-events: none; z-index: 1; }
+  .mo-intro h1 { font-size: clamp(1.9rem, 3.4vw, 2.9rem); letter-spacing: -0.045em; margin: 0 0 .3rem; }
+  .mo-intro p { color: var(--muted); margin: 0; font-size: var(--step--1); line-height: 1.5; }
+  .mo-shell { position: relative; width: 100vw; margin-left: calc(50% - 50vw); }
+  .mo-stage { position: relative; height: clamp(30rem, calc(100svh - 11rem), 60rem); overflow: hidden; outline: none; touch-action: none; background: var(--bg); border-block: 1px solid var(--line); }
+  .mo-stage:focus-visible { box-shadow: inset 0 0 0 2px var(--accent); }
+  #mo-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; opacity: 0; transition: opacity .6s; }
+  .mo-stage.ready #mo-canvas { opacity: 1; }
+  #mo-canvas:active { cursor: grabbing; }
+  .mo-labels { position: absolute; inset: 0; pointer-events: none; transition: opacity .3s; }
+  .mo-labels span { position: absolute; left: 0; top: 0; font-size: 11px; font-weight: 600; color: var(--muted); white-space: nowrap; opacity: 0; transition: opacity .2s; will-change: transform; padding: 0 .35rem; }
+  .mo-labels span.y { font-size: 13px; font-weight: 750; color: var(--text); }
+
+  .mo-hud { position: absolute; left: clamp(1rem, 3vw, 2.5rem); bottom: clamp(1rem, 2.6vw, 2rem); pointer-events: none; }
+  .mo-hud-date { font-size: clamp(2.2rem, 6vw, 5.4rem); font-weight: 800; letter-spacing: -0.05em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .mo-hud-sub { color: var(--muted); font-size: var(--step--1); font-weight: 600; margin-top: .4rem; font-variant-numeric: tabular-nums; }
+
+  .mo-views { position: absolute; right: clamp(1rem, 3vw, 2.5rem); top: clamp(.9rem, 2.5vw, 2rem); display: flex; gap: .25rem; padding: .25rem; border-radius: 999px; background: color-mix(in srgb, var(--panel) 80%, transparent); backdrop-filter: blur(8px); box-shadow: 0 0 0 1px var(--line); }
+  .mo-views button, .mo-seg button { font: inherit; font-size: var(--step--1); font-weight: 650; color: var(--muted); background: none; border: 0; border-radius: 999px; padding: .4rem .8rem; cursor: pointer; }
+  .mo-views button:hover, .mo-seg button:hover { color: var(--text); }
+  .mo-seg button[aria-pressed="true"] { background: var(--panel-2); color: var(--text); box-shadow: inset 0 0 0 1px var(--line-2); }
+
+  .mo-tip { position: absolute; left: 0; top: 0; max-width: 18rem; display: grid; gap: .1rem; padding: .55rem .7rem; border-radius: var(--r-sm); background: var(--panel); box-shadow: var(--glow); font-size: var(--step--1); pointer-events: none; z-index: 3; }
+  .mo-tip b { font-weight: 750; }
+  .mo-tip em { font-style: normal; font-weight: 700; }
+  .mo-tip .v1 { color: var(--za-ink, var(--za)); } .mo-tip .v2 { color: var(--proti-ink, var(--proti)); } .mo-tip .v3 { color: var(--zdrzal); }
+
+  .mo-status { position: absolute; inset: 0; margin: 0; display: grid; place-items: center; color: var(--muted); font-weight: 600; max-width: none; }
+  .mo-nogl { display: none; }
+  .mo-stage.no-gl #mo-canvas, .mo-stage.no-gl .mo-views, .mo-stage.no-gl .mo-labels { display: none; }
+  .mo-stage.no-gl .mo-nogl { display: block; position: absolute; left: clamp(1rem, 3vw, 2.5rem); top: 8rem; max-width: 26rem; color: var(--muted); }
+
+  .mo-panel { position: absolute; right: clamp(1rem, 3vw, 2.5rem); top: 5.2rem; max-height: calc(100% - 6.7rem); width: 23rem; overflow: auto; padding: 1.1rem 1.2rem; border-radius: var(--r); background: color-mix(in srgb, var(--panel) 86%, transparent); backdrop-filter: blur(12px); box-shadow: var(--glow); opacity: 0; transition: opacity .5s .4s; scrollbar-width: thin; }
+  .mo-shell:has(.mo-stage.ready) .mo-panel { opacity: 1; }
+  .mo-panel h2 { font-size: var(--step-1); font-weight: 750; margin: .35rem 0 .35rem; }
+  .mo-panel h3 { font-size: var(--step--1); font-weight: 750; margin: 1.1rem 0 .4rem; }
+  .mo-p-date { margin: 0; font-size: var(--step--1); font-weight: 650; display: grid; }
+  .mo-p-date .muted { font-weight: 500; }
+  .mo-p-ctx { margin: 0 0 .6rem; color: var(--muted); font-size: var(--step--1); }
+  .mo-p-res { margin: 0 0 .6rem; display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; font-size: var(--step--1); }
+  #mo-p-res { font-weight: 750; }
+  #mo-p-res[data-r="1"] { color: var(--za-ink, var(--za)); } #mo-p-res[data-r="0"] { color: var(--proti-ink, var(--proti)); }
+  #mo-p-link { color: var(--accent); font-weight: 650; }
+  .mo-bar { display: flex; gap: 2px; height: .55rem; border-radius: 999px; overflow: hidden; }
+  .mo-bar span { display: block; }
+  .b1 { background: var(--za); } .b2 { background: var(--proti); } .b3 { background: var(--zdrzal); } .b4 { background: var(--nehlasoval); } .b5 { background: var(--nepritomny); }
+  .mo-nums { display: flex; flex-wrap: wrap; gap: .25rem .8rem; margin: .55rem 0 0; font-size: var(--step--2); color: var(--muted); }
+  .mo-nums b { color: var(--text); font-weight: 700; }
+  .d { display: inline-block; width: .62rem; height: .62rem; border-radius: 2px; margin-right: .3rem; vertical-align: -.02em; }
+  .d.club { background: linear-gradient(90deg, var(--club-0) 0 33%, var(--club-1) 33% 66%, var(--club-2) 66%); }
+  .d.gap { background: none; box-shadow: inset 0 0 0 1px var(--line-2); }
+  .d.spark { background: #fff; box-shadow: 0 0 0 1px var(--line-2); }
+  :root[data-theme="light"] .d.spark { background: var(--text); }
+  @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .d.spark { background: var(--text); } }
+  .mo-reb { list-style: none; margin: 0; padding: 0; display: grid; gap: .2rem; font-size: var(--step--1); }
+  .mo-reb button { font: inherit; font-weight: 650; color: var(--text); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
+  .mo-reb button:hover { color: var(--accent); }
+
+  .mo-strip { position: relative; height: 3.6rem; margin-top: .6rem; }
+  #mo-strip { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #mo-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
+  #mo-range:focus-visible + * , .mo-strip:has(#mo-range:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .mo-strip-note { margin: .25rem 0 0; font-size: var(--step--2); color: var(--faint); }
+
+  .mo-tools { display: flex; flex-wrap: wrap; align-items: end; gap: .9rem 1.25rem; margin-top: 1.25rem; }
+  .mo-seg { display: inline-flex; gap: .2rem; padding: .25rem; border-radius: 999px; background: var(--panel); box-shadow: 0 0 0 1px var(--line); }
+  .mo-find { display: grid; gap: .25rem; font-size: var(--step--1); color: var(--muted); font-weight: 600; }
+  .mo-find input { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line-2); border-radius: 999px; padding: .45rem .9rem; min-width: 16rem; }
+  .mo-play { font: inherit; font-weight: 700; font-size: var(--step--1); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 999px; padding: .55rem 1.1rem; cursor: pointer; }
+  .mo-found { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .8rem; margin: .9rem 0 0; padding: .6rem .9rem; border-radius: var(--r-sm); background: var(--panel); box-shadow: 0 0 0 1px var(--line); font-size: var(--step--1); max-width: none; }
+  .mo-found a { font-weight: 750; }
+  .mo-found b { font-weight: 750; }
+  #mo-unfind { margin-left: auto; font: inherit; font-size: 1.1rem; line-height: 1; color: var(--muted); background: none; border: 0; cursor: pointer; padding: 0 .2rem; }
+  .mo-legend { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin-top: 1rem; font-size: var(--step--1); color: var(--muted); }
+  .mo-stories { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem; }
+  .mo-stories button { font: inherit; font-size: var(--step--1); font-weight: 650; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: .4rem .85rem; cursor: pointer; }
+  .mo-stories button:hover { border-color: var(--line-2); color: var(--accent); }
+
+  .mo-how { margin-top: 3rem; }
+  .mo-how h2 { font-size: var(--step-2); }
+  .mo-how-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem; }
+  .mo-how-grid p { margin: 0; color: var(--muted); }
+  .mo-how-grid strong { color: var(--text); display: block; margin-bottom: .2rem; }
+
+  @media (max-width: 1099px) {
+    .mo-stage { height: clamp(24rem, 62vh, 40rem); }
+    .mo-panel { position: static; width: auto; opacity: 1; backdrop-filter: none; background: var(--panel); margin: 1rem 1.25rem 0; }
+  }
+  @media (max-width: 640px) {
+    .mo-views { top: auto; bottom: .7rem; left: .7rem; right: .7rem; justify-content: space-between; }
+    .mo-views button { flex: 1; padding: .4rem .3rem; }
+    .mo-hud { bottom: 4.1rem; }
+    .mo-hud-date { font-size: 1.9rem; }
+    .mo-intro p { display: none; }
+    .mo-find input { min-width: 0; width: 100%; }
+    .mo-find { flex: 1 1 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) { #mo-canvas, .mo-panel { transition: none; } }
+</style>

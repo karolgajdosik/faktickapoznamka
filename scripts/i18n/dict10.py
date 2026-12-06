@@ -51,3 +51,36 @@ for sk, en, de, hu, pl in [
     ("Porovnať dvoch poslancov", "Compare two MPs", "Zwei Abgeordnete vergleichen", "Két képviselő összehasonlítása", "Porównaj dwóch posłów"),
 ]:
     E(sk, en, de, hu, pl)
+
+# Monolit (3D view of the term)
+for sk, en, de, hu, pl in [
+    ("Monolit", "Monolith", "Monolith", "Monolit", "Monolit"),
+    ("Monolit: volebné obdobie v 3D – faktická poznámka", "Monolith: the term in 3D – faktická poznámka", "Monolith: die Wahlperiode in 3D – faktická poznámka", "Monolit: a választási ciklus 3D-ben – faktická poznámka", "Monolit: kadencja w 3D – faktická poznámka"),
+    ("Monolit: obdobie v 3D", "Monolith: the term in 3D", "Monolith: die Wahlperiode in 3D", "Monolit: a ciklus 3D-ben", "Monolit: kadencja w 3D"),
+    ("Monolit · celé volebné obdobie v 3D", "Monolith · the whole term in 3D", "Monolith · die ganze Wahlperiode in 3D", "Monolit · a teljes ciklus 3D-ben", "Monolit · cała kadencja w 3D"),
+    ("Každé hlasovanie každého kresla od októbra 2023 v jednom objekte", "Every vote of every seat since October 2023 in a single object", "Jede Abstimmung jedes Sitzes seit Oktober 2023 in einem Objekt", "Minden szék minden szavazása 2023 októbere óta egyetlen tárgyban", "Każde głosowanie każdego miejsca od października 2023 w jednym obiekcie"),
+    ("Prejdite časom, nájdite svojho poslanca a pozrite sa, kde sa kluby lámali", "Move through time, find your MP and see where the clubs cracked", "Reisen Sie durch die Zeit, finden Sie Ihren Abgeordneten und sehen Sie, wo die Klubs brachen", "Haladjon az időben, keresse meg képviselőjét, és nézze meg, hol repedtek meg a klubok", "Przejdź przez czas, znajdź swojego posła i zobacz, gdzie pękały kluby"),
+    ("Celé volebné obdobie v jednom objekte. Prierez je sála so 150 kreslami, dĺžka je čas: {n} hlasovaní od {n}. {n}. {n}.", "The whole term in a single object. The cross-section is the chamber with 150 seats, the length is time: {n} votes since {n}. {n}. {n}.", "Die ganze Wahlperiode in einem Objekt. Der Querschnitt ist der Saal mit 150 Sitzen, die Länge ist die Zeit: {n} Abstimmungen seit {n}. {n}. {n}.", "A teljes ciklus egyetlen tárgyban. A keresztmetszet a 150 székes ülésterem, a hossz az idő: {n} szavazás {n}. {n}. {n}. óta.", "Cała kadencja w jednym obiekcie. Przekrój to sala ze 150 miejscami, długość to czas: {n} głosowań od {n}. {n}. {n}."),
+    ("Šikmo", "Angled", "Schräg", "Ferdén", "Ukośnie"),
+    ("Spredu", "Front", "Von vorn", "Elölről", "Z przodu"),
+    ("Celé obdobie", "Whole term", "Ganze Periode", "Teljes ciklus", "Cała kadencja"),
+    ("Detail hlasovania", "Vote detail", "Abstimmungsdetail", "Szavazás részletei", "Szczegóły głosowania"),
+    ("Proti vlastnému klubu", "Against own club", "Gegen den eigenen Klub", "A saját klub ellen", "Przeciw własnemu klubowi"),
+    ("Všetci prítomní hlasovali s väčšinou svojho klubu.", "Everyone present voted with their club's majority.", "Alle Anwesenden stimmten mit der Mehrheit ihres Klubs.", "Minden jelenlévő a klubja többségével szavazott.", "Wszyscy obecni głosowali z większością swojego klubu."),
+    ("Časová os celého obdobia. Výška čiar je počet hlasov proti vlastnému klubu v hlasovaní.", "Timeline of the whole term. Line height is the number of votes against the own club in each vote.", "Zeitachse der ganzen Periode. Die Linienhöhe ist die Zahl der Stimmen gegen den eigenen Klub.", "A teljes ciklus idővonala. A vonalak magassága a saját klub elleni szavazatok száma.", "Oś czasu całej kadencji. Wysokość linii to liczba głosów przeciw własnemu klubowi."),
+    ("Ako hlasovali", "How they voted", "Wie sie abstimmten", "Hogyan szavaztak", "Jak głosowali"),
+    ("Zvýrazniť poslanca", "Highlight an MP", "Abgeordneten hervorheben", "Képviselő kiemelése", "Wyróżnij posła"),
+    ("Prehrať obdobie", "Play the term", "Periode abspielen", "Ciklus lejátszása", "Odtwórz kadencję"),
+    ("Zastaviť", "Stop", "Anhalten", "Leállítás", "Zatrzymaj"),
+    ("Ako Monolit čítať", "How to read the Monolith", "Wie man den Monolith liest", "Hogyan olvassuk a Monolitot", "Jak czytać Monolit"),
+    ("Hlas s väčšinou klubu (farba klubu)", "Vote with the club majority (club colour)", "Stimme mit der Klubmehrheit (Klubfarbe)", "Szavazat a klubtöbbséggel (klubszín)", "Głos z większością klubu (kolor klubu)"),
+    ("Hlas proti vlastnému klubu", "Vote against own club", "Stimme gegen den eigenen Klub", "Szavazat a saját klub ellen", "Głos przeciw własnemu klubowi"),
+    ("Medzera: poslanec nebol prítomný", "Gap: the MP was absent", "Lücke: der Abgeordnete war abwesend", "Hézag: a képviselő nem volt jelen", "Przerwa: poseł był nieobecny"),
+    ("Slabšia farba: časť hlasovaní chýbal", "Fainter colour: missed part of the votes", "Blassere Farbe: fehlte bei einem Teil der Abstimmungen", "Halványabb szín: a szavazások egy részéről hiányzott", "Słabszy kolor: opuścił część głosowań"),
+    ("Medzera: neprítomný", "Gap: absent", "Lücke: abwesend", "Hézag: távol", "Przerwa: nieobecny"),
+    ("Prvé hlasovanie obdobia", "First vote of the term", "Erste Abstimmung der Periode", "A ciklus első szavazása", "Pierwsze głosowanie kadencji"),
+    ("Posledné hlasovanie", "Latest vote", "Letzte Abstimmung", "Legutóbbi szavazás", "Ostatnie głosowanie"),
+    ("Schválené", "Passed", "Angenommen", "Elfogadva", "Przyjęte"),
+    ("Neschválené", "Rejected", "Abgelehnt", "Elutasítva", "Odrzucone"),
+]:
+    E(sk, en, de, hu, pl)
