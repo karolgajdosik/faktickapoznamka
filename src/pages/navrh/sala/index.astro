@@ -1,0 +1,33 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavrhHero from "../../../components/NavrhHero.astro";
+---
+<Base title="Návrh A: Živá sála" wide>
+  <NavrhHero label="Sála NR SR v noci, 150 svietiacich kresiel. Hlasovania posledného rokovacieho dňa sa prehrávajú ako vlna svetla.">
+    <div class="sl-hud" aria-live="polite">
+      <p class="sl-day" data-day></p>
+      <p class="sl-title" data-h></p>
+      <div class="sl-nums"><span><b data-za>0</b>za</span><span><b data-proti>0</b>proti</span><span><b data-zd>0</b>zdržali sa</span><span class="sl-res" data-res></span></div>
+      <div class="sl-prog"><i data-prog></i></div>
+    </div>
+  </NavrhHero>
+  <p class="muted" style="margin-top:1rem">Návrh A. Prehrávajú sa hlasovania posledného rokovacieho dňa. Kreslá sú rozložené ako v pléne, pri prechode myšou sa ukáže meno.</p>
+</Base>
+<script>
+  import { startSala } from "../../../lib/navrh/sala";
+  startSala(document.querySelector<HTMLElement>("[data-nv]")!);
+</script>
+<style is:global>
+  .sl-hud { position: absolute; left: clamp(1.2rem, 4vw, 3.5rem); right: clamp(1.2rem, 4vw, 3.5rem); bottom: clamp(1.2rem, 4vw, 3rem); z-index: 2; pointer-events: none; max-width: 46rem; }
+  .sl-day { margin: 0 0 .3rem; color: #8ab4ff; font-weight: 700; font-size: var(--step--1); }
+  .sl-title { margin: 0 0 .9rem; font-size: clamp(1rem, 1.6vw, 1.3rem); font-weight: 650; color: #e8eefb; max-width: 40rem; min-height: 2.6em; text-shadow: 0 2px 20px rgba(0,0,0,.7); }
+  .sl-nums { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 2rem; }
+  .sl-nums span { color: #9aa7c0; font-weight: 600; font-size: var(--step--1); }
+  .sl-nums b { display: block; font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .sl-nums span:nth-child(1) b { color: #2ee59d; } .sl-nums span:nth-child(2) b { color: #ff4d63; } .sl-nums span:nth-child(3) b { color: #ffc23d; }
+  .sl-res { align-self: flex-end; padding: .3rem .8rem; border-radius: 999px; background: rgba(255,255,255,.08); color: #fff !important; }
+  .sl-res:empty { display: none; }
+  .sl-res[data-r="1"] { background: rgba(46,229,157,.16); color: #2ee59d !important; } .sl-res[data-r="0"] { background: rgba(255,77,99,.16); color: #ff4d63 !important; }
+  .sl-prog { margin-top: 1rem; height: 2px; background: rgba(255,255,255,.1); max-width: 22rem; } .sl-prog i { display: block; height: 100%; background: #8ab4ff; transition: width .6s; }
+  @media (max-width: 640px) { .sl-nums { gap: .3rem 1.2rem; } }
+</style>

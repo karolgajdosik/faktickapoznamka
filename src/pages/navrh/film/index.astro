@@ -1,0 +1,40 @@
+---
+import Base from "../../../layouts/Base.astro";
+---
+<Base title="Návrh C: Monolit filmovo" wide>
+  <div class="film-scroll">
+    <section class="film-stage" data-nv>
+      <canvas aria-label="Prelet volebným obdobím: Monolit riadený posúvaním stránky." role="img"></canvas>
+      <div class="film-copy">
+        <p class="nv-kicker">Národná rada SR, IX. volebné obdobie</p>
+        <h1>Kto ako hlasuje v parlamente</h1>
+      </div>
+      <p class="film-cap" data-cap></p>
+      <p class="film-date" data-date></p>
+      <p class="film-hint">Posúvajte nadol</p>
+    </section>
+  </div>
+  <nav class="nv-switch" aria-label="Návrhy"><a href="/navrh/sala/">A · Živá sála</a><a href="/navrh/galaxia/">B · Galaxia</a><a href="/navrh/film/" aria-current="page">C · Monolit filmovo</a><a href="/monolit/">Pôvodný Monolit</a></nav>
+  <p class="muted" style="margin-top:1rem">Návrh C. Posúvaním stránky letí kamera obdobím od prvého hlasovania po dnešok, s piatimi zastaveniami.</p>
+</Base>
+<script>
+  import { startFilm } from "../../../lib/navrh/film";
+  startFilm(document.querySelector<HTMLElement>("[data-nv]")!);
+</script>
+<style is:global>
+  main.wide-wrap:has(.film-scroll) { padding-top: 0; }
+  .film-scroll { position: relative; width: 100vw; margin-left: calc(50% - 50vw); height: 520vh; background: #030509; }
+  .film-stage { position: sticky; top: 3.75rem; height: calc(100svh - 3.75rem); overflow: hidden; color: #eef2fa; }
+  .film-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 1.2s; }
+  .film-stage.ready canvas { opacity: 1; }
+  .film-copy { position: absolute; left: clamp(1.2rem, 4vw, 3.5rem); top: clamp(1.5rem, 5vw, 3.5rem); max-width: 34rem; z-index: 2; pointer-events: none; }
+  .film-copy h1 { font-size: clamp(2.2rem, 5.2vw, 4.4rem); letter-spacing: -0.045em; line-height: 1.02; margin: 0; color: #fff; }
+  .nv-kicker { color: #8ab4ff; font-weight: 700; font-size: var(--step--1); margin: 0 0 .5rem; }
+  .film-cap { position: absolute; left: clamp(1.2rem, 4vw, 3.5rem); bottom: clamp(5rem, 12vh, 8rem); max-width: 30rem; margin: 0; font-size: clamp(1.15rem, 2vw, 1.6rem); font-weight: 650; line-height: 1.3; color: #fff; opacity: 0; transform: translateY(10px); transition: opacity .5s, transform .5s; text-shadow: 0 2px 24px rgba(0,0,0,.8); z-index: 2; }
+  .film-cap.on { opacity: 1; transform: none; }
+  .film-date { position: absolute; left: clamp(1.2rem, 4vw, 3.5rem); bottom: clamp(1.2rem, 3vh, 2rem); margin: 0; font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; letter-spacing: -0.04em; color: #8ab4ff; font-variant-numeric: tabular-nums; z-index: 2; }
+  .film-hint { position: absolute; right: clamp(1.2rem, 4vw, 3.5rem); bottom: clamp(1.2rem, 3vh, 2rem); margin: 0; color: #7d8aa6; font-size: var(--step--1); font-weight: 600; z-index: 2; }
+  .nv-switch { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; }
+  .nv-switch a { text-decoration: none; font-weight: 650; font-size: var(--step--1); padding: .45rem .9rem; border-radius: 999px; background: var(--panel); box-shadow: 0 0 0 1px var(--line); }
+  .nv-switch a[aria-current="page"] { background: var(--accent); color: var(--accent-ink); }
+</style>

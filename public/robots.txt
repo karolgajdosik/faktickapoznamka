@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /navrh/
 
 Sitemap: https://faktickapoznamka.sk/sitemap.xml

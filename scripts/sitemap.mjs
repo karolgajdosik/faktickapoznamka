@@ -11,6 +11,7 @@ const walk = (d) => {
   }
 };
 walk("dist");
+for (let i = urls.length - 1; i >= 0; i--) if (urls[i].startsWith("/navrh/")) urls.splice(i, 1);   // design previews stay out of search
 const prio = (u) => (u === "/" ? "1.0" : /^\/(poslanci|zakony|hlasovania|schodze|statistiky)\/$/.test(u) ? "0.9" : /^\/poslanci\/\d+\/$/.test(u) ? "0.8" : "0.5");
 urls.sort((a, b) => a.split("/").length - b.split("/").length || a.localeCompare(b, "sk", { numeric: true }));
 const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls

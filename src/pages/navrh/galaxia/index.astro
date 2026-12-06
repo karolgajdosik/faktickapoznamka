@@ -1,0 +1,28 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavrhHero from "../../../components/NavrhHero.astro";
+---
+<Base title="Návrh B: Galaxia poslancov" wide>
+  <NavrhHero label="Poslanci ako hviezdy. Kto hlasuje podobne, je bližšie. Galaxia sa pretvára mesiac po mesiaci.">
+    <div class="gx-hud">
+      <p class="gx-when"><b data-month></b> <span data-year></span></p>
+      <p class="gx-note">Čím bližšie, tým podobnejšie hlasujú (posledné 3 mesiace)</p>
+      <div class="gx-prog"><i data-prog></i></div>
+      <div class="gx-legend" data-legend></div>
+    </div>
+  </NavrhHero>
+  <p class="muted" style="margin-top:1rem">Návrh B. Každá hviezda je poslanec, farba je klub. Vzdialenosť vyjadruje, ako rozdielne hlasujú. Pri prechode myšou sa ukáže meno.</p>
+</Base>
+<script>
+  import { startGalaxia } from "../../../lib/navrh/galaxia";
+  startGalaxia(document.querySelector<HTMLElement>("[data-nv]")!);
+</script>
+<style is:global>
+  .gx-hud { position: absolute; left: clamp(1.2rem, 4vw, 3.5rem); right: clamp(1.2rem, 4vw, 3.5rem); bottom: clamp(1.2rem, 4vw, 3rem); z-index: 2; pointer-events: none; }
+  .gx-when { margin: 0; font-size: clamp(2.4rem, 6vw, 5rem); letter-spacing: -0.045em; line-height: 1; color: #fff; }
+  .gx-when b { font-weight: 800; } .gx-when span { font-weight: 300; color: #8ea0c4; }
+  .gx-note { color: #8ea0c4; margin: .5rem 0 0; font-size: var(--step--1); }
+  .gx-prog { margin-top: .8rem; height: 2px; background: rgba(255,255,255,.1); max-width: 22rem; } .gx-prog i { display: block; height: 100%; background: #8ab4ff; }
+  .gx-legend { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-top: .9rem; font-size: var(--step--2); color: #b7c2d8; }
+  .gx-legend i { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; margin-right: .35rem; box-shadow: 0 0 8px currentColor; }
+</style>

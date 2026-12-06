@@ -1,0 +1,39 @@
+---
+// Shared frame for the design previews: a full-bleed stage as the home page hero would be.
+interface Props { label: string }
+const { label } = Astro.props;
+---
+<section class="nv-hero" data-nv>
+  <canvas aria-label={label} role="img"></canvas>
+  <div class="nv-copy">
+    <p class="nv-kicker">Národná rada SR, IX. volebné obdobie</p>
+    <h1>Kto ako hlasuje v parlamente</h1>
+    <p class="nv-lede">Každé hlasovanie, každý poslanec, každá schôdza. Prehľadne a s odkazom na zdroj.</p>
+  </div>
+  <slot />
+  <div class="nv-tip" data-tip hidden></div>
+  <p class="nv-load">Načítavam…</p>
+</section>
+<nav class="nv-switch" aria-label="Návrhy">
+  <a href="/navrh/sala/">A · Živá sála</a><a href="/navrh/galaxia/">B · Galaxia</a><a href="/navrh/film/">C · Monolit filmovo</a><a href="/monolit/">Pôvodný Monolit</a>
+</nav>
+<style is:global>
+  main.wide-wrap:has(.nv-hero) { padding-top: 0; }
+  .nv-hero { position: relative; width: 100vw; margin-left: calc(50% - 50vw); height: clamp(34rem, calc(100svh - 3.75rem), 62rem); overflow: hidden; background: #03050a; color: #eef2fa; isolation: isolate; }
+  .nv-hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 1.2s; }
+  .nv-hero.ready canvas { opacity: 1; }
+  .nv-hero.ready .nv-load { display: none; }
+  .nv-load { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; max-width: none; color: #7d8aa6; }
+  .nv-copy { position: absolute; left: clamp(1.2rem, 4vw, 3.5rem); top: clamp(1.5rem, 5vw, 3.5rem); max-width: 34rem; pointer-events: none; z-index: 2; text-shadow: 0 2px 24px rgba(0,0,0,.6); }
+  .nv-kicker { color: #8ab4ff; font-weight: 700; font-size: var(--step--1); margin: 0 0 .5rem; }
+  .nv-copy h1 { font-size: clamp(2.2rem, 5.2vw, 4.4rem); letter-spacing: -0.045em; line-height: 1.02; margin: 0 0 .7rem; color: #fff; }
+  .nv-lede { color: #b7c2d8; margin: 0; font-size: var(--step-0); }
+  .nv-tip { position: absolute; left: 0; top: 0; z-index: 4; display: grid; gap: .1rem; padding: .5rem .7rem; border-radius: 8px; background: rgba(12,17,29,.92); box-shadow: 0 0 0 1px #243049; font-size: var(--step--1); pointer-events: none; }
+  .nv-switch { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; }
+  .nv-switch a { text-decoration: none; font-weight: 650; font-size: var(--step--1); padding: .45rem .9rem; border-radius: 999px; background: var(--panel); box-shadow: 0 0 0 1px var(--line); }
+  .nv-switch a[aria-current="page"] { background: var(--accent); color: var(--accent-ink); }
+  @media (max-width: 640px) { .nv-lede { display: none; } }
+</style>
+<script>
+  for (const a of document.querySelectorAll<HTMLAnchorElement>(".nv-switch a")) if (a.pathname === location.pathname) a.setAttribute("aria-current", "page");
+</script>
