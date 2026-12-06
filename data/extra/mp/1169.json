@@ -260,6 +260,14 @@
     "2026-11-17"
    ],
    "reason": "iný dôvod (Iné povinnosti súvisiace s funkciou poslanca NRSR)"
+  },
+  {
+   "from": "2026-11-27",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
   }
  ],
  "bills": [
@@ -559,5 +567,5 @@
   "obligations": [],
   "userId": "Karol.Janas"
  },
- "at": "2026-11-25T23:46:40+00:00"
+ "at": "2026-12-06T05:32:56+00:00"
 }

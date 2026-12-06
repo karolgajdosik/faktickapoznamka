@@ -96,6 +96,15 @@
     "2026-11-20"
    ],
    "reason": "iný dôvod (Výjazdové rokovanie výboru pre regionálny rozvoj a verejnú správu, Domaša)"
+  },
+  {
+   "from": "2026-12-03",
+   "to": "2026-12-04",
+   "days": [
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "reason": "iný dôvod (Štvrtok- pracovné stretnutie so starostami v regióne, Piatok- pracovné stretnutie s ministrom Druckerom na školách v okrese Tvrdošín a Námestovo)"
   }
  ],
  "bills": [
@@ -808,5 +817,5 @@
   "obligations": [],
   "userId": "Igor.Janckulík"
  },
- "at": "2026-11-25T23:47:22+00:00"
+ "at": "2026-12-06T05:34:46+00:00"
 }

@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-05": 60
+"2026-12-06": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -700,5 +700,53 @@
 "20261203113617-dusenka-igor": {
 "s": "Rečník kritizuje vládu za nedokončený zákon a tvrdí, že jej riešenia sú nedomyslené a zbytočné. Navrhuje, aby sa vláda zamerala na boj proti daňovým únikom, ktoré sa len prehlbovali, a pýta sa, či je porovnávač cien potravín vážnym riešením pre ľudí, ktorí chcú šetriť.",
 "at": "2026-12-05"
+},
+"20261203112018-lackovic-marek": {
+"s": "Rečník kritizuje vládu za to, že nepomáhala samosprávam pri tvorbe rozpočtov na budúci rok, hoci sa o tom diskutovalo už od marca. Navrhuje, aby sa zrušili sankčné mechanizmy dlhovej brzdy, ktoré bránia samosprávam zostaviť vyrovnaný rozpočet. Pýta sa, či je list ministra nad ústavou a či je možné, aby samosprávy dostali takúto výnimku. Rečník tiež tvrdí, že vláda má dve možnosti - buď samosprávy zostavia protiústavný rozpočet, alebo budú musieť ísť do rozpočtového provizória, čo je veľmi zložitá situácia.",
+"at": "2026-12-06"
+},
+"20261203111601-procko-jozef": {
+"s": "Rečník kritizuje vládnú koalíciu a osobitne Ladislava Kamenického, ktorého označuje za zbabelca. Navrhuje, aby sa pozrel na jeho činnosť, keďže údajne namaľoval 52 obrazov za rok, čo by mu zabralo značnú časť roka, a to v čase, keď mal starať o konsolidáciu štátneho rozpočtu.",
+"at": "2026-12-06"
+},
+"20261203111424-jakab-julius": {
+"s": "Rečník kritizuje ministra Kamenického, že sa bojí vystúpiť v rozprave a chce ho pozvať do záverečného slova. Navrhuje, aby minister predniesol svoje názory na deficit, zadĺženie a iné ekonomické otázky, ale rečník sa pýta, či minister bude ochotný uviesť aj pravdivé informácie o svojej vláde.",
+"at": "2026-12-06"
+},
+"20261203105940-jakab-julius": {
+"s": "Rečník kritizuje súčasnú vládu za to, že nepodniká účinné kroky proti daňovým podvodom a naopak ich podľa neho podporuje. Navrhuje, aby sa posunul termín vstupu nového zákona do platnosti, aby sa podnikateľom a živnostníkom dalo dostatočne času na prípravu. Pýta sa, kde sú peniaze, ktoré vláda získala z daňových konsolidácií a iných opatrení, a tvrdí, že vláda robí všetko proti ľuďom a podnikateľom.",
+"at": "2026-12-06"
+},
+"20261203105702-procko-jozef": {
+"s": "Rečník kritizuje ministra Kamenického a jeho kolegov za vyrušovanie počas rokovania. Navrhuje, aby sa ministeri spravali pozorne a reagovali na výpovede poslancov. Rečník pýta sa, ktorí podnikatelia chvália ministra Kamenického, a tvrdí, že poctiví podnikatelia ho kritizujú.",
+"at": "2026-12-06"
+},
+"20261203105315-lackovic-marek": {
+"s": "Rečník kritizuje vládu, že len hasí požiare a niektoré problémy neuhasila. Navrhuje, aby sa riešila právna neistota, ktorá vznikla v súvislosti s dlhovou brzdou samospráv, a tvrdí, že samosprávy sa ocitli v neakceptovateľnej situácii, keď musia zvoliť medzi zostavením rozpočtu v rozpore s ústavou alebo rozpočtovým provizóriom.",
+"at": "2026-12-06"
+},
+"20261203103823-kiss-stefan": {
+"s": "Rečník kritizuje spôsob, akým vláda rieši otázku e-faktúry a navrhuje, aby sa riešila neistota podnikateľov. Navrhuje, aby boli stanovené jasné pravidlá, ktoré budú platiť pre všetkých. Rečník tiež pýta sa, koľko peňazí vláda plánuje vybrať vďaka projektom ako e-faktúra a ako sa vláda vysporiadať s administratívnou záťažou, ktorú toto spôsobí.",
+"at": "2026-12-06"
+},
+"20261203103031-kiss-stefan": {
+"s": "Rečník kritizuje vládu za to, že vytvára pre podnikateľov prostredie plné chaosu a neistoty. Navrhuje, aby vláda pripravila komplexný plán, ako urobiť štát predvídateľným a zlepšiť fungovanie pravidiel. Tvrdí, že vláda zavádzala zákony, ktoré potom musela narýchlo opravovať, ako napríklad transakčnú daň, ktorú teraz ruší od roku 2028. Pýta sa, ako vláda chce pripraviť podnikateľov na povinnú elektronickú fakturáciu, keď ešte nemá dotiahnutý zákon, ktorý by sa mal uplatňovať.",
+"at": "2026-12-06"
+},
+"20261203102822-viskupic-marian": {
+"s": "Rečník kritizuje návrh a pýta sa, či môže fungovať dobrovoľne. Navrhuje, aby bola možná dobrovoľná forma, ktorá by bola lepšia ako povinná. Rečník tiež tvrdí, že návrh nepomôže podnikateľom, ale pridá im nové povinnosti a možnosť sankcií.",
+"at": "2026-12-06"
+},
+"20261203102639-luscikova-darina": {
+"s": "Rečníčka kritizuje ministerstvo za nepremyslené kroky voči podnikateľom a tvrdí, že sa cítiť ako neželaný druh. Navrhuje, aby sa zaviedlo prechodné obdobie pre malých podnikateľov, ktorí sa musia zaregistrovať do digitálneho poštára a finančnej správy. Pýta sa, prečo nebola odstránená povinnosť podávať kontrolné výkazy, ktorú považuje za zbytočnú.",
+"at": "2026-12-06"
+},
+"20261203100514-viskupic-marian": {
+"s": "Rečník kritizuje zavádzanie elektronických faktúr a navrhuje, aby bola povinnosť ich používať odložená. Tvrdí, že nie je jasné, ako veľa prinesie zavedenie e-faktúry na zlepšenie výberu dane z pridanej hodnoty a pýta sa, prečo by firmy nešli dobrovoľne do elektronickej fakturácie, keď je to výhodné. Navrhuje, aby sa povinnosť používať e-faktúry odsunula do momentu, kedy to bude potrebné robiť s Európskou úniou.",
+"at": "2026-12-06"
+},
+"20261203094909-kratky-rastislav": {
+"s": "Rečník pýta sa, či pozmeňujúci návrh sa týkal fyzických osôb, ktoré prenášajú nehnuteľnosti. Navrhuje, aby bola povinná registrácia do systému e-faktúry rozšírená aj na fyzické osoby, ktoré prenajímajú nehnuteľnosti a sú zároveň nepodnikatelia, ale rozhodli sa pre účtovnú evidenciu. Kritizuje, že štát meškal s implementáciou systému e-faktúry a navrhuje, aby bola táto povinnosť posunutá. Rečník tiež tvrdí, že e-faktúra je legitímne riešenie, ktoré prináša viaceré benefity, ako je zrýchlenie spracovania a zlepšenie výberu DPH.",
+"at": "2026-12-06"
 }
 }

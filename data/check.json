@@ -1,5 +1,21 @@
 {
  "sessions": {
+  "1001": {
+   "nrsr": 0,
+   "skipped": []
+  },
+  "62": {
+   "nrsr": 4,
+   "skipped": []
+  },
+  "63": {
+   "nrsr": 4,
+   "skipped": []
+  },
+  "64": {
+   "nrsr": 0,
+   "skipped": []
+  },
   "65": {
    "nrsr": 4,
    "skipped": []
