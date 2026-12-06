@@ -46,13 +46,15 @@ def main():
     regular = [s for s in sessions if s < 1000]
     latest = regular[-2:]  # an ongoing session + the previous one
     todo = [s for s in sessions if a.all and s not in done or s in latest or s not in done and s > max(done or {0})]
-    print(f"sessions: {len(sessions)}, scanning {todo}", flush=True)
-
-    saved = 0
     # what nrsr.sk lists per session, for the data check in watchdog.py (votes without per-MP data are recorded as skipped)
     check_f = DATA / "check.json"
     check = json.loads(check_f.read_text()) if check_f.exists() else {"sessions": {}}
     check_before = json.dumps(check, sort_keys=True)
+    # also verify a few older sessions per run that were never checked (one listing page each), newest first
+    todo += [s for s in reversed(sessions) if str(s) not in check["sessions"] and s not in todo][:4]
+    print(f"sessions: {len(sessions)}, scanning {todo}", flush=True)
+
+    saved = 0
     for sess in todo:
         ids = nrsr.session_vote_ids(sess, TERM)
         entry = check["sessions"].setdefault(str(sess), {"nrsr": 0, "skipped": []})
