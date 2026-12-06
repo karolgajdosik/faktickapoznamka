@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-06": 22
+"2026-12-06": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -747,6 +747,54 @@
 },
 "20261203094909-kratky-rastislav": {
 "s": "Rečník pýta sa, či pozmeňujúci návrh sa týkal fyzických osôb, ktoré prenášajú nehnuteľnosti. Navrhuje, aby sa zmenila povinnosť registrácie do systému e-faktúry a aby sa týkala aj fyzických osôb, ktoré prenajímajú nehnuteľnosti a sú zároveň nepodnikatelia. Kritizuje návrh vlády, ktorý ponecháva túto povinnosť len pre tých, ktorí si vybrali určitý typ účtovnej evidencie. Rečník tvrdí, že táto povinnosť by bola neúmerná pre týchto ľudí a že by bola lepšia, keby sa vyňali z tejto povinnosti.",
+"at": "2026-12-06"
+},
+"20261203094405-karas-daniel": {
+"s": "Rečník tvrdí, že ako spoločný spravodajca predkladá spoločnú správu výborov Národnej rady o výsledku prerokovania vládneho návrhu zákona. Navrhuje, aby Národná rada schválila predmetný návrh zákona s pozmeňujúcimi a doplňujúcimi návrhmi.",
+"at": "2026-12-06"
+},
+"20261203093503-kamenicky-ladislav": {
+"s": "Rečník navrhuje zavedenie nových pravidiel pre platenie DPH, ktoré vychádzajú zo smerníc Rady Európskej únie. Navrhuje, aby platformy sprostredkujúce ponuku a dopyt v oblasti krátkodobého ubytovania a osobitnej prepravy boli zodpovedné za platenie DPH, ak prenajímateľ bytu alebo vodič nie sú platiteľmi DPH. Rečník tiež kritizuje niektoré názory, že návrh zákona oddialí elektronizáciu fakturácie, a tvrdí, že návrh zákona bude mať pozitívny vplyv na podnikateľov na Slovensku.",
+"at": "2026-12-06"
+},
+"20261203093041-zahorcak-viliam": {
+"s": "Rečník predkladá spoločnú správu výborov Národnej rady Slovenskej republiky o prerokovaní vládneho návrhu zákona o oficiálnej štatistike. Navrhuje, aby Národná rada Slovenskej republiky schválila návrh zákona v znení schválených pozmeňujúcich a doplňujúcich návrhov. Rečník tiež informuje o výsledku rokovania výborov a predkladá návrhy v súlade s príslušnými ustanoveniami zákona o rokovacom poriadku Národnej rady.",
+"at": "2026-12-06"
+},
+"20261203092832-kamenicky-ladislav": {
+"s": "Rečník tvrdí, že vládny návrh zákona o oficiálnej štatistike má za cieľ prispôsobenie právnej úpravy vývoju európskeho štatistického systému a potrebám používateľov oficiálnej štatistiky. Navrhuje, aby nová úprava umožnila intenzívne využívanie nových zdrojov údajov, čo by podporilo trend znižovania administratívnej záťaže podnikateľov.",
+"at": "2026-12-06"
+},
+"20261203092344-macicova-zdenka": {
+"s": "Rečníčka predkladá pozmeňujúci a doplňujúci návrh k vládnemu návrhu zákona, ktorým sa mení a dopĺňa zákon o poisťovníctve a zákon o cenných papieroch. Navrhuje zmeny a doplnenia, vrátane vkladania nového článku a úprav názvu zákona, s cieľom ochrany klienta pred neprimeraným zadlžením a podpory hospodárskej súťaže na trhu úverov na bývanie.",
+"at": "2026-12-06"
+},
+"20261203092031-valek-igor": {
+"s": "Rečník podáva Národnej rade spoločnú správu výborov o výsledku prerokovania vládneho návrhu zákona. Navrhuje, aby Národná rada schválila predmetný návrh zákona s pozmeňujúcimi a doplňujúcimi návrhmi. Rečník informuje o uzneseniach výborov a odporúča Národnej rade postup pri hlasovaní.",
+"at": "2026-12-06"
+},
+"20261203091443-karas-daniel": {
+"s": "Rečník podáva spoločnú správu výboru Národnej rady o výsledku prerokovania vládneho návrhu zákona. Navrhuje, aby Národná rada schválila predmetný návrh zákona s pozmeňujúcimi a doplňujúcimi návrhmi.",
+"at": "2026-12-06"
+},
+"20261203091157-kamenicky-ladislav": {
+"s": "Rečník tvrdí, že návrh zákona obsahuje opatrenia na zefektívnenie výkonu správy daní a zlepšenie podnikateľského prostredia. Navrhuje zrušenie povinnosti označovať kontrolou kontrolnou známkou plechovky s liehom a nahradenie do dopredaja výrobkov súvisiacich s tabakovými výrobkami, ako aj zmiernenie podmienok pre upustenie od zábezpeky na daň.",
+"at": "2026-12-06"
+},
+"20261203090906-karas-daniel": {
+"s": "Rečník tvrdí, že Národná rada uznesením pridelila vládny návrh zákona výborom a určila gestorský výbor. Navrhuje, aby Národná rada schválila predmetný návrh zákona s pozmeňujúcim a doplňujúcim návrhom, ktorý bol odporúčaný výborom.",
+"at": "2026-12-06"
+},
+"20261203090655-kamenicky-ladislav": {
+"s": "Rečník tvrdí, že predložený návrh zákona je transpozíciou smernice Európskej únie a obsahuje zmeny reagujúce na poznatky z aplikačnej praxe. Navrhuje znížiť administratívnu záťaž a zavádza ochranné opatrenia pre menšie podniky.",
+"at": "2026-12-06"
+},
+"20261203090348-karas-daniel": {
+"s": "Rečník podáva spoločnú správu výborov Národnej rady Slovenskej republiky o výsledku prerokovania vládneho návrhu zákona. Navrhuje, aby Národná rada predmetný návrh zákona schváliť, pretože výbory, ktorým bol návrh pridelený, zaujali odporúčanie jeho schválenia.",
+"at": "2026-12-06"
+},
+"20261202174354-kolikova-maria": {
+"s": "Rečníčka kritizuje vládnú koalíciu za to, že presadzuje prezumpciu neviny, ktorá môže obmedziť slobodu prejavu. Navrhuje, aby médiá mohli otvorene informovať o trestných konaniach politikov bez strachu zo šikany. Tvrdí, že ak sa médiá budú báť informovať, môže to viesť k koncu demokracie a slobody prejavu.",
 "at": "2026-12-06"
 }
 }
