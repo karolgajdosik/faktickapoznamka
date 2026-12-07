@@ -3,28 +3,54 @@ import Base from "../../layouts/Base.astro";
 import SessionCard from "../../components/SessionCard.astro";
 import SessionCalendar from "../../components/SessionCalendar.astro";
 import { sessions, votes } from "../../lib/data";
-import { program } from "../../lib/extra";
+import { program, harmonogram } from "../../lib/extra";
 const known = new Set(sessions.map((s) => s.n));
 const lastKnown = Math.max(0, ...sessions.map((s) => s.n));
 const ongoing = (w: string) => /^[\d.\s]+-\s*$/.test(w);
-const upcoming = program.filter((p) => ongoing(p.when) || p.n > lastKnown).sort((a, b) => b.n - a.n).slice(0, 6);
+const upcoming = program.filter((p) => ongoing(p.when) || p.n > lastKnown).sort((a, b) => a.n - b.n).slice(0, 6);
+// planned plenary terms from the yearly harmonogram (only the house's own sittings, not committee weeks)
+const today = new Date(Date.now() + 36e5).toISOString().slice(0, 10);
+const MES = ["januára", "februára", "marca", "apríla", "mája", "júna", "júla", "augusta", "septembra", "októbra", "novembra", "decembra"];
+const DNI = ["nedeľa", "pondelok", "utorok", "streda", "štvrtok", "piatok", "sobota"];
+const dd = (iso: string) => { const [y, m, d] = iso.split("-").map(Number); return { y, m, d, w: DNI[new Date(Date.UTC(y, m - 1, d)).getUTCDay()] }; };
+const range = (a: string, b: string) => { const x = dd(a), y = dd(b);
+  if (a === b) return `${x.w} ${x.d}. ${MES[x.m - 1]} ${x.y}`;
+  return x.m === y.m && x.y === y.y ? `${x.d}. – ${y.d}. ${MES[x.m - 1]} ${x.y}` : `${x.d}. ${MES[x.m - 1]}${x.y !== y.y ? ` ${x.y}` : ""} – ${y.d}. ${MES[y.m - 1]} ${y.y}`; };
+const isPlenary = (l: string) => !l || /schôdz|NR SR|národn|plén|rokovan/i.test(l) && !/výbor/i.test(l);
+const planned = harmonogram.terms.filter((t) => t.to >= today && isPlenary(t.label)).slice(0, 6);
+const daysTo = (iso: string) => Math.round((Date.parse(iso) - Date.parse(today)) / 864e5);
 ---
 <Base title="Schôdze" description="Schôdze Národnej rady SR v IX. volebnom období: rokovacie dni, hlasovania a účasť.">
   <h1>Schôdze</h1>
   <p class="meta-line">IX. volebné obdobie: {sessions.length} schôdzí, {votes.length} hlasovaní. Stĺpčeky ukazujú jednotlivé hlasovania: výška je účasť, farba výsledok.</p>
-  <SessionCalendar />
-  {upcoming.length > 0 && (
-    <section class="panel pad cal">
-      <h2>Program schôdzí</h2>
-      <ul>{upcoming.map((p) => <li><b>{p.n}. schôdza</b> <span class:list={["muted", { off: /SPÄŤ|ZRUŠ/i.test(p.when) }]}>{ongoing(p.when) ? `od ${p.when.replace(/\s*-\s*$/, "")}, prebieha` : p.when.replace(/\s*-\s*NÁVRH BOL VZATÝ SPÄŤ/i, ", návrh na zvolanie vzatý späť")}</span>
-        <a href={`https://www.nrsr.sk/web/Default.aspx?sid=schodze/schodza&CisSchodze=${p.n}`} rel="noopener">program na nrsr.sk</a></li>)}</ul>
-      <p class="muted" style="font-size:var(--step--1);margin:.5rem 0 0"><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/harmonogram" rel="noopener">Harmonogram schôdzí na celý rok</a></p>
+  {(upcoming.length > 0 || planned.length > 0) && (
+    <section class="panel pad cal" aria-labelledby="cal-h">
+      <h2 id="cal-h">Najbližšie termíny</h2>
+      {upcoming.length > 0 && (
+        <>
+          <h3>Zvolané schôdze</h3>
+          <ul>{upcoming.map((p) => <li><b>{p.n}. schôdza</b> <span class:list={["muted", { off: /SPÄŤ|ZRUŠ/i.test(p.when) }]}>{ongoing(p.when) ? `od ${p.when.replace(/\s*-\s*$/, "")}, prebieha` : p.when.replace(/\s*-\s*NÁVRH BOL VZATÝ SPÄŤ/i, ", návrh na zvolanie vzatý späť")}</span>
+            <a href={`https://www.nrsr.sk/web/Default.aspx?sid=schodze/schodza&CisSchodze=${p.n}`} rel="noopener">program na nrsr.sk</a></li>)}</ul>
+        </>
+      )}
+      {planned.length > 0 && (
+        <>
+          <h3>Plánované podľa harmonogramu</h3>
+          <ul>{planned.map((t) => { const n = daysTo(t.from); return (
+            <li><b>{range(t.from, t.to)}</b> <span class="muted">{t.from <= today ? "prebieha" : n === 1 ? "zajtra" : n < 5 ? `o ${n} dni` : `o ${n} dní`}{t.label && !/^schôdza( NR SR)?$/i.test(t.label) ? `, ${t.label}` : ""}</span></li>); })}</ul>
+          <p class="muted note">Harmonogram schvaľuje Národná rada na celý rok vopred. Konkrétnu schôdzu zvoláva predseda, takže termín sa môže posunúť.</p>
+        </>
+      )}
+      <p class="muted note"><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/harmonogram" rel="noopener">Harmonogram schôdzí na nrsr.sk</a></p>
     </section>
   )}
+  <SessionCalendar />
   <div class="sessions" style="margin-top:1.5rem">{sessions.map((s) => <SessionCard s={s} />)}</div>
 </Base>
 <style>
   .cal { margin-top: 1.25rem; } .cal h2 { font-size: var(--step-1); margin: 0 0 .5rem; }
+  .cal h3 { font-size: var(--step--1); color: var(--muted); font-weight: 650; margin: .9rem 0 .4rem; }
+  .cal .note { font-size: var(--step--1); margin: .6rem 0 0; }
   .cal ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; }
   .cal li { display: flex; flex-wrap: wrap; gap: .25rem .75rem; align-items: baseline; }
   .cal a { font-size: var(--step--1); margin-left: auto; }

@@ -102,6 +102,24 @@ def main():
     left = lambda: deadline - time.time()
 
     # small global pages: daily
+    # planned plenary terms (harmonogram): daily; the page often only links a PDF, so its text is read too
+    if older(meta.get("harmAt"), hours=20):
+        try:
+            h = page({"sid": "schodze/harmonogram"})
+            if h:
+                hg = P.parse_harmonogram(h); texts = [hg["text"]]
+                from urllib.parse import urljoin
+                for l in hg["links"][:4]:
+                    b = nrsr.get_bytes(urljoin(nrsr.BASE, l["href"]))
+                    if b and b[:4] == b"%PDF":
+                        import io
+                        from pypdf import PdfReader
+                        texts.append("\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(b)).pages[:12]))
+                yrs = re.findall(r"\b(20\d\d)\b", " ".join(texts)); year = int(collections.Counter(yrs).most_common(1)[0][0]) if yrs else NOW().year
+                wr(X / "harmonogram.json", {"at": iso(NOW()), "url": url("schodze/harmonogram"), "links": hg["links"],
+                                            "terms": P.parse_terms("\n".join(texts), year), "text": "\n".join(texts)[:12000]})
+                meta["harmAt"] = iso(NOW()); wr(X / "meta.json", meta)
+        except Exception as e: print("harmonogram failed:", e)
     if older(meta.get("globalAt"), hours=20):
         h = page({"sid": "schodze/zoznam"})
         if h: wr(X / "program.json", P.parse_program(h))

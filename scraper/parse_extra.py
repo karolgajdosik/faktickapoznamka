@@ -192,3 +192,50 @@ def parse_declaration(html: str) -> dict | None:
 def parse_declaration_index(html: str) -> dict[str, str]:
     """'Priezvisko, Meno' -> UserId"""
     return {n.strip(): u for u, n in re.findall(r'vnf/oznamenie&(?:amp;)?UserId=([^"&]+)"[^>]*>([^<]+)<', html)}
+
+
+# ---- harmonogram schôdzí (planned plenary terms for the year) ----
+MONTHS = ["januára", "februára", "marca", "apríla", "mája", "júna", "júla", "augusta", "septembra", "októbra", "novembra", "decembra"]
+_MW = {m: i + 1 for i, m in enumerate(MONTHS)} | {"januar": 1, "februar": 2, "marec": 3, "april": 4, "máj": 5, "jún": 6, "júl": 7, "august": 8, "september": 9, "október": 10, "november": 11, "december": 12}
+
+def parse_harmonogram(html: str) -> dict:
+    """Main text of the NR SR 'Harmonogram schôdzí' page plus links to attached documents (often a PDF)."""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "lxml")
+    for t in soup.select("script, style, nav, #menu, .menu, header, footer"): t.decompose()
+    h = next((x for x in soup.find_all(["h1", "h2"]) if "armonogram" in x.get_text()), None)
+    box = h
+    while box is not None and box.parent is not None and len(box.get_text(" ", strip=True)) < 200: box = box.parent
+    box = box or soup.body or soup
+    text = "\n".join(l.strip() for l in box.get_text("\n").splitlines() if l.strip())
+    links = []
+    for a in box.find_all("a", href=True):
+        href = a["href"]; label = a.get_text(" ", strip=True)
+        if re.search(r"\.pdf|GetDocument|Download|getdoc|dok", href, re.I) or "armonogram" in label:
+            links.append({"href": href, "label": label})
+    return {"text": text[:20000], "links": links[:20]}
+
+def parse_terms(text: str, default_year: int) -> list[dict]:
+    """Date ranges ('12. – 15. 1. 2027', '12. januára – 3. februára 2027', '12. 1. 2027') with the rest of their line as a label."""
+    norm = text.replace("–", "-").replace("—", "-").replace("\xa0", " ")
+    for w, n in sorted(_MW.items(), key=lambda x: -len(x[0])): norm = re.sub(rf"(\d{{1,2}}\.)\s*{w}\b", rf"\1 {n}.", norm, flags=re.I)
+    Y = r"(?:\s*(\d{4}))?"
+    rx = re.compile(rf"(\d{{1,2}})\.\s*(\d{{1,2}})\.{Y}\s*-\s*(\d{{1,2}})\.\s*(\d{{1,2}})\.{Y}"       # d.m.[y] - d.m.[y]
+                    rf"|(\d{{1,2}})\.\s*-\s*(\d{{1,2}})\.\s*(\d{{1,2}})\.{Y}"                       # d. - d.m.[y]
+                    rf"|(\d{{1,2}})\.\s*(\d{{1,2}})\.{Y}")                                           # d.m.[y]
+    out, seen = [], set()
+    for line in norm.splitlines():
+        for m in rx.finditer(line):
+            g = m.groups()
+            try:
+                if g[0]: y2 = int(g[5] or g[2] or default_year); a = datetime.date(int(g[2] or y2), int(g[1]), int(g[0])); b = datetime.date(y2, int(g[4]), int(g[3]))
+                elif g[6]: y = int(g[9] or default_year); a = datetime.date(y, int(g[8]), int(g[6])); b = datetime.date(y, int(g[8]), int(g[7]))
+                else: y = int(g[12] or default_year); a = b = datetime.date(y, int(g[11]), int(g[10]))
+            except ValueError: continue
+            if b < a or (b - a).days > 40: continue
+            label = re.sub(r"\s+", " ", rx.sub(" ", line)).strip(" -–:,;()")
+            key = (a, b, label)
+            if key in seen: continue
+            seen.add(key); out.append({"from": a.isoformat(), "to": b.isoformat(), "label": label[:160]})
+    out.sort(key=lambda t: t["from"])
+    return out

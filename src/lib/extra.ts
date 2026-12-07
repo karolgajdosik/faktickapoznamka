@@ -29,6 +29,7 @@ const roleKey = (r: string) => (/^predsed/.test(r) ? "predseda" : /^podpredsed/.
 export const committees = file<Committee[]>("committees", []).map((c) => ({ ...c, members: c.members.map((x) => ({ ...x, label: x.role, role: roleKey(x.role) })), short: c.name.replace(/^Výbor NR SR pre /, "").replace(/^(\p{Ll})/u, (x) => x.toUpperCase()) }));
 export const changes = file<Change[]>("changes", []);
 export const program = file<{ n: number; when: string }[]>("program", []);
+export const harmonogram = file<{ at?: string; url?: string; terms: { from: string; to: string; label: string }[] }>("harmonogram", { terms: [] });
 export const topics = file<Record<string, string[]>>("topics", {});
 export const hasExtra = mpExtra.size > 0;
 
