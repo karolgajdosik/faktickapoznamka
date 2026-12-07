@@ -105,7 +105,10 @@ def main():
     # planned plenary terms (harmonogram): daily; the page often only links a PDF, so its text is read too
     if older(meta.get("harmAt"), hours=20):
         try:
-            h = page({"sid": "schodze/harmonogram"})
+            r = nrsr.get({"sid": "schodze/harmonogram"})
+            print(f"harmonogram: HTTP {r.status_code} {r.url} {len(r.text)} B")
+            h = r.text if r.ok else None
+            if not h: print("harmonogram: no page:", re.sub(r"\s+", " ", r.text[:300]))
             if h:
                 hg = P.parse_harmonogram(h); texts = [hg["text"]]
                 from urllib.parse import urljoin
@@ -116,6 +119,7 @@ def main():
                         from pypdf import PdfReader
                         texts.append("\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(b)).pages[:12]))
                 yrs = re.findall(r"\b(20\d\d)\b", " ".join(texts)); year = int(collections.Counter(yrs).most_common(1)[0][0]) if yrs else NOW().year
+                print(f"harmonogram: {len(hg['links'])} links, {len(texts)} texts, year {year}")
                 wr(X / "harmonogram.json", {"at": iso(NOW()), "url": url("schodze/harmonogram"), "links": hg["links"],
                                             "terms": P.parse_terms("\n".join(texts), year), "text": "\n".join(texts)[:12000]})
                 meta["harmAt"] = iso(NOW()); wr(X / "meta.json", meta)
