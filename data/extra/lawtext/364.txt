@@ -1,0 +1,94 @@
+# Dôvodová správa
+DÔVODOVÁ SPRÁVA
+Všeobecná časť
+Vládny návrh zákona o niektorých opatreniach na zlepšenie bezpečnostnej situácie v Slovenskej republike (ďalej len „návrh zákona“) predkladá vláda Slovenskej republiky ako iniciatívny materiál. 
+Dôvodom na predloženie tohto návrhu zákona je reflektovanie na bezpečnostnú situáciu v Slovenskej republike po atentáte na predsedu vlády Slovenskej republiky Roberta Fica dňa 15. mája 2024 v Handlovej. Obsahom návrhu zákona je prvá skupina opatrení, ktorá cieli na niekoľko oblastí. 
+Prvou z nich je poskytovanie ochrany určeným osobám a ochrany určených objektov, kde dochádza tak k rozšíreniu okruhu osôb a objektov, ktorým sa ochrana poskytuje, ako aj k explicitnej úprave veľkej časti z nich v zákone a nie v uznesení vlády, čím sa im poskytuje zásadne vyššia právna sila. Okrem rozšírenia ochrany počas výkonu funkcie sa zakotvuje aj doživotná ochrana pre troch najvyšších ústavných činiteľov. Zaisťovanie ochrany sa bude týkať aj detí a rodinných príslušníkov vybraných osôb, ako aj tzv. lídrov opozície, teda predsedov politických strán a hnutí zastúpených v Národnej rade Slovenskej republiky.
+Druhou oblasťou je úprava podmienok výkonu zhromažďovacieho práva, kde dochádza k úprave rozsahu a podmienok, za ktorých možno výkon zhromažďovacieho práva obmedziť. Ide striktne o prípady, kedy takéto obmedzenie patrí do niektorej z oblastí podľa článku 11 Dohovoru o ochrane ľudských práv a základných slobôd.
+Treťou oblasťou úpravy sú zmeny v priestupkovom zákone, kde sa navrhuje sprísniť sankcie za niektoré priestupky proti občianskemu spolunažívaniu, ako aj posilniť oprávnenia príslušníkov Policajného zboru za účelom zvýšenia objasniteľnosti týchto priestupkov spáchaných prostredníctvom elektronickej komunikačnej služby.
+Poslednou oblasťou je doplnenie pôsobnosti štátneho orgánu, kde sa navrhuje explicitne uviesť medzi úlohy civilnej spravodajskej služby aj získavanie, sústreďovanie a vyhodnocovanie informácií týkajúcich sa ochrany určených osôb a ich nahlasovanie orgánom Policajného zboru. Návrhom zákona sa tiež upravuje ukladanie sankcií za nezákonné filmovanie a fotografovanie, ako aj letecké snímkovanie.
+Návrh zákona bude mať negatívny vplyv na rozpočet verejnej správy a negatívne vplyvy na limit verejných výdavkov a nebude mať sociálne vplyvy, vplyv na podnikateľské prostredie, vplyv na životné prostredie, vplyv na informatizáciu spoločnosti, vplyv na služby verejnej správy pre občana ani vplyv na manželstvo, rodičovstvo a rodinu.
+Návrh zákona nie je predmetom vnútrokomunitárneho pripomienkového konania. Návrh zákona nebol predmetom medzirezortného pripomienkového konania.
+Návrh zákona je v súlade s Ústavou Slovenskej republiky, ústavnými zákonmi, nálezmi Ústavného súdu Slovenskej republiky, medzinárodnými zmluvami, ktorými je Slovenská republika viazaná, a súčasne je v súlade s právom Európskej únie.
+Doložka vybraných vplyvov
+Základné údaje
+Názov materiálu
+Návrh zákona o niektorých opatreniach na zlepšenie bezpečnostnej situácie v Slovenskej republike
+Predkladateľ (a spolupredkladateľ)
+Vláda Slovenskej republiky
+Charakter predkladaného materiálu
+☐
+Materiál nelegislatívnej povahy
+☒
+Materiál legislatívnej povahy
+☐
+Transpozícia/ implementácia práva EÚ
+V prípade transpozície/implementácie uveďte zoznam transponovaných/implementovaných predpisov:
+Termín začiatku a ukončenia PPK
+-
+Predpokladaný termín predloženia na pripomienkové konanie
+-
+Predpokladaný termín začiatku a ukončenia ZP** 
+Predpokladaný termín predloženia na rokovanie vlády SR*
+jún 2024
+Definovanie problému
+Uveďte základné problémy, ktoré sú dôvodom vypracovania predkladaného materiálu (dôvody majú presne poukázať na problém, ktorý existuje a je nutné ho predloženým materiálom riešiť).
+V súčasnosti neexistuje subjekt, ktorý by jednotne a trvalo zabezpečoval trvalé ubytovanie (rezidencie) pre troch najvyšších ústavných činiteľov – prezidenta SR, predsedu Národnej rady SR a predsedu vlády SR. Vzhľadom na to dochádza pri každej zmene v obsadení týchto funkcií k problémom pri zabezpečení ich ubytovania a z toho plynúcim problémom pri zabezpečení ochrany určených osôb a určených objektov. Vzhľadom na rôznorodosť ubytovaní (ktoré bývajú zabezpečované ústavnými činiteľmi súkromne) sa predovšetkým úrad pre ochranu ústavných činiteľov a diplomatických misií stretáva s praktickými – často komplikovanými – problémami technického rázu, ktoré sú spojené s potrebou zabezpečiť ochranu týchto objektov. Taktiež zoznam určených osôb a určených objektov, ktorým poskytuje ochranu Policajný zbor, nezodpovedá súčasným požiadavkám a bezpečnostnej situácii.
+V súčasnosti absentujú zákazy zhromaždení v okruhu od všetkých objektov, pri ktorých to je z bezpečnostných dôvodov žiaduce (existuje zákaz zhromaždení len od budovy zákonodarného zboru a od budovy Ústavného súdu SR). Ani podmienky na výkon zhromažďovacieho práva nie sú formulované dostatočným spôsobom tak, aby samotné zhromaždenia prebiehali ústavne konformným spôsobom. 
+Na objasňovanie a prejednávanie priestupkov páchaných v on-line priestore nie sú zabezpečené základné možnosti na identifikáciu osôb, ktoré páchajú tieto priestupky.
+Ciele a výsledný stav
+Uveďte hlavné ciele predkladaného materiálu (aký výsledný stav má byť prijatím materiálu dosiahnutý, pričom dosiahnutý stav musí byť odlišný od stavu popísaného v bode 2. Definovanie problému). 
+Cieľom je v nadväznosti na zmenu zákona, ktorou sa založí pôsobnosť Ministerstva vnútra SR, zabezpečiť ubytovanie pre troch najvyšších ústavných činiteľov, pripraviť zoznam dostupných nehnuteľností, ktoré budú následne posudzované na základe rôznych kritérií tak, aby bolo možné následne vybrať trvalé rezidencie pre prezidenta SR, predsedu Národnej rady SR a predsedu vlády SR.
+Upravujú sa podmienky výkonu zhromažďovacieho práva, kde dochádza k úprave rozsahu a podmienok, za ktorých možno výkon zhromažďovacieho práva obmedziť.
+V rámci priestupkového zákona sa navrhuje sprísniť sankcie za niektoré priestupky proti občianskemu spolunažívaniu, ako aj posilniť oprávnenia príslušníkov Policajného zboru pri objasňovaní priestupkov spáchaných prostredníctvom elektronickej komunikačnej služby.
+Dotknuté subjekty
+Uveďte subjekty, ktorých sa zmeny predkladaného materiálu dotknú priamo aj nepriamo: 
+Ministerstvo vnútra SR, Ministerstvo zahraničných vecí a európskych záležitostí SR, Ministerstvo financií SR, Kancelária prezidenta SR, Kancelária Národnej rady SR, Úrad vlády SR
+organizátori zhromaždení, obce, útvary Policajného zboru, okresné úrady
+orgány Policajného zboru, poskytovatelia elektronických komunikačných služieb
+Alternatívne riešenia
+Aké alternatívne riešenia vedúce k stanovenému cieľu boli identifikované a posudzované pre riešenie definovaného problému?
+Vzhľadom na dlhodobo neriešenú situáciu pri ubytovaní troch najvyšších ústavných činiteľov ani pri ostatných problematických okruhoch upravovaných v návrhu zákona neboli pri tom posudzované alternatívne riešenia. 
+Nulový variant - uveďte dôsledky, ku ktorým by došlo v prípade nevykonania úprav v predkladanom materiáli a alternatívne riešenia/spôsoby dosiahnutia cieľov uvedených v bode 3.
+Pri ponechaní súčasného stavu pri ubytovaní troch najvyšších ústavných činiteľov by naďalej pretrvávali problémy pri zabezpečovaní ich ochrany. Bez ostatných zmien by právny poriadok Slovenskej republiky nijak nereflektoval na bezpečnostnú situáciu v Slovenskej republike po atentáte na predsedu vlády Slovenskej republiky R. Fica.
+Vykonávacie predpisy
+Predpokladá sa prijatie/zmena vykonávacích predpisov?
+☐ Áno
+☒ Nie
+Ak áno, uveďte ktoré oblasti budú nimi upravené, resp. ktorých vykonávacích predpisov sa zmena dotkne:
+Transpozícia/implementácia práva EÚ 
+Uveďte, či v predkladanom návrhu právneho predpisu dochádza ku goldplatingu podľa tabuľky zhody, resp. či ku goldplatingu dochádza pri implementácii práva EÚ. 
+ ☐ Áno ☒ Nie
+Ak áno, uveďte, ktorých vplyvov podľa bodu 9 sa goldplating týka: 
+Preskúmanie účelnosti
+Uveďte termín, kedy by malo dôjsť k preskúmaniu účinnosti a účelnosti predkladaného materiálu.
+Uveďte kritériá, na základe ktorých bude preskúmanie vykonané.
+Prehodnocovať ubytovanie ústavných činiteľov bude možné na základe bezpečnostnej situácie a aktuálnych poznatkov o ohrození chránených osôb.
+* vyplniť iba v prípade, ak materiál nie je zahrnutý do Plánu práce vlády Slovenskej republiky alebo Plánu legislatívnych úloh vlády Slovenskej republiky. 
+** vyplniť iba v prípade, ak sa záverečné posúdenie vybraných vplyvov uskutočnilo v zmysle bodu 9.1. jednotnej metodiky.
+*** posudzovanie sa týka len zmien v I. a II. pilieri univerzálneho systému dôchodkového zabezpečenia s identifikovaným dopadom od 0,1 % HDP (vrátane) na dlhodobom horizonte.
+Vybrané vplyvy materiálu
+Vplyvy na rozpočet verejnej správy
+☐
+Pozitívne
+☐
+Žiadne
+☒
+Negatívne
+ z toho rozpočtovo zabezpečené vplyvy, 
+ v prípade identifikovaného negatívneho 
+ vplyvu
+☐
+Áno
+☒
+Nie
+☐
+Čiastočne
+v tom vplyvy na rozpočty obcí a vyšších územných celkov
+☐
+Pozitívne
+☐
+Žiadne
+☐
+Negatívne
+z toho rozpočtovo 
