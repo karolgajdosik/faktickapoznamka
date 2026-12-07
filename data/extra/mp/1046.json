@@ -1,159 +1,6 @@
 {
  "id": "1046",
- "excuses": [
-  {
-   "from": "2023-12-18",
-   "to": "2023-12-19",
-   "days": [
-    "2023-12-18",
-    "2023-12-19"
-   ],
-   "reason": "iný dôvod (Rodinné dôvody)"
-  },
-  {
-   "from": "2024-01-18",
-   "to": "2024-01-19",
-   "days": [
-    "2024-01-18",
-    "2024-01-19"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2024-01-25",
-   "to": "2024-01-26",
-   "days": [
-    "2024-01-25",
-    "2024-01-26"
-   ],
-   "reason": "iný dôvod (Rodinné dôvody)"
-  },
-  {
-   "from": "2024-02-12",
-   "to": "2024-02-12",
-   "days": [
-    "2024-02-12"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2024-02-21",
-   "to": "2024-02-21",
-   "days": [
-    "2024-02-21"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2024-02-22",
-   "to": "2024-02-23",
-   "days": [
-    "2024-02-22",
-    "2024-02-23"
-   ],
-   "reason": "iný dôvod (Rodinné dôvody)"
-  },
-  {
-   "from": "2024-02-28",
-   "to": "2024-02-28",
-   "days": [
-    "2024-02-28"
-   ],
-   "reason": "iný dôvod (Rodinné dôvody)"
-  },
-  {
-   "from": "2024-05-07",
-   "to": "2024-05-07",
-   "days": [
-    "2024-05-07"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2024-05-14",
-   "to": "2024-05-15",
-   "days": [
-    "2024-05-14",
-    "2024-05-15"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2024-06-21",
-   "to": "2024-06-21",
-   "days": [
-    "2024-06-21"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2024-07-15",
-   "to": "2024-07-16",
-   "days": [
-    "2024-07-15",
-    "2024-07-16"
-   ],
-   "reason": "iný dôvod (Osobné záležitosti)"
-  },
-  {
-   "from": "2024-12-03",
-   "to": "2024-12-04",
-   "days": [
-    "2024-12-03",
-    "2024-12-04"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2025-03-28",
-   "to": "2025-03-28",
-   "days": [
-    "2025-03-28"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2025-09-30",
-   "to": "2025-09-30",
-   "days": [
-    "2025-09-30"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2025-10-01",
-   "to": "2025-10-01",
-   "days": [
-    "2025-10-01"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2025-10-23",
-   "to": "2025-10-24",
-   "days": [
-    "2025-10-23",
-    "2025-10-24"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2026-02-03",
-   "to": "2026-02-03",
-   "days": [
-    "2026-02-03"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  },
-  {
-   "from": "2026-06-12",
-   "to": "2026-06-12",
-   "days": [
-    "2026-06-12"
-   ],
-   "reason": "iný dôvod (Osobné dôvody)"
-  }
- ],
+ "excuses": [],
  "bills": [
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Jurajovi BLANÁROVI, poverenému riadením Ministerstva zahraničných vecí a európskych záležitostí Slovenskej republiky",
@@ -1308,7 +1155,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 461/2003 Z. z. o sociálnom poistení v znení neskoršich predpisov a ktorým sa mení a dopĺňa zákon č. 328/2002 Z. z. o sociálnom zabezpečení policajtov a vojakov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovatelia vzali listom z 18. novembra 2024 svoj návrh zákona späť.)",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon č. 328/2002 Z. z. o sociálnom zabezpečení policajtov a vojakov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovatelia vzali listom z 18. novembra 2024 svoj návrh zákona späť.)",
    "tlac": "287",
    "state": "Uzavretá úloha",
    "delivered": "2024-04-25",
@@ -1380,7 +1227,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopÍňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
    "tlac": "175",
    "state": "Uzavretá úloha",
    "delivered": "2024-01-12",
@@ -1488,7 +1335,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 296/2020 Z. z. o 13. dôchodku a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovateteľ vzal listom z 26. apríla 2024 svoj návrh zákona späť.)",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 296/2020 Z. z. o 13. dôchodku a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovateľ vzal listom z 26. apríla 2024 svoj návrh zákona späť.)",
    "tlac": "72",
    "state": "Uzavretá úloha",
    "delivered": "2023-11-20",
@@ -1952,5 +1799,5 @@
   ],
   "userId": "Roman.Mikulec"
  },
- "at": "2026-11-26T00:25:37+00:00"
+ "at": "2026-12-07T16:42:59+00:00"
 }

@@ -1,0 +1,50 @@
+# Dôvodová správa
+Dôvodová správa
+Všeobecná časť
+Návrh zákona, ktorým sa mení a dopĺňa zákon č. 250/2012 Z. z. o regulácii v sieťových odvetviach v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (ďalej len „návrh zákona“) sa predkladá ako iniciatívny návrh.
+Cieľom návrhu zákona je úprava vybraných ustanovení zákona č. 250/2012 Z. z. o regulácií v sieťových odvetviach v znení neskorších predpisov, zákona č. 657/2004 Z. z. o tepelnej energetike v znení neskorších predpisov, zákona č. 309/2009 Z. z. o podpore obnoviteľných zdrojov energie a vysoko účinnej kombinovanej výroby a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a zákona č. 251/2012 Z. z. o energetike a o zmene a doplnení niektorých zákonov v znení neskorších predpisov na základe skúseností z aplikačnej praxe.
+Návrh zmien a doplnení zákona č. 250/2012 Z. z. o regulácií v sieťových odvetviach v znení neskorších predpisov najmä rozširuje právomoc a kontrolné kompetencie úradu, čím dochádza k posilneniu postavenia Úradu pre reguláciu sieťových odvetví (ďalej len „úrad“) vrátane oblasti výkonu štátneho dozoru. Ďalej sa upravuje oblasť cenovej regulácie, procesné pravidlá konaní o cenovej regulácii a menia sa ďalšie ustanovenia zákona v nadväznosti na skúsenosti z aplikačnej praxe. 
+Zmeny zákona č. 657/2004 Z. z. o tepelnej energetike v znení neskorších predpisov najmä reagujú na poznatky z aplikačnej praxe a zabezpečujú prechod štátneho dozoru na úrad.
+Zmeny zákona č. 309/2009 Z. z. o podpore obnoviteľných zdrojov energie a vysoko účinnej kombinovanej výroby a o zmene a doplnení niektorých zákonov v znení neskorších predpisov dopĺňajú úpravu týkajúcu sa tzv. ostrovných zariadení (ktoré fungujú mimo trhu s elektrinou, nie sú pripojené do distribučnej sústavy, ani do prenosovej sústavy, slúžia na výrobu elektriny z OZE alebo KVET). Ďalej sa navrhuje, aby štátny dozor v rozsahu uvedeného zákona vykonával úrad.
+Návrhy zmien a doplnení zákona č. 251/2012 Z. z. o energetike a o zmene a doplnení niektorých zákonov v znení neskorších predpisov dopĺňajú ustanovenia s cieľom posilnenia práv a ochrany spotrebiteľov v energetike. Dopĺňajú sa ustanovenia týkajúce sa ukladania povinností vo všeobecnom hospodárskom záujme. Upravuje sa prechod právomoci v oblasti štátneho dozoru zo Slovenskej obchodnej inšpekcie na úrad ako orgán štátnej správy pre oblasť sieťových odvetví s celoslovenskou pôsobnosťou. Ďalej sa dopĺňajú ustanovenia týkajúce sa požiadaviek na zariadenia na výrobu elektriny na základe kvantitatívnej analýzy nákladov a prínosov v oblasti frekvenčného nastavenia zariadení na výrobu elektriny a menia sa ďalšie ustanovenia zákona v nadväznosti na skúsenosti z aplikačnej praxe. 
+Návrhom zákona sa tiež mení a dopĺňa zákon č. 555/2005 Z. z. o energetickej hospodárnosti budov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, zákon č. 314/2012 Z. z o pravidelnej kontrole vykurovacích systémov a klimatizačných systémov a o zmene zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov a zákon č. 321/2014 Z. z. o energetickej efektívnosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, a to v súvislosti s prechodom štátneho dozoru nad dodržiavaním povinností ustanovených týmito zákonmi zo Slovenskej obchodnej inšpekcie na Úrad pre reguláciu sieťových odvetví. 
+Návrh nariadenia vlády nemá vplyv na rozpočet verejnej správy, na podnikateľské prostredie, životné prostredie, informatizáciu spoločnosti, na služby verejnej správy pre občana, vplyv na manželstvo, rodičovstvo a rodinu a ani žiadne sociálne vplyvy.
+Návrh zákona je v súlade s Ústavou Slovenskej republiky, s ústavnými zákonmi a nálezmi Ústavného súdu Slovenskej republiky, so zákonmi a ostatnými všeobecne záväznými právnymi predpismi platnými v Slovenskej republike, s medzinárodnými zmluvami, ktorými je Slovenská republika viazaná, ako aj s právom Európskej únie.
+Účinnosť zákona sa navrhuje od 1. júla 2024, okrem novelizačného bodu, ktorého účinnosť sa navrhuje od 1. januára 2025.
+B. Osobitná časť
+K čl. I
+K bodu 1
+Úprava znenia v nadväznosti na skutočnosť, že výroba elektriny z domáceho uhlia sa vypúšťa z rozsahu cenovej regulácie, ako aj vzhľadom na skutočnosť, že korekcie nákladov už nebudú vstupovať do systému TPS. 
+K bodu 2
+Úprava na základe zákona č. 7/2024 Z. z. ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony.
+K bodu 3
+Vypúšťa sa dôvod na odvolanie predsedu Úradu pre reguláciu sieťových odvetví vládou Slovenskej republiky v súvislosti s novelizačným bodom 28.
+K bodu 4 
+Doplnenie v nadväznosti na zmeny v právnej úprave všeobecného hospodárskeho záujmu.
+K bodu 5
+Legislatívno-technická úprava v súvislosti s vypustením bodu 3.
+K bodu 6
+Doplnenie kontrolnej kompetencie úradu v nadväznosti na ostatné novelizačné body, ktorými dochádza k posilneniu právomoci úradu v oblasti výkonu štátneho dozoru.
+K bodu 7
+Dopĺňajú sa ustanovenia o pôsobnosti úradu vo vzťahu ku kontrole uplatňovania cien určených nariadením vlády podľa § 16a a § 45j.
+K bodu 8
+Navrhuje sa doplnenie z dôvodu, že úrad je v rámci svojej pôsobnosti vnútroštátnym regulačným orgánom, ktorý je certifikačným orgánom príslušným na konanie podľa čl. 3a ods. 1 nariadenia Európskeho parlamentu a Rady (ES) č. 715/2009 z 13. júla 2009 o podmienkach prístupu do prepravných sietí pre zemný plyn, ktorým sa zrušuje nariadenie (ES) č. 1775/2005 (Ú. v. EÚ L 211, 14.8.2009) v platnom znení. V záujme zabezpečenia rovnakého postupu úradu pri schvaľovaní všetkých metodík cezhraničných aukcií prevádzkovateľa prenosovej sústavy sa dopĺňa nová kompetencia (aj pre prípady, kedy predmetné metodiky nepodliehajú nariadeniam, ani sieťovým predpisom Európskej únie a nie sú ani súčasťou prevádzkového poriadku prevádzkovateľa prenosovej sústavy). Rovnako sa dopĺňa aj nová kompetencia na rozhodovanie o podmienkach výberových konaní na obstaranie podporných služieb, nakoľko podmienky výberového konania ovplyvňujú výsledok výberového konania a majú dopad na ceny jednotlivých druhov podporných služieb, ktoré sú predmetom cenovej regulácie vykonávanej úradom.
+K bodu 9
+Doplnenie v nadväznosti na zmeny v právnej úprave všeobecného hospodárskeho záujmu.
+K bodu 10
+Navrhuje sa aby príslušným orgánom zodpovedným za vykonávanie úloh členských štátov podľa vykonávacieho nariadenia Komisie (EÚ) 2023/1162 zo 6. júna 2023 o požiadavkách interoperability a nediskriminačných a transparentných postupoch prístupu k údajom z merania a o spotrebe (Ú. v. EÚ L 154, 15.6. 2023), bol v podmienkach SR určený národný regulačný orgán, ktorým je úrad.
+K bodom 11 a 12
+Navrhujú sa úpravy v nadväznosti na zavedenie cenovej regulácie prístupu do zásobníka a uskladňovania plynu.
+K bodu 13
+Navrhuje sa vypustenie výroby elektriny z domáceho uhlia z rozsahu cenovej regulácie, nakoľko podpora tohto typu výroby elektriny skončila v roku 2023. 
+K bodu 14
+Zavedenie cenovej regulácie prístupu do zásobníka a uskladňovanie plynu je potrebné predovšetkým z dôvodu nedostatočného zabezpečenia konkurenčného prostredia na trhu s plynom, a to z dôvodu kľúčového postavenia prevádzkovateľov zásobníka na trhu s plynom, ako aj ich možnosťami zásadným spôsobom ovplyvniť iných účastníkov trhu s plynom vyplývajúcich z ich monopolného pôsobenia na trhu s plynom, obdobne ako pri iných prevádzkovateľoch sietí. Zavedenie cenovej regulácie prístupu do zásobníka a uskladňovania plynu sa vyžaduje aj v rámci ochrany odberateľov plynu, nakoľko cena za prístup do zásobníka a uskladňovanie plynu vstupuje do koncovej ceny plynu za dodávku plynu pri jednotlivých skupinách odberateľov plynu a dodávatelia plynu, ktorí sú odkázaní na potrebu uskladnenia plynu, nevedia ovplyvniť výšku ceny za prístup do zásobníka a uskladňovanie plynu, ktorá aktuálne nepodlieha cenovej regulácii a prevádzkovateľ zásobníka ju určuje sám.
+Regulovaný prístup tretích strán k podzemným zásobníkom zemného plynu má za cieľ zaručiť naplnenie zásobníka potrebného pre bezpečnosť dodávok pri zabezpečení transparentnosti nákladov na skladovanie a odstránení zložitosti spojenej s predchádzajúcim systémom povinností.
+K bodom 15 a 16
+Ide o legislatívno- technickú úpravu.
+K bodu 17
+Navrhuje sa vypustenie poslednej vety tretieho odseku vzhľadom na dostatočnú úpravu v prvej vete § 12 ods. 3 zákona č. 250/2012 Z. z. o regulácii v sieťových odvetviach v znení neskorších predpisov, ako aj vzhľadom na podrobnejšiu úpravu vo vykonávacom právnom predpise, ktorý podľa § 40 ods. 1 zákona č. 250/2012 Z. z. o regulácii v sieťových odvetviach vydáva úrad. 
+K bodom 18 a 19
+Legislatívno-technická úprava v súvislosti s vypustením § 11 ods. 1 písm. b).
+K bodu 20
+Návrh na spresnenie vyplývajúci zo skúseností aplikačnej praxe. Zámerom je ustanoviť, aby v cenovom konaní bol posudzovaný aktuálny návrh ceny, resp. aktuálne podklady a nie historické, ktoré sú staršie ako jeden rok. 

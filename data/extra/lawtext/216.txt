@@ -1,0 +1,138 @@
+# Dôvodová správa
+DôvodovÁ SPRÁVA
+A. Všeobecná časť
+Návrh zákona, ktorým sa mení a dopĺňa zákon č. 56/2012 Z. z. o cestnej doprave v znení neskorších predpisov a ktorým sa mení zákon Národnej rady Slovenskej republiky č. 145/1995 Z. z. o správnych poplatkoch v znení neskorších predpisov (ďalej len „návrh zákona“) sa predkladá ako iniciatívny materiál.
+Cieľom návrhu zákona je transpozícia smernice Európskeho parlamentu a Rady (EÚ) 2022/738 zo 6. apríla 2022, ktorou sa mení smernica 2006/1/ES o používaní vozidiel prenajatých bez vodičov na cestnú prepravu tovaru (Ú. v. EÚ L 137, 16.5.2022) (ďalej len „smernica (EÚ) 2022/738“). Uznesením vlády Slovenskej republiky č. 609 z 5. októbra 2022 bola ministrovi dopravy SR uložená úloha B.6 predložiť do 31. januára 2023 na rokovanie vlády SR návrh právneho predpisu, ktorým sa zabezpečí prebratie smernice (EÚ) 2022/738. Ministerstvo dopravy SR začalo legislatívny proces k návrhu zákona dňa 26. októbra 2022 zverejnením predbežnej informácie PI/2022/274 na právnom a informačnom portáli Slov-Lex, návrh zákona bol predmetom medzirezortného pripomienkového konania, bol schválený v Legislatívnej rade vlády SR, schválený na rokovaní vlády SR a dňa 24. februára 2023 doručený do Národnej rady SR na prerokovanie ako tlač 1458. Národná rada SR po prerokovaní vládneho návrhu zákona v prvom čítaní rozhodla uznesením č. 2140 zo dňa 23. marca 2023, že nebude pokračovať v rokovaní o tomto vládnom návrhu zákona. Z tohto dôvodu Ministerstvo dopravy SR začalo nový legislatívny proces zverejnením predbežnej informácie č. PI/2023/327 v informačnom systéme verejnej správy Slov-Lex od 27. novembra 2023 do 4. decembra 2023. V termíne od 28. decembra 2023 do 9. januára 2024 prebiehalo predbežné pripomienkové konanie a od 11. januára 2024 do 31. januára 2024 prebiehalo verejné pripomienkové konanie.
+Nová právna úprava umožní dopravným spoločnostiam usadeným v Slovenskej republike disponovať určitým počtom prenajatých nákladných vozidiel evidovaných v inom členskom štáte Európskej únie bez potreby ich evidencie v Slovenskej republike. Návrh zákona upravuje aj ustanovenia týkajúce sa odborného dozoru a kontroly a zároveň upravuje aj oblasť taxislužby. 
+Návrh zákona má negatívny vplyv na rozpočet verejnej správy, negatívny a pozitívny vplyv na podnikateľské prostredie, pozitívny vplyv na informatizáciu spoločnosti a nemá sociálny vplyv, vplyv na životné prostredie, na služby verejnej správy pre občana, na manželstvo, rodičovstvo a rodinu. V návrhu zákona sú uvedené transpozičné opatrenia s dobrovoľnou transpozíciou, ktoré predstavujú goldplating. Podrobnosti sú uvedené v doložke vplyvov a v osobitnej časti dôvodovej správy.
+Návrh zákona je v súlade s Ústavou Slovenskej republiky, ústavnými zákonmi a nálezmi Ústavného súdu Slovenskej republiky, so zákonmi a ostatnými všeobecne záväznými právnymi predpismi, medzinárodnými zmluvami, ktorými je Slovenská republika viazaná, ako aj s právom Európskej únie.
+Návrh zákona nie je predmetom vnútrokomunitárneho pripomienkového konania. 
+Doložka vybraných vplyvov
+Základné údaje
+Názov materiálu
+Návrh zákona, ktorým sa mení a dopĺňa zákon č. 56/2012 Z. z. o cestnej doprave v znení neskorších predpisov a ktorým sa mení zákon Národnej rady Slovenskej republiky č. 145/1995 Z. z. o správnych poplatkoch v znení neskorších predpisov
+Predkladateľ (a spolupredkladateľ)
+Ministerstvo dopravy Slovenskej republiky
+Charakter predkladaného materiálu
+☐
+Materiál nelegislatívnej povahy
+☒
+Materiál legislatívnej povahy
+☒
+Transpozícia/ implementácia práva EÚ
+V prípade transpozície/implementácie uveďte zoznam transponovaných/implementovaných predpisov:
+Smernica Európskeho parlamentu a Rady (EÚ) 2022/738 zo 6. apríla 2022, ktorou sa mení smernica 2006/1/ES o používaní vozidiel prenajatých bez vodičov na cestnú prepravu tovaru (Ú. v. EÚ L 137, 16.5.2022).
+Termín začiatku a ukončenia PPK
+28.12. 2023 – 9.1.2024
+Predpokladaný termín predloženia na pripomienkové konanie
+január 2024
+Predpokladaný termín začiatku a ukončenia ZP** 
+Predpokladaný termín predloženia na rokovanie vlády SR*
+marec 2024
+Definovanie problému
+Návrhom zákona sa transponuje smernica Európskeho parlamentu a Rady (EÚ) 2022/738 zo 6. apríla 2022, ktorou sa mení smernica 2006/1/ES o používaní vozidiel prenajatých bez vodičov na cestnú prepravu tovaru (Ú. v. EÚ L 137, 16.5.2022). Zmena smernice 2006/1/ES bola prijatá z dôvodu, aby v rámci Európskej únie bolo možné z hľadiska krátkodobého prípadne sezónneho dopytu prenajať nákladné motorové vozidlo evidované v inom členskom štáte Európskej únie (ďalej len „členský štát“) ako je štát usadenia dopravnej spoločnosti. Uznesením vlády Slovenskej republiky č. 609 z 5. októbra 2022 bola ministrovi dopravy a výstavby SR uložená úloha B.6 predložiť do 31. januára 2023 na rokovanie vlády SR návrh právneho predpisu, ktorým sa zabezpečí prebratie smernice Európskeho parlamentu a Rady (EÚ) 2022/738 zo 6. apríla 2022, ktorou sa mení smernica 2006/1/ES o používaní vozidiel prenajatých bez vodičov na cestnú prepravu tovaru. Nová právna úprava umožní dopravným spoločnostiam usadeným v Slovenskej republike disponovať určitým počtom prenajatých nákladných vozidiel evidovaných v inom členskom štáte bez potreby ich evidencie v Slovenskej republike. Návrh zákona upravuje aj ustanovenia týkajúce sa odborného dozoru a kontroly a zároveň upravuje aj oblasť taxislužby.
+Ciele a výsledný stav
+Cieľom návrhu zákona je transpozícia smernice (EÚ) 2022/738 ako aj úprava ustanovení týkajúcich sa odborného dozoru a kontroly a podmienok oblasti taxislužby. 
+Dotknuté subjekty
+Prevádzkovatelia nákladnej dopravy, ktorí sú držiteľmi licencie Spoločenstva na vykonávanie medzinárodnej nákladnej dopravy, a ktorí budú mať záujem si prenajať nákladné motorové vozidlo evidované v inom členskom štáte. Prevádzkovatelia taxislužby.
+Alternatívne riešenia
+Alternatívne riešenia boli zvažované iba ohľadom doby prenájmu motorového vozidla evidovaného v inom členskom štáte. Doba prenájmu podľa smernice (EÚ) 2022/738 je limitovaná na dobu najmenej dvoch po sebe idúcich mesiacov v ktoromkoľvek kalendárnom roku. Pri transpozícii bola doba stanovená na dobu šesť mesiacov počas jedného kalendárneho roka. 
+Vykonávacie predpisy
+Predpokladá sa prijatie/zmena vykonávacích predpisov?
+☐ Áno
+☒ Nie
+Ak áno, uveďte ktoré oblasti budú nimi upravené, resp. ktorých vykonávacích predpisov sa zmena dotkne:
+Transpozícia/implementácia práva EÚ 
+Uveďte, či v predkladanom návrhu právneho predpisu dochádza ku goldplatingu podľa tabuľky zhody, resp. či ku goldplatingu dochádza pri implementácii práva EÚ. 
+ ☒ Áno ☐ Nie
+Ak áno, uveďte, ktorých vplyvov podľa bodu 9 sa goldplating týka: 
+Článok 1 ods. 2, bod 2 písm. a), c) a d) smernice (EÚ) 2022/738 – goldplating typu b) týkajúci sa podnikateľského prostredia
+Preskúmanie účelnosti
+Európska komisia na základe článku 5a smernice (EÚ) 2022/738 predloží do 7. augusta 2027 správu Európskemu parlamentu a Rade o vykonávaní a účinkoch tejto smernice. Uvedená správa musí obsahovať informácie o používaní vozidiel prenajatých v inom členskom štáte, než je členský štát, v ktorom je usadený podnik, ktorý si ich prenajíma. V správe sa venuje osobitná pozornosť vplyvu na bezpečnosť cestnej premávky, životné prostredie, daňové príjmy a presadzovanie pravidiel kabotáže v súlade s nariadením (ES) č. 1072/2009. Komisia na základe tejto správy posúdi, či je potrebné navrhnúť ďalšie opatrenia. Nadväzne na prípadné zmeny sa uskutoční transpozícia príslušných právnych aktov.
+* vyplniť iba v prípade, ak materiál nie je zahrnutý do Plánu práce vlády Slovenskej republiky alebo Plánu legislatívnych úloh vlády Slovenskej republiky. 
+** vyplniť iba v prípade, ak sa záverečné posúdenie vybraných vplyvov uskutočnilo v zmysle bodu 9.1. jednotnej metodiky.
+*** posudzovanie sa týka len zmien v I. a II. pilieri univerzálneho systému dôchodkového zabezpečenia s identifikovaným dopadom od 0,1 % HDP (vrátane) na dlhodobom horizonte.
+Vybrané vplyvy materiálu
+Vplyvy na rozpočet verejnej správy
+☐
+Pozitívne
+☐
+Žiadne
+☒
+Negatívne
+ z toho rozpočtovo zabezpečené vplyvy, 
+ v prípade identifikovaného negatívneho 
+ vplyvu
+☒
+Áno
+☐
+Nie
+☐
+Čiastočne
+v tom vplyvy na rozpočty obcí a vyšších územných celkov
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+z toho rozpočtovo zabezpečené vplyvy,
+v prípade identifikovaného negatívneho vplyvu
+☐
+Áno
+☐
+Nie
+☐
+Čiastočne
+Vplyv na dlhodobú udržateľnosť verejných financií v prípade vybraných opatrení ***
+☐
+Áno
+☐
+Nie
+Vplyvy na limit verejných výdavkov
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+Vplyvy na podnikateľské prostredie
+☒
+Pozitívne
+☐
+Žiadne
+☒
+Negatívne
+ z toho vplyvy na MSP
+☒
+Pozitívne
+☐
+Žiadne
+☒
+Negatívne
+ Mechanizmus znižovania byrokracie 
+ a nákladov sa uplatňuje:
+☐
+Áno
+☒
+Nie
+Sociálne vplyvy
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+Vplyvy na životné prostredie
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+Materiál je posudzovaný podľa zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov
+☐
+Áno
+☒
+Nie
+Vplyvy na informa
