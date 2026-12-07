@@ -1,0 +1,62 @@
+# Dôvodová správa
+Dôvodová správa
+A. Všeobecná časť
+Návrh zákona, ktorým sa mení a dopĺňa zákon č. 180/2014 Z. z. o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov v znení neskorších predpisov sa predkladá ako iniciatívny materiál.
+Predložený návrh predstavuje pokračovanie procesu elektronizácie volebných procesov. Cieľom predloženej úpravy je zabezpečiť elektronické spracúvanie údajov z kandidátnych listín doručených zapisovateľom príslušných volebných komisií prostredníctvom novovytvoreného informačného systému registra kandidátov a kandidátnych listín. Elektronické spracovanie pomôže odstrániť chybovosť na zoznamoch zaregistrovaných kandidátov a hlasovacích lístkoch a zároveň bude významnou oporou pre volebné komisie zodpovedné za registráciu kandidátov a kandidátnych listín pre jednotlivé druhy volieb. V neposlednom rade sa voličom uľahčí vyhľadávanie údajov o kandidátoch a vytvorí sa priestor pre rôzne sociologické výskumy a vyhľadávanie v zoznamoch zaregistrovaných kandidátov. Naplní sa tak spoločenská objednávka, aby najmä vo voľbách do orgánov územnej samosprávy bolo možné nájsť všetkých kandidátov na jednom mieste.
+V súčasnosti vyhotovujú zoznam zaregistrovaných kandidátov príslušné volebné komisie zodpovedné za registráciu kandidátov a kandidátnych listín. Aplikačné problémy nastávajú najmä vo voľbách do orgánov samosprávy obcí. Vyskytovali sa rozdiely v údajoch na hlasovacom lístku a na zozname zaregistrovaných kandidátov a v dôsledku chýb na hlasovacích lístkoch bola potrebná výmena hlasovacích lístkov tesne pred voľbami, nezriedka aj v deň konania volieb pred otvorením volebných miestností a v najvážnejších prípadoch táto chybovosť mala za následok zrušenie výsledkov volieb. Chyby boli spôsobené potrebou prepisovania údajov, správnosť údajov na kandidátnej listine bolo možné overiť iba vizuálne, porovnaním údajov v občianskom preukaze, pričom táto kontrola vo viacerých prípadoch zlyhala. Vo voľbách do orgánov územnej samosprávy doposiaľ neexistuje jedno miesto, kde sa verejnosť môže oboznámiť s kandidátmi vo voľbách, ale informácie je potrebné dohľadávať na webových sídlach samosprávnych krajov, na webových sídlach obcí, prípadne na úradných tabuliach obce. Voliči mali pred voľbami do orgánov územnej samosprávy problémy získať údaje o kandidátoch v týchto voľbách.
+Register kandidátov a kandidátnych listín bude slúžiť ako zdroj pre tlač a distribúciu zoznamu zaregistrovaných kandidátov a hlasovacích lístkov. Údaje z registra budú zároveň poskytované Štatistickému úradu Slovenskej republiky na účely spracovania výsledkov volieb.
+Návrh zákona zároveň precizuje niektoré ustanovenia volebného zákona s cieľom ich náležitej a vykonateľnej aplikácie v praxi.
+Návrh zákona má negatívny, rozpočtovo zabezpečený vplyv na rozpočet verejnej správy, pozitívny vplyv na informatizáciu a pozitívne vplyvy na služby verejnej správy pre občana. Zákon nemá vplyv na limit verejných výdavkov, sociálne vplyvy, vplyv na podnikateľské prostredie, vplyvy na životné prostredie, ani na manželstvo, rodičovstvo a rodinu.
+Predložený návrh zákona je v súlade s Ústavou Slovenskej republiky, ústavnými zákonmi a nálezmi Ústavného súdu Slovenskej republiky, zákonmi, medzinárodnými zmluvami a inými medzinárodnými dokumentmi, ktorými je Slovenská republika viazaná, ako aj v súlade s právom Európskej únie.
+Z hľadiska obsahu navrhovaná právna úprava nie je predmetom vnútrokomunitárneho pripomienkového konania.
+Vzhľadom na potrebnú dĺžku legislatívneho procesu a dostatočnú legisvakanciu sa navrhuje účinnosť od 1. júna 2024. Prvýkrát by sa tento zákon aplikoval vo voľbách vyhlásených po nadobudnutí účinnosti tohto zákona. 
+Doložka vybraných vplyvov
+Základné údaje
+Názov materiálu
+Návrh zákona, ktorým sa mení a dopĺňa zákon č. 180/2014 Z. z. o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov v znení neskorších predpisov
+Predkladateľ (a spolupredkladateľ)
+Ministerstvo vnútra Slovenskej republiky
+Charakter predkladaného materiálu
+☐
+Materiál nelegislatívnej povahy
+☒
+Materiál legislatívnej povahy
+☐
+Transpozícia/ implementácia práva EÚ
+V prípade transpozície/implementácie uveďte zoznam transponovaných/implementovaných predpisov: -
+Termín začiatku a ukončenia PPK
+marec 2023
+Predpokladaný termín predloženia na pripomienkové konanie
+november 2023
+Predpokladaný termín začiatku a ukončenia ZP** 
+Predpokladaný termín predloženia na rokovanie vlády SR*
+december 2023
+Definovanie problému
+Uveďte základné problémy, ktoré sú dôvodom vypracovania predkladaného materiálu (dôvody majú presne poukázať na problém, ktorý existuje a je nutné ho predloženým materiálom riešiť).
+V súčasnosti je evidencia kandidátov a kandidátnych listín vykonávaná spôsobom, ktorý už naďalej nie je postačujúci. Evidencia kandidátov, kandidátnych listín a samotná evidencia zaregistrovaných kandidátov a zaregistrovaných kandidátnych listín nie je prehľadná, a preto je žiaduce vytvoriť jednotnú centralizovanú evidenciu kandidátov a kandidátnych listín pre rôzne druhy volieb. 
+Ciele a výsledný stav
+Uveďte hlavné ciele predkladaného materiálu (aký výsledný stav má byť prijatím materiálu dosiahnutý, pričom dosiahnutý stav musí byť odlišný od stavu popísaného v bode 2. Definovanie problému). 
+Hlavným cieľom navrhovaného zákona je vytvoriť jednotný informačný systém, Register kandidátov a kandidátnych listín (ďalej len „register“), prostredníctvom ktorého by sa vykonávala evidencia kandidátov a kandidátnych listín v jednotlivých voľbách. Register by tak obsahoval potrebné údaje o kandidátoch vo voľbách do Národnej rady Slovenskej republiky, vo voľbách prezidenta Slovenskej republiky, vo voľbách do Európskeho parlamentu, vo voľbách do orgánov samosprávnych krajov a vo voľbách do orgánov samosprávy obcí. Register bude vedený v elektronickej podobe, čím sa zabezpečí centralizácia predmetných údajov na jednom mieste, zvýši sa prehľadnosť a odstráni sa chybovosť na zoznamoch zaregistrovaných kandidátov a hlasovacích lístkoch. Údaje v ňom uvedené budú slúžiť ako zdroj pre tlač a distribúciu zoznamu zaregistrovaných kandidátov podľa politických strán a koalícií vo voľbách do Národnej rady Slovenskej republiky a vo voľbách do Európskeho parlamentu. Zároveň údaje uvedené v Registri budú slúžiť aj na vyhotovovanie originálu hlasovacieho lístka a na účely spracovania výsledkov volieb budú poskytované aj Štatistickému úradu Slovenskej republiky.
+Dotknuté subjekty
+Uveďte subjekty, ktorých sa zmeny predkladaného materiálu dotknú priamo aj nepriamo: 
+Ministerstvo vnútra Slovenskej republiky, Štatistický úrad Slovenskej republiky, voliči, kandidáti, volebné komisie, zapisovatelia volebných komisii, okresné úrady, samosprávne kraje a obce.
+Alternatívne riešenia
+Aké alternatívne riešenia vedúce k stanovenému cieľu boli identifikované a posudzované pre riešenie definovaného problému?
+Nulový variant - uveďte dôsledky, ku ktorým by došlo v prípade nevykonania úprav v predkladanom materiáli a alternatívne riešenia/spôsoby dosiahnutia cieľov uvedených v bode 3.
+V prípade neprijatia návrhu zákona by neprišlo k vytvoreniu Registra kandidátov a kandidátnych listín, nakoľko na jeho vytvorenie a uvedenie do praxe je nevyhnutná zmena volebného zákona. V takom prípade by evidencia kandidátov a kandidátnych listín nebola vedená v elektronickej podobe, čo by naďalej spôsobovalo jej neprehľadnosť a aplikačné problémy vyplývajúce z rozdielnosti údajov na hlasovacom lístku a na zozname zaregistrovaných kandidátov vyskytujúce sa najmä vo voľbách do orgánov samosprávy obcí. 
+Vykonávacie predpisy
+Predpokladá sa prijatie/zmena vykonávacích predpisov?
+☐ Áno
+☒ Nie
+Ak áno, uveďte ktoré oblasti budú nimi upravené, resp. ktorých vykonávacích predpisov sa zmena dotkne:
+Transpozícia/implementácia práva EÚ 
+Uveďte, či v predkladanom návrhu právneho predpisu dochádza ku goldplatingu podľa tabuľky zhody, resp. či ku goldplatingu dochádza pri implementácii práva EÚ. 
+ ☐ Áno ☒ Nie
+Ak áno, uveďte, ktorých vplyvov podľa bodu 9 sa goldplating týka: 
+Preskúmanie účelnosti
+Uveďte termín, kedy by malo dôjsť k preskúmaniu účinnosti a účelnosti predkladaného materiálu.
+Uveďte kritériá, na základe ktorých bude preskúmanie vykonané.
+Keďže účinnosť zákona sa navrhuje od 1. júna 2024 a prvýkrát bude informačný systém Register kandidátov a kandidátnych listín aplikovaný do praxe vo voľbách vyhlásených po 1. júni 2024, účelnosť navrhovaných zmien bude priebežne sledovaná a vyhodnotená v čase, kedy dôjde k prvej implementácii informačného systému, s najväčšou pravdepodobnosťou v prípade realizácie tzv. doplňujúcich volieb do orgánov územnej samosprávy obcí.
+* vyplniť iba v prípade, ak materiál nie je zahrnutý do Plánu práce vlády Slovenskej republiky alebo Plánu legislatívnych úloh vlády Slovenskej republiky. 
+** vyplniť iba v prípade, ak sa záverečné posúdenie vybraných vplyvov uskutočnilo v zmysle bodu 9.1. jednotnej metodiky.
+*** posudzovanie sa týka len zmien v I. a II. pilieri univerzálneho systému dôchodkového zabezpečenia s identifikova

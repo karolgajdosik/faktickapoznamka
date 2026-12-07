@@ -1,0 +1,54 @@
+# Dôvodová správa
+Dôvodová správa
+Všeobecná časť
+Ministerstvo financií Slovenskej republiky predkladá návrh zákona, ktorým sa mení a dopĺňa zákon č. 566/2001 Z.z. o cenných papieroch a investičných službách a o zmene a doplnení niektorých zákonov (zákon o cenných papieroch) v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (ďalej len „návrh zákona“).
+Cieľom návrhu zákona je:
+- implementácia článku 18 nariadenia Európskeho parlamentu a Rady (EÚ) 2022/858 z 30. mája 2022 o pilotnom režime pre trhové infraštruktúry založené na technológii distribuovanej databázy transakcií a o zmene nariadení (EÚ) č. 600/2014 a (EÚ) č. 909/2014 a smernice 2014/65/EÚ (Ú. v. EÚ L 151, 2.6.2022) (ďalej len „nariadenie o DLT), pričom sa rozširuje súbor finančných nástrojov aj o DLT finančné nástroje. Dôsledkom takejto úpravy sa bude súčasný regulačný mechanizmus pre finančné nástroje v plnej miere vzťahovať aj na DLT finančné nástroje,
+- ďalšie legislatívne úpravy vyplývajúce z aplikačnej praxe, ako napríklad poznatky súvisiace s implementáciou smernice Európskeho parlamentu a Rady 2014/65/EÚ z 15. mája 2014 o trhoch s finančnými nástrojmi, ktorou sa mení smernica 2002/92/ES a smernica 2011/61/EÚ (prepracované znenie) (Ú. v. EÚ L 173, 12.6.2014) v platnom znení, smernice Európskeho parlamentu a Rady (EÚ) 2019/1160 z 20. júna 2019, ktorou sa mení smernica 2009/65/ES a smernica 2011/61/EÚ, pokiaľ ide o cezhraničnú distribúciu podnikov kolektívneho investovania (Ú. v. EÚ L 188, 12.7.2019), smernice Európskeho parlamentu a Rady 2011/61/EÚ z 8. júna 2011 o správcoch alternatívnych investičných fondov a o zmene a doplnení smerníc 2003/41/ES a 2009/65/ES a nariadení (ES) č. 1060/2009 a (EÚ) č. 1095/2010 (Ú. v. EÚ L 174, 1.7.2011) v platnom znení a s formálnym zosúladením s delegovaným nariadením Komisie (EÚ) 2017/584 zo 14. júla 2016, ktorým sa dopĺňa smernica Európskeho parlamentu a Rady 2014/65/EÚ, pokiaľ ide o regulačné technické predpisy bližšie určujúce organizačné požiadavky na obchodné miesta (Ú. v. EÚ L 87, 31.3.2017). Taktiež riešenie zániku záložného práva v oblasti práva výkupu za účelom väčšej právnej istoty. Zároveň v nadväznosti na úpravu dlhopisov sa umožňuje burze obchodovať s cennými papiermi s nízkym rizikovým profilom, ktoré sa neobchodujú na regulovanom trhu alebo mnohostrannom obchodnom systéme organizovanom burzou,
+- riešenie úlohy C.24 z uznesenia vlády Slovenskej republiky č. 8 z 12. januára 2022 k Akčnému plánu boja proti legalizácii výnosov z trestnej činnosti, financovaniu terorizmu a financovaniu proliferácie zbraní hromadného ničenia s výhľadom do roku 2024, v rámci ktorej vyplýva Ministerstvu financií Slovenskej republiky v spolupráci s Ministerstvom vnútra Slovenskej republiky vykonať opatrenia na zníženie rizika v oblasti legalizácie výnosov z trestnej činnosti a financovania terorizmu pri emitovaní dlhopisov nevyžadujúcich predloženie prospektu takou právnickou osobou, ktorá nie je regulovaným subjektom alebo subjektom, ktorého akcie nie sú verejne obchodovateľné.
+Prijatie navrhovaného zákona nebude mať vplyv na rozpočet verejnej správy ani vplyv na podnikateľské prostredie. Návrh zákona nemá sociálne vplyvy, vplyvy na životné prostredie, na služby verejnej správy pre občana, na informatizáciu spoločnosti a nemá vplyvy ani na manželstvo, rodičovstvo a rodinu.
+Predložený návrh zákona je v súlade s Ústavou Slovenskej republiky, s ústavnými zákonmi, nálezmi ústavného súdu, inými zákonmi a ostatnými všeobecne záväznými právnymi predpismi Slovenskej republiky, s právom Európskej únie a s medzinárodnými zmluvami, ktorými je Slovenská republika viazaná.
+Doložka vybraných vplyvov
+Základné údaje
+Názov materiálu
+Návrh zákona, ktorým sa mení a dopĺňa zákon č. 566/2001 Z. z. o cenných papieroch a investičných službách a o zmene a doplnení niektorých zákonov (zákon o cenných papieroch) v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony 
+Predkladateľ (a spolupredkladateľ)
+Ministerstvo financií Slovenskej republiky
+Charakter predkladaného materiálu
+☐
+Materiál nelegislatívnej povahy
+☒
+Materiál legislatívnej povahy
+☒
+Transpozícia/ implementácia práva EÚ
+V prípade transpozície/implementácie uveďte zoznam transponovaných/implementovaných predpisov:
+Nariadenie Európskeho parlamentu a Rady (EÚ) 2022/858 z 30. mája 2022 o pilotnom režime pre trhové infraštruktúry založené na technológii distribuovanej databázy transakcií a o zmene nariadení (EÚ) č. 600/2014 a (EÚ) č. 909/2014 a smernice 2014/65/EÚ (čl. 18 – zmeny smernice 2014/65/EÚ)
+Termín začiatku a ukončenia PPK
+Predpokladaný termín predloženia na pripomienkové konanie
+August – September 2023
+Predpokladaný termín začiatku a ukončenia ZP** 
+Predpokladaný termín predloženia na rokovanie vlády SR*
+November – December 2023
+Definovanie problému
+Uveďte základné problémy, ktoré sú dôvodom vypracovania predkladaného materiálu (dôvody majú presne poukázať na problém, ktorý existuje a je nutné ho predloženým materiálom riešiť).
+Cieľom návrhu zákona je:
+- implementácia článku 18 nariadenia Európskeho parlamentu a Rady (EÚ) 2022/858 z 30. mája 2022 o pilotnom režime pre trhové infraštruktúry založené na technológii distribuovanej databázy transakcií a o zmene nariadení (EÚ) č. 600/2014 a (EÚ) č. 909/2014 a smernice 2014/65/EÚ (Ú. v. EÚ L 151, 2.6.2022) (ďalej len „nariadenie o DLT“), pričom sa rozširuje súbor finančných nástrojov aj o DLT finančné nástroje. Dôsledkom takejto úpravy sa bude súčasný regulačný mechanizmus pre finančné nástroje v plnej miere vzťahovať aj na DLT finančné nástroje,
+- - ďalšie legislatívne úpravy vyplývajúce z aplikačnej praxe, ako napríklad poznatky súvisiace s implementáciou smernice Európskeho parlamentu a Rady 2014/65/EÚ z 15. mája 2014 o trhoch s finančnými nástrojmi, ktorou sa mení smernica 2002/92/ES a smernica 2011/61/EÚ (prepracované znenie) (Ú. v. EÚ L 173, 12.6.2014) v platnom znení, smernice Európskeho parlamentu a Rady (EÚ) 2019/1160 z 20. júna 2019, ktorou sa mení smernica 2009/65/ES a smernica 2011/61/EÚ, pokiaľ ide o cezhraničnú distribúciu podnikov kolektívneho investovania (Ú. v. EÚ L 188, 12.7.2019) a smernice Európskeho parlamentu a Rady 2011/61/EÚ z 8. júna 2011 o správcoch alternatívnych investičných fondov a o zmene a doplnení smerníc 2003/41/ES a 2009/65/ES a nariadení (ES) č. 1060/2009 a (EÚ) č. 1095/2010 (Ú. v. EÚ L 174, 1.7.2011) v platnom znení,
+- formálne zosúladenie s delegovaným nariadením Komisie (EÚ) 2017/584 zo 14. júla 2016, ktorým sa dopĺňa smernica Európskeho parlamentu a Rady 2014/65/EÚ, pokiaľ ide o regulačné technické predpisy bližšie určujúce organizačné požiadavky na obchodné miesta (Ú. v. EÚ L 87, 31.3.2017),
+- riešenie úlohy C.24 z uznesenia vlády Slovenskej republiky č. 8 z 12. januára 2022 k Akčnému plánu boja proti legalizácii výnosov z trestnej činnosti, financovaniu terorizmu a financovaniu proliferácie zbraní hromadného ničenia s výhľadom do roku 2024, v rámci ktorej vyplýva Ministerstvu financií Slovenskej republiky v spolupráci s Ministerstvom vnútra Slovenskej republiky vykonať opatrenia na zníženie rizika v oblasti legalizácie výnosov z trestnej činnosti a financovania terorizmu pri emitovaní dlhopisov nevyžadujúcich predloženie prospektu takou právnickou osobou, ktorá nie je regulovaným subjektom alebo subjektom, ktorého akcie nie sú verejne obchodovateľné.
+Ciele a výsledný stav
+Uveďte hlavné ciele predkladaného materiálu (aký výsledný stav má byť prijatím materiálu dosiahnutý, pričom dosiahnutý stav musí byť odlišný od stavu popísaného v bode 2. Definovanie problému). 
+Cieľom implementácie čl. 18 nariadenia o DLT je posilnenie regulačného rámca v oblasti DLT. 
+Cieľom riešenia úlohy C. 24 uznesenia vlády Slovenskej republiky č. 8 a zároveň návrhu zákona je zníženie rizika v oblasti legalizácie výnosov z trestnej činnosti a financovania terorizmu.
+Dotknuté subjekty
+Uveďte subjekty, ktorých sa zmeny predkladaného materiálu dotknú priamo aj nepriamo: 
+banky (8),
+obchodníci s cennými papiermi (24)
+správcovské spoločnosti (28)
+podnikateľské subjekty so záujmom emitovať dlhopisy (počet týchto podnikateľských subjektov nie je možné v súčasnosti určiť)
+burza (1)
+Alternatívne riešenia
+Aké alternatívne riešenia vedúce k stanovenému cieľu boli identifikované a posudzované pre riešenie definovaného problému?
+Nulový variant - uveďte dôsledky, ku ktorým by došlo v prípade nevykonania úprav v predkladanom materiáli a alternatívne riešenia/spôsoby dosiahnutia cieľov uvedených v bode 3.
+Alternatívne riešenia v súvislosti so zmenou podoby dlhopisu neboli zvažované. Nulový variant znamená, že by nedošlo k zmene podoby dlhopisu a teda by bolo možné vydávať dlhopisy v listinnej a zaknihovanej podobe. Cieľom návrhu je zmena podoby emitovaných dlhopisov a to z dôvodu zníženia rizika v oblasti legalizácie výnosov z trestnej činnosti a financovania terorizmu. 
+Alternatívne riešenia pri implementácii čl. 18 nariadenia o DLT neboli zvažované. Nulový variant nie je možné realizovať, nakoľko ide o transpozíciu smernice – zmeny

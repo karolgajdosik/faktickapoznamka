@@ -4,8 +4,90 @@
  "bills": [],
  "amendments": [],
  "interpellations": [],
- "trips": [],
- "offices": [],
- "declaration": null,
- "at": "2026-12-07T20:35:50+00:00"
+ "trips": [
+  {
+   "from": "2026-03-04",
+   "to": "2026-03-05",
+   "desc": "Brusel- Poslankyňa NR SR Zuzana Plevíková sa zúčastní na Medziparlamentnom zasadnutí na tému „Práva žien a demokracia: boj so stereotypom, dezinformáciám a násiliu v digitálnom veku “ v Belgicku."
+  },
+  {
+   "from": "2025-11-08",
+   "to": "2025-11-17",
+   "desc": "Peking, Xian, Chongqing- Poslankyňa NR SR Zuzana Plevíková a poslanci NR SR Marián Kéry, Michal Lukša, Michal Stuška, Karol Farkašovský, Dušan Tittel, Michal Bartek, Richard Eliáš, Dávid Demečko, Ivan Ševčík a Igor Janckulík sa zúčastnia na pracovnej návšteve v Čínskej ľudovej republike."
+  },
+  {
+   "from": "2025-11-03",
+   "to": "2025-11-04",
+   "desc": "Brusel- Poslankyňa NR SR Zuzana Plevíková a poslanec NR SR Gábor Grendel sa zúčastnia na Stretnutí parlamentnej skupiny Europol v Belgickom kráľovstve."
+  },
+  {
+   "from": "2025-10-10",
+   "to": "2025-10-13",
+   "desc": "Ľubľana- Poslanec NR SR Tomáš Valášek a poslankyňa Zuzana Plevíková sa zúčastnia na NATO 71st Annual Session v Slovinsku."
+  },
+  {
+   "from": "2025-09-01",
+   "to": "2025-09-06",
+   "desc": "Japonsko - Predseda NR SR Richard Raši, podpredseda NR SR Peter Žiga a poslanci NR SR Róbert Puci, Marián Kéry, Karol Farkašovský, Igor Janckulík, Zuzana Plevíková, Andrea Szabóová, Ivan Štefunko, Marián Viskupič a Michal Stuška sa zúčastnia pracovnej návštevy predsedu NR SR Richarda Rašiho v Japonsku."
+  },
+  {
+   "from": "2025-05-21",
+   "to": "2025-05-27",
+   "desc": "Dayton- Poslanec NR SR Tomáš Valášek a poslankyňa NR SR Zuzana Plevíková sa zúčastnia na Jarnom zasadnutí PZ NATO v Spojených Štátoch Amerických."
+  },
+  {
+   "from": "2025-02-23",
+   "to": "2025-02-24",
+   "desc": "Varšava- Poslanec NR SR Gábor Grendel a poslankyňa NR SR Zuzana Plevíková sa zúčastnia na Stretnutí Spojenej parlamentnej skupiny EUROPOL v Poľskej republike."
+  },
+  {
+   "from": "2024-12-02",
+   "to": "2024-12-02",
+   "desc": "Brusel - Poslankyňa NR SR Zuzana Plevíková sa zúčastní na Medziparlamentnej konferencii \"Vývoj EUROJUST agentúr v EÚ\" v Belgicku."
+  },
+  {
+   "from": "2024-11-11",
+   "to": "2024-11-12",
+   "desc": "Brusel - Poslankyne NR SR Beáta Jurík a Zuzana Plevíková sa zúčastnia na Stretnutí parlamentnej skupiny Europol v Belgicku."
+  },
+  {
+   "from": "2024-10-13",
+   "to": "2024-10-15",
+   "desc": "Brusel - Poslankyňa NR SR Zuzana Plevíková a poslanci NR SR Gábor Grendel, Juraj Krúpa a Dávid Demečko sa zúčastnina Návšteve sídla NATO v Belgicku."
+  },
+  {
+   "from": "2024-02-18",
+   "to": "2024-02-19",
+   "desc": "Brusel, Gent - Poslankyňa NR SR Zuzana Plevíková sa zúčastní na Stretnutí parlamentnej skupiny Europol v Belgicku."
+  }
+ ],
+ "offices": [
+  "ondrej Kvak a spol., Fraňa Kráľa 2771/9, Nové Mesto nad Váhom",
+  "STOGAT s.r.o., Nám. M. R. Štefánika č. 2030/20, Myjava"
+ ],
+ "declaration": {
+  "year": 2025,
+  "filed": "k 30. aprílu",
+  "function": "poslanec Národnej rady Slovenskej republiky",
+  "incomePublic": 51222,
+  "incomeOther": 0,
+  "employment": "nevykonávam",
+  "business": "nevykonávam",
+  "roles": [],
+  "realEstateCount": 2,
+  "realEstateKinds": {
+   "Zastavaná plocha a nádvorie": 1,
+   "Byt v bytovom dome": 1
+  },
+  "movablesCount": 1,
+  "movables": [
+   "Osobný automobil"
+  ],
+  "rights": [],
+  "obligations": [
+   "Hypotekárny úver"
+  ],
+  "userId": "Zuzana.Plevikova"
+ },
+ "at": "2026-12-07T21:21:12+00:00"
 }
