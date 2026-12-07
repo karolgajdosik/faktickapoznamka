@@ -1,0 +1,52 @@
+# Dôvodová správa
+Dôvodová správa
+Všeobecná časť 
+Návrh zákona o niektorých povinnostiach a oprávneniach v oblasti kryptoaktív a o zmene a doplnení niektorých zákonov (ďalej len „návrh zákona“) je v prvom rade implementáciou niektorých ustanovení nariadenia Európskeho parlamentu a Rady (EÚ) 2023/1114 z 31. mája 2023 o trhoch s kryptoaktívami a o zmene nariadení (EÚ) č. 1093/2010 a (EÚ) č. 1095/2010 a smerníc 2013/36/EÚ a (EÚ) 2019/1937 (Ú. v. EÚ L 150, 9.6.2023) v platnom znení (ďalej len „nariadenie MiCA“). 
+Nariadenie MiCA je prvým európskym komplexným harmonizovaným rámcom pre trhy s kryptoaktívami, ktorým sa upravuje ponúkanie kryptoaktív verejnosti, stanovujú sa osobitné pravidlá pre kryptoaktíva a súvisiace služby a činnosti. Poskytovatelia služieb súvisiacich s kryptoaktívami budú po novom licencovanými subjektami. 
+Verejná ponuka kryptoaktív a ich prijatie na obchodovanie na obchodnej platforme nie sú v súčasnosti v slovenskom právnom poriadku špeciálne regulované. Takisto aj poskytovanie služieb súvisiacich s kryptoaktívami je regulované len veľmi okrajovo. Momentálne je poskytovanie služieb zmenárne virtuálnej meny a poskytovanie služieb peňaženky virtuálnej meny viazanou živnosťou podľa prílohy č. 2 zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov. Osoby poskytujúce tieto služby sú potom povinnými osobami podľa § 5 ods. 1 písm. o) a p) zákona č. 297/2008 Z. z. o ochrane pred legalizáciou príjmov z trestnej činnosti a o ochrane pred financovaním terorizmu a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+Hoci nariadenie MiCA bude priamo účinné, návrh zákona obsahuje niektoré ustanovenia, ktoré sú nevyhnutné k harmonizácii slovenského právneho poriadku s týmto nariadením. Je napríklad potrebné ustanoviť orgán dohľadu, ktorý bude dohliadať na dodržiavanie ustanovených povinností podľa nariadenia MiCA. Týmto príslušným orgánom s potrebnými právomocami bude Národná banka Slovenska, ktorá bude v súlade s nariadením MiCA oprávnená udeľovať povolenie emitentom tokenov naviazaných na aktíva a poskytovateľom služieb kryptoaktív. Národná banka Slovenska bude tiež oprávnená udeľovať sankcie za porušenie povinností vyplývajúcich z nariadenia MiCA. Cieľom niektorých ďalších ustanovení návrhu zákona týkajúcich sa napríklad rezervy aktív vydavateľov tokenov naviazaných na aktíva alebo tokenov elektronických peňazí je hladká aplikácia nariadenia MiCA v Slovenskej republike. 
+Súčasťou návrhu zákona budú aj novely ďalších zákonov súvisiace s implementáciou nariadenia MiCA, ďalej úpravy súvisiace so spresnením transpozície smerníc v oblasti bankovníctva a platobných služieb, ako aj legislatívne úpravy spočívajúce v spresnení niektorých platných ustanovení s cieľom reagovať na poznatky a skúsenosti z aplikačnej praxe. 
+Prijatie navrhovaného zákona bude mať negatívny vplyv na rozpočet verejnej správy, bude mať pozitívne aj negatívne vplyvy na podnikateľské prostredie a pozitívne vplyvy na informatizáciu spoločnosti. Návrh zákona nemá sociálne vplyvy, vplyvy na životné prostredie, na služby verejnej správy pre občana a nemá vplyvy na manželstvo, rodičovstvo a rodinu.
+Predložený návrh zákona je v súlade s Ústavou Slovenskej republiky, s ústavnými zákonmi, nálezmi ústavného súdu, inými zákonmi a ostatnými všeobecne záväznými právnymi predpismi Slovenskej republiky, s právom Európskej únie a s medzinárodnými zmluvami a inými medzinárodnými dokumentmi, ktorými je Slovenská republika viazaná.
+Doložka vybraných vplyvov
+Základné údaje
+Názov materiálu
+Návrh zákona o niektorých povinnostiach a oprávneniach v oblasti kryptoaktív a o zmene a doplnení niektorých zákonov
+Predkladateľ (a spolupredkladateľ)
+Vláda Slovenskej republiky
+Charakter predkladaného materiálu
+☐
+Materiál nelegislatívnej povahy
+☒
+Materiál legislatívnej povahy
+☒
+Transpozícia/ implementácia práva EÚ
+V prípade transpozície/implementácie uveďte zoznam transponovaných/implementovaných predpisov:
+Implementácia niektorých ustanovení nariadenia Európskeho parlamentu a Rady (EÚ) 2023/1114 z 31. mája 2023 o trhoch s kryptoaktívami a o zmene nariadení (EÚ) č. 1093/2010 a (EÚ) č. 1095/2010 a smerníc 2013/36/EÚ a (EÚ) 2019/1937 (ďalej len „nariadenie MiCA“),
+transpozícia čl. 146 nariadenia MiCA, ktorým sa novelizuje smernica 2013/36/EÚ z 26. júna 2013 o prístupe k činnosti úverových inštitúcií a prudenciálnom dohľade nad úverovými inštitúciami, o zmene smernice 2002/87/ES a o zrušení smerníc 2006/48/ES a 2006/49/ES,
+spresnenie transpozície čl. 62 smernice Európskeho parlamentu a Rady (EÚ) 2019/2034 z 27. novembra 2019 o prudenciálnom dohľade nad investičnými spoločnosťami a o zmene smerníc 2002/87/ES, 2009/65/ES, 2011/61/ES, 2013/36/EÚ, 2014/59/EÚ a 2014/65/EÚ,
+spresnenie transpozície smernice Európskeho parlamentu a Rady (EÚ) 2019/878 z 20. mája 2019, ktorou sa mení smernica 2013/36/EÚ, pokiaľ ide o oslobodené subjekty, finančné holdingové spoločnosti, zmiešané finančné holdingové spoločnosti, odmeňovanie, opatrenia a právomoci v oblasti dohľadu a opatrenia na zachovanie kapitálu,
+spresnenie transpozície niektorých ustanovení smernice Európskeho parlamentu a Rady (EÚ) 2015/2366 z 25. novembra 2015 o platobných službách na vnútornom trhu, ktorou sa menia smernice 2002/65/ES, 2009/110/ES a 2013/36/EÚ a nariadenie (EÚ) č. 1093/2010 a ktorou sa zrušuje smernica 2007/64/ES v platnom znení,
+spresnenie transpozície niektorých ustanovení smernice Európskeho parlamentu a Rady 2013/36/EÚ z 26. júna 2013 o prístupe k činnosti úverových inštitúcií a prudenciálnom dohľade nad úverovými inštitúciami, o zmene smernice 2002/87/ES a o zrušení smerníc 2006/48/ES a 2006/49/ES,
+spresnenie transpozície niektorých ustanovení smernice Európskeho parlamentu a Rady 2009/110/ES zo 16. septembra 2009 o začatí a vykonávaní činností a dohľade nad obozretným podnikaním inštitúcií elektronického peňažníctva, ktorou sa menia a dopĺňajú smernice 2005/60/ES a 2006/48/ES a zrušuje smernica 2000/46/ES v platnom znení,
+spresnenie transpozície niektorých ustanovení smernice 2001/24/ES Európskeho parlamentu a Rady zo 4. apríla 2001 o reorganizácii a likvidácii úverových inštitúcií. 
+Termín začiatku a ukončenia PPK
+7. 2. 2024 – 16. 2. 2024
+Predpokladaný termín predloženia na pripomienkové konanie
+február 2024
+Predpokladaný termín začiatku a ukončenia ZP** 
+Predpokladaný termín predloženia na rokovanie vlády SR*
+Definovanie problému
+Uveďte základné problémy, ktoré sú dôvodom vypracovania predkladaného materiálu (dôvody majú presne poukázať na problém, ktorý existuje a je nutné ho predloženým materiálom riešiť).
+Navrhovaná právna úprava reaguje na prijatie nariadenia MiCA. Hoci je toto nariadenie priamo účinné, niektoré jeho ustanovenia musia byť implementované do slovenského právneho poriadku prostredníctvom tohto návrhu zákona, aby sa dosiahla hladká aplikácia nariadenia MiCA v Slovenskej republike. Týka sa to napríklad určenia orgánu dohľadu, ktorý bude vykonávať dohľad nad dodržiavaním ustanovení nariadenia MiCA. Týmto orgánom je Národná banka Slovenska, ktorá bude oprávnená udeľovať povolenia verejne ponúkať tokeny naviazané na aktíva a žiadať o ich prijatie na obchodovanie, udeľovať povolenie poskytovateľom služieb kryptoaktív. 
+Návrh zákona obsahuje aj novely ďalších zákonov súvisiace s implementáciou nariadenia MiCA, ďalej úpravy súvisiace so spresnením transpozície smerníc v oblasti bankovníctva a platobných služieb, ako aj legislatívne úpravy spočívajúce v spresnení niektorých platných ustanovení s cieľom reagovať na poznatky a skúsenosti z aplikačnej praxe. 
+Ciele a výsledný stav
+Uveďte hlavné ciele predkladaného materiálu (aký výsledný stav má byť prijatím materiálu dosiahnutý, pričom dosiahnutý stav musí byť odlišný od stavu popísaného v bode 2. Definovanie problému). 
+Hlavným cieľom návrhu je adaptovať slovenský právny poriadok na priamo účinné nariadenie MiCA. Táto povinnosť Slovenskej republiky vyplýva z jej členstva v Európskej únii. 
+Dotknuté subjekty
+Uveďte subjekty, ktorých sa zmeny predkladaného materiálu dotknú priamo aj nepriamo: 
+Národná banka Slovenska, banky a pobočky zahraničných bánk na Slovensku, inštitúcie elektronických peňazí na Slovensku a iné finančné subjekty, ktoré budú oprávnené poskytovať služby kryptoaktív podľa nariadenia MiCA, osoby oprávnené poskytovať služby zmenárne virtuálnej meny alebo služby peňaženky virtuálnej meny. Zmeny v čl. XI sa dotknú aj platobných inštitúcií, limitovaných poskytovateľov, poskytovateľov platobných služieb v obmedzenom rozsahu a inštitúcií elektronických peňazí v obmedzenom rozsahu.
+Alternatívne riešenia
+Aké alternatívne riešenia vedúce k stanovenému cieľu boli identifikované a posudzované pre riešenie definovaného problému?
+Nulový variant - uveďte dôsledky, ku ktorým by došlo v prípade nevykonania úprav v predkladanom materiáli a alternatívne riešenia/spôsoby dosiahnutia cieľov uvedených v bode 3.
+Nulovým variantom je neimplementovanie nariadenia MiCA a netransponovanie čl. 146 nariadenia MiCA, ktorým sa novelizuj

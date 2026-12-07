@@ -183,6 +183,14 @@
     "2026-11-17"
    ],
    "reason": "iný dôvod (Osobné dôvody)"
+  },
+  {
+   "from": "2026-11-27",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti)"
   }
  ],
  "bills": [
@@ -430,7 +438,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh poslandov Národnej rady Slovenskej Republiky Vladimíra LEDECKÉHO a Vladimíry MARCINKOVEJ na vydanie zákona, ktorým sa dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy v znení neskorších predpisov",
+   "title": "Návrh poslancov Národnej rady Slovenskej Republiky Vladimíra LEDECKÉHO a Vladimíry MARCINKOVEJ na vydanie zákona, ktorým sa dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy v znení neskorších predpisov",
    "tlac": "1216",
    "state": "Uzavretá úloha",
    "delivered": "2026-03-18",
@@ -1252,5 +1260,5 @@
   ],
   "userId": "Vladimír.Ledecký"
  },
- "at": "2026-11-26T00:11:34+00:00"
+ "at": "2026-12-07T12:34:47+00:00"
 }
