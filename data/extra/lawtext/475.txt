@@ -1,0 +1,83 @@
+# Dôvodová správa
+Dôvodová správa
+Všeobecná časť
+Predkladá sa návrh zákona, ktorým sa mení a dopĺňa zákon č. 580/2004 Z. z. o zdravotnom poistení a o zmene a doplnení zákona č. 95/2002 Z. z. o poisťovníctve a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (ďalej len „návrh zákona“), ktorého predloženie vyplýva zo schváleného legislatívneho plánu úloh vlády SR – úloha č. 16 na mesiac september 2024. Napĺňa aj úlohy z Programového vyhlásenia vlády SR, podľa ktorého treba posilniť dohľadovú úlohu Úradu pre dohľad nad zdravotnou starostlivosťou. 
+Navrhovaná právna úprava rieši viaceré oblasti, týkajúce sa systému verejného zdravotného poistenia, činnosti zdravotných poisťovní a Úradu pre dohľad nad zdravotnou starostlivosťou.
+Vo vzťahu k zákonu o zdravotnom poistení má návrh zákona za cieľ predovšetkým upraviť a ďalej kultivovať proces prerozdelenia poistného, vyriešiť problematiku osôb v extrémne vysokom veku evidovaných v Centrálnom registri poistencov (problém tzv. „mŕtvych duší“), vznik a zánik verejného zdravotného poistenia v špecifických prípadoch podľa podnetov z aplikačnej praxe, znížiť administratívnu záťaž zamestnávateľov pri vykazovaní údajov o poistencoch a vyriešiť ďalšie problematické oblasti v súlade s podnetmi z aplikačnej praxe výkonu verejného zdravotného poistenia.
+Vo vzťahu k činnosti Úradu pre dohľad nad zdravotnou starostlivosťou má návrh zákona za cieľ implementovať do legislatívy projekt ePrehliadky, zjednodušiť administratívu pri vydávaní povolení na výkon činnosti obhliadky mŕtvych tiel a upraviť proces ukončovania platnosti kódov poskytovateľov.
+Vo vzťahu k poskytovaniu zdravotnej starostlivosti návrh zákona zabezpečuje legislatívnu oporu pre úhradu nákladov odberu orgánov, tkanív a buniek po úmrtí. Návrh tiež zabezpečuje prístup chudobou ohrozených skupín obyvateľstva, ktoré sú dlžníkmi alebo osobami bez domova k všeobecnej starostlivosti a ošetrovateľskej starostlivosti poskytovanej prostredníctvom agentúry domácej ošetrovateľskej starostlivosti. Zároveň má návrh zákona poskytnúť legislatívnu oporu pre zverejňovanie metodík v prípade, ak dôjde k prepočtu DRG úhradového mechanizmu.
+Prijatie predloženého návrhu zákona má mať pozitívny vplyv na rozpočet verejnej správy, pozitívny sociálny vplyv, nebude mať vplyv na podnikateľské prostredie, životné prostredie, informatizáciu spoločnosti, vplyv na služby verejnej správy pre občana, ani vplyv na manželstvo, rodičovstvo a rodinu.
+Návrh zákona je v súlade s Ústavou Slovenskej republiky, ústavnými zákonmi a nálezmi Ústavného súdu Slovenskej republiky, zákonmi Slovenskej republiky a ostatnými všeobecne záväznými právnymi predpismi, medzinárodnými zmluvami a inými medzinárodnými dokumentmi, ktorými je Slovenská republika viazaná, ako aj s právne záväznými aktmi Európskej únie.
+Doložka vybraných vplyvov
+Základné údaje
+Názov materiálu
+Návrh zákona, ktorým sa mení a dopĺňa zákon č. 580/2004 Z. z. o zdravotnom poistení a o zmene a doplnení zákona č. 95/2002 Z. z. o poisťovníctve a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony
+Predkladateľ (a spolupredkladateľ)
+vláda Slovenskej republiky
+Charakter predkladaného materiálu
+☐
+Materiál nelegislatívnej povahy
+☒
+Materiál legislatívnej povahy
+☐
+Transpozícia/ implementácia práva EÚ
+V prípade transpozície/implementácie uveďte zoznam transponovaných/implementovaných predpisov:
+Termín začiatku a ukončenia PPK
+23. 5. 2024 – 31. 5. 2024
+Predpokladaný termín predloženia na pripomienkové konanie
+jún 2024
+Predpokladaný termín začiatku a ukončenia ZP** 
+Predpokladaný termín predloženia na rokovanie vlády SR*
+Definovanie problému
+Zo súčasne nastavenej právnej úpravy vznikajú rôzne problémy v aplikačnej praxi, pre odstránenie ktorých je nevyhnutná zmena legislatívy. Pri zhodnotení súčasného stavu, týkajúceho sa oblastí, ktoré sú predmetom právnej úpravy, je možné skonštatovať, že tieto oblasti nie sú v súčasnom znení zákona popísané detailne, prípadne z nových poznatkov a podnetov z aplikačnej praxe vyplýva nutnosť zmeny a podrobnejšieho popisu týchto oblastí. 
+Oblasť vzniku a zániku verejného zdravotného poistenia:
+v Centrálnom registri poistencov sú evidované osoby v extrémne vysokom veku, ktoré nečerpajú zdravotnú starostlivosť, nie je evidovaná komunikácia s týmito osobami a je možné reálne predpokladať, že tieto osoby už nežijú, avšak príslušné orgány v SR nemajú k dispozícii informáciu o ich úmrtí (napr. z dôvodu ich predchádzajúceho odchodu do cudziny),
+nie je vyriešený vznik verejného zdravotného poistenia pre deti narodené v cudzine, ktorým sa následne poskytuje starostlivosť v zariadení, v ktorom sú umiestnené na základe rozhodnutia súdu,
+spätný vznik a zánik účasti na verejnom zdravotnom poistení na základe dodatočne predloženej informácie o výkone ekonomickej činnosti v inom členskom štáte,
+Oblasť prerozdelenia poistného:
+je potrebné detailnejšie zadefinovať pojmy pri výkone prerozdelenia (priemerné dodatočné náklady, celkové dodatočné náklady,...), dátumy pre odosielanie údajov, identifikáciu záznamov,
+zavedenie nového parametra v procese prerozdelenia – nadmerné prepoistenie.
+Oblasť vykazovania poistného:
+zamestnávateľ má povinnosť vykazovať do zdravotnej poisťovne informáciu o prvých 10 dňoch PN, pričom po zavedení elektronickej PN je tento údaj poskytovaný od lekára priamo do NCZI.
+Oblasť poskytovania zdravotnej starostlivosti:
+verejné zdravotné poistenie zaniká smrťou, teda úhrada nákladov prípadného odberu orgánov, tkanív a buniek po úmrtí je značne problematická,
+chudobou ohrozené skupiny obyvateľstva, ktoré sú dlžníkmi alebo bezdomovcami nemajú prístup k všeobecnej starostlivosti a ošetrovateľskej starostlivosti poskytovanej prostredníctvom agentúry domácej ošetrovateľskej starostlivosti.
+Oblasť činnosti zdravotnej poisťovne:
+potreba presnejšie dodefinovať jednotlivé ekonomické pojmy pri vykazovaní údajov zo strany zdravotnej poisťovne,
+Oblasť vydávania povolení pre poskytovateľov:
+náročná administratíva pri vydávaní povolenia na výkon činnosti obhliadok mŕtvych tiel,
+projekt ePrehliadky,
+chýbajúci detailný popis pri ukončovaní platnosti kódov poskytovateľov,
+Oblasť úhradových mechanizmov:
+nie sú zverejnené metodiky pre prepočet DRG úhradového mechanizmu.
+Ciele a výsledný stav
+Oblasť vzniku a zániku verejného zdravotného poistenia:
+vyriešiť problém s evidenciou poistencov v extrémne vysokom veku,
+zabezpečiť vznik verejného zdravotného poistenia pre deti narodené v cudzine, ktorým sa následne poskytuje starostlivosť v zariadení, v ktorom sú umiestnené na základe rozhodnutia súdu,
+zjednodušiť realizáciu spätného vzniku a zániku účasti na verejnom zdravotnom poistení na základe dodatočne predloženej informácie o výkone ekonomickej činnosti v inom členskom štáte,
+Oblasť prerozdeľovania poistného:
+zadefinovať pojmy pri výkone prerozdelenia (priemerné dodatočné náklady, celkové dodatočné náklady,...), dátumy pre odosielanie údajov, identifikáciu záznamov,
+cestou parametra pre nadmerné prepoistenie eliminovať príliš časté zmeny zdravotnej poisťovne.
+Oblasť vykazovania poistného:
+zabezpečiť výmenu údajov o elektronickej PN priamo medzi NCZI a zdravotnou poisťovňou.
+Oblasť poskytovania zdravotnej starostlivosti:
+zabezpečiť úhradu nákladov prípadného odberu orgánov, tkanív a buniek po úmrtí z verejného zdravotného poistenia,
+zabezpečiť prístup chudobou ohrozených skupín obyvateľstva, ktoré sú dlžníkmi alebo bezdomovcami k všeobecnej starostlivosti a ošetrovateľskej starostlivosti poskytovanej prostredníctvom agentúry domácej ošetrovateľskej starostlivosti.
+Oblasť činnosti zdravotnej poisťovne:
+jednoznačne stanoviť ekonomické pojmy pri vykazovaní údajov zo strany zdravotnej poisťovne,
+Oblasť vydávania povolení pre poskytovateľov:
+implementovať projekt ePrehliadky do legislatívy,
+ustanoviť postup pri ukončovaní platnosti kódov poskytovateľov,
+Oblasť úhradových mechanizmov:
+zabezpečiť zverejnenie metodík pre prepočet DRG úhradového mechanizmu
+Dotknuté subjekty
+Ministerstvo zdravotníctva SR, Úrad pre dohľad nad zdravotnou starostlivosťou, zdravotné poisťovne, platitelia poistného, poistenci verejného zdravotného poistenia, poskytovatelia zdravotnej starostlivosti.
+Alternatívne riešenia
+Nie sú.
+popis nulového variantu: 
+Oblasť vzniku a zániku verejného zdravotného poistenia:
+v Centrálnom registri poistencov budú naďalej evidované osoby v extrémne vysokom veku, ktoré budú skresľovať údaje evidované v CRP,
+naďalej bude problematický vznik verejného zdravotného poistenia pre deti narodené v cudzine, ktorým sa následne poskytuje starostlivosť v zariadení, v ktorom sú umiestnené na základe rozhodnutia súdu,
+spätný vznik a zánik účasti na verejnom zdravotnom poistení na základe dodatočne predloženej informácie o výkone ekonomickej činnosti v inom členskom štáte bude musieť byť naďalej realizovaný prostredníctvom podávania spätných prihlášok a odhlášok,
+Oblasť prerozdelenia poistného:
+môžu vznikať aplikačné problémy pri výkone 

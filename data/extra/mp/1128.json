@@ -45,6 +45,15 @@
  ],
  "bills": [
   {
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Michala ŠIMEČKU, Lucie PLAVÁKOVEJ a Gréty GREGOROVEJ na prijatie uznesenia Národnej rady Slovenskej republiky k Medzinárodnému dňu boja proti násiliu na ženách",
+   "tlac": "1594",
+   "state": "Rozhodnutie predsedu NR SR",
+   "delivered": "2026-11-25",
+   "approved": null,
+   "sponsors": "G. Gregorová, B. Jurík, L. Plaváková, M. Šimečka",
+   "category": "Iný typ"
+  },
+  {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Jurajovi BLANÁROVI, poverenému riadením Ministerstva zahraničných vecí a európskych záležitostí Slovenskej republiky",
    "tlac": "1589",
    "state": "Rokovanie NR SR",
@@ -684,7 +693,7 @@
    "category": "Iný typ"
   },
   {
-   "title": "Návrh poslankýň Narodnej rady Slovenskej republiky Beaty JURÍK, Lucie PLAVÁKOVEJ a Zuzany ŠTEVULOVEJ na vydanie zákona o pomoci osobám zažívajúcim násilie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "title": "Návrh poslankýň Národnej rady Slovenskej republiky Beaty JURÍK, Lucie PLAVÁKOVEJ a Zuzany ŠTEVULOVEJ na vydanie zákona o pomoci osobám zažívajúcim násilie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
    "tlac": "624",
    "state": "Uzavretá úloha",
    "delivered": "2024-11-26",
@@ -874,6 +883,42 @@
   }
  ],
  "amendments": [
+  {
+   "date": "2026-11-26",
+   "by": "Plaváková, Lucia",
+   "tlac": "1439",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4635"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "Plaváková, Lucia",
+   "tlac": "1439",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4636"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "Plaváková, Lucia",
+   "tlac": "1439",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4637"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "Plaváková, Lucia",
+   "tlac": "1439",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4638"
+  },
   {
    "date": "2026-05-28",
    "by": "Jurík, Beáta",
@@ -1220,5 +1265,5 @@
   ],
   "userId": "Beata.Jurik"
  },
- "at": "2026-11-25T23:50:08+00:00"
+ "at": "2026-12-07T05:38:57+00:00"
 }

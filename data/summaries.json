@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-06": 44
+"2026-12-07": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -796,5 +796,53 @@
 "20261202174354-kolikova-maria": {
 "s": "Rečníčka kritizuje vládnú koalíciu za to, že presadzuje prezumpciu neviny, ktorá môže obmedziť slobodu prejavu. Navrhuje, aby médiá mohli otvorene informovať o trestných konaniach politikov bez strachu zo šikany. Tvrdí, že ak sa médiá budú báť informovať, môže to viesť k koncu demokracie a slobody prejavu.",
 "at": "2026-12-06"
+},
+"20261202104718-stohlova-tamara": {
+"s": "Rečníčka kritizuje postup pripravovania zákona a tvrdí, že by bolo lepšie, keby sa podobné veci riešili už vo výbore. Navrhuje, aby sa využil trvalý režim vyňatia pôdy, ktorý existuje v zákone, a pýta sa, prečo je potrebná nová zmena.",
+"at": "2026-12-07"
+},
+"20261202103823-kvorka-jan": {
+"s": "Rečník tvrdí, že predložený návrh zákona o Slovenskej lesníckej komore predstavuje jednu z najvýznamnejších zmien organizácie výkonu odborných činností v lesnom hospodárstve. Navrhuje, aby sa zásadne zmenilo postavenie Slovenskej lesníckej komory a zaviedlo povinné členstvo držiteľov osvedčení odbornej spôsobilosti. Rečník kritizuje obavy niektorých vlastníkov a obhospodarovateľov lesa, že návrh neprimerane zasahuje do ich práv, a pýta sa, či tieto obavy nie sú neopodstatnené.",
+"at": "2026-12-07"
+},
+"20261202103422-procko-jozef": {
+"s": "Rečník kritizuje situáciu a pýta sa, prečo bol spomínaný pán Stredák. Navrhuje, aby sa pozrelo na jeho rodinné väzby a majetkové pomery, ktoré boli zistené z médií. Tvrdí, že Stredák má za ušami a riadne, a podporuje pána Hlinu v jeho názore, že mnoho informácií o poslancoch smeruje do Nitry.",
+"at": "2026-12-07"
+},
+"20261202101755-hlina-alojz": {
+"s": "Rečník kritizuje návrh zákona o lesníckej komore a tvrdí, že je protiústavný. Navrhuje, aby sa zmenil spôsob volby členov komory, aby sa zabezpečila legitimita tohto orgánu. Pýta sa, prečo sa nepodobné lesnícke komory nachádzajú v okolitých krajinách, ako sú Poľsko, Česko, Rakúsko a Maďarsko.",
+"at": "2026-12-07"
+},
+"20261202101551-stohlova-tamara": {
+"s": "Rečníčka kritizuje predkladateľa pozmeňujúceho návrhu, že nepredstavil žiadnu podstatnú argumentáciu a zdôvodnenie svojho návrhu. Navrhuje, aby sa predkladateľi legislatívy aspoň základne zorientovali v tom, čo predkladajú, a mohli to odprezentovať. Pýta sa, či je možné, aby sa niekto takto správal a potom sa hádal, že na to niekto poukazuje.",
+"at": "2026-12-07"
+},
+"20261202101314-procko-jozef": {
+"s": "Rečník tvrdí, že sa musí zastať pana Kvorku, ktorý mal právo na svoj názor. Navrhuje, aby sa poslanci zaoberali argumentmi, kritizuje však aroganciu niektorých poslancov, ktorí sa podľa neho správajú, ako keby mali neobmedzenú moc. Pýta sa, či sa vôbec zaujímajú o argumenty iných poslancov.",
+"at": "2026-12-07"
+},
+"20261202095752-stohlova-tamara": {
+"s": "Rečníčka kritizuje navrhnutú zmenu zákona o lesoch, ktorú považuje za vianočný darček pre niekoho. Navrhuje, aby sa zmena režimu využívania lesov na iný účel neprijímala, pretože by to mohlo viesť k negatívnym dopadom na lesnú komunitu. Pýta sa, prečo sa táto zmena robí práve teraz a či nie je na objednávku niekoho.",
+"at": "2026-12-07"
+},
+"20261202095339-sakova-denisa": {
+"s": "Rečníčka tvrdí, že systém výziev pre nižšiu energetickej náročnosť je neprehľadný. Navrhuje, aby sa pozrel na obdobie rokov 2020 – 2023, kedy sa riešil plán obnovy. Kritizuje rozdeľovanie prostriedkov podľa preferenčných hlasov a stranej príslušnosti.",
+"at": "2026-12-07"
+},
+"20261202094540-simko-igor": {
+"s": "Rečník tvrdí, že energopomoc by mala byť adresná, najmä pre zraniteľné domácnosti. Navrhuje, aby sa zlepšila energetickej efektívnosť verejných budov a domácností, a pýta sa, či je možné čerpať eurofondy na financovanie projektov energetickej efektívnosti. Navrhuje tiež úpravy zákona o energetickej efektívnosti, aby sa umožnilo započítať nárok na náhradu za vykonávanie povinností vo všeobecnom hospodárskom záujme zo štátneho rozpočtu.",
+"at": "2026-12-07"
+},
+"20261202094157-janckulik-igor": {
+"s": "Rečník tvrdí, že tepelné čerpadlá sú dobrá vec, ale vyžadujú dostatú kapacitu elektrickej energie, ktorá je v niektorých oblastiach na Slovensku veľmi nízka. Navrhuje, aby sa poskytla energopomoc na drevo a uhlie pre ľudí, ktorí nemajú plyn, a kritizuje plánované vyčlenenie 250 miliónov na energopomoc v roku 2027, ktorá by mohla ísť aj ľuďom, ktorí ju nepotrebujú. Pýta sa, prečo sa nevytvorí jednoduchý systém paušálnej pomoci pre tých, ktorí skutočne potrebujú podporu.",
+"at": "2026-12-07"
+},
+"20261202093118-stefunko-ivan": {
+"s": "Rečník tvrdí, že najlepšia energia je tá, ktorú sa podarí nenarobím, a preto vítajú nový zákon o energetickej efektívnosti. Navrhuje, aby sa podporila energetická efektívnosť pomocou finančných schém a kritizuje, že zákon nerieši hlavné problémy slovenskej energetiky. Pýta sa, ako by vláda riešila túto problematiku a navrhuje, aby sa investovalo do modernizácie domácností a verejných budov, aby sa znížili ceny energií.",
+"at": "2026-12-07"
+},
+"20261202092835-simko-igor": {
+"s": "Rečník predkladá spoločnú správu výborov Národnej rady Slovenskej republiky o výsledku prerokovania vládneho návrhu zákona o energetickej efektívnosti. Navrhuje, aby Národná rada Slovenskej republiky schválila predmetný návrh zákona v znení pozmeňujúcich a doplňujúcich návrhov uvedených v tejto spoločnej správe.",
+"at": "2026-12-07"
 }
 }

@@ -1,0 +1,91 @@
+# Dôvodová správa
+Dôvodová správa
+Všeobecná časť 
+Návrh zákona, ktorým sa mení a dopĺňa zákon č. 507/2023 Z. z o dorovnávacej dani na zabezpečenie minimálnej úrovne zdanenia nadnárodných skupín podnikov a veľkých vnútroštátnych skupín a o doplnení zákona č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (ďalej len „návrh zákona“) sa predkladá ako iniciatívny materiál. 
+Zákonom č. 507/2023 Z. z. o dorovnávacej dani na zabezpečenie minimálnej úrovne zdanenia nadnárodných skupín podnikov a veľkých vnútroštátnych skupín a o doplnení zákona č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov sa transponovala smernica Rady (EÚ) 2022/2523 z 15. decembra 2022 (Ú. v. EÚ L 328, 22.12.2022) (ďalej len „smernica“). Znenie smernice vychádza z globálnych modelových pravidiel prijatých Inkluzívnym rámcom OECD/G20 dňa 14. decembra 2021 v dokumente Daňové výzvy vyplývajúce z digitalizácie hospodárstva – globálne modelové pravidlá proti narúšaniu základu dane (druhý pilier). S cieľom objasnenia a doplnenia aplikácie globálnych modelových pravidiel Inkluzívny rámec OECD/G20 zverejnil v priebehu roka 2023 administratívne usmernenia ku globálnym modelovým pravidlám proti narúšaniu základu dane (ďalej len „administratívne usmernenia“).
+Uvedené administratívne usmernenia nie sú súčasťou smernice, avšak členské štáty sa vyhlásením Rady pre hospodárske a finančné záležitosti EÚ z novembra 2023 zaviazali tieto administratívne usmernenia uplatňovať tak, aby sa zabránilo nesúladu alebo uplatniteľnosti odlišných noriem. Vzhľadom na to, že schválené administratívne usmernenia majú záväzný charakter, cieľom návrhu zákona je implementovať doposiaľ schválené administratívne usmernenia, pričom je nutné zabezpečiť implementáciu všetkých záverov, ktoré z nich vyplývajú a v určitých prípadoch je pritom nutné, aby bolo pravidlo jasne zakotvené v zákone za účelom zabezpečenia vyššej miery právnej istoty.
+Zmeny obsiahnuté v návrhu zákona sú spravidla technickými upresneniami a majú skôr doplňujúci charakter už implementovaných inštitútov. Návrh zákona obsahuje spresnenia a doplnenia v častiach ako sú výpočet oprávneného príjmu alebo oprávnenej straty základného subjektu a výpočet sumy upravených zahrnutých daní. Návrhom zákona sa tiež spresňujú zavedené definície, dopĺňajú sa pravidlá pre výpočet sumy vylúčených príjmov na základe ekonomickej podstaty a zavádzajú sa zjednodušené výpočty pre nevýznamné subjekty.
+Pri vykonávaní tohto zákona sa ako výkladový prostriedok použijú aj globálne modelové pravidlá OECD a sprievodné dokumenty uverejnené k týmto pravidlám, najmä dokument Daňové výzvy vyplývajúce z digitalizácie hospodárstva - komentár ku globálnym modelovým pravidlám proti narúšaniu základu dane (druhý pilier).
+Návrh zákona má negatívny vplyv na rozpočet verejnej správy a nemá žiadny vplyv na podnikateľské prostredie, vplyvy na informatizáciu spoločnosti, sociálne vplyvy, vplyvy na životné prostredie, vplyvy na služby verejnej správy pre občana, ani vplyvy na manželstvo, rodičovstvo a rodinu.
+Predkladaný návrh zákona je v súlade s Ústavou Slovenskej republiky, ústavnými zákonmi, nálezmi Ústavného súdu Slovenskej republiky a inými právnymi predpismi, medzinárodnými zmluvami a dokumentmi, ktorými je Slovenská republika viazaná, ako aj v súlade s právom Európskej únie.
+Účinnosť zákona sa navrhuje 31. decembra 2024.
+Doložka vybraných vplyvov
+Základné údaje
+Názov materiálu
+Návrh zákona, ktorým sa mení a dopĺňa zákon č. 507/2023 Z. z o dorovnávacej dani na zabezpečenie minimálnej úrovne zdanenia nadnárodných skupín podnikov a veľkých vnútroštátnych skupín a o doplnení zákona č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov
+Predkladateľ (a spolupredkladateľ)
+Ministerstvo financií Slovenskej republiky
+Charakter predkladaného materiálu
+☐
+Materiál nelegislatívnej povahy
+☒
+Materiál legislatívnej povahy
+☒
+Transpozícia/ implementácia práva EÚ
+V prípade transpozície/implementácie uveďte zoznam transponovaných/implementovaných predpisov:
+Smernica Rady (EÚ) 2022/2523 z 15. decembra 2022 o zabezpečení globálnej minimálnej úrovne zdanenia nadnárodných skupín podnikov a veľkých vnútroštátnych skupín v Únii. (Ú. v. EÚ L 328, 22.12.2022)
+Nariadenie Komisie (EÚ) 2023/1803 z 13. augusta 2023, ktorým sa v súlade s nariadením Európskeho parlamentu a Rady (ES) č. 1606/2002 prijímajú určité medzinárodné účtovné štandardy (Ú. v. EÚ L 237, 26.9.2023)
+Termín začiatku a ukončenia PPK
+18.06. – 27.06.2024 
+Predpokladaný termín predloženia na pripomienkové konanie
+Júl 2024
+Predpokladaný termín začiatku a ukončenia ZP** 
+Predpokladaný termín predloženia na rokovanie vlády SR*
+September 2024
+Definovanie problému
+Uveďte základné problémy, ktoré sú dôvodom vypracovania predkladaného materiálu (dôvody majú presne poukázať na problém, ktorý existuje a je nutné ho predloženým materiálom riešiť).
+Zákonom č. 507/2023 Z. z. o dorovnávacej dani na zabezpečenie minimálnej úrovne zdanenia nadnárodných skupín podnikov a veľkých vnútroštátnych skupín a o doplnení zákona č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov sa v SR transponovala smernica Rady (EÚ) 2022/2523 z 15. decembra 2022. Znenie smernice vychádza z globálnych modelových pravidiel prijatých Inkluzívnym rámcom OECD/G20 14. decembra 2021 v dokumente Daňové výzvy vyplývajúce z digitalizácie hospodárstva – globálne modelové pravidlá proti narúšaniu základu dane (druhý pilier). S cieľom objasnenia a doplnenia aplikácie globálnych modelových pravidiel Inkluzívny rámec OECD/G20 zverejnil v priebehu roka 2023 administratívne usmernenia ku globálnym modelovým pravidlám proti narúšaniu základu dane.
+Tieto administratívne usmernenia nie sú súčasťou smernice Rady (EÚ) 2022/2523. Rada pre hospodárske a finančné záležitosti EÚ vo svojom vyhlásení z novembra 2023 podporila dohodu dosiahnutú Inkluzívnym rámcom OECD/G20 v týchto dokumentoch a potvrdila, že pri uplatňovaní smernice Rady (EÚ) 2022/2523 členskými štátmi je potrebné zabezpečiť súlad s vyššie uvedenými dokumentmi, aby sa zabránilo nesúladu alebo uplatniteľnosti odlišných noriem. 
+Ciele a výsledný stav
+Uveďte hlavné ciele predkladaného materiálu (aký výsledný stav má byť prijatím materiálu dosiahnutý, pričom dosiahnutý stav musí byť odlišný od stavu popísaného v bode 2. Definovanie problému). 
+Na základe vyhlásenia Rady pre hospodárske a finančné záležitosti EÚ z novembra 2023 je cieľom návrhu doplniť do zákona nevyhnutné úpravy vyplývajúce z dokumentov schválených Inkluzívnym rámcom OECD/G20. 
+Dotknuté subjekty
+Uveďte subjekty, ktorých sa zmeny predkladaného materiálu dotknú priamo aj nepriamo: 
+Ministerstvo financií SR, Finančná správa, základné subjekty nadnárodných skupín podnikov a veľkých vnútroštátnych skupín.
+Alternatívne riešenia
+Aké alternatívne riešenia vedúce k stanovenému cieľu boli identifikované a posudzované pre riešenie definovaného problému?
+Nulový variant - uveďte dôsledky, ku ktorým by došlo v prípade nevykonania úprav v predkladanom materiáli a alternatívne riešenia/spôsoby dosiahnutia cieľov uvedených v bode 3.
+Neboli posudzované alternatívne riešenia.
+Nulový variant nie je možné realizovať, keďže ide o transpozíciu smernice v nutnom rozsahu. 
+Vykonávacie predpisy
+Predpokladá sa prijatie/zmena vykonávacích predpisov?
+☐ Áno
+☒ Nie
+Ak áno, uveďte ktoré oblasti budú nimi upravené, resp. ktorých vykonávacích predpisov sa zmena dotkne:
+Transpozícia/implementácia práva EÚ 
+Uveďte, či v predkladanom návrhu právneho predpisu dochádza ku goldplatingu podľa tabuľky zhody, resp. či ku goldplatingu dochádza pri implementácii práva EÚ. 
+ ☐ Áno ☒ Nie
+Ak áno, uveďte, ktorých vplyvov podľa bodu 9 sa goldplating týka: 
+Preskúmanie účelnosti
+Uveďte termín, kedy by malo dôjsť k preskúmaniu účinnosti a účelnosti predkladaného materiálu.
+Uveďte kritériá, na základe ktorých bude preskúmanie vykonané.
+Preskúmanie účelnosti a účinnosti bude možné vykonať až po podaní prvých oznámení s informáciami na určenie dorovnávacej dane a daňových priznaní (Jún 2026).
+* vyplniť iba v prípade, ak materiál nie je zahrnutý do Plánu práce vlády Slovenskej republiky alebo Plánu legislatívnych úloh vlády Slovenskej republiky. 
+** vyplniť iba v prípade, ak sa záverečné posúdenie vybraných vplyvov uskutočnilo v zmysle bodu 9.1. jednotnej metodiky.
+*** posudzovanie sa týka len zmien v I. a II. pilieri univerzálneho systému dôchodkového zabezpečenia s identifikovaným dopadom od 0,1 % HDP (vrátane) na dlhodobom horizonte.
+Vybrané vplyvy materiálu
+Vplyvy na rozpočet verejnej správy
+☐
+Pozitívne
+☐
+Žiadne
+☒
+Negatívne
+ z toho rozpočtovo zabezpečené vplyvy, 
+ v prípade identifikovaného negatívneho 
+ vplyvu
+☒
+Áno
+☐
+Nie
+☐
+Čiastočne
+v tom vplyvy na rozpočty obcí a vyšších územných celkov
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+z toho rozpočtovo zabezpečené vplyvy,
+v prípade identifikované
