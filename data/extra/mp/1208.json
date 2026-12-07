@@ -194,6 +194,15 @@
     "2026-10-09"
    ],
    "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
+  },
+  {
+   "from": "2026-11-26",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-26",
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
   }
  ],
  "bills": [
@@ -398,6 +407,15 @@
  ],
  "amendments": [
   {
+   "date": "2026-12-02",
+   "by": "Puškárová, Paula",
+   "tlac": "1449",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4660"
+  },
+  {
    "date": "2026-09-16",
    "by": "Puškárová, Paula",
    "tlac": "1254",
@@ -428,7 +446,7 @@
    "date": "2026-04-14",
    "by": "Čavojová, Marcela",
    "tlac": "1047",
-   "title": "Vládny návrh zákona o Environmentálnom fonde Slovenskej republiky a o zmene a doplnení niektorých zákonov (Navrhovateľ vzal listom z 25. novembra 2026 svoj návrh späť)",
+   "title": "Vládny návrh zákona o Environmentálnom fonde Slovenskej republiky a o zmene a doplnení niektorých zákonov (Navrhovateľ vzal listom z 25. novembra 2026 svoj návrh zákona späť.)",
    "session": 49,
    "voteId": null,
    "id": "4536"
@@ -490,33 +508,6 @@
   }
  ],
  "offices": [],
- "declaration": {
-  "year": 2025,
-  "filed": "k 30. aprílu",
-  "function": "poslanec Národnej rady Slovenskej republiky",
-  "incomePublic": 50376,
-  "incomeOther": 59621,
-  "employment": "EKONOMICKÁ UNIVERZITA V BRATISLAVE",
-  "business": "nevykonávam",
-  "roles": [
-   "ČLEN RADY PARTNERSTVA (BRATISLAVSKÝ SAMOSPRÁVNY KRAJ)",
-   "ČLEN VEDECKEJ RADY (HELSINKI INSTITUTE OF SUSTAINABILITY SCIENCE - HELSUS)",
-   "ČLEN HODNOTIACEJ KOMISIE SASPRO2 (SLOVENSKÁ AKADÉMIA VIED)",
-   "PODPREDSEDA RADY PRE EURÓPSKU SPOLUPRÁCU (AGENTÚRA NA PODPORU VÝSKUMU A VÝVOJA)"
-  ],
-  "realEstateCount": 6,
-  "realEstateKinds": {
-   "Byt": 1,
-   "Zastavaná plocha a nádvorie": 1,
-   "Nebytový priestor": 2,
-   "Záhrada": 1,
-   "Ostatná plocha": 1
-  },
-  "movablesCount": 0,
-  "movables": [],
-  "rights": [],
-  "obligations": [],
-  "userId": "Paula.Puskarova"
- },
- "at": "2026-11-26T00:38:47+00:00"
+ "declaration": null,
+ "at": "2026-12-07T20:45:05+00:00"
 }
