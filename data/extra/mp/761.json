@@ -298,6 +298,11 @@
  "interpellations": [],
  "trips": [
   {
+   "from": "2026-12-06",
+   "to": "2026-12-07",
+   "desc": "Londýn - Predseda NR SR Richard Raši a podpredseda NR SR Martin Dubéci sa zúčastnia na Piatom parlamentnom summite Medzinárodnej krymskej platformy v Spojenom kráľovstve."
+  },
+  {
    "from": "2026-10-23",
    "to": "2026-10-23",
    "desc": "Budapešť - Predseda NR SR Richard Raši sa zúčastní na Spomienkovom podujatí pri príležitosti 70. výročia Maďarskej revolúcie v Maďarsku."
@@ -440,5 +445,5 @@
   ],
   "userId": "RasiRich"
  },
- "at": "2026-11-26T00:40:10+00:00"
+ "at": "2026-12-07T22:01:52+00:00"
 }
