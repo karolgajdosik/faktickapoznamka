@@ -1,17 +1,7 @@
 {
  "id": "1165",
  "excuses": [],
- "bills": [
-  {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Správe (NKÚ) o výsledku kontroly 2023 s názvom: Hospodárenie s verejnými prostriedkami vynaloženými na EXPO Dubaj",
-   "tlac": "92",
-   "state": "Uzavretá úloha",
-   "delivered": "2023-12-01",
-   "approved": null,
-   "sponsors": "J. Sedlák, J. Mego, Z. Matejičková, M. Čavojová, M. Kapuš, J. Valocký, A. Stredák, P. Šuca, M. Saloň, J. Habánik, A. Hambálek, P. Goga, M. Nemky, V. Zahorčák, J. Richter, S. Kubánek, D. Karas, P. Sokol, I. Hazucha, D. Galis, B. Lešo, Z. Plevíková, J",
-   "category": "Iný typ"
-  }
- ],
+ "bills": [],
  "amendments": [],
  "interpellations": [],
  "trips": [],
@@ -45,5 +35,5 @@
   ],
   "userId": "Michal.Kalinak"
  },
- "at": "2026-11-25T23:52:11+00:00"
+ "at": "2026-12-07T06:32:17+00:00"
 }

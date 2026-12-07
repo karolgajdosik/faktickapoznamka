@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-07": 22
+"2026-12-07": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -843,6 +843,54 @@
 },
 "20261202092835-simko-igor": {
 "s": "Rečník predkladá spoločnú správu výborov Národnej rady Slovenskej republiky o výsledku prerokovania vládneho návrhu zákona o energetickej efektívnosti. Navrhuje, aby Národná rada Slovenskej republiky schválila predmetný návrh zákona v znení pozmeňujúcich a doplňujúcich návrhov uvedených v tejto spoločnej správe.",
+"at": "2026-12-07"
+},
+"20261202092558-sakova-denisa": {
+"s": "Rečníčka tvrdí, že cieľom návrhu zákona je transpozícia smernice Európskeho parlamentu a Rady o energetickej efektívnosti do právneho poriadku Slovenskej republiky. Navrhuje, aby bol schválený vládny návrh zákona, ktorý obsahuje šesť reforiem v oblasti energetickej efektívnosti a ustanovuje koordinačnú úlohu Ministerstva hospodárstva a Slovenskej inovačnej a energetickej agentúry.",
+"at": "2026-12-07"
+},
+"20261202091228-galek-karol": {
+"s": "Rečník navrhuje zmenu zákona týkajúceho sa lokálnych zdrojov energie, konkrétne chce zrušiť obmedzenie, ktoré umožňuje využiť lokálny zdroj energie len pre odberné miesta pripojené do distribučnej sústavy. Navrhuje, aby bola táto možnosť rozšírená aj na odberné miesta pripojené do prenosovej sústavy, čo by mohlo pomôcť energeticky náročnému priemyslu. Rečník tiež navrhuje, aby elektrické vedenie, ktoré spája výrobcov elektriny v lokálnom zdroji s koncovým odberateľom elektriny, nebolo považované za priame vedenie podľa osobitného predpisu.",
+"at": "2026-12-07"
+},
+"20261202090951-simko-igor": {
+"s": "Rečník predkladá spoločnú správu výborov Národnej rady Slovenskej republiky o výsledku prerokovania vládneho návrhu zákona, ktorým sa mení a dopĺňa zákon o energetike. Navrhuje, aby Národná rada Slovenskej republiky schválila predmetný návrh zákona v znení pozmeňujúcich a doplňujúcich návrhov uvedených v tejto spoločnej správe.",
+"at": "2026-12-07"
+},
+"20261202090711-sakova-denisa": {
+"s": "Rečníčka tvrdí, že vládny návrh zákona má za cieľ transponovať európsku legislatívu zameranú na dosiahnutie uhlíkovej neutrality a zníženie emisií skleníkových plynov. Navrhuje sa zavedenie komplexnej právnej úpravy v oblasti trhu s vodíkom a novelizácia ďalších zákonov v súvislosti s problematikou vodíkového hospodárstva. Rečníčka navrhuje, aby bol schválený predložený vládny návrh zákona.",
+"at": "2026-12-07"
+},
+"20261202090401-demecko-david": {
+"s": "Rečník prednesol spoločnú správu výborov Národnej rady Slovenskej republiky o vládnom návrhu zákona o kybernetickej bezpečnosti produktov s digitálnymi prvkami. Navrhuje, aby Národná rada schválila predmetný návrh zákona v znení schválených pozmeňujúcich a doplňujúcich návrhov.",
+"at": "2026-12-07"
+},
+"20261202090145-sakova-denisa": {
+"s": "Rečníčka tvrdí, že vládny návrh zákona o kybernetickej bezpečnosti produktov s digitálnymi prvkami zabezpečuje implementáciu nariadenia Európskej únie. Navrhuje, aby bol schválený vládny návrh zákona, ktorý má za cieľ vytvoriť právny a procesný rámec na zabezpečenie účinného dohľadu nad plnením požiadaviek kybernetickej bezpečnosti.",
+"at": "2026-12-07"
+},
+"20261201184246-dostal-ondrej": {
+"s": "Rečník tvrdí, že vládný návrh zákona o ochrane osobných údajov obsahuje novinársku výnimku, ktorá by mala byť súčasťou zákona o ochrane osobných údajov v trestnej oblasti. Navrhuje, aby bola táto výnimka presunutá do zákona o ochrane osobných údajov v trestnej oblasti, pretože sa týka trestnej oblasti. Kritizuje, že vládný návrh zákona obsahuje prezumpciu neviny, ktorá nie je ani v súčasnom zákone, ani v pôvodnom návrhu Úradu na ochranu osobných údajov, a pýta sa, prečo bola táto prezumpcia neviny zaradená do návrhu zákona.",
+"at": "2026-12-07"
+},
+"20261201182942-bitto-ciganikova-jana": {
+"s": "Rečníčka tvrdí, že rodičia, ktorí sa nevedia postarať o svoje deti, nemajú čo poberať dávky. Navrhuje, aby sa zohľadnil pohľad pracujúceho človeka, ktorý platí dane a chce, aby boli efektívne využité. Kritizuje rodičov, ktorí nezasahujú proti neospravedlneným absenciám svojich detí a pýta sa, či je správne, aby takí rodičia dostávali dávky.",
+"at": "2026-12-07"
+},
+"20261201182736-ledecky-vladimir": {
+"s": "Rečník tvrdí, že odoberanie rodinných prídavkov môže negatívne ovplyvniť rodiny, ktoré sa nevedia o deti postarať. Navrhuje, aby peniaze boli určené osobitnému príjemcovi, ktorý by mohol pomáhať týmto rodinám a deťom, a pýta sa, ako týmto deťom a rodinám pomôže odoberanie prídavkov. Kritizuje posunutie účinnosti zákona na budúci rok, čo môže problém posunúť na novú vládu a parlament.",
+"at": "2026-12-07"
+},
+"20261201181429-kosova-ingrid": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý považuje za represívny a nebezpečný, pretože podľa nej prilieva do ohňa nenávisti voči ľuďom v sociálnej deprivácii. Navrhuje, aby sa zaoberali skutočnými príčinami chudoby a podporovali riešenia, ktoré by pomohli ľuďom v neede. Pýta sa, prečo vláda podporuje segregáciu a nerovnosť v školstve a prečo sa nezaobíra skutočnými problémami, ako je biznis na chudobe.",
+"at": "2026-12-07"
+},
+"20261201175628-hlina-alojz": {
+"s": "Rečník kritizuje návrh zákona o letectve, ktorý umožňuje používať drony na postreky a hnojenie. Navrhuje, aby sa legislatíva pozmenila, aby sa zamedzilo rizikám súvisiacim s použitím dronov. Pýta sa, či je vhodné schváliť zákon, ktorý umožní používať drony na hnojenie, keď ešte nie je jasné, ako bude vyzeráť európska legislatíva v tejto oblasti.",
+"at": "2026-12-07"
+},
+"20261201174210-dostal-ondrej": {
+"s": "Rečník kritizuje schválené pozmeňujúce návrhy v bodoch 10 a 12 spoločnej správy, ktorými sa prehĺbili problémy upozornené odborom legislatívy a aproximácie práva. Navrhuje, aby sa rozhodovanie o vymedzení zastavaného územia obce robilo v rámci územného plánovania, kde môžu zapojiť aj obyvatelia obce a verejnosť. Pýta sa, či je vhodné, aby o tejto veci rozhodoval starosta namiesto obecného zastupiteľstva.",
 "at": "2026-12-07"
 }
 }
