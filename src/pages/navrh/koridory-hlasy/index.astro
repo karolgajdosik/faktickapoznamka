@@ -1,0 +1,37 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavrhHero from "../../../components/NavrhHero.astro";
+---
+<Base title="Návrh: Koridory B: Hlasovanie v pohybe" wide>
+  <NavrhHero label="Tmavá mapa Slovenska. Pri každom hlasovaní priletia z obcí poslancov do Národnej rady zelené a červené prúdy podľa toho, ako hlasovali.">
+    <div class="nv-labels kd-cities" data-cities aria-hidden="true"></div>
+    <div class="nv-labels kd-hubs" data-labels aria-hidden="true"></div>
+    <div class="kd-hud" aria-live="polite"><p class="kd-day" data-day></p><p class="kd-title" data-h></p><div class="kd-nums"><span><b data-n>0</b>za</span><span><b data-n>0</b>proti</span><span><b data-n>0</b>zdržali sa</span><span class="kd-res" data-res></span></div><div class="kd-prog"><i data-prog></i></div></div>
+  </NavrhHero>
+  <p class="muted" style="margin-top:1rem">Variant B v štýle WWF Blue Corridors. Prehrávajú sa najtesnejšie hlasovania posledných dvoch mesiacov.</p>
+</Base>
+<script>
+  import { startKoridory } from "../../../lib/navrh/koridory";
+  startKoridory(document.querySelector<HTMLElement>("[data-nv]")!, "hlasy");
+</script>
+<style is:global>
+  .kd-cities span { position: absolute; left: 0; top: 0; margin: 8px 0 0 8px; font-size: 12px; font-weight: 650; color: #7f9cbf; white-space: nowrap; }
+  .kd-cities span.ba { color: #e8f4ff; font-weight: 800; }
+  .kd-hubs span { position: absolute; left: 0; top: 0; display: grid; justify-items: center; font-size: 12px; white-space: nowrap; text-shadow: 0 1px 10px #04101b; }
+  .kd-hubs b { font-weight: 800; } .kd-hubs i { font-style: normal; font-size: 1.4rem; font-weight: 800; color: #fff; }
+  .kd-hud { position: absolute; left: clamp(1.2rem, 4vw, 3.5rem); right: clamp(1.2rem, 4vw, 3.5rem); bottom: clamp(1.2rem, 4vw, 3rem); z-index: 2; pointer-events: none; max-width: 44rem; }
+  .kd-big { margin: 0; font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; letter-spacing: -0.04em; color: #fff; font-variant-numeric: tabular-nums; line-height: 1; }
+  .kd-cap { margin: .5rem 0 0; color: #8fb0d6; font-size: var(--step-0); max-width: 34rem; }
+  .kd-legend { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-top: .8rem; font-size: var(--step--2); color: #a9c0de; }
+  .kd-legend i { display: inline-block; width: 1.2rem; height: 2px; margin-right: .35rem; vertical-align: middle; box-shadow: 0 0 6px currentColor; }
+  .kd-day { margin: 0 0 .3rem; color: #6fb6ff; font-weight: 700; font-size: var(--step--1); }
+  .kd-title { margin: 0 0 .8rem; font-size: clamp(1rem, 1.5vw, 1.25rem); font-weight: 650; color: #e8eefb; max-width: 38rem; min-height: 2.6em; }
+  .kd-nums { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 2rem; }
+  .kd-nums span { color: #8fa6c6; font-weight: 600; font-size: var(--step--1); }
+  .kd-nums b { display: block; font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .kd-nums span:nth-child(1) b { color: #35f0a8; } .kd-nums span:nth-child(2) b { color: #ff5a6e; } .kd-nums span:nth-child(3) b { color: #ffd04d; }
+  .kd-res { align-self: flex-end; padding: .3rem .8rem; border-radius: 999px; background: rgba(255,255,255,.08); color: #fff !important; }
+  .kd-res:empty { display: none; } .kd-res[data-r="1"] { color: #35f0a8 !important; } .kd-res[data-r="0"] { color: #ff5a6e !important; }
+  .kd-prog { margin-top: 1rem; height: 2px; background: rgba(255,255,255,.1); max-width: 22rem; } .kd-prog i { display: block; height: 100%; background: #6fb6ff; transition: width .6s; }
+  .nv-hero:has(.kd-hud) { background: #04101b; }
+</style>
