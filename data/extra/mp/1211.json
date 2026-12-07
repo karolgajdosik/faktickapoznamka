@@ -269,6 +269,14 @@
     "2026-11-20"
    ],
    "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
+  },
+  {
+   "from": "2026-11-27",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
   }
  ],
  "bills": [
@@ -509,6 +517,15 @@
  ],
  "amendments": [
   {
+   "date": "2026-12-02",
+   "by": "Mačicová, Zdenka",
+   "tlac": "1458",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 39/2015 Z. z. o poisťovníctve a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon č. 566/2001 Z. z. o cenných papieroch a investičných službách a o zmene a doplnení niektorých zákonov (zákon o cenných papieroch) v znení neskorších predpisov",
+   "session": 66,
+   "voteId": null,
+   "id": "4654"
+  },
+  {
    "date": "2026-09-18",
    "by": "Nováková, Alena",
    "tlac": "1333",
@@ -635,5 +652,5 @@
   "obligations": [],
   "userId": "Zdenka.Macicova"
  },
- "at": "2026-11-26T00:20:03+00:00"
+ "at": "2026-12-07T14:45:39+00:00"
 }
