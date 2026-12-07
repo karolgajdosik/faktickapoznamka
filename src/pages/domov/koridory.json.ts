@@ -11,7 +11,7 @@ export const GET: APIRoute = () => {
     const h = homeOf.get(m.id);
     const xy = h?.obec ? G.places[`${h.obec}|${h.okres ?? ""}`.toLowerCase()] ?? G.places[h.obec.toLowerCase()] : undefined;
     const ci = clubs.findIndex((c) => c.name === m.club);
-    return xy ? { id: m.id, row: [m.name, m.club === NEZ ? -1 : ci, xy[0], xy[1], h!.obec] } : null;
+    return xy ? { id: m.id, row: [m.name, m.club === NEZ ? -1 : ci, xy[0], xy[1], h!.obec, h!.okres ?? "", m.id] } : null;
   }).filter((x): x is NonNullable<typeof x> => !!x);
   // closest votes of the last 60 days with a real majority at stake; fall back to the newest ones
   const last = votes[0] ? Date.parse(votes[0].datetime) : 0;

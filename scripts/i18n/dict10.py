@@ -90,5 +90,12 @@ for sk, en, de, hu, pl in [
     ("Prehrávam tesné hlasovanie", "Replaying a close vote", "Knappe Abstimmung im Rückblick", "Szoros szavazás visszajátszása", "Odtwarzam wyrównane głosowanie"),
     ("zdržali sa", "abstained", "enthalten", "tartózkodott", "wstrzymali się"),
     ("nezaradení", "non-attached", "fraktionslos", "független", "niezrzeszeni"),
+    ("Kliknite na obec alebo na klub v legende.", "Click a town or a club in the legend.", "Klicken Sie auf einen Ort oder einen Klub in der Legende.", "Kattintson egy településre vagy egy frakcióra a jelmagyarázatban.", "Kliknij miejscowość lub klub w legendzie."),
+    ("Prehrať hlasovanie", "Play a vote", "Abstimmung abspielen", "Szavazás lejátszása", "Odtwórz głosowanie"),
+    ("Všetci poslanci z okresu a kraja", "All MPs from the district and region", "Alle Abgeordneten aus Bezirk und Region", "A járás és a kerület összes képviselője", "Wszyscy posłowie z powiatu i kraju"),
+    ("Kliknutím zobrazíte poslancov", "Click to see the MPs", "Klicken, um die Abgeordneten zu sehen", "Kattintson a képviselők megtekintéséhez", "Kliknij, aby zobaczyć posłów"),
+    ("Poslanec, ktorý tu žije", "The MP who lives here", "Der hier wohnende Abgeordnete", "Az itt élő képviselő", "Poseł, który tu mieszka"),
+    ("{n} poslanci, ktorí tu žijú", "{n} MPs who live here", "{n} Abgeordnete, die hier wohnen", "{n} itt élő képviselő", "{n} posłów, którzy tu mieszkają"),
+    ("{n} poslancov, ktorí tu žijú", "{n} MPs who live here", "{n} Abgeordnete, die hier wohnen", "{n} itt élő képviselő", "{n} posłów, którzy tu mieszkają"),
 ]:
     E(sk, en, de, hu, pl)
