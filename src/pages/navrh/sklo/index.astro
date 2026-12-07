@@ -1,0 +1,14 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavrhHero from "../../../components/NavrhHero.astro";
+---
+<Base title="Návrh: Sklenená sála" wide>
+  <NavrhHero light label="150 sklenených kamienkov v tvare pléna. Pri hlasovaní sa sklo sfarbí podľa hlasu poslanca.">
+    <div class="lv-hud" aria-live="polite"><p class="lv-day" data-day></p><p class="lv-title" data-h></p><div class="lv-nums"><span><b data-n>0</b>za</span><span><b data-n>0</b>proti</span><span><b data-n>0</b>zdržali sa</span><span class="lv-res" data-res></span></div><div class="lv-prog"><i data-prog></i></div></div>
+  </NavrhHero>
+  <p class="muted" style="margin-top:1rem">Návrh: sklenená sála. Mätová za, koralová proti, jantárová zdržal sa, číre sklo neprítomný. Pri prechode myšou sa ukáže meno.</p>
+</Base>
+<script>
+  import { startSklo } from "../../../lib/navrh/sklo";
+  startSklo(document.querySelector<HTMLElement>("[data-nv]")!);
+</script>

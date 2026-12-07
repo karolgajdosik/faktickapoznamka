@@ -1,0 +1,21 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavrhHero from "../../../components/NavrhHero.astro";
+---
+<Base title="Návrh: Dátová krajina" wide>
+  <NavrhHero label="Celé volebné obdobie ako vlniaca sa krajina z bodov: naprieč 150 kresiel, pozdĺž čas. Hlasy za ju dvíhajú, hlasy proti stláčajú.">
+    <div class="nv-labels kr-labels" data-labels aria-hidden="true"></div>
+    <div class="kr-hud"><p class="kr-when" data-when></p><p class="kr-note">Naprieč: 150 kresiel. Pozdĺž: čas. Hore: za, dole: proti.</p></div>
+  </NavrhHero>
+  <p class="muted" style="margin-top:1rem">Návrh: dátová krajina. Kamera pomaly preletí celým obdobím od roku 2023 po dnešok.</p>
+</Base>
+<script>
+  import { startKrajina } from "../../../lib/navrh/krajina";
+  startKrajina(document.querySelector<HTMLElement>("[data-nv]")!);
+</script>
+<style is:global>
+  .kr-labels span { position: absolute; left: 0; top: 0; color: #8ea6d8; font-weight: 800; font-size: 1.1rem; transition: opacity .4s; }
+  .kr-hud { position: absolute; left: clamp(1.2rem, 4vw, 3.5rem); bottom: clamp(1.2rem, 4vw, 3rem); z-index: 2; pointer-events: none; }
+  .kr-when { margin: 0; font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; letter-spacing: -0.04em; color: #fff; font-variant-numeric: tabular-nums; }
+  .kr-note { margin: .4rem 0 0; color: #8ea0c4; font-size: var(--step--1); }
+</style>

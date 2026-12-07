@@ -1,0 +1,14 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavrhHero from "../../../components/NavrhHero.astro";
+---
+<Base title="Návrh: 3D čísla" wide>
+  <NavrhHero light label="Výsledok hlasovania ako veľké chrómované 3D číslice, ktoré sa pri každom hlasovaní preklopia.">
+    <div class="lv-hud" aria-live="polite"><p class="lv-day" data-day></p><p class="lv-title" data-h></p><div class="lv-nums"><span class="lv-res" data-res></span></div><div class="lv-prog"><i data-prog></i></div></div>
+  </NavrhHero>
+  <p class="muted" style="margin-top:1rem">Návrh: 3D čísla. Zelené číslice sú hlasy za, červené proti. Pri každom hlasovaní sa preklopia ako na staničnej tabuli.</p>
+</Base>
+<script>
+  import { startCisla } from "../../../lib/navrh/cisla";
+  startCisla(document.querySelector<HTMLElement>("[data-nv]")!);
+</script>
