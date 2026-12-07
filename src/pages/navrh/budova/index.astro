@@ -1,0 +1,14 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavrhHero from "../../../components/NavrhHero.astro";
+---
+<Base title="Návrh G: Budova parlamentu" wide>
+  <NavrhHero light label="Dioráma hradného kopca: hrad, budova Národnej rady so 150 oknami, Dunaj a Most SNP. Okná sa rozsvecujú podľa hlasovania.">
+    <div class="lv-hud" aria-live="polite"><p class="lv-day" data-day></p><p class="lv-title" data-h></p><div class="lv-nums"><span><b data-n>0</b>za</span><span><b data-n>0</b>proti</span><span><b data-n>0</b>zdržali sa</span><span class="lv-res" data-res></span></div><div class="lv-prog"><i data-prog></i></div></div>
+  </NavrhHero>
+  <p class="muted" style="margin-top:1rem">Návrh G. 150 okien = 150 poslancov, kluby tvoria zvislé pásy. Okná sa rozsvecujú podľa najtesnejších hlasovaní posledných dvoch mesiacov.</p>
+</Base>
+<script>
+  import { startBudova } from "../../../lib/navrh/budova";
+  startBudova(document.querySelector<HTMLElement>("[data-nv]")!);
+</script>

@@ -1,0 +1,35 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavrhHero from "../../../components/NavrhHero.astro";
+---
+<Base title="Návrh: Glóbus" wide>
+  <NavrhHero label="Zemeguľa z bodiek, kamera priletí nad Slovensko. Z obcí, kde žijú poslanci, letia do Národnej rady oblúky svetla podľa toho, ako hlasovali.">
+    <div class="nv-labels gl-labels" data-labels aria-hidden="true"></div>
+    <div class="gl-hud" data-hud aria-live="polite">
+      <p class="gl-day" data-day></p>
+      <p class="gl-title" data-h></p>
+      <div class="gl-nums"><span><b data-n>0</b>za</span><span><b data-n>0</b>proti</span><span><b data-n>0</b>zdržali sa</span><span class="gl-res" data-res></span></div>
+      <div class="gl-prog"><i data-prog></i></div>
+    </div>
+  </NavrhHero>
+  <p class="muted" style="margin-top:1rem">Návrh: glóbus. Každý oblúk je poslanec, ktorý letí zo svojej obce do Národnej rady. Zelená za, červená proti, žltá zdržal sa. Pri prechode myšou nad obcou sa ukáže, kto tam žije a ako hlasoval.</p>
+</Base>
+<script>
+  import { startGlobe } from "../../../lib/navrh/globe";
+  startGlobe(document.querySelector<HTMLElement>("[data-nv]")!);
+</script>
+<style is:global>
+  .gl-labels span { position: absolute; left: 0; top: 0; transform-origin: 0 0; margin: 10px 0 0 10px; font-size: 12px; font-weight: 650; color: #a9bddf; white-space: nowrap; transition: opacity .6s; text-shadow: 0 1px 8px #040a18; }
+  .gl-labels span.ba { color: #e6f1ff; font-weight: 800; font-size: 13px; }
+  .gl-hud { position: absolute; left: clamp(1.2rem, 4vw, 3.5rem); right: clamp(1.2rem, 4vw, 3.5rem); bottom: clamp(1.2rem, 4vw, 3rem); z-index: 2; pointer-events: none; max-width: 44rem; opacity: 0; transform: translateY(12px); transition: opacity 1s, transform 1s; }
+  .gl-hud.on { opacity: 1; transform: none; }
+  .gl-day { margin: 0 0 .3rem; color: #8ab4ff; font-weight: 700; font-size: var(--step--1); }
+  .gl-title { margin: 0 0 .8rem; font-size: clamp(1rem, 1.5vw, 1.25rem); font-weight: 650; color: #e8eefb; max-width: 38rem; min-height: 2.6em; text-shadow: 0 2px 18px #040a18; }
+  .gl-nums { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 2rem; }
+  .gl-nums span { color: #9aa7c0; font-weight: 600; font-size: var(--step--1); }
+  .gl-nums b { display: block; font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .gl-nums span:nth-child(1) b { color: #33e6a0; } .gl-nums span:nth-child(2) b { color: #ff5468; } .gl-nums span:nth-child(3) b { color: #ffc83d; }
+  .gl-res { align-self: flex-end; padding: .3rem .8rem; border-radius: 999px; background: rgba(255,255,255,.08); color: #fff !important; }
+  .gl-res:empty { display: none; } .gl-res[data-r="1"] { background: rgba(51,230,160,.15); color: #33e6a0 !important; } .gl-res[data-r="0"] { background: rgba(255,84,104,.15); color: #ff5468 !important; }
+  .gl-prog { margin-top: 1rem; height: 2px; background: rgba(255,255,255,.1); max-width: 22rem; } .gl-prog i { display: block; height: 100%; background: #8ab4ff; transition: width .6s; }
+</style>

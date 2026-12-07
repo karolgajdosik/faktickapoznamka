@@ -1,0 +1,14 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavrhHero from "../../../components/NavrhHero.astro";
+---
+<Base title="Návrh E: Časticová premena" wide>
+  <NavrhHero light label="Desaťtisíce bodov sa menia na počet hlasovaní, sálu, mapu Slovenska a kluby.">
+    <div class="nv-bottom"><p class="nv-big" data-big></p><p class="nv-cap" data-cap></p><div class="nv-dots" data-dots></div></div>
+  </NavrhHero>
+  <p class="muted" style="margin-top:1rem">Návrh E. Štyri obrazy sa striedajú samy, pod textom sa dá prepnúť ručne.</p>
+</Base>
+<script>
+  import { startCastice } from "../../../lib/navrh/castice";
+  startCastice(document.querySelector<HTMLElement>("[data-nv]")!);
+</script>

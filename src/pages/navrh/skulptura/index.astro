@@ -1,0 +1,14 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavrhHero from "../../../components/NavrhHero.astro";
+---
+<Base title="Návrh F: Svetlá skulptúra" wide>
+  <NavrhHero light label="Biely model sály. Z kresiel rastú farebné stĺpy podľa toho, ako poslanci hlasovali.">
+    <div class="lv-hud" aria-live="polite"><p class="lv-day" data-day></p><p class="lv-title" data-h></p><div class="lv-nums"><span><b data-n>0</b>za</span><span><b data-n>0</b>proti</span><span><b data-n>0</b>zdržali sa</span><span class="lv-res" data-res></span></div><div class="lv-prog"><i data-prog></i></div></div>
+  </NavrhHero>
+  <p class="muted" style="margin-top:1rem">Návrh F. Prehrávajú sa najtesnejšie hlasovania posledných dvoch mesiacov. Zelená za, červená proti, žltá zdržal sa.</p>
+</Base>
+<script>
+  import { startSkulptura } from "../../../lib/navrh/skulptura";
+  startSkulptura(document.querySelector<HTMLElement>("[data-nv]")!);
+</script>

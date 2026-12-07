@@ -1,9 +1,9 @@
 ---
 // Shared frame for the design previews: a full-bleed stage as the home page hero would be.
-interface Props { label: string }
-const { label } = Astro.props;
+interface Props { label: string; light?: boolean }
+const { label, light = false } = Astro.props;
 ---
-<section class="nv-hero" data-nv>
+<section class:list={["nv-hero", { "nv-light": light }]} data-nv>
   <canvas aria-label={label} role="img"></canvas>
   <div class="nv-copy">
     <p class="nv-kicker">Národná rada SR, IX. volebné obdobie</p>
@@ -15,7 +15,8 @@ const { label } = Astro.props;
   <p class="nv-load">Načítavam…</p>
 </section>
 <nav class="nv-switch" aria-label="Návrhy">
-  <a href="/navrh/sala/">A · Živá sála</a><a href="/navrh/galaxia/">B · Galaxia</a><a href="/navrh/film/">C · Monolit filmovo</a><a href="/monolit/">Pôvodný Monolit</a>
+  <a href="/navrh/globus/">Glóbus</a><a href="/navrh/mapa/">D · Mapa Slovenska</a><a href="/navrh/castice/">E · Časticová premena</a><a href="/navrh/skulptura/">F · Svetlá skulptúra</a><a href="/navrh/budova/">G · Budova parlamentu</a>
+  <a href="/navrh/sala/">A · Živá sála</a><a href="/navrh/galaxia/">B · Galaxia</a><a href="/navrh/film/">C · Monolit filmovo</a>
 </nav>
 <style is:global>
   main.wide-wrap:has(.nv-hero) { padding-top: 0; }
@@ -32,7 +33,33 @@ const { label } = Astro.props;
   .nv-switch { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; }
   .nv-switch a { text-decoration: none; font-weight: 650; font-size: var(--step--1); padding: .45rem .9rem; border-radius: 999px; background: var(--panel); box-shadow: 0 0 0 1px var(--line); }
   .nv-switch a[aria-current="page"] { background: var(--accent); color: var(--accent-ink); }
-  @media (max-width: 640px) { .nv-lede { display: none; } }
+  .nv-light { background: #eef1f6; color: #121a2b; }
+  .nv-light .nv-copy { text-shadow: none; }
+  .nv-light .nv-copy h1 { color: #0f1626; }
+  .nv-light .nv-kicker { color: #2f6fe0; }
+  .nv-light .nv-lede { color: #4b5873; }
+  .nv-light .nv-load { color: #6b7790; }
+  .nv-light .nv-tip { background: rgba(255,255,255,.96); color: #121a2b; box-shadow: 0 6px 24px rgba(20,30,60,.14), 0 0 0 1px #dfe4ee; }
+  /* vote replay HUD (light) */
+  .lv-hud { position: absolute; left: clamp(1.2rem, 4vw, 3.5rem); right: clamp(1.2rem, 4vw, 3.5rem); bottom: clamp(1.2rem, 4vw, 3rem); z-index: 2; pointer-events: none; max-width: 44rem; }
+  .lv-day { margin: 0 0 .3rem; color: #2f6fe0; font-weight: 700; font-size: var(--step--1); }
+  .lv-title { margin: 0 0 .8rem; font-size: clamp(1rem, 1.5vw, 1.25rem); font-weight: 650; color: #1b2438; max-width: 38rem; min-height: 2.6em; }
+  .lv-nums { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 2rem; }
+  .lv-nums span { color: #5b6780; font-weight: 600; font-size: var(--step--1); }
+  .lv-nums b { display: block; font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .lv-nums span:nth-child(1) b { color: #12945f; } .lv-nums span:nth-child(2) b { color: #d43a40; } .lv-nums span:nth-child(3) b { color: #c78806; }
+  .lv-res { align-self: flex-end; padding: .3rem .8rem; border-radius: 999px; background: #e3e8f0; color: #1b2438 !important; }
+  .lv-res:empty { display: none; } .lv-res[data-r="1"] { background: #d7f2e6; color: #0d7a4f !important; } .lv-res[data-r="0"] { background: #fbe0e1; color: #b02a30 !important; }
+  .lv-prog { margin-top: 1rem; height: 2px; background: #d9dfea; max-width: 22rem; } .lv-prog i { display: block; height: 100%; background: #2f6fe0; transition: width .6s; }
+  .nv-big { font-size: clamp(2.2rem, 5.4vw, 4.6rem); font-weight: 800; letter-spacing: -0.045em; line-height: 1; margin: 0; color: #0f1626; transition: color .4s; }
+  .nv-cap { margin: .55rem 0 0; color: #4b5873; font-size: var(--step-0); max-width: 34rem; }
+  .nv-bottom { position: absolute; left: clamp(1.2rem, 4vw, 3.5rem); right: clamp(1.2rem, 4vw, 3.5rem); bottom: clamp(1.2rem, 4vw, 3rem); z-index: 2; pointer-events: none; }
+  .nv-labels { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+  .nv-labels span { position: absolute; left: 0; top: 0; font-size: 12px; font-weight: 700; color: #3b4760; white-space: nowrap; }
+  .nv-dots { display: flex; gap: .45rem; margin-top: 1rem; pointer-events: auto; }
+  .nv-dots button { width: 2.2rem; height: .3rem; border: 0; border-radius: 999px; background: #cfd6e3; cursor: pointer; padding: 0; }
+  .nv-dots button.on { background: #2f6fe0; }
+  @media (max-width: 640px) { .nv-lede { display: none; } .nv-cap { font-size: var(--step--1); } }
 </style>
 <script>
   for (const a of document.querySelectorAll<HTMLAnchorElement>(".nv-switch a")) if (a.pathname === location.pathname) a.setAttribute("aria-current", "page");

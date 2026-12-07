@@ -1,0 +1,15 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavrhHero from "../../../components/NavrhHero.astro";
+---
+<Base title="Návrh D: Mapa Slovenska" wide>
+  <NavrhHero light label="Biela mapa Slovenska. Z obce každého poslanca vyrastá stĺpik vo farbe jeho klubu.">
+    <div class="nv-labels" data-labels aria-hidden="true"></div>
+    <div class="nv-bottom"><p class="nv-big" data-big></p><p class="nv-cap" data-cap></p></div>
+  </NavrhHero>
+  <p class="muted" style="margin-top:1rem">Návrh D. Stĺpiky vyrastú zo západu na východ, potom mapa prechádza kluby jeden po druhom. Pri prechode myšou sa ukáže meno a obec.</p>
+</Base>
+<script>
+  import { startMapa } from "../../../lib/navrh/mapa";
+  startMapa(document.querySelector<HTMLElement>("[data-nv]")!);
+</script>
