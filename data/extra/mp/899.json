@@ -361,6 +361,11 @@
  "interpellations": [],
  "trips": [
   {
+   "from": "2026-12-04",
+   "to": "2026-12-06",
+   "desc": "Bari - Poslanci NR SR Miroslav Čellár, Andrea Szabóová a Peter Náhlik sa zúčastnia návštevy slovenskej delegácie v Bari pri príležitosti slávnosti sv. Mikuláša v Talianskej republike."
+  },
+  {
    "from": "2026-05-12",
    "to": "2026-05-15",
    "desc": "Baku, Karabach - Predseda NR SR Richard Raši, podpredseda NR SR Peter Žiga a poslanci NR SR Róber Puci, Roman Michelko, Ľubica Laššáková, Peter Náhlik, Michal Bartek, Igor Janckulík, Marcela Čavojová a Zuzana Matejičková sa zúčastnia pracovnej cesty v Azerbajdžanskej republike."
@@ -413,5 +418,5 @@
   "obligations": [],
   "userId": "Peter.Náhlik"
  },
- "at": "2026-11-26T00:29:47+00:00"
+ "at": "2026-12-07T17:40:08+00:00"
 }

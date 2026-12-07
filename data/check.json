@@ -204,6 +204,10 @@
    "nrsr": 5,
    "skipped": []
   },
+  "6": {
+   "nrsr": 211,
+   "skipped": []
+  },
   "60": {
    "nrsr": 6,
    "skipped": []
@@ -230,6 +234,18 @@
   },
   "66": {
    "nrsr": 72,
+   "skipped": []
+  },
+  "7": {
+   "nrsr": 2,
+   "skipped": []
+  },
+  "8": {
+   "nrsr": 2,
+   "skipped": []
+  },
+  "9": {
+   "nrsr": 555,
    "skipped": []
   }
  }

@@ -1,69 +1,6 @@
 {
  "id": "322",
- "excuses": [
-  {
-   "from": "2024-02-16",
-   "to": "2024-02-16",
-   "days": [
-    "2024-02-16"
-   ],
-   "reason": "iný dôvod (Zdravotné dôvody)"
-  },
-  {
-   "from": "2024-08-20",
-   "to": "2024-08-21",
-   "days": [
-    "2024-08-20",
-    "2024-08-21"
-   ],
-   "reason": "iný dôvod (Obštrukcia, neodkladné povinnosti, dlhodobo plánované aktivity, letné dovolenky)"
-  },
-  {
-   "from": "2024-09-10",
-   "to": "2024-09-10",
-   "days": [
-    "2024-09-10"
-   ],
-   "reason": "iný dôvod (Dlhodobo plánované aktivity)"
-  },
-  {
-   "from": "2025-01-14",
-   "to": "2025-01-15",
-   "days": [
-    "2025-01-14",
-    "2025-01-15"
-   ],
-   "reason": "iný dôvod (Zdravotné problémy)"
-  },
-  {
-   "from": "2025-08-14",
-   "to": "2025-08-14",
-   "days": [
-    "2025-08-14"
-   ],
-   "reason": "iný dôvod (Iné pracovné povinnosti)"
-  },
-  {
-   "from": "2026-04-17",
-   "to": "2026-04-21",
-   "days": [
-    "2026-04-17",
-    "2026-04-18",
-    "2026-04-19",
-    "2026-04-20",
-    "2026-04-21"
-   ],
-   "reason": "iný dôvod (Iné pracovné povinnosti)"
-  },
-  {
-   "from": "2026-06-01",
-   "to": "2026-06-01",
-   "days": [
-    "2026-06-01"
-   ],
-   "reason": "iný dôvod (Návšteva u lekára)"
-  }
- ],
+ "excuses": [],
  "bills": [
   {
    "title": "Návrh na voľbu poslanca Národnej rady Slovenskej republiky za člena výborov Národnej rady Slovenskej republiky",
@@ -198,5 +135,5 @@
   "obligations": [],
   "userId": "MunkDusa"
  },
- "at": "2026-11-26T00:27:00+00:00"
+ "at": "2026-12-07T17:30:40+00:00"
 }
