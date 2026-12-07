@@ -1,0 +1,54 @@
+# Dôvodová správa
+Dôvodová správa
+A. Všeobecná časť
+Návrh zákona o centrálnom informačnom systéme štátnej služby a o zmene a doplnení zákona č. 55/2017 Z. z. o štátnej službe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (ďalej len „návrh zákona“) sa predkladá na rokovanie vlády Slovenskej republiky na základe plánu legislatívnych úloh vlády Slovenskej republiky.
+Predmetom návrhu zákona je úprava právnych vzťahov súvisiacich so správou a spustením prevádzky nového komplexného riešenia centrálneho informačného systému štátnej služby (ďalej len „centrálny informačný systém“).
+Pôvodná, dodnes účinná úprava centrálneho informačného systému, je súčasťou zákona o štátnej službe. Táto úprava vychádza z predpokladu postupného zriaďovania jednotlivých častí centrálneho informačného systému. Od 1. júla 2017 bola zriadená a uvedená do tzv. pilotnej prevádzky časť centrálneho informačného systému, konkrétne register výberových konaní, register úspešných absolventov a register nadbytočných štátnych zamestnancov. V tomto rozsahu a režime je centrálny informačný systém prevádzkovaný aj v súčasnosti. 
+Na základe potreby dobudovať existujúce časti centrálneho informačného systému, na základe požiadavky vytvoriť dostatočný časový priestor pre optimálne nastavenie zvyšných častí centrálneho informačného systému, ako aj v dôsledku neschválenia návrhu predmetnej novelizácie zákona o štátnej službe v Národnej rade Slovenskej republiky v predchádzajúcom volebnom období (tlač 1588), došlo k posunutiu spustenia komplexnej prevádzky nového centrálneho informačného systému na 1. jún 2024.
+Zmena existujúcej právnej úpravy je podmienkou funkčnosti a spustenia komplexnej prevádzky centrálneho informačného systému, ktorá má postupne v celom rozsahu nahradiť v súčasnosti prevádzkované pilotné registre. Je potrebné zohľadniť najmä rozšírenie služieb a funkcionalít, ktoré bude centrálny informačný systém poskytovať, a ich vplyv na používané postupy, existujúce inštitúty a v súčasnosti využívané registre. Zároveň je potrebné zohľadniť praktické poznatky získané v súvislosti s prevádzkou existujúcich registrov, ako aj osobitnú právnu úpravu, predovšetkým vo vzťahu k informačným technológiám verejnej správy a vo vzťahu k ochrane osobných údajov.
+Podľa navrhovanej úpravy bude centrálny informačný systém naďalej informačným systémom verejnej správy a jeho správcom bude Úrad vlády Slovenskej republiky. Centrálny informačný systém bude rozdelený na verejný portál a interný portál. Interný portál bude ďalej rozdelený na moduly a registre. Mení sa názov a nastavenie niektorých registrov (napr. z registra nadbytočných štátnych zamestnancov bude register bývalých štátnych zamestnancov s odlišnými podmienkami evidencie). Rozširuje sa pôvodný obsah systému, rozsah funkcionalít a služieb. Upravuje sa prístup a poskytovanie údajov do centrálneho informačného systému, obsah a účel jednotlivých častí centrálneho informačného systému, spracúvanie osobných údajov v centrálnom informačnom systéme vrátane podrobnejšej úpravy rozsahu spracúvaných osobných údajov, a kontrolná činnosť v predmetnej oblasti. 
+V nadväznosti na obsah a rozsah navrhovanej úpravy sa predkladá samostatná právna regulácia – existujúca úprava centrálneho informačného systému podľa zákona o štátnej službe sa navrhuje nahradiť úpravou v osobitnom predpise (článok I návrhu zákona). V súvislosti s navrhovanými zmenami v právnej úprave centrálneho informačného systému a novými službami a funkcionalitami, ktoré bude systém poskytovať, sa v zákone o štátnej službe (článok II návrhu zákona) mení a dopĺňa úprava dotknutých základných pojmov, systemizácie štátnozamestnaneckých miest, podmienok prijatia do štátnej služby a obsadzovania štátnozamestnaneckých miest vrátane výberového konania. Súčasťou zmien navrhovaných v zákone o štátnej službe je vypustenie úpravy centrálneho informačného systému, ako aj úpravy hromadného výberového konania.
+Návrh zákona bude mať negatívny vplyv na rozpočet verejnej správy a pozitívny vplyv na informatizáciu spoločnosti a na služby verejnej správy pre občana. Návrh zákona nebude mať vplyv na manželstvo, rodičovstvo a rodinu, podnikateľské prostredie, sociálne vplyvy ani vplyv na životné prostredie.
+Návrh zákona je v súlade s Ústavou Slovenskej republiky, ústavnými zákonmi, nálezmi Ústavného súdu Slovenskej republiky, so zákonmi a ostatnými všeobecne záväznými právnymi predpismi, medzinárodnými zmluvami a inými medzinárodnými dokumentmi, ktorými je Slovenská republika viazaná, ako aj s právom Európskej únie.
+Doložka vybraných vplyvov
+Základné údaje
+Názov materiálu
+Návrh zákona o centrálnom informačnom systéme štátnej služby a o zmene a doplnení zákona č. 55/2017 Z. z. o štátnej službe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (ďalej len „návrh zákona“).
+Predkladateľ (a spolupredkladateľ)
+Úrad vlády Slovenskej republiky (ďalej len „Úrad vlády SR“)
+Charakter predkladaného materiálu
+☐
+Materiál nelegislatívnej povahy
+☒
+Materiál legislatívnej povahy
+☐
+Transpozícia/ implementácia práva EÚ
+V prípade transpozície/implementácie uveďte zoznam transponovaných/implementovaných predpisov:
+N/A
+Termín začiatku a ukončenia PPK
+31.10.2023 – 10.11.2023
+Predpokladaný termín predloženia na pripomienkové konanie
+november 2023
+Predpokladaný termín začiatku a ukončenia ZP** 
+Predpokladaný termín predloženia na rokovanie vlády SR*
+január 2024
+Definovanie problému
+Návrh zákona obsahuje právne úpravy súvisiace so spustením komplexného riešenia Centrálneho informačného systému štátnej služby (ďalej len „CISŠS“). Zákonom č. 55/2017 Z. z. o štátnej službe a o zmene a doplnení niektorých zákonov (ďalej „zákon o štátnej službe“) bol zriadený CISŠS, ktorý je informačným systémom verejnej správy v správe Úradu vlády SR. V súčasnosti sú prevádzkované tri pilotné registre CISŠS (t. j. register výberových konaní, register úspešných absolventov, register nadbytočných štátnych zamestnancov a nástroj na zabezpečovanie elektronických výpisov z registra trestov) na ústrednom portáli verejnej správy. Predkladaným návrhom zákona s účinnosťou od 1. mája 2024 bude spustená plná verzia CISŠS (verejný portál a interný portál so siedmimi modulmi a piatimi registrami). Nastavenie a obsah CISŠS, súvisiaca terminológia, označovanie dotknutých inštitútov, existencia nových služieb a funkcionalít (príp. zmena existujúcich služieb) sa zohľadňuje a aktualizuje v návrhu zákona. 
+Ciele a výsledný stav
+Účelom spustenia komplexného riešenia CISŠS je umožniť služobným úradom spracúvať automatizovaným spôsobom údaje, ktoré sú nevyhnutné na riadny a efektívny výkon štátnej služby podľa zákona o štátnej službe a v prípade Úradu vlády SR aj na zabezpečenie plnenia jeho kompetencií ako ústredného orgánu štátnej správy pre štátnozamestnanecké vzťahy a právne vzťahy pri výkone práce vo verejnom záujme (napr. pri tvorbe a implementácii rôznych politík). V plnej verzii CISŠS budú dostupné nové služby a funkcionality, na verejnom portáli pre občana, štátneho zamestnanca, bývalého štátneho zamestnanca a absolventa (napr. publikované vyhlásené výberové konania a verejné výstupy, možnosť registrácie a vytvorenia osobného profilu a možnosť elektronicky podávať rôzne typy žiadostí) a na internom portáli dostupné moduly a registre pre Úrad vlády SR a služobné úrady (v súčasnosti ich je 214). Spustením plnej funkčnosti CISŠS bude vytvorený analyticko-manažérsky nástroj pre Úrad vlády SR (sekciu štátnej služby a verejnej služby ako centrálneho orgánu riadenia ľudských zdrojov) na posilnenie centralizácie, na rozvoj a strategické plánovanie, za účelom podpory nastavenia, tvorby a kontroly štátnej politiky v oblasti štátnozamestnaneckých vzťahov a riadenia ľudských zdrojov v štátnej službe.
+Dotknuté subjekty
+Generálna prokuratúra Slovenskej republiky
+Ministerstvo vnútra Slovenskej republiky
+V pôsobnosti zákona o štátnej službe: štátni zamestnanci, občania (uchádzači o štátnu službu, absolventi, bývalí štátni zamestnanci) a služobné úrady.
+Alternatívne riešenia
+Nie sú alternatívne riešenia.
+Tzv. nulový variant: V prípade nevykonania úprav podľa predloženého návrhu zákona by nedošlo k možnosti využívať dobudované komplexné riešenie CISŠS dotknutými subjektami v pôsobnosti zákona o štátnej službe.
+Vykonávacie predpisy
+Predpokladá sa prijatie/zmena vykonávacích predpisov?
+☒ Áno
+☐ Nie
+I. Predpokladá sa zmena:
+Vyhlášky Úradu vlády SR č. 127/2017 Z. z., ktorou sa ustanovujú podrobnosti o výberových konaniach v znení vyhlášky č. 507/2019 Z. z.
+II. Predpokladá sa prijatie:
+Vyhlášky Úradu vlády SR, ktorou sa ustanovia podrobnosti o rozsahu údajov poskytovaných do centrálneho informačného systému štátnej služby a o používateľskom účte. 
+Vyhlášky Úradu vlády SR, ktorou sa ustanovia podrobnosti o systemizácii štátnozamestnaneckých miest. Predmetom úpravy budú podrobnosti o obsahu systemizácie, opise štátnozamestnaneckého miesta, o štátnozamestnaneckom mieste vhodnom pre absolventa a o minimálnom počte štátnozamestnaneckých miest. Vyhláškou sa zruší 
