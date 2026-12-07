@@ -1,5 +1,409 @@
 [
  {
+  "id": 172,
+  "name": "Mandátový a imunitný výbor NR SR",
+  "members": [
+   {
+    "mpId": "762",
+    "role": "predseda"
+   },
+   {
+    "mpId": "1169",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "907",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1140",
+    "role": "člen"
+   },
+   {
+    "mpId": "1213",
+    "role": "člen"
+   },
+   {
+    "mpId": "971",
+    "role": "člen"
+   },
+   {
+    "mpId": "1205",
+    "role": "člen"
+   },
+   {
+    "mpId": "1210",
+    "role": "členka"
+   },
+   {
+    "mpId": "1173",
+    "role": "člen"
+   },
+   {
+    "mpId": "1212",
+    "role": "členka"
+   },
+   {
+    "mpId": "900",
+    "role": "člen"
+   },
+   {
+    "mpId": "1183",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1170",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "874",
+    "role": "náhradník"
+   }
+  ]
+ },
+ {
+  "id": 173,
+  "name": "Výbor NR SR pre nezlučiteľnosť funkcií",
+  "members": [
+   {
+    "mpId": "905",
+    "role": "predsedníčka"
+   },
+   {
+    "mpId": "738",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "930",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1160",
+    "role": "členka"
+   },
+   {
+    "mpId": "779",
+    "role": "člen"
+   },
+   {
+    "mpId": "1202",
+    "role": "člen"
+   },
+   {
+    "mpId": "1218",
+    "role": "člen"
+   },
+   {
+    "mpId": "1224",
+    "role": "členka"
+   },
+   {
+    "mpId": "1227",
+    "role": "člen"
+   },
+   {
+    "mpId": "1159",
+    "role": "členka"
+   },
+   {
+    "mpId": "1143",
+    "role": "členka"
+   },
+   {
+    "mpId": "1135",
+    "role": "člen"
+   },
+   {
+    "mpId": "1130",
+    "role": "overovateľka"
+   },
+   {
+    "mpId": "1217",
+    "role": "overovateľka"
+   }
+  ]
+ },
+ {
+  "id": 174,
+  "name": "Výbor NR SR pre európske záležitosti",
+  "members": [
+   {
+    "mpId": "1170",
+    "role": "predseda"
+   },
+   {
+    "mpId": "1172",
+    "role": "náhradný"
+   },
+   {
+    "mpId": "1128",
+    "role": "podpredsedníčka"
+   },
+   {
+    "mpId": "1116",
+    "role": "náhradná"
+   },
+   {
+    "mpId": "1161",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1009",
+    "role": "náhradný"
+   },
+   {
+    "mpId": "873",
+    "role": "člen"
+   },
+   {
+    "mpId": "738",
+    "role": "náhradný"
+   },
+   {
+    "mpId": "1151",
+    "role": "člen"
+   },
+   {
+    "mpId": "931",
+    "role": "náhradný"
+   },
+   {
+    "mpId": "1042",
+    "role": "členka"
+   },
+   {
+    "mpId": "1037",
+    "role": "náhradný"
+   },
+   {
+    "mpId": "1156",
+    "role": "člen"
+   },
+   {
+    "mpId": "1214",
+    "role": "náhradný"
+   },
+   {
+    "mpId": "899",
+    "role": "člen"
+   },
+   {
+    "mpId": "1217",
+    "role": "náhradná"
+   },
+   {
+    "mpId": "1194",
+    "role": "členka"
+   },
+   {
+    "mpId": "61",
+    "role": "náhradný"
+   },
+   {
+    "mpId": "905",
+    "role": "členka"
+   },
+   {
+    "mpId": "910",
+    "role": "náhradný"
+   },
+   {
+    "mpId": "1114",
+    "role": "člen"
+   },
+   {
+    "mpId": "1121",
+    "role": "náhradná"
+   },
+   {
+    "mpId": "862",
+    "role": "člen"
+   },
+   {
+    "mpId": "1190",
+    "role": "náhradný"
+   },
+   {
+    "mpId": "1142",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1135",
+    "role": "náhradný"
+   },
+   {
+    "mpId": "930",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1207",
+    "role": "náhradný"
+   }
+  ]
+ },
+ {
+  "id": 175,
+  "name": "Ústavnoprávny výbor NR SR",
+  "members": [
+   {
+    "mpId": "1203",
+    "role": "predseda"
+   },
+   {
+    "mpId": "779",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1194",
+    "role": "podpredsedníčka"
+   },
+   {
+    "mpId": "1221",
+    "role": "člen"
+   },
+   {
+    "mpId": "1172",
+    "role": "člen"
+   },
+   {
+    "mpId": "1154",
+    "role": "člen"
+   },
+   {
+    "mpId": "1214",
+    "role": "člen"
+   },
+   {
+    "mpId": "1199",
+    "role": "člen"
+   },
+   {
+    "mpId": "92",
+    "role": "člen"
+   },
+   {
+    "mpId": "892",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1135",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1116",
+    "role": "náhradníčka"
+   }
+  ]
+ },
+ {
+  "id": 176,
+  "name": "Výbor NR SR pre financie a rozpočet",
+  "members": [
+   {
+    "mpId": "997",
+    "role": "predseda"
+   },
+   {
+    "mpId": "1158",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "991",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "961",
+    "role": "člen"
+   },
+   {
+    "mpId": "1125",
+    "role": "člen"
+   },
+   {
+    "mpId": "1152",
+    "role": "člen"
+   },
+   {
+    "mpId": "1134",
+    "role": "členka"
+   },
+   {
+    "mpId": "1211",
+    "role": "členka"
+   },
+   {
+    "mpId": "1087",
+    "role": "člen"
+   },
+   {
+    "mpId": "1193",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1188",
+    "role": "náhradný"
+   },
+   {
+    "mpId": "322",
+    "role": "náhradný"
+   }
+  ]
+ },
+ {
+  "id": 177,
+  "name": "Výbor NR SR pre hospodárske záležitosti",
+  "members": [
+   {
+    "mpId": "879",
+    "role": "predseda"
+   },
+   {
+    "mpId": "1190",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "1152",
+    "role": "podpredseda"
+   },
+   {
+    "mpId": "966",
+    "role": "člen"
+   },
+   {
+    "mpId": "1188",
+    "role": "člen"
+   },
+   {
+    "mpId": "1204",
+    "role": "člen"
+   },
+   {
+    "mpId": "1217",
+    "role": "členka"
+   },
+   {
+    "mpId": "293",
+    "role": "člen"
+   },
+   {
+    "mpId": "1163",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1115",
+    "role": "overovateľ"
+   },
+   {
+    "mpId": "1177",
+    "role": "náhradník"
+   },
+   {
+    "mpId": "1127",
+    "role": "náhradník"
+   }
+  ]
+ },
+ {
   "id": 178,
   "name": "Výbor NR SR pre pôdohospodárstvo a životné prostredie",
   "members": [
