@@ -82,5 +82,13 @@ for sk, en, de, hu, pl in [
     ("Posledné hlasovanie", "Latest vote", "Letzte Abstimmung", "Legutóbbi szavazás", "Ostatnie głosowanie"),
     ("Schválené", "Passed", "Angenommen", "Elfogadva", "Przyjęte"),
     ("Neschválené", "Rejected", "Abgelehnt", "Elutasítva", "Odrzucone"),
+    ("Každá svetelná čiara je jeden poslanec. Vedie z obce, kde žije, do Národnej rady a svieti farbou jeho klubu.",
+     "Each line of light is one MP. It runs from the town where they live to the National Council and glows in their club's colour.",
+     "Jede Lichtlinie ist ein Abgeordneter. Sie führt von seinem Wohnort zum Nationalrat und leuchtet in der Farbe seines Klubs.",
+     "Minden fénycsík egy képviselő. A lakóhelyétől a Nemzeti Tanácsig vezet, és a frakciója színében világít.",
+     "Każda świetlna linia to jeden poseł. Prowadzi z miejscowości, w której mieszka, do Rady Narodowej i świeci kolorem jego klubu."),
+    ("Prehrávam tesné hlasovanie", "Replaying a close vote", "Knappe Abstimmung im Rückblick", "Szoros szavazás visszajátszása", "Odtwarzam wyrównane głosowanie"),
+    ("zdržali sa", "abstained", "enthalten", "tartózkodott", "wstrzymali się"),
+    ("nezaradení", "non-attached", "fraktionslos", "független", "niezrzeszeni"),
 ]:
     E(sk, en, de, hu, pl)
