@@ -173,9 +173,26 @@
     "2026-10-16"
    ],
    "reason": "iný dôvod (Pracovné povinnosti v regiónoch)"
+  },
+  {
+   "from": "2026-11-27",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Pracovná návšteva v Bruck an der Leitha)"
   }
  ],
  "bills": [
+  {
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 297/2008 Z. z. o ochrane pred legalizáciou príjmov z trestnej činnosti a o ochrane pred financovaním terorizmu a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "tlac": "1597",
+   "state": "Výber poradcov k NZ",
+   "delivered": "2026-12-01",
+   "approved": null,
+   "sponsors": "D. Luščíková, I. Štefunko, M. Truban, J. Spišiak, J. Hargaš, Š. Kišš",
+   "category": "Novela zákona"
+  },
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery podpredsedníčke vlády Slovenskej republiky Martine ŠIMKOVIČOVEJ, poverenej riadením Ministerstva kultúry Slovenskej republiky",
    "tlac": "1580",
@@ -746,5 +763,5 @@
   ],
   "userId": "Ivan.Stefunko"
  },
- "at": "2026-11-26T01:18:34+00:00"
+ "at": "2026-12-08T16:37:41+00:00"
 }
