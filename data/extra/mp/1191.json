@@ -1,92 +1,6 @@
 {
  "id": "1191",
- "excuses": [
-  {
-   "from": "2024-02-12",
-   "to": "2024-02-12",
-   "days": [
-    "2024-02-12"
-   ],
-   "reason": "iný dôvod (Obštrukcia)"
-  },
-  {
-   "from": "2024-02-23",
-   "to": "2024-02-23",
-   "days": [
-    "2024-02-23"
-   ],
-   "reason": "iný dôvod (Neodkladné povinnosti)"
-  },
-  {
-   "from": "2024-08-20",
-   "to": "2024-08-21",
-   "days": [
-    "2024-08-20",
-    "2024-08-21"
-   ],
-   "reason": "iný dôvod (Obštrukcia, neodkladné povinnosti, dlhodobo plánované aktivity, letné dovolenky)"
-  },
-  {
-   "from": "2025-01-14",
-   "to": "2025-01-15",
-   "days": [
-    "2025-01-14",
-    "2025-01-15"
-   ],
-   "reason": "iný dôvod (Obštrukcia)"
-  },
-  {
-   "from": "2025-01-28",
-   "to": "2025-01-29",
-   "days": [
-    "2025-01-28",
-    "2025-01-29"
-   ],
-   "reason": "iný dôvod (Obštrukcia)"
-  },
-  {
-   "from": "2025-02-18",
-   "to": "2025-02-19",
-   "days": [
-    "2025-02-18",
-    "2025-02-19"
-   ],
-   "reason": "iný dôvod (Obštrukcia)"
-  },
-  {
-   "from": "2025-08-13",
-   "to": "2025-08-14",
-   "days": [
-    "2025-08-13",
-    "2025-08-14"
-   ],
-   "reason": "iný dôvod (Obštrukcia)"
-  },
-  {
-   "from": "2025-12-01",
-   "to": "2025-12-01",
-   "days": [
-    "2025-12-01"
-   ],
-   "reason": "iný dôvod (43. schôdza NR SR- Práca v regióne, 44. schôdza NR SR- Obštrukcia)"
-  },
-  {
-   "from": "2026-03-20",
-   "to": "2026-03-20",
-   "days": [
-    "2026-03-20"
-   ],
-   "reason": "iný dôvod (Neodkladné povinnosti)"
-  },
-  {
-   "from": "2026-05-27",
-   "to": "2026-05-27",
-   "days": [
-    "2026-05-27"
-   ],
-   "reason": "iný dôvod (Výjazdové rokovanie vlády v regióne)"
-  }
- ],
+ "excuses": [],
  "bills": [
   {
    "title": "Návrh na voľbu predsedu skupiny priateľstva v rámci Slovenskej skupiny Medziparlamentnej únie a vymenovanie člena Stálej delegácie Národnej rady Slovenskej republiky",
@@ -283,5 +197,5 @@
   "obligations": [],
   "userId": "Andrej.Sitkar"
  },
- "at": "2026-11-26T00:45:01+00:00"
+ "at": "2026-12-08T06:53:00+00:00"
 }
