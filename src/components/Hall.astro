@@ -52,7 +52,7 @@ const drawOrder = sorted.map((m, i) => ({ m, i, s: seats[i] })).sort((p, q) => q
 const floorRows = radii.map((r, i) => ({ rx: RO * r + R * 1.3, ry: (RO * r + R * 1.3) * TILT, cy: Y0 - i * 4 + R * 1.6 })).reverse();
 ---
 <div class:list={["hall", "d3", { intro }]} id={id} data-mode={votes ? "vote" : "club"} data-vb2={`0 -12 ${W} 560`} data-vb3={`0 100 ${W} 470`}>
-  <svg viewBox={`0 100 ${W} 470`} role="img" aria-label={label} translate="no">
+  <svg viewBox={`0 100 ${W} 470`} role="group" aria-label={`${label}. Šípkami prechádzate medzi poslancami, Enter otvorí profil.`} translate="no">
     <defs>
       <radialGradient id={`${id}-glow`} cx="50%" cy="100%" r="60%">
         <stop offset="0%" stop-color="var(--accent)" stop-opacity=".16" />
@@ -64,7 +64,7 @@ const floorRows = radii.map((r, i) => ({ rx: RO * r + R * 1.3, ry: (RO * r + R *
         <stop offset="1" stop-color="#000" stop-opacity=".45" />
       </linearGradient>
     </defs>
-    <g class="flat-only">
+    <g class="flat-only" aria-hidden="true">
       <ellipse cx={CX} cy={CY} rx={RO + 20} ry={RO * .62} fill={`url(#${id}-glow)`} />
       <path d={`M ${CX - RO - 22} ${CY + 22} A ${RO + 22} ${RO + 22} 0 0 1 ${CX + RO + 22} ${CY + 22}`} fill="none" stroke="var(--line)" stroke-width="1" />
       <rect class="podium" x={CX - 70} y={CY - 28} width="140" height="34" rx="8" />
@@ -83,14 +83,14 @@ const floorRows = radii.map((r, i) => ({ rx: RO * r + R * 1.3, ry: (RO * r + R *
       return (
         <g class:list={["seat", c && `v-${cls(c)}`]}
            style={`--club:${clubColor(club)};--i:${i};--x2:${s.x.toFixed(1)}px;--y2:${s.y.toFixed(1)}px;--x3:${d.x.toFixed(1)}px;--y3:${d.y.toFixed(1)}px;--k3:${d.k.toFixed(3)}`}
-           data-id={m.id} data-name={m.name} data-club={club} data-vote={c ? LABEL[c] : ""} data-photo={photo(m.id) ?? ""} data-ini={initials(m)} data-att={mpStats(m.id).attendance != null ? pct(mpStats(m.id).attendance) : ""} tabindex="0" role="link"
+           data-id={m.id} data-name={m.name} data-club={club} data-vote={c ? LABEL[c] : ""} data-photo={photo(m.id) ?? ""} data-ini={initials(m)} data-att={mpStats(m.id).attendance != null ? pct(mpStats(m.id).attendance) : ""} data-i={i} tabindex={i === 0 ? "0" : "-1"} role="link"
            aria-label={`${m.name}, ${club}${c ? `: ${LABEL[c].toLowerCase()}` : ""}`}>
           <g class="chair" aria-hidden="true">
             <ellipse class="shadow" cx="0" cy={(R * 1.95).toFixed(1)} rx={(R * 1.05).toFixed(1)} ry={(R * .38).toFixed(1)} />
             <path class="back" d={`M ${(-R * .78).toFixed(1)} ${(R * .2).toFixed(1)} L ${(R * .78).toFixed(1)} ${(R * .2).toFixed(1)} L ${(R * .62).toFixed(1)} ${(R * 1.9).toFixed(1)} Q 0 ${(R * 2.15).toFixed(1)} ${(-R * .62).toFixed(1)} ${(R * 1.9).toFixed(1)} Z`} />
             <path class="sheen" fill={`url(#${id}-chair)`} d={`M ${(-R * .78).toFixed(1)} ${(R * .2).toFixed(1)} L ${(R * .78).toFixed(1)} ${(R * .2).toFixed(1)} L ${(R * .62).toFixed(1)} ${(R * 1.9).toFixed(1)} Q 0 ${(R * 2.15).toFixed(1)} ${(-R * .62).toFixed(1)} ${(R * 1.9).toFixed(1)} Z`} />
           </g>
-          <g class="pop">
+          <g class="pop" aria-hidden="true">
             <circle r={R.toFixed(1)} />
             {photo(m.id) && !votes
               ? <image href={photo(m.id)!} x={(-R + 2.2).toFixed(1)} y={(-R + 2.2).toFixed(1)} width={(2 * R - 4.4).toFixed(1)} height={(2 * R - 4.4).toFixed(1)} preserveAspectRatio="xMidYMid slice" />
@@ -180,7 +180,20 @@ const floorRows = radii.map((r, i) => ({ rx: RO * r + R * 1.3, ry: (RO * r + R *
     hall.addEventListener("focusin", (e) => { const g = (e.target as Element).closest<SVGGElement>(".seat"); if (g) show(g); });
     hall.addEventListener("focusout", hide);
     hall.addEventListener("click", (e) => { const g = (e.target as Element).closest<SVGGElement>(".seat"); if (g) select(g); });
-    hall.addEventListener("keydown", (e) => { const g = (e.target as Element).closest<SVGGElement>(".seat"); if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(g); } });
+    // Roving tabindex: the hall is one Tab stop; arrows / Home / End move between seats in club order.
+    const ring = [...hall.querySelectorAll<SVGGElement>(".seat")].sort((a, b) => +a.dataset.i! - +b.dataset.i!);
+    const focusSeat = (g: SVGGElement) => { for (const s of ring) s.tabIndex = s === g ? 0 : -1; g.focus(); };
+    hall.addEventListener("keydown", (e) => {
+      const g = (e.target as Element).closest<SVGGElement>(".seat"); if (!g) return;
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(g); return; }
+      const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1, Home: -Infinity, End: Infinity }[e.key];
+      if (step === undefined) return;
+      e.preventDefault();
+      const pool = hall.classList.contains("filtered") ? ring.filter((s) => s.classList.contains("match") || s === g) : ring;
+      const at = pool.indexOf(g);
+      const next = step === -Infinity ? pool[0] : step === Infinity ? pool[pool.length - 1] : pool[(at + step + pool.length) % pool.length];
+      if (next && next !== g) focusSeat(next);
+    });
     setTimeout(() => hall.classList.remove("intro"), 1500);
     let pref = "3d"; try { pref = localStorage.getItem("fp-hall") || "3d"; } catch {}
     const svg = hall.querySelector("svg")!;
