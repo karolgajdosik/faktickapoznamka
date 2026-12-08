@@ -30,19 +30,22 @@ const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).se
           <div class="kh-legend" data-legend role="group" aria-label="Zvýrazniť poslancov klubu"></div>
         </div>
         <div class="kh-cities" data-cities aria-hidden="true"></div>
-        <div class="kh-hud" data-hud>
-          <label class="kh-h" for="kh-q">Kto vás zastupuje</label>
-          <div class="kh-field" role="search">
-            <svg class="kh-ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg>
-            <input id="kh-q" type="text" autocomplete="off" spellcheck="false" placeholder="Zadajte svoju obec" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="kh-list" />
-            <button type="button" data-geo aria-label="Použiť moju polohu" title="Použiť moju polohu"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="4.2"/><path d="M8 1v2.3M8 12.7V15M1 8h2.3M12.7 8H15"/></svg></button>
-            <ul id="kh-list" role="listbox" aria-label="Obce" hidden></ul>
+        <section class="kh-hud" data-hud data-facts aria-label="Zaujímavosti z hlasovaní" hidden>
+          <div class="kh-top">
+            <p class="kh-k" data-k></p>
+            <div class="kh-ctrl" role="group" aria-label="Prepínanie zaujímavostí">
+              <span class="kh-n" data-n></span>
+              <button type="button" data-prev aria-label="Predchádzajúca zaujímavosť"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+              <button type="button" data-pause aria-pressed="false" aria-label="Pozastaviť"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-pause" d="M5.5 3.5v9M10.5 3.5v9"/><path class="i-play" d="M5 3.2v9.6L12.5 8z"/></svg></button>
+              <button type="button" data-next aria-label="Ďalšia zaujímavosť"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+            </div>
           </div>
-          <div class="kh-out" data-out aria-live="polite">
-            <p class="kh-line">Poslancov volíme v jednom celoslovenskom obvode. Vaši sú tí, ktorí žijú vo vašom okolí. Zadajte obec a mapa ich ukáže.</p>
-            <p class="kh-fact" data-fact></p>
-          </div>
-        </div>
+          <a class="kh-body" data-body data-link href="/statistiky/">
+            <b class="kh-big" data-big></b>
+            <span class="kh-t" data-t></span>
+          </a>
+          <div class="kh-prog" aria-hidden="true"><i data-bar></i></div>
+        </section>
         <div class="kh-pop" data-pop hidden role="dialog" aria-label="Poslanci z obce"></div>
         <div class="kh-tip" data-tip hidden></div>
       </section>
@@ -124,7 +127,7 @@ const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).se
   const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
   const gl2 = (() => { try { return !!document.createElement("canvas").getContext("webgl2"); } catch { return false; } })();
   if (root && gl2 && !conn?.saveData) {
-    const go = () => Promise.all([import("../lib/hero-koridory"), import("../lib/hero-panel")]).then(async ([m, p]) => p.initPanel(root, await m.startHero(root))).catch(() => root.classList.add("kh-off"));
+    const go = () => Promise.all([import("../lib/hero-koridory"), import("../lib/hero-facts")]).then(async ([m, f]) => f.initFacts(root, await m.startHero(root))).catch(() => root.classList.add("kh-off"));
     const idle = (window as Window & { requestIdleCallback?: (f: () => void, o?: { timeout: number }) => void }).requestIdleCallback;
     const later = () => (idle ? idle(go, { timeout: 1500 }) : setTimeout(go, 200));
     if (document.readyState === "complete") later(); else addEventListener("load", later, { once: true });
@@ -143,47 +146,32 @@ const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).se
   .kh-cities span { position: absolute; left: 0; top: 0; margin: 8px 0 0 8px; font-size: 12px; font-weight: 650; color: #6f8db2; white-space: nowrap; pointer-events: none; }
   .kh-cities span.ba { color: #e8f4ff; font-weight: 800; }
   .kh:not(.ready) .kh-cities { display: none; }
-  /* ---- "Kto vás zastupuje" panel, bottom-left ---- */
+  /* ---- rotating facts card, bottom-left ---- */
   .kh-hud { position: absolute; z-index: 3; left: max(1.25rem, calc(50vw - 39rem + 1.25rem)); bottom: clamp(1.25rem, 4.5vh, 2.75rem); width: min(25rem, calc(100% - 2.5rem));
-    padding: 1.1rem 1.15rem 1.15rem; border-radius: 16px; background: rgba(6,17,30,.82); box-shadow: inset 0 0 0 1px rgba(111,182,255,.14), 0 24px 60px rgba(0,0,0,.35); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
-  .kh-h { display: block; margin: 0 0 .7rem; font-size: var(--step-1); font-weight: 750; letter-spacing: -.02em; color: #fff; }
-  .kh-field { position: relative; display: flex; align-items: center; height: 2.85rem; border-radius: 12px; background: rgba(255,255,255,.06); box-shadow: inset 0 0 0 1px rgba(111,182,255,.22); transition: box-shadow .2s, background .2s; }
-  .kh-field:focus-within { background: rgba(255,255,255,.09); box-shadow: inset 0 0 0 1.5px #6fb6ff; }
-  .kh-ico { flex: none; width: 16px; height: 16px; margin: 0 .55rem 0 .85rem; fill: none; stroke: #7f9cbf; stroke-width: 1.6; stroke-linecap: round; }
-  .kh-field input { all: unset; flex: 1; min-width: 0; height: 100%; color: #fff; font-size: var(--step-0); }
-  .kh-field input::placeholder { color: #6f8db2; }
-  .kh-field [data-geo] { all: unset; cursor: pointer; flex: none; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; margin-right: .2rem; border-radius: 10px; color: #8fb3dc; transition: background .2s, color .2s; }
-  .kh-field [data-geo]:hover { background: rgba(255,255,255,.08); color: #fff; }
-  .kh-field [data-geo]:focus-visible { outline: 2px solid #6fb6ff; }
-  .kh-field [data-geo] svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
-  .kh-field [data-geo][data-busy] svg { animation: kh-spin 1s linear infinite; }
-  @keyframes kh-spin { to { transform: rotate(360deg); } }
-  #kh-list { position: absolute; left: 0; right: 0; bottom: calc(100% + .4rem); z-index: 6; margin: 0; padding: .3rem; list-style: none; border-radius: 12px; background: #0a1a2c; box-shadow: 0 0 0 1px #1d3a57, 0 -16px 40px rgba(0,0,0,.45); }
-  #kh-list li { display: flex; justify-content: space-between; gap: .75rem; padding: .5rem .65rem; border-radius: 8px; cursor: pointer; color: #e6eefa; }
-  #kh-list li small { color: #7f9cbf; }
-  #kh-list li[aria-selected="true"], #kh-list li:hover { background: rgba(111,182,255,.14); }
-  #kh-list .kh-none { color: #7f9cbf; cursor: default; }
-  .kh-out { margin-top: .8rem; }
-  .kh-line, .kh-fact { margin: 0; color: #a9bfdc; font-size: var(--step--1); line-height: 1.5; }
-  .kh-fact { margin-top: .45rem; color: #7f9cbf; } .kh-fact:empty { display: none; }
-  .kh-place { display: flex; align-items: baseline; flex-wrap: wrap; gap: .1rem .55rem; padding-right: 2rem; position: relative; margin-bottom: .3rem; }
-  .kh-place b { font-size: var(--step-0); color: #fff; } .kh-place span { color: #7f9cbf; font-size: var(--step--2); }
-  .kh-place button { all: unset; cursor: pointer; position: absolute; right: -.3rem; top: -.3rem; width: 1.8rem; height: 1.8rem; display: grid; place-items: center; border-radius: 999px; color: #9fb7d6; font-size: 1.2rem; }
-  .kh-place button:hover { background: rgba(255,255,255,.08); color: #fff; }
-  .kh-near { list-style: none; margin: .55rem 0 0; padding: 0; display: grid; gap: .1rem; }
-  .kh-near a { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .6rem; padding: .4rem .5rem; margin: 0 -.5rem; border-radius: 8px; text-decoration: none; color: inherit; }
-  .kh-near a:hover { background: rgba(255,255,255,.06); }
-  .kh-near i { width: .5rem; height: .5rem; border-radius: 50%; background: currentColor; box-shadow: 0 0 8px currentColor; }
-  .kh-near span { display: grid; min-width: 0; } .kh-near b { font-weight: 650; font-size: var(--step--1); color: #eef3fc; } .kh-near small { color: #7f9cbf; font-size: var(--step--2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .kh-near em { font-style: normal; color: #8fb3dc; font-size: var(--step--2); font-variant-numeric: tabular-nums; }
-  .kh-more { display: inline-block; margin-top: .6rem; color: #6fb6ff; font-weight: 650; font-size: var(--step--1); text-decoration: none; }
-  .kh-more:hover { text-decoration: underline; }
-  .kh-more:focus-visible, .kh-near a:focus-visible, .kh-place button:focus-visible, .kh-legend button:focus-visible, .kh-pop :focus-visible { outline: 2px solid #6fb6ff; outline-offset: 2px; }
+    padding: .95rem 1.15rem 0; border-radius: 16px; overflow: hidden; background: rgba(6,17,30,.8); box-shadow: inset 0 0 0 1px rgba(111,182,255,.14), 0 24px 60px rgba(0,0,0,.35); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .kh-hud[hidden] { display: none; }
+  .kh-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+  .kh-k { margin: 0; color: #6fb6ff; font-weight: 700; font-size: var(--step--1); }
+  .kh-ctrl { display: flex; align-items: center; gap: .1rem; margin-right: -.4rem; flex: none; }
+  .kh-n { color: #5f7d9f; font-size: var(--step--2); font-variant-numeric: tabular-nums; margin-right: .35rem; }
+  .kh-ctrl button { all: unset; cursor: pointer; display: grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: 999px; color: #8fa6c6; transition: background .2s, color .2s; }
+  .kh-ctrl button:hover { background: rgba(255,255,255,.1); color: #fff; }
+  .kh-ctrl svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .kh-ctrl .i-play { display: none; fill: currentColor; stroke: none; }
+  .kh-ctrl [data-p="true"] .i-play { display: block; } .kh-ctrl [data-p="true"] .i-pause { display: none; }
+  .kh-body { display: block; min-height: 7.4rem; padding: .35rem 0 1.05rem; color: inherit; text-decoration: none; }
+  .kh-big { display: block; font-size: clamp(2.2rem, 3.4vw, 3rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.05; color: #fff; font-variant-numeric: tabular-nums; }
+  .kh-t { display: block; margin-top: .35rem; color: #b3c4dc; font-size: var(--step-0); line-height: 1.45; }
+  .kh-body:hover .kh-t { color: #e6eefa; text-decoration: underline; text-decoration-color: rgba(111,182,255,.5); text-underline-offset: .2em; }
+  .kh-body.in .kh-big { animation: kh-in .55s cubic-bezier(.2,.7,.2,1) both; } .kh-body.in .kh-t { animation: kh-in .55s .07s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes kh-in { from { opacity: 0; transform: translateY(.45rem); } }
+  .kh-prog { height: 2px; margin: 0 -1.15rem; background: rgba(255,255,255,.06); }
+  .kh-prog i { display: block; height: 100%; background: #6fb6ff; transform-origin: left; transform: scaleX(0); }
+  .kh-body:focus-visible, .kh-ctrl button:focus-visible, .kh-legend button:focus-visible, .kh-pop :focus-visible { outline: 2px solid #6fb6ff; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { .kh-body.in .kh-big, .kh-body.in .kh-t { animation: none; } }
   /* legend lives under the lede */
   .kh-legend { display: flex; flex-wrap: wrap; gap: .2rem .3rem; margin: 1.4rem 0 0 -.55rem; max-width: 30rem; pointer-events: auto; text-shadow: none; }
   .kh-legend:empty { display: none; }
-  .kh[data-found="1"] .kh-legend { opacity: 0; pointer-events: none; }
-  .kh-legend { transition: opacity .3s; }
   .kh-legend button { all: unset; cursor: pointer; padding: .28rem .55rem; border-radius: 999px; font-size: var(--step--2); color: #a9c0de; transition: background .2s, color .2s, opacity .2s; }
   .kh-legend button:hover { background: rgba(255,255,255,.07); color: #fff; }
   .kh-legend button[aria-pressed="true"] { background: rgba(255,255,255,.12); color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
@@ -221,6 +209,8 @@ const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).se
     .kh-lede { font-size: var(--step-0); }
     .kh-cities span:not(.ba) { display: none; }
     .kh-legend { margin-top: .9rem; }
-    .kh-hud { left: .75rem; right: .75rem; bottom: .75rem; width: auto; padding: .9rem 1rem 1rem; }
+    .kh-hud { left: .75rem; right: .75rem; bottom: .75rem; width: auto; padding: .85rem 1rem 0; }
+    .kh-prog { margin: 0 -1rem; }
+    .kh-body { min-height: 6.6rem; }
   }
 </style>
