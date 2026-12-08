@@ -29,7 +29,7 @@
  ],
  "bills": [
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej repubiky Aleny NOVÁKOVEJ, Dušana TITTELA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 112/2015 Z. z. o príspevku športovému reprezentantovi a o zmene a doplnení zákona č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov v znení neskorších predpisov",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Aleny NOVÁKOVEJ, Dušana TITTELA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 112/2015 Z. z. o príspevku športovému reprezentantovi a o zmene a doplnení zákona č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov v znení neskorších predpisov",
    "tlac": "1488",
    "state": "II. čítanie",
    "delivered": "2026-08-28",
@@ -229,6 +229,15 @@
  ],
  "amendments": [
   {
+   "date": "2026-12-01",
+   "by": "Tittel, Dušan",
+   "tlac": "1488",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Aleny NOVÁKOVEJ, Dušana TITTELA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 112/2015 Z. z. o príspevku športovému reprezentantovi a o zmene a doplnení zákona č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov v znení neskorších predpisov",
+   "session": 66,
+   "voteId": null,
+   "id": "4650"
+  },
+  {
    "date": "2026-05-26",
    "by": "Čellár, Miroslav",
    "tlac": "1228",
@@ -315,5 +324,5 @@
   ],
   "userId": "Dušan.Tittel"
  },
- "at": "2026-11-26T00:56:46+00:00"
+ "at": "2026-12-08T10:48:16+00:00"
 }
