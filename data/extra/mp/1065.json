@@ -319,7 +319,7 @@
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k bezpečnostnej situácii na východnej hranici Slovenskej republiky",
    "tlac": "1396",
-   "state": "Rokovanie výboru",
+   "state": "Rokovanie NR SR",
    "delivered": "2026-05-26",
    "approved": null,
    "sponsors": "L. Bužo, G. Grendel, J. Jakab, M. Krajčí, I. Matovič, R. Mikulec, P. Pollák, M. Šipoš, A. Škopová",
@@ -1334,7 +1334,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 461/2003 Z. z. o sociálnom poistení v znení neskoršich predpisov a ktorým sa mení a dopĺňa zákon č. 328/2002 Z. z. o sociálnom zabezpečení policajtov a vojakov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovatelia vzali listom z 18. novembra 2024 svoj návrh zákona späť.)",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon č. 328/2002 Z. z. o sociálnom zabezpečení policajtov a vojakov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovatelia vzali listom z 18. novembra 2024 svoj návrh zákona späť.)",
    "tlac": "287",
    "state": "Uzavretá úloha",
    "delivered": "2024-04-25",
@@ -1406,7 +1406,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopÍňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
    "tlac": "175",
    "state": "Uzavretá úloha",
    "delivered": "2024-01-12",
@@ -1514,7 +1514,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 296/2020 Z. z. o 13. dôchodku a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovateteľ vzal listom z 26. apríla 2024 svoj návrh zákona späť.)",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 296/2020 Z. z. o 13. dôchodku a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovateľ vzal listom z 26. apríla 2024 svoj návrh zákona späť.)",
    "tlac": "72",
    "state": "Uzavretá úloha",
    "delivered": "2023-11-20",
@@ -1614,6 +1614,15 @@
   }
  ],
  "amendments": [
+  {
+   "date": "2026-11-27",
+   "by": "Grendel, Gábor",
+   "tlac": "1439",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4646"
+  },
   {
    "date": "2026-11-24",
    "by": "Pollák, Peter",
@@ -2071,5 +2080,5 @@
   ],
   "userId": "Michal.Šipoš"
  },
- "at": "2026-11-26T01:14:58+00:00"
+ "at": "2026-12-08T15:48:13+00:00"
 }

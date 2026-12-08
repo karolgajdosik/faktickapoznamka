@@ -289,6 +289,14 @@
     "2026-11-20"
    ],
    "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
+  },
+  {
+   "from": "2026-11-27",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
   }
  ],
  "bills": [
@@ -493,6 +501,15 @@
  ],
  "amendments": [
   {
+   "date": "2026-12-02",
+   "by": "Šimko, Igor",
+   "tlac": "1475",
+   "title": "Vládny návrh zákona o energetickej efektívnosti a o zmene a doplnení niektorých zákonov",
+   "session": 66,
+   "voteId": null,
+   "id": "4652"
+  },
+  {
    "date": "2026-09-18",
    "by": "Nováková, Alena",
    "tlac": "1333",
@@ -532,7 +549,7 @@
    "date": "2026-04-15",
    "by": "Šimko, Igor",
    "tlac": "1047",
-   "title": "Vládny návrh zákona o Environmentálnom fonde Slovenskej republiky a o zmene a doplnení niektorých zákonov (Navrhovateľ vzal listom z 25. novembra 2026 svoj návrh späť)",
+   "title": "Vládny návrh zákona o Environmentálnom fonde Slovenskej republiky a o zmene a doplnení niektorých zákonov (Navrhovateľ vzal listom z 25. novembra 2026 svoj návrh zákona späť.)",
    "session": 49,
    "voteId": null,
    "id": "4540"
@@ -666,5 +683,5 @@
   ],
   "userId": "Igor.Simko"
  },
- "at": "2026-11-26T01:13:33+00:00"
+ "at": "2026-12-08T15:42:01+00:00"
 }
