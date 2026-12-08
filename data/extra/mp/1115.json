@@ -81,6 +81,15 @@
  ],
  "bills": [
   {
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 297/2008 Z. z. o ochrane pred legalizáciou príjmov z trestnej činnosti a o ochrane pred financovaním terorizmu a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "tlac": "1597",
+   "state": "Výber poradcov k NZ",
+   "delivered": "2026-12-01",
+   "approved": null,
+   "sponsors": "D. Luščíková, I. Štefunko, M. Truban, J. Spišiak, J. Hargaš, Š. Kišš",
+   "category": "Novela zákona"
+  },
+  {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Jurajovi BLANÁROVI, poverenému riadením Ministerstva zahraničných vecí a európskych záležitostí Slovenskej republiky",
    "tlac": "1589",
    "state": "Rokovanie NR SR",
@@ -641,5 +650,5 @@
   ],
   "userId": "Michal.Truban"
  },
- "at": "2026-11-26T00:58:10+00:00"
+ "at": "2026-12-08T11:45:02+00:00"
 }
