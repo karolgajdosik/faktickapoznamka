@@ -94,6 +94,15 @@
  ],
  "bills": [
   {
+   "title": "Návrh poslanca Národnej rady Slovenskej republiky Michala SABA na vydanie zákona, ktorým sa dopĺňa zákon č. 582/2004 Z. z. o miestnych daniach a miestnom poplatku za komunálne odpady a drobné stavebné odpady v znení neskorších predpisov a ktorým sa dopĺňa zákon č. 79/2015 Z. z. o odpadoch a o zmene doplnení niektorých zákonov v znení neskorších predpisov",
+   "tlac": "1596",
+   "state": "Výber poradcov k NZ",
+   "delivered": "2026-12-01",
+   "approved": null,
+   "sponsors": "M. Sabo",
+   "category": "Novela zákona"
+  },
+  {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Jurajovi BLANÁROVI, poverenému riadením Ministerstva zahraničných vecí a európskych záležitostí Slovenskej republiky",
    "tlac": "1589",
    "state": "Rokovanie NR SR",
@@ -540,7 +549,7 @@
    "date": "2026-04-14",
    "by": "Sabo, Michal",
    "tlac": "1047",
-   "title": "Vládny návrh zákona o Environmentálnom fonde Slovenskej republiky a o zmene a doplnení niektorých zákonov (Navrhovateľ vzal listom z 25. novembra 2026 svoj návrh späť)",
+   "title": "Vládny návrh zákona o Environmentálnom fonde Slovenskej republiky a o zmene a doplnení niektorých zákonov (Navrhovateľ vzal listom z 25. novembra 2026 svoj návrh zákona späť.)",
    "session": 49,
    "voteId": null,
    "id": "4539"
@@ -756,5 +765,5 @@
   "obligations": [],
   "userId": "Michal.Sabo"
  },
- "at": "2026-11-26T00:42:16+00:00"
+ "at": "2026-12-08T05:54:09+00:00"
 }

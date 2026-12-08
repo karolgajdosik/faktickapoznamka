@@ -1,0 +1,142 @@
+# Dôvodová správa
+Dôvodová správa
+Všeobecná časť
+Návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti s pomocou so splácaním úverov na bývanie sa predkladá ako iniciatívny materiál.
+V súvislosti s nárastom úrokových sadzieb pri úveroch na bývanie sa zvyšuje finančné zaťaženie najmä nízkopríjmových domácností, čím môže dôjsť k vážnemu ohrozeniu platobnej schopnosti obyvateľov splácať hypotekárne úvery dôsledkom nárastu ich úrokovej sadzby. 
+Úpravou zákona o dani z príjmov sa zavádza nový daňový bonus zo zvýšenia zaplatenej splátky, ktorý si daňové subjekty môžu uplatniť za rok 2023 v daňovom priznaní alebo v ročnom zúčtovaní. Zároveň sa pri zmluvách o úvere na bývanie uzavretých od 1. januára 2024 upravujú podmienky pre uplatnenie daňového bonusu na zaplatené úroky.
+V nadväznosti na novelu zákona o dani z príjmov sa navrhuje úprava zákona o úveroch na bývanie v rozsahu zavedenia povinnosti pre banky a pobočky zahraničných bánk vydávať pre spotrebiteľa čerpajúceho hypotekárny úver potvrdenie. Aj v súvislosti so zavedením tejto povinnosti je potrebné upraviť vybrané ustanovenia zákona o bankách týkajúce sa prelomenia bankového tajomstva tak, aby bolo správne prelomené a dôsledne uplatňované. Súčasne so zavedením pomoci so splácaním úverov na bývanie sa upravuje Daňový poriadok. 
+Opatrenia v jednotlivých článkoch zákona sú navrhnuté tak, aby mali čo najpriaznivejšie vplyvy na obyvateľov v čase vysokej finančnej záťaže na domácnosti.
+Návrh zákona nebol predmetom vnútrokomunitárneho pripomienkového konania. 
+Návrh zákona nebol predmetom medzirezortného pripomienkového konania.
+Návrh zákona je v súlade s Ústavou Slovenskej republiky, ústavnými zákonmi, s nálezmi Ústavného súdu Slovenskej republiky, inými právnymi predpismi Slovenskej republiky, medzinárodnými zmluvami a inými medzinárodnými dokumentmi, ktorými je Slovenská republika viazaná a s právom Európskej únie. 
+Návrh zákona má negatívny vplyv na rozpočet verejnej správy, na informatizáciu spoločnosti, na podnikateľské prostredie, má pozitívne sociálne vplyvy, zákon nemá vplyvy na životné prostredie, vplyvy na manželstvo, rodičovstvo a rodinu, a ani vplyvy na služby verejnej správy pre občana. 
+Účinnosť zákona sa navrhuje od 1. januára 2024.
+Doložka vybraných vplyvov
+Základné údaje
+Názov materiálu
+Návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti s pomocou so splácaním úverov na bývanie (ďalej len „návrh zákona“)
+Predkladateľ (a spolupredkladateľ)
+Ministerstvo financií SR
+Charakter predkladaného materiálu
+☐
+Materiál nelegislatívnej povahy
+☒
+Materiál legislatívnej povahy
+☐
+Transpozícia/ implementácia práva EÚ
+V prípade transpozície/implementácie uveďte zoznam transponovaných/implementovaných predpisov:
+Termín začiatku a ukončenia PPK
+Predpokladaný termín predloženia na pripomienkové konanie
+Predpokladaný termín začiatku a ukončenia ZP** 
+Predpokladaný termín predloženia na rokovanie vlády SR*
+11/2023
+Definovanie problému
+Zvýšené úrokové sadzby majú za následok zvýšenie anuitných splátok úveru pri refixácií. Veľmi vysoké splátky úveru spolu so zvyšovaním iných nákladov na bývanie spôsobujú mnohým domácnostiam problémy so splácaním úveru a aktuálne platný daňový bonus na zaplatené úroky je nepostačujúci. 
+Účelom návrhu zákona je aj úprava vzoru potvrdenia na priznanie daňového bonusu na zaplatené úroky a doplnenie vzoru potvrdenia na získanie daňového bonusu zo zvýšenia zaplatenej splátky z poskytnutého úveru na bývanie. Dôvodom uvedeného návrhu sú, okrem nárastu úrokov pri hypotekárnych úveroch, aj s tým súvisiace problémy, ktoré vyplynuli z aplikačnej praxe.
+Ciele a výsledný stav
+Opatrenie sa skladá z dvoch podopatrení. 
+Zvýšenie daňového bonusu na zaplatené úroky pre mladých
+Prvým navrhovaným opatrením je daňový bonus podobne ako v aktuálne platnom znení, kde sa upravuje podmienka príjmu. Podmienkou pre možnosť odpočítania navrhovaného nového daňového bonusu je výška ročného zdaniteľného príjmu za predchádzajúce zdaňovacie obdobie najviac vo výške 1,6 násobku priemernej mesačnej mzdy zamestnanca. Zároveň sa zvyšuje suma daňového bonusu na 3-násobok z aktuálne platnej výšky 400 eur ročne na 1 200 eur ročne. Nehnuteľnosť, na ktorú si uplatňuje daňovník daňový bonus môže slúžiť výlučne k jeho vlastnému trvalému bývaniu alebo k jeho vlastnému trvalému bývaniu spolu s blízkymi osobami (napr. manželka, deti). Výška daňového bonusu vychádza zo zaplatených úrokov v príslušnom zdaňovacom období vypočítaných z výšky poskytnutého úveru na bývanie na základe 1 zmluvy o úvere bez obmedzenia sumy, z ktorej sa počítajú úroky na uplatnenie daňového bonusu. 
+Pomoc pri splácaní zvýšených splátok z dôvodu nárastu výšky úrokovej sadzby (refixácia)
+Cieľom navrhovaného ustanovenia je zvýšenie podpory zabezpečenia si bývania pre vybraných daňovníkov pre úvery na bývanie formou zavedenia nového daňového bonusu odpočítateľného v roku 2023. Navrhovaný daňový bonus sa bude týkať všetkých úverov na bývanie, pri ktorých došlo k zvýšeniu zaplatenej splátky v roku 2023 oproti splátke v roku 2022. Z takto vypočítaného rozdielu je daňovým bonusom suma vo výške 75 % uvedeného rozdielu, najviac však 1 800 eur ročne. Nehnuteľnosť, na ktorú si uplatňuje daňovník daňový bonus môže slúžiť výlučne k jeho vlastnému trvalému bývaniu alebo k jeho vlastnému trvalému bývaniu spolu s blízkymi osobami (napr. manželka, deti). Podmienkou pre možnosť odpočítania navrhovaného nového daňového bonusu je výška ročného zdaniteľného príjmu za predchádzajúce zdaňovacie obdobie najviac vo výške 1,6 násobku priemernej mesačnej mzdy zamestnanca. 
+Podľa navrhovaného ustanovenia má daňovník právo sa v roku 2023 rozhodnúť či si uplatní daňový bonus na zaplatené úroky v znení účinnom do 31. 12. 2023 alebo daňový bonus v prechodnom ustanovení platnom od 1. januára 2024. 
+Cieľom návrhu zákona je aj zavedenie transparentných vzorov potvrdení na získanie daňového bonusu na zaplatené úroky a daňového bonusu zo zvýšenia zaplatenej splátky z poskytnutého úveru na bývanie, ktorým sa sleduje zvýšenie podpory zabezpečenia si bývania pre vybraných daňovníkov. 
+Dotknuté subjekty
+fyzické osoby – občania, ktorí splácajú úver na bývanie, banky, pobočky zahraničnej banky, dlžníci (spotrebitelia), daňové úrady, Finančné riaditeľstvo.
+Alternatívne riešenia
+Nulový variant by predstavoval ponechanie aktuálnej výšky daňového bonusu na zaplatené úroky vo výške max. 400 eur za zdaňovacie obdobie z úrokov z úveru vo výške 50 000 eur čo je v momentálnej situácií nepostačujúce. Neprijatie nového variantu daňového bonusu zo zvýšenia zaplatenej splátky neumožní daňovníkom odpočítať si vyššiu sumu od dane a zmierniť negatívny dopad na rozpočet domácností z dôvodu navýšenia splátky úveru v roku 2023 a nasledovných rokoch. 
+Neboli identifikované žiadne iné alternatívne riešenia k návrhu zákona. V prípade nulového variantu by nebolo možné vyplácať daňový bonus zo zvýšenia zaplatenej splátky z poskytnutého úveru na bývanie.
+Vykonávacie predpisy
+Predpokladá sa prijatie/zmena vykonávacích predpisov?
+☐ Áno
+☒ Nie
+Ak áno, uveďte ktoré oblasti budú nimi upravené, resp. ktorých vykonávacích predpisov sa zmena dotkne:
+Transpozícia/implementácia práva EÚ 
+Uveďte, či v predkladanom návrhu právneho predpisu dochádza ku goldplatingu podľa tabuľky zhody, resp. či ku goldplatingu dochádza pri implementácii práva EÚ. 
+ ☐ Áno ☒ Nie
+Ak áno, uveďte, ktorých vplyvov podľa bodu 9 sa goldplating týka: 
+Preskúmanie účelnosti
+Uveďte termín, kedy by malo dôjsť k preskúmaniu účinnosti a účelnosti predkladaného materiálu.
+Uveďte kritériá, na základe ktorých bude preskúmanie vykonané.
+* vyplniť iba v prípade, ak materiál nie je zahrnutý do Plánu práce vlády Slovenskej republiky alebo Plánu legislatívnych úloh vlády Slovenskej republiky. 
+** vyplniť iba v prípade, ak sa záverečné posúdenie vybraných vplyvov uskutočnilo v zmysle bodu 9.1. jednotnej metodiky.
+*** posudzovanie sa týka len zmien v I. a II. pilieri univerzálneho systému dôchodkového zabezpečenia s identifikovaným dopadom od 0,1 % HDP (vrátane) na dlhodobom horizonte.
+Vybrané vplyvy materiálu
+Vplyvy na rozpočet verejnej správy
+☐
+Pozitívne
+☐
+Žiadne
+☒
+Negatívne
+ z toho rozpočtovo zabezpečené vplyvy, 
+ v prípade identifikovaného negatívneho 
+ vplyvu
+☒
+Áno
+☐
+Nie
+☐
+Čiastočne
+v tom vplyvy na rozpočty obcí a vyšších územných celkov
+☐
+Pozitívne
+☐
+Žiadne
+☒
+Negatívne
+z toho rozpočtovo zabezpečené vplyvy,
+v prípade identifikovaného negatívneho vplyvu
+☒
+Áno
+☐
+Nie
+☐
+Čiastočne
+Vplyv na dlhodobú udržateľnosť verejných financií v prípade vybraných opatrení ***
+☐
+Áno
+☐
+Nie
+Vplyvy na limit verejných výdavkov
+☒
+Pozitívne
+☐
+Žiadne
+☐
+Negatívne
+Vplyvy na podnikateľské prostredie
+☐
+Pozitívne
+☐
+Žiadne
+☒
+Negatívne
+ z toho vplyvy na MSP
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+ Mechanizmus znižovania byrokracie 
+ a nákladov sa uplatňuje:
+☒
+Áno
+☐
+Nie
+Sociálne vplyvy
+☒
+Pozitívne
+☐
+Žiadne
+☐
+Negatívne
+Vplyvy na životné prostredie
+☐
+Pozitívne
+☒
+Žiadne
+☐
+Negatívne
+Materiál je posudzovaný podľa zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a
