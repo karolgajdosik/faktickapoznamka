@@ -120,13 +120,22 @@
     "2026-06-15"
    ],
    "reason": "iný dôvod (Iné pracovné dôvody)"
+  },
+  {
+   "from": "2026-11-26",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-26",
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Rodinné dôvody)"
   }
  ],
  "bills": [
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
    "tlac": "1442",
-   "state": "II. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-08-24",
    "approved": null,
    "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, R. Puci, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, I. Šimko, D. Tittel",
@@ -366,5 +375,5 @@
   "obligations": [],
   "userId": "ZigaPete"
  },
- "at": "2026-11-26T01:21:20+00:00"
+ "at": "2026-12-08T17:26:28+00:00"
 }
