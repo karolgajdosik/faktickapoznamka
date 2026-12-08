@@ -591,6 +591,20 @@
  ],
  "interpellations": [
   {
+   "id": "4061",
+   "title": "vo veci parkovacieho preukazu pre onkologických pacientov",
+   "state": "Príjem odpovede na interpeláciu",
+   "date": "2026-11-27",
+   "to": "Tomáš, Erik"
+  },
+  {
+   "id": "4062",
+   "title": "vo veci sprievodu pre znevýhodnených pacientov v ambulanciách a nemocniciach",
+   "state": "Príjem odpovede na interpeláciu",
+   "date": "2026-11-27",
+   "to": "Šaško, Kamil"
+  },
+  {
    "id": "4019",
    "title": "vo veci reformy financovania sociálnych služieb",
    "state": "Rokovanie o interpelácii",
@@ -724,5 +738,5 @@
   "obligations": [],
   "userId": "Veronika.Veslarova"
  },
- "at": "2026-11-26T01:03:04+00:00"
+ "at": "2026-12-08T13:04:34+00:00"
 }

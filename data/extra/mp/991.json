@@ -800,7 +800,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Márie KOLÍKOVEJ, Ondreja DOSTÁLA Juraja KRÚPU a Mariána VISKUPIČA na vydanie zákona, ktorým sa dopĺňa zákon č. 160/2015 Z. z. Civilný sporový poriadok v znení neskorších predpisov a ktorým sa dopĺňa zákon č. 553/2002 Z. z. o sprístupnení dokumentov o činnosti bezpečnostných zložiek štátu 1939 - 1989 a o založeni Ústavu pamäti národa a o doplnení niektorých zákonov (zákon o pamäti národa) v znení neskorších predpisov",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Márie KOLÍKOVEJ, Ondreja DOSTÁLA Juraja KRÚPU a Mariána VISKUPIČA na vydanie zákona, ktorým sa dopĺňa zákon č. 160/2015 Z. z. Civilný sporový poriadok v znení neskorších predpisov a ktorým sa dopĺňa zákon č. 553/2002 Z. z. o sprístupnení dokumentov o činnosti bezpečnostných zložiek štátu 1939 - 1989 a o založení Ústavu pamäti národa a o doplnení niektorých zákonov (zákon o pamäti národa) v znení neskorších predpisov",
    "tlac": "568",
    "state": "Uzavretá úloha",
    "delivered": "2024-10-24",
@@ -1106,7 +1106,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Mariána VISKUPIČA a Branislava GRÖHLlNGA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 222/2004 Z. z. o dani z pridanej hodnoty vznení neskorších predpisov",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Mariána VISKUPIČA a Branislava GRÖHLlNGA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 222/2004 Z. z. o dani z pridanej hodnoty v znení neskorších predpisov",
    "tlac": "38",
    "state": "Uzavretá úloha",
    "delivered": "2023-11-13",
@@ -1116,6 +1116,24 @@
   }
  ],
  "amendments": [
+  {
+   "date": "2026-12-01",
+   "by": "Viskupič, Marián",
+   "tlac": "1262",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO, Andreja DANKA a Adama LUČANSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov",
+   "session": 66,
+   "voteId": null,
+   "id": "4648"
+  },
+  {
+   "date": "2026-12-01",
+   "by": "Viskupič, Marián",
+   "tlac": "1454",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 222/2004 Z. z. o dani z pridanej hodnoty v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4649"
+  },
   {
    "date": "2025-12-02",
    "by": "Viskupič, Marián",
@@ -1402,5 +1420,5 @@
   "obligations": [],
   "userId": "Marián.Viskupič"
  },
- "at": "2026-11-26T01:03:47+00:00"
+ "at": "2026-12-08T13:06:46+00:00"
 }
