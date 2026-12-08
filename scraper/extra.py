@@ -103,14 +103,12 @@ def main():
 
     # small global pages: daily
     # planned plenary terms (harmonogram): daily; the page often only links a PDF, so its text is read too
-    # nrsr.sk answers 429 after the main scraper's burst of requests: back off and retry, but at most every 3 hours
-    if older(meta.get("harmAt"), hours=20) and older(meta.get("harmTry"), hours=3):
+    # nrsr.sk keeps answering this page with 429 (rate limit), so ask politely once a day and never retry;
+    # until it answers, data/harmonogram.json (typed in by hand from the official harmonogram) is used instead
+    if older(meta.get("harmAt"), hours=20) and older(meta.get("harmTry"), hours=20):
         meta["harmTry"] = iso(NOW()); wr(X / "meta.json", meta)
         try:
-            for wait in (0, 90, 240):
-                if wait: print(f"harmonogram: 429, waiting {wait} s"); time.sleep(wait)
-                r = nrsr.get({"sid": "schodze/harmonogram"}, tries=1)
-                if r.status_code != 429: break
+            r = nrsr.get({"sid": "schodze/harmonogram"}, tries=1)
             print(f"harmonogram: HTTP {r.status_code} {r.url} {len(r.text)} B")
             h = r.text if r.ok else None
             if not h: print("harmonogram: no page:", re.sub(r"\s+", " ", r.text[:300]))
