@@ -10,7 +10,7 @@ import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPa
 import { OutputPass } from "three/examples/jsm/postprocessing/OutputPass.js";
 
 type HeroVote = { id: string; t: string; s: number | null; h: string; x: string; p: number; n: [number, number, number]; c: string };
-type HeroData = { regions: { n: string; r: number[][][] }[]; clubs: string[]; mps: [string, number, number, number, string, string, string][]; votes: HeroVote[] };
+type HeroData = { regions: { n: string; r: number[][][] }[]; clubs: string[]; mps: [string, number, number, number, string, string, string, string][]; votes: HeroVote[] };
 
 const BA: [number, number] = [17.1077, 48.1435];
 const K = 3.2;
@@ -20,9 +20,6 @@ const NEZ_COL = "#9fb0c8";
 const VOTE: Record<string, string> = { Z: "#35f0a8", P: "#ff5a6e", "?": "#ffd04d" };
 const VLBL: Record<string, string> = { Z: "za", P: "proti", "?": "zdržal sa", N: "nehlasoval", "0": "neprítomný" };
 const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
-const IDLE = 6500, FADE = 700, FLY = 2600, HOLD = 3400;          // ms; one vote phase = FADE + FLY + count-up + HOLD + FADE
-const VOTE_LEN = FADE + FLY + 600 + HOLD + FADE;
-const fmtDay = (t: string) => { const [y, m, d] = t.slice(0, 10).split("-").map(Number); return `${d}. ${m}. ${y}`; };
 
 export async function startHero(root: HTMLElement) {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -112,28 +109,12 @@ export async function startHero(root: HTMLElement) {
   const cl = root.querySelector<HTMLElement>("[data-cities]")!;
   cl.innerHTML = CITIES.map((c, i) => `<span${i ? "" : ' class="ba"'}>${c[0]}</span>`).join("");
   const cityEls = [...cl.children] as HTMLElement[];
-  const hud = root.querySelector<HTMLElement>("[data-hud]")!;
-  const el = { day: hud.querySelector<HTMLElement>("[data-day]")!, title: hud.querySelector<HTMLAnchorElement>("[data-h]")!, ctx: hud.querySelector<HTMLElement>("[data-x]")!, nums: [...hud.querySelectorAll<HTMLElement>("[data-n]")], res: hud.querySelector<HTMLElement>("[data-res]")!, bars: [...hud.querySelectorAll<HTMLElement>("[data-b]")] };
-  // when each MP's comet reaches Bratislava (fly units), per vote code – the score counts up as they land
-  let arrivals: { code: number; at: number }[] = [], perCode = [0, 0, 0], lastAt = 1;
+  const votes: HeroVote[] = []; const inVote = false, k = -1;   // vote replays were removed from the hero
   const tip = root.querySelector<HTMLElement>("[data-tip]")!;
   const legend = root.querySelector<HTMLElement>("[data-legend]")!;
   const used = [...new Set(data.mps.map((m) => m[1]))].sort((a, b) => (a < 0 ? 99 : a) - (b < 0 ? 99 : b));
   legend.innerHTML = used.map((c) => `<button type="button" data-club="${c}" aria-pressed="false"><i style="color:${c < 0 ? NEZ_COL : HERO_CLUB[c % 7]}"></i>${esc(c < 0 ? "nezaradení" : data.clubs[c])}</button>`).join("");
   const pop = root.querySelector<HTMLElement>("[data-pop]")!;
-  const pauseBtn = root.querySelector<HTMLButtonElement>("[data-pause]")!;
-
-  const setVote = (v: HeroVote) => {
-    arrivals = []; perCode = [0, 0, 0];
-    for (let i = 0; i < N; i++) { const code = v.c[i]; const col = new THREE.Color(VOTE[code] ?? "#000000"); const on = VOTE[code] ? 1 : 0; const sb = Math.random();
-      const ci = "ZP?".indexOf(code); if (ci >= 0) { arrivals.push({ code: ci, at: (1 + 0.12 * sb) / 1.1 }); perCode[ci]++; }
-      for (let o = i * SEG * 2; o < (i + 1) * SEG * 2; o++) { cVote.set([col.r, col.g, col.b], o * 3); onV[o] = on; sB[o] = sb; } }
-    (["cVote", "onV", "seedB"] as const).forEach((k) => (corGeo.attributes[k].needsUpdate = true));
-    arrivals.sort((a, b) => a.at - b.at); lastAt = arrivals.length ? arrivals[arrivals.length - 1].at : 1;
-    el.day.replaceChildren(Object.assign(document.createElement("span"), { className: "kh-lbl", textContent: "Tesné hlasovanie · " }), `${fmtDay(v.t)}${v.s ? ` · ${v.s}. schôdza` : ""}`);
-    el.title.textContent = v.h; el.ctx.textContent = v.x; el.title.href = `/hlasovania/${v.id}/`;
-    el.nums.forEach((x) => (x.textContent = "0")); el.bars.forEach((b) => (b.style.width = "0")); el.res.textContent = ""; el.res.removeAttribute("data-r");
-  };
 
   // ---- sizing: on narrow (portrait) screens pull the camera back so all of Slovakia fits ----
   let dist = 1;
@@ -148,12 +129,12 @@ export async function startHero(root: HTMLElement) {
   // priority of what is highlighted: pinned popup > hovered town/corridor > club from the legend
   let hover: { x: number; y: number } | null = null, hoverSet: number[] | null = null, hoverOne = -1;
   let clubPin: number | null = null, clubHover: number | null = null, popSet: number[] | null = null;
-  let paused = false, hudHover = false, focusT = 0;
+  let focusT = 0;
   const hlKey = { v: "" };
   const applyHighlight = () => {
     let ids: Set<number> | null = null;
     if (popSet) ids = new Set(popSet); else if (hoverSet) ids = new Set(hoverSet);
-    else { const c = clubHover ?? clubPin; if (c !== null) ids = new Set(data.mps.flatMap((m, i) => (m[1] === c ? [i] : []))); }
+    else { const c = clubHover ?? clubPin; if (c !== null) ids = new Set(data.mps.flatMap((m, i) => (m[1] === c ? [i] : []))); else if (selSet) ids = new Set(selSet); }
     const key = ids ? [...ids].join(",") : "";
     focusT = ids ? 1 : 0;
     if (key === hlKey.v) return; hlKey.v = key;
@@ -228,46 +209,17 @@ export async function startHero(root: HTMLElement) {
   legend.addEventListener("pointerover", (e) => { const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button"); if (b && (e as PointerEvent).pointerType === "mouse") { clubHover = Number(b.dataset.club); applyHighlight(); redraw(); } });
   legend.addEventListener("pointerleave", () => { clubHover = null; applyHighlight(); redraw(); });
   legend.addEventListener("click", (e) => { const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button"); if (!b) return; const c = Number(b.dataset.club); clubPin = clubPin === c ? null : c; clubHover = null; applyHighlight(); redraw(); });
-  hud.addEventListener("pointerenter", () => (hudHover = true)); hud.addEventListener("pointerleave", () => (hudHover = false));
-  hud.addEventListener("focusin", () => (hudHover = true)); hud.addEventListener("focusout", () => (hudHover = false));
-
-  // ---- timeline: idle → vote → idle … (its own clock, so it can be held) ----
-  const votes = data.votes; let k = -1, inVote = false, clock = 0, phaseAt = -IDLE + 2500, last = performance.now();
-  const ease = (x: number) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
-  const startVote = (dir: number) => { if (!votes.length) return; k = (k + dir + votes.length) % votes.length; inVote = true; phaseAt = reduce ? clock - (FADE + FLY + 700) : clock; setVote(votes[k]); hud.dataset.state = "vote"; if (popSet) { const t = data.mps[popSet[0]][4]; openPop(t, popSet[0], -1, -1); } redraw(); };
-  root.querySelectorAll<HTMLButtonElement>("[data-next]").forEach((b) => b.addEventListener("click", () => startVote(1)));
-  root.querySelector<HTMLButtonElement>("[data-prev]")!.addEventListener("click", () => startVote(-1));
-  const setPaused = (p: boolean) => { paused = p; pauseBtn.setAttribute("aria-pressed", String(p)); pauseBtn.setAttribute("aria-label", p ? "Pokračovať v prehrávaní" : "Pozastaviť prehrávanie"); pauseBtn.dataset.p = String(p); };
-  pauseBtn.addEventListener("click", () => setPaused(!paused));
-  if (reduce) setPaused(true);
-  const t0 = performance.now();
+  // ---- "Kto vás zastupuje": the page highlights the MPs around a chosen town and marks the town ----
+  let selSet: number[] | null = null;
+  const markMat = new THREE.MeshBasicMaterial({ color: "#6fb6ff", toneMapped: false, transparent: true, side: THREE.DoubleSide });
+  const mark = new THREE.Mesh(new THREE.RingGeometry(0.1, 0.14, 48), markMat); mark.rotation.x = -Math.PI / 2; mark.visible = false; scene.add(mark);
+  const t0 = performance.now(); let last = t0;
   const frame = (now: number) => {
     const dt = Math.min(100, now - last); last = now;
+    corMat.uniforms.mixV.value = 0;
     const tt = reduce ? 4 : (now - t0) / 1000;
     riverMat.uniforms.time.value = tt; corMat.uniforms.time.value = tt;
-    // hold the cycle while the reader is busy (paused, popup, pointer on the HUD), but never freeze comets mid-flight
-    const f0 = clock - phaseAt, flying = inVote && f0 < FADE + FLY * 1.4;   // until the count-up has finished
-    if (!(paused || popSet || hudHover) || flying) clock += dt;
-    if (votes.length && !paused) {
-      const e = clock - phaseAt;
-      if (!inVote && e > IDLE) startVote(1);
-      else if (inVote && e > VOTE_LEN) { inVote = false; phaseAt = clock; hud.dataset.state = "idle"; }
-    }
-    if (inVote && paused && clock - phaseAt > VOTE_LEN - FADE - 1) clock = phaseAt + VOTE_LEN - FADE - 1;   // a paused vote stays on screen
-    const f = clock - phaseAt;
-    if (inVote) {
-      corMat.uniforms.mixV.value = f < FADE ? f / FADE : f > VOTE_LEN - FADE ? (VOTE_LEN - f) / FADE : 1;
-      const fly = (f - FADE) / FLY; corMat.uniforms.vt.value = fly;
-      corMat.uniforms.lit.value = Math.max(0, Math.min(1, (fly - 1) * 2));
-      // score: official totals, scaled by the share of that code's comets that have landed so far
-      const v = votes[k], got = [0, 0, 0]; for (const a of arrivals) { if (a.at > fly) break; got[a.code]++; }
-      const shown = v.n.map((n, i) => (fly > lastAt ? n : perCode[i] ? Math.round(n * got[i] / perCode[i]) : 0));
-      el.nums.forEach((x, i) => (x.textContent = String(shown[i])));
-      el.bars.forEach((b, i) => (b.style.width = `${(shown[i] / 150) * 100}%`));
-      if (fly > lastAt + 0.08 && !el.res.textContent && v.p >= 0) { el.res.textContent = v.p ? "Schválené" : "Neschválené"; el.res.dataset.r = String(v.p); }
-      ringMat.opacity = 0.7 + 0.3 * Math.max(0, 1 - Math.abs(fly - 1.05) * 4);
-      ring.scale.setScalar(1 + Math.max(0, 1 - Math.abs(fly - 1.05) * 3) * 0.8);
-    } else { corMat.uniforms.mixV.value = 0; ring.scale.setScalar(1); ringMat.opacity = 1; }
+    if (mark.visible) { const ph = (tt * 0.8) % 1; mark.scale.setScalar(1 + ph * 2.2); markMat.opacity = 1 - ph; }
     const fu = corMat.uniforms.focus; fu.value = reduce ? focusT : fu.value + (focusT - fu.value) * Math.min(1, dt / 120);
     const a = reduce ? 0 : Math.sin(tt * 0.05) * 0.12;
     const W = root.clientWidth, H = root.clientHeight, cx = W > 900 ? 0.4 : 1.1;   // narrow screens: centre on Slovakia itself
@@ -286,4 +238,12 @@ export async function startHero(root: HTMLElement) {
   document.addEventListener("visibilitychange", kick);
   if (reduce) frame(performance.now()); else kick();
   root.classList.add("ready");
+  return {
+    mps: data.mps, clubs: data.clubs, clubColor: (c: number) => (c < 0 ? NEZ_COL : HERO_CLUB[c % 7]),
+    /** highlight these MPs (indexes into mps) and mark a town; null clears */
+    select(ids: number[] | null, at: [number, number] | null) {
+      selSet = ids; mark.visible = !!at; if (at) mark.position.copy(P(at[0], at[1])).setY(0.012);
+      applyHighlight(); redraw();
+    },
+  };
 }
