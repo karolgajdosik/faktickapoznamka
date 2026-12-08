@@ -113,7 +113,9 @@ export async function startHero(root: HTMLElement) {
   cl.innerHTML = CITIES.map((c, i) => `<span${i ? "" : ' class="ba"'}>${c[0]}</span>`).join("");
   const cityEls = [...cl.children] as HTMLElement[];
   const hud = root.querySelector<HTMLElement>("[data-hud]")!;
-  const el = { day: hud.querySelector<HTMLElement>("[data-day]")!, title: hud.querySelector<HTMLAnchorElement>("[data-h]")!, ctx: hud.querySelector<HTMLElement>("[data-x]")!, nums: [...hud.querySelectorAll<HTMLElement>("[data-n]")], res: hud.querySelector<HTMLElement>("[data-res]")! };
+  const el = { day: hud.querySelector<HTMLElement>("[data-day]")!, title: hud.querySelector<HTMLAnchorElement>("[data-h]")!, ctx: hud.querySelector<HTMLElement>("[data-x]")!, nums: [...hud.querySelectorAll<HTMLElement>("[data-n]")], res: hud.querySelector<HTMLElement>("[data-res]")!, bars: [...hud.querySelectorAll<HTMLElement>("[data-b]")] };
+  // when each MP's comet reaches Bratislava (fly units), per vote code – the score counts up as they land
+  let arrivals: { code: number; at: number }[] = [], perCode = [0, 0, 0], lastAt = 1;
   const tip = root.querySelector<HTMLElement>("[data-tip]")!;
   const legend = root.querySelector<HTMLElement>("[data-legend]")!;
   const used = [...new Set(data.mps.map((m) => m[1]))].sort((a, b) => (a < 0 ? 99 : a) - (b < 0 ? 99 : b));
@@ -122,19 +124,22 @@ export async function startHero(root: HTMLElement) {
   const pauseBtn = root.querySelector<HTMLButtonElement>("[data-pause]")!;
 
   const setVote = (v: HeroVote) => {
+    arrivals = []; perCode = [0, 0, 0];
     for (let i = 0; i < N; i++) { const code = v.c[i]; const col = new THREE.Color(VOTE[code] ?? "#000000"); const on = VOTE[code] ? 1 : 0; const sb = Math.random();
+      const ci = "ZP?".indexOf(code); if (ci >= 0) { arrivals.push({ code: ci, at: (1 + 0.12 * sb) / 1.1 }); perCode[ci]++; }
       for (let o = i * SEG * 2; o < (i + 1) * SEG * 2; o++) { cVote.set([col.r, col.g, col.b], o * 3); onV[o] = on; sB[o] = sb; } }
     (["cVote", "onV", "seedB"] as const).forEach((k) => (corGeo.attributes[k].needsUpdate = true));
-    el.day.textContent = `${fmtDay(v.t)}${v.s ? ` · ${v.s}. schôdza` : ""}`;
+    arrivals.sort((a, b) => a.at - b.at); lastAt = arrivals.length ? arrivals[arrivals.length - 1].at : 1;
+    el.day.replaceChildren(Object.assign(document.createElement("span"), { className: "kh-lbl", textContent: "Tesné hlasovanie · " }), `${fmtDay(v.t)}${v.s ? ` · ${v.s}. schôdza` : ""}`);
     el.title.textContent = v.h; el.ctx.textContent = v.x; el.title.href = `/hlasovania/${v.id}/`;
-    el.nums.forEach((x) => (x.textContent = "0")); el.res.textContent = ""; el.res.removeAttribute("data-r");
+    el.nums.forEach((x) => (x.textContent = "0")); el.bars.forEach((b) => (b.style.width = "0")); el.res.textContent = ""; el.res.removeAttribute("data-r");
   };
 
   // ---- sizing: on narrow (portrait) screens pull the camera back so all of Slovakia fits ----
   let dist = 1;
   const resize = () => { const w = root.clientWidth, h = root.clientHeight; renderer.setSize(w, h, false); composer.setSize(w, h); camera.aspect = w / h;
-    if (w > 900) camera.setViewOffset(w, h, -w * 0.14, -h * 0.02, w, h); else camera.clearViewOffset();
-    dist = camera.aspect > 1.3 ? 0.9 : Math.min(3.1, Math.max(1, 1.42 / camera.aspect)); camera.updateProjectionMatrix(); glow.uniforms.px.value = renderer.getPixelRatio() * (h / 900) / Math.sqrt(dist); };
+    if (w > 900) camera.setViewOffset(w, h, -w * 0.17, root.dataset.v === "b" ? h * 0.03 : -h * 0.02, w, h); else camera.clearViewOffset();
+    dist = camera.aspect > 1.3 ? 0.9 : Math.min(3.4, Math.max(1, 1.5 / camera.aspect)); camera.updateProjectionMatrix(); glow.uniforms.px.value = renderer.getPixelRatio() * (h / 900) / Math.sqrt(dist); };
   const composer = new EffectComposer(renderer); composer.addPass(new RenderPass(scene, camera));
   composer.addPass(new UnrealBloomPass(new THREE.Vector2(1, 1), 0.6, 0.45, 0.2)); composer.addPass(new OutputPass());
   new ResizeObserver(() => { resize(); redraw(); }).observe(root); resize();
@@ -254,15 +259,18 @@ export async function startHero(root: HTMLElement) {
       corMat.uniforms.mixV.value = f < FADE ? f / FADE : f > VOTE_LEN - FADE ? (VOTE_LEN - f) / FADE : 1;
       const fly = (f - FADE) / FLY; corMat.uniforms.vt.value = fly;
       corMat.uniforms.lit.value = Math.max(0, Math.min(1, (fly - 1) * 2));
-      const land = ease((fly - 1.05) / 0.25);
-      const v = votes[k]; el.nums.forEach((x, i) => (x.textContent = String(Math.round(v.n[i] * land))));
-      if (land >= 1 && !el.res.textContent && v.p >= 0) { el.res.textContent = v.p ? "Schválené" : "Neschválené"; el.res.dataset.r = String(v.p); }
+      // score: official totals, scaled by the share of that code's comets that have landed so far
+      const v = votes[k], got = [0, 0, 0]; for (const a of arrivals) { if (a.at > fly) break; got[a.code]++; }
+      const shown = v.n.map((n, i) => (fly > lastAt ? n : perCode[i] ? Math.round(n * got[i] / perCode[i]) : 0));
+      el.nums.forEach((x, i) => (x.textContent = String(shown[i])));
+      el.bars.forEach((b, i) => (b.style.width = `${(shown[i] / 150) * 100}%`));
+      if (fly > lastAt + 0.08 && !el.res.textContent && v.p >= 0) { el.res.textContent = v.p ? "Schválené" : "Neschválené"; el.res.dataset.r = String(v.p); }
       ringMat.opacity = 0.7 + 0.3 * Math.max(0, 1 - Math.abs(fly - 1.05) * 4);
       ring.scale.setScalar(1 + Math.max(0, 1 - Math.abs(fly - 1.05) * 3) * 0.8);
     } else { corMat.uniforms.mixV.value = 0; ring.scale.setScalar(1); ringMat.opacity = 1; }
     const fu = corMat.uniforms.focus; fu.value = reduce ? focusT : fu.value + (focusT - fu.value) * Math.min(1, dt / 120);
     const a = reduce ? 0 : Math.sin(tt * 0.05) * 0.12;
-    const W = root.clientWidth, H = root.clientHeight, cx = W > 900 ? 0.4 : 0.25;   // narrow screens: centre on Slovakia itself
+    const W = root.clientWidth, H = root.clientHeight, cx = W > 900 ? 0.4 : 1.1;   // narrow screens: centre on Slovakia itself
     camera.position.set((Math.sin(a) * 4 + 0.3) * dist + cx - 0.4, 14.5 * dist, 12.5 * dist); camera.lookAt(cx, 0, -0.2);
     CITIES.forEach((c, i) => { const [x, y] = scr(P(c[1], c[2])); cityEls[i].style.transform = `translate(${x.toFixed(0)}px, ${y.toFixed(0)}px)`; });
     void H;
