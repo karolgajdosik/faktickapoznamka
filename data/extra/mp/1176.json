@@ -191,6 +191,14 @@
     "2026-11-06"
    ],
    "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
+  },
+  {
+   "from": "2026-11-27",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti)"
   }
  ],
  "bills": [
@@ -413,5 +421,5 @@
   "obligations": [],
   "userId": "Erik.Vlcek"
  },
- "at": "2026-11-26T01:04:28+00:00"
+ "at": "2026-12-08T13:33:13+00:00"
 }

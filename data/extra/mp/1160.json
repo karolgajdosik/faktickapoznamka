@@ -236,10 +236,28 @@
  ],
  "amendments": [
   {
+   "date": "2026-11-26",
+   "by": "Čavojová, Marcela",
+   "tlac": "1439",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4634"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "Matejičková, Zuzana",
+   "tlac": "1468",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 491/2001 Z. z. o organizovaní trhu s vybranými poľnohospodárskymi výrobkami v znení neskorších predpisov",
+   "session": 66,
+   "voteId": null,
+   "id": "4642"
+  },
+  {
    "date": "2026-04-14",
    "by": "Čavojová, Marcela",
    "tlac": "1047",
-   "title": "Vládny návrh zákona o Environmentálnom fonde Slovenskej republiky a o zmene a doplnení niektorých zákonov (Navrhovateľ vzal listom z 25. novembra 2026 svoj návrh späť)",
+   "title": "Vládny návrh zákona o Environmentálnom fonde Slovenskej republiky a o zmene a doplnení niektorých zákonov (Navrhovateľ vzal listom z 25. novembra 2026 svoj návrh zákona späť.)",
    "session": 49,
    "voteId": null,
    "id": "4536"
@@ -283,5 +301,5 @@
   ],
   "userId": "Marcela.Cavojova"
  },
- "at": "2026-11-26T01:08:43+00:00"
+ "at": "2026-12-08T13:41:12+00:00"
 }
