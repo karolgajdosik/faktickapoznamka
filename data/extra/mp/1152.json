@@ -330,6 +330,15 @@
     "2026-11-20"
    ],
    "reason": "iný dôvod (Práca v regióne)"
+  },
+  {
+   "from": "2026-11-26",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-26",
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Práca v regióne)"
   }
  ],
  "bills": [
@@ -354,7 +363,7 @@
   {
    "title": "Návrh poslanca Národnej rady Slovenskej republiky Pavla ĽUPTÁKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 310/2019 Z. z. o Fonde na podporu športu a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon č. 303/2024 Z. z. o Fonde na podporu cestovného ruchu",
    "tlac": "1479",
-   "state": "Rokovanie výboru",
+   "state": "Rokovanie gestorského výboru",
    "delivered": "2026-08-27",
    "approved": null,
    "sponsors": "P. Ľupták",
@@ -502,5 +511,5 @@
   "obligations": [],
   "userId": "Pavel.Luptak"
  },
- "at": "2026-11-26T01:10:06+00:00"
+ "at": "2026-12-08T14:45:16+00:00"
 }

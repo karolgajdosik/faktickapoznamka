@@ -372,6 +372,15 @@
     "2026-11-20"
    ],
    "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
+  },
+  {
+   "from": "2026-11-26",
+   "to": "2026-11-27",
+   "days": [
+    "2026-11-26",
+    "2026-11-27"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
   }
  ],
  "bills": [
@@ -556,7 +565,7 @@
    "category": "Iný typ"
   },
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Zuzany Plevíkovej, Miroslava Čellára a Ivana Ševčíka na vydanie zákona, ktorým sa dopĺňa zákon č. 153/2001 Z. z. o prokuratúre v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Zuzany PLEVÍKOVEJ, Miroslava ČELLÁRA a Ivana ŠEVČÍKA na vydanie zákona, ktorým sa dopĺňa zákon č. 153/2001 Z. z. o prokuratúre v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
    "tlac": "487",
    "state": "Uzavretá úloha",
    "delivered": "2024-09-19",
@@ -660,6 +669,11 @@
  "interpellations": [],
  "trips": [
   {
+   "from": "2026-12-04",
+   "to": "2026-12-06",
+   "desc": "Bari - Poslanci NR SR Miroslav Čellár, Andrea Szabóová a Peter Náhlik sa zúčastnia návštevy slovenskej delegácie v Bari pri príležitosti slávnosti sv. Mikuláša v Talianskej republike."
+  },
+  {
    "from": "2026-06-16",
    "to": "2026-06-17",
    "desc": "Praha - Predseda NR SR Richard Raši, podpredseda NR SR Tibor Gašpar a poslanci NR SR Peter Kalivoda, Miroslav Čellár, Róbert Puci, Ján Richter, Marián Kéry a Paula Puškárová sa zúčastnia pracovnej návštevy v Českej republike."
@@ -702,5 +716,5 @@
   ],
   "userId": "Miroslav.Čellár"
  },
- "at": "2026-11-26T01:09:25+00:00"
+ "at": "2026-12-08T14:42:12+00:00"
 }
