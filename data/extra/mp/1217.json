@@ -272,6 +272,15 @@
  ],
  "amendments": [
   {
+   "date": "2026-11-26",
+   "by": "Szabóová, Andrea",
+   "tlac": "1464",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4645"
+  },
+  {
    "date": "2026-10-01",
    "by": "Svoboda, Zdenko",
    "tlac": "1335",
@@ -338,6 +347,11 @@
  "interpellations": [],
  "trips": [
   {
+   "from": "2026-12-04",
+   "to": "2026-12-06",
+   "desc": "Bari - Poslanci NR SR Miroslav Čellár, Andrea Szabóová a Peter Náhlik sa zúčastnia návštevy slovenskej delegácie v Bari pri príležitosti slávnosti sv. Mikuláša v Talianskej republike."
+  },
+  {
    "from": "2025-09-01",
    "to": "2025-09-06",
    "desc": "Japonsko - Predseda NR SR Richard Raši, podpredseda NR SR Peter Žiga a poslanci NR SR Róbert Puci, Marián Kéry, Karol Farkašovský, Igor Janckulík, Zuzana Plevíková, Andrea Szabóová, Ivan Štefunko, Marián Viskupič a Michal Stuška sa zúčastnia pracovnej návštevy predsedu NR SR Richarda Rašiho v Japonsku."
@@ -367,5 +381,5 @@
   ],
   "userId": "Andrea_Szaboova"
  },
- "at": "2026-11-26T00:53:18+00:00"
+ "at": "2026-12-08T09:39:26+00:00"
 }

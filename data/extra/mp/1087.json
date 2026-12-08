@@ -156,6 +156,14 @@
     "2026-06-05"
    ],
    "reason": "iný dôvod (Iné pracovné povinnosti vyplývajúce z funkcie poslanca NRSR)"
+  },
+  {
+   "from": "2026-11-26",
+   "to": "2026-11-26",
+   "days": [
+    "2026-11-26"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
   }
  ],
  "bills": [
@@ -351,6 +359,24 @@
  ],
  "amendments": [
   {
+   "date": "2026-12-08",
+   "by": "Svoboda, Zdenko",
+   "tlac": "1464",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4663"
+  },
+  {
+   "date": "2026-12-01",
+   "by": "Svoboda, Zdenko",
+   "tlac": "1464",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 576/2004 Z. z. o zdravotnej starostlivosti, službách súvisiacich s poskytovaním zdravotnej starostlivosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "session": 66,
+   "voteId": null,
+   "id": "4647"
+  },
+  {
    "date": "2026-10-01",
    "by": "Svoboda, Zdenko",
    "tlac": "1335",
@@ -399,7 +425,7 @@
    "date": "2026-04-14",
    "by": "Svoboda, Zdenko",
    "tlac": "1047",
-   "title": "Vládny návrh zákona o Environmentálnom fonde Slovenskej republiky a o zmene a doplnení niektorých zákonov (Navrhovateľ vzal listom z 25. novembra 2026 svoj návrh späť)",
+   "title": "Vládny návrh zákona o Environmentálnom fonde Slovenskej republiky a o zmene a doplnení niektorých zákonov (Navrhovateľ vzal listom z 25. novembra 2026 svoj návrh zákona späť.)",
    "session": 49,
    "voteId": null,
    "id": "4537"
@@ -584,5 +610,5 @@
   ],
   "userId": "Zdenko.Svoboda"
  },
- "at": "2026-11-26T00:52:36+00:00"
+ "at": "2026-12-08T09:37:32+00:00"
 }
