@@ -1,6 +1,6 @@
 {
- "state": "II. čítanie",
- "stateNote": "NZ postúpil do II. čítania",
+ "state": "Redakcia",
+ "stateNote": "NZ postúpil do redakcie",
  "delivered": "2026-08-27",
  "submitter": "vláda (Ministerstvo spravodlivosti SR)",
  "gestor": "Ústavnoprávny výbor NR SR",
@@ -8,20 +8,20 @@
  "zbierka": null,
  "stages": [
   {
-   "stage": "II. čítanie",
-   "text": "(NZ postúpil do II. čítania) grafické znázornenie procesu Vládny návrh zákona o justičných čakateľoch a o zmene a doplnení niektorých zákonov Návrh nového zákona, parlamentná tlač 1438 Dátum doručenia: 27. 8. 2026 Navrhovateľ: vláda (Ministerstvo spravodlivosti SR)",
-   "result": "Zapísané rozhodnutie predsedu NR SR"
-  },
-  {
    "stage": "I. čítanie",
    "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1717 zo dňa 18. 11. 2026. NR SR uznesením rozhodla o výboroch Výbor NR SR pre financie a rozpočet a Ústavnoprávny výbor NR SR s lehotou na prerokovanie 19. 11. 2026. NR SR uznesením rozhodla o gestorskom výbore Ústavnoprávny výbor NR SR s lehotou na prerokovanie ",
    "result": "Príprava informácie k NZ."
   },
   {
    "stage": "II. čítanie",
-   "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1717 zo dňa 18. 11. 2026 Pozmeňujúce a doplňujúce návrhy: 26. 11. 2026 Plevíková, Zuzana Detail návrhu 9_1438-Zuzana Plevikova (195 KB)",
-   "result": null
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR dňa 8. 12. 2026. Pozmeňujúce a doplňujúce návrhy: 26. 11. 2026 15:50 Plevíková, Zuzana Detail návrhu 9_1438-Zuzana Plevikova (195 KB)",
+   "result": "NZ postúpil do III. čítania."
+  },
+  {
+   "stage": "III. čítanie",
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR, uznesenie číslo 1749 zo dňa 8. 12. 2026",
+   "result": "NZ postupuje do redakcie."
   }
  ],
- "at": "2026-12-07T08:40:03+00:00"
+ "at": "2026-12-09T09:41:17+00:00"
 }
