@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-09": 22
+"2026-12-09": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1083,6 +1083,54 @@
 },
 "20261127114616-mikulec-roman": {
 "s": "Rečník kritizuje súčasnú vládnú koalíciu za nečinnosť v oblasti ochrany životného prostredia. Navrhuje, aby sa riešili existujúce envirozáťaže, ako napríklad prípad Chemko-Strážske, kde bola jeho vláda úspešná v likvidácii záťaže, ale súčasná vláda už nie. Pýta sa, prečo vláda neháji záujmy ľudí a životného prostredia, keď má k tomu možnosti.",
+"at": "2026-12-09"
+},
+"20261127114413-caucik-marian": {
+"s": "Rečník kritizuje odklad uplatnenia európskej smernice, ktorá si vyžaduje trestný postih pri úmyselnej protiprávnej realizácii bez povolenia. Navrhuje, aby sa preskúmal dôvod odkladu a pýta sa, koho má chrániť. Rečník tiež tvrdí, že odklad môže pomôcť investorovi v prípade baterkárne Šurany.",
+"at": "2026-12-09"
+},
+"20261127111326-dusenka-igor": {
+"s": "Rečník kritizuje možnosť, že zimný prístav v Bratislave by mohol byť zverený arabským šejkom. Pýta sa, ako sa k tejto problematike stavajú niektorí politici, ktorí v minulosti prijali od arabských šejkov výhody, ako napríklad výlet do Abu Dhabi alebo špeciálne upravenú motorku. Navrhuje, aby bola zavedená otvorená súťaž, aby sa zabránilo prikrmovaniu a úplatkárstvu.",
+"at": "2026-12-09"
+},
+"20261127111125-mikulec-roman": {
+"s": "Rečník kritizuje vládnú koalíciu, tvrdí, že jej nejde o slušnú spoločnosť. Navrhuje, aby poslanci nezahlasovali za predložený zákon, pýta sa, či vypočujú výzvu na zachovanie slušného štátu.",
+"at": "2026-12-09"
+},
+"20261127110636-nash-natalia": {
+"s": "Rečníčka kritizuje spôsob, akým môže vyzerať prikrmovanie úradníkov. Navrhuje, aby sa pozrel na prípad vyšetrovateľa, ktorý dostal trikrát vrátený späť prípad Matúša Šutaja Eštoka a trikrát odmietol vyšetrovať. Pýta sa, prečo vyšetrovateľov manželka sedela v dozornej rade Slovenskej energetiky. Rečníčka tiež kritizuje generálneho tajomníka služby služobného úradu na ministerstve životného prostredia, ktorý si zaplatil wellness pobyt, trezor a iné veci zo služobnej kreditky.",
+"at": "2026-12-09"
+},
+"20261127110434-dej-david": {
+"s": "Rečník kritizuje koalíciu za prílepkovú úpravu návrhu zákona, ktorý mal byť podporený aj opozíciou. Navrhuje, aby koalícia nehlasovala za zrušenie tohto návrhu, pretože môže pomôcť k ďalšiemu rozširovaniu korupcie.",
+"at": "2026-12-09"
+},
+"20261127102623-dej-david": {
+"s": "Rečník tvrdí, že koalícia nezrealizovala svoje programové vyhlásenie vlády, ktoré sa volá \"Lepšie, pokojnejšie, bezpečnejšie žiť\". Navrhuje, aby sa poslanci zamerali na pomoc ľuďom, najmä ženám, ktoré boli obeťami násilia. Kritizuje prílepkový návrh, ktorý úplne zmenil pôvodný návrh zákona, a pýta sa, či je to naozaj pomoc ľuďom, alebo len služba niektorým poslancom.",
+"at": "2026-12-09"
+},
+"20261126100838-susko-boris": {
+"s": "Rečník tvrdí, že vládny návrh zákona o justičných čakateľoch a o zmene a doplnení niektorých zákonov bol vypracovaný na základe plánu legislatívnych úloh vlády SR na rok 2025. Navrhuje, aby bol obnovený inštitút justičného čakateľa a upravené boli s tým súvisiace otázky týkajúce sa obsadzovania voľných miest sudcov. Rečník kritizuje predchádzajúce zrušenie tohto inštitútu a pýta sa, či je možné zabezpečiť transparentnosť a objektívnosť pri výbere justičných čakateľov.",
+"at": "2026-12-09"
+},
+"20261126095227-raz-jozef": {
+"s": "Rečník navrhuje doplnenie zákona o súdoch a mení niektoré zákony, aby sa riešil problém zaťaženia Ústavného súdu Slovenskej republiky agendou sťažností. Navrhuje, aby sa zmenil systém ochrany práv v konaní, okrem prípadov namietnutia preťahovania na Najvyššom súde Slovenskej republiky. Rečník pýta sa o podporu tohto návrhu zákona.",
+"at": "2026-12-09"
+},
+"20261126094816-hazucha-ivan": {
+"s": "Rečník tvrdí, že Národná rada Slovenskej republiky pridelila návrh zákona o zabezpečení ochrany fyzických osôb pri spracúvaní osobných údajov na prerokovanie ústavnoprávnemu výboru a Výboru pre ľudské práva a národnostné menšiny. Navrhuje, aby sa hlasovalo o pozmeňujúcich a doplňujúcich návrhu v určenom poradí a navrhuje schváliť návrh zákona v znení schválených pozmeňujúcich a doplňujúcich návrhov.",
+"at": "2026-12-09"
+},
+"20261126094630-raz-jozef": {
+"s": "Rečník navrhuje, aby Národná rada schválila vládny návrh zákona o zabezpečovaní ochrany fyzických osôb pri spracovaní osobných údajov. Tvrdí, že primárnym cieľom návrhu zákona je zabezpečiť jednotnú právnu reguláciu ochrany osobných údajov a zaistiť výkon práv dotknutých osôb. Navrhuje tiež presun regulácie tzv. cookies z pôsobnosti Ministerstva dopravy na Úrad na ochranu osobných údajov.",
+"at": "2026-12-09"
+},
+"20261126094323-novakova-alena": {
+"s": "Rečníčka predkladá spoločnú správu výborov Národnej rady Slovenskej republiky o vládnom návrhu zákona, ktorým sa mení a dopĺňa zákon o službách zamestnanosti a zákon o inšpekcii práce. Navrhuje, aby Národná rada Slovenskej republiky schválila návrh zákona, a informuje o výsledku rokovania výborov, ktoré odporúčajú schváliť návrh zákona.",
+"at": "2026-12-09"
+},
+"20261126093908-turcanova-andrea": {
+"s": "Rečníčka tvrdí, že posilňuje sa kuratela, ktorá rieši problémy ľudí, ale neuvedomujeme si potrebu posilniť úlohu sociálneho kolízneho opatrovníka. Navrhuje, aby sa zvýšil počet a kvalifikácia týchto opatrovníkov, ktorí by mali hájiť najlepší záujem dieťaťa v prípade rozvodu rodičov. Kritizuje, že sociálni kolízni opatrovníci sú preťažení a nemajú praktické skúsenosti.",
 "at": "2026-12-09"
 }
 }
