@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-09": 44
+"2026-12-09": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1131,6 +1131,30 @@
 },
 "20261126093908-turcanova-andrea": {
 "s": "Rečníčka tvrdí, že posilňuje sa kuratela, ktorá rieši problémy ľudí, ale neuvedomujeme si potrebu posilniť úlohu sociálneho kolízneho opatrovníka. Navrhuje, aby sa zvýšil počet a kvalifikácia týchto opatrovníkov, ktorí by mali hájiť najlepší záujem dieťaťa v prípade rozvodu rodičov. Kritizuje, že sociálni kolízni opatrovníci sú preťažení a nemajú praktické skúsenosti.",
+"at": "2026-12-09"
+},
+"20261126093351-cech-jozef": {
+"s": "Rečník predkladá spoločnú správu výboru Národnej rady Slovenskej republiky o prerokovaní vládneho návrhu zákona, ktorým sa mení a dopĺňa zákon o sociálnoprávnej ochrane detí. Navrhuje, aby Národná rada Slovenskej republiky schválila návrh zákona, a informuje o výsledku rokovania výborov.",
+"at": "2026-12-09"
+},
+"20261126092751-ledecky-vladimir": {
+"s": "Rečník kritizuje návrh zákona a pýta sa, ako sa vyrieši problém neúčasti detí v škole. Navrhuje, aby sa peniaze akumulovali na obecnom účte a vyplácali sa iba v prípade, že deti navštevujú školu, čo by mohlo zvýšiť motiváciu rodičov a starostov riešiť tento problém.",
+"at": "2026-12-09"
+},
+"20261126091739-turcanova-andrea": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý pozastavuje a následne odberá rodinné prídavky dieťa za školáctva. Navrhuje, aby sa namiesto toho vytvárali podmienky preto, aby sa deti v škole cítili dobre a aby si uvedomili, že ju potrebujú k svojmu budúcemu životu. Pýta sa, či odberanie prídavkov bude motivačným faktorom pre rodičov, alebo či bude len prehĺbiť sociálnu núdzu.",
+"at": "2026-12-09"
+},
+"20261126091342-mego-jaroslav": {
+"s": "Rečník predkladá spoločnú správu výboru Národnej rady Slovenskej republiky o výsledku prerokovania vládneho návrhu zákona o civilnom letectve. Navrhuje, aby Národná rada Slovenskej republiky schválila vládny návrh zákona, ktorý bol prerokovaný výborom a obsahuje 180 pozmeňujúcich a doplňujúcich návrhov.",
+"at": "2026-12-09"
+},
+"20261126090901-mego-jaroslav": {
+"s": "Rečník predkladá spoločnú správu Výboru Národnej rady Slovenskej republiky o výsledku prerokovaného vládneho návrhu zákona. Navrhuje, aby Národná rada Slovenskej republiky schváliť predmetný vládny návrh zákona v znení pozmeňujúcich a doplňujúcich návrhov uvedených v tejto spoločnej správe.",
+"at": "2026-12-09"
+},
+"20261126090210-zahorcak-viliam": {
+"s": "Rečník predkladá spoločnú správu výborov Národnej rady Slovenskej republiky o prerokovaní vládneho návrhu zákona, ktorým sa mení a dopĺňa zákon o územnom plánovaní. Navrhuje, aby Národná rada Slovenskej republiky schvátila vládny návrh zákona v znení schválených pozmeňujúcich a doplňujúcich návrhov.",
 "at": "2026-12-09"
 }
 }
