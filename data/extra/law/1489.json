@@ -1,6 +1,6 @@
 {
- "state": "II. čítanie",
- "stateNote": "NZ postúpil do II. čítania",
+ "state": "Redakcia",
+ "stateNote": "NZ postúpil do redakcie",
  "delivered": "2026-08-28",
  "submitter": "poslanci NR SR (J. Cech, Ľ. Laššáková, Z. Mačicová, A. Nováková)",
  "gestor": "Výbor NR SR pre sociálne veci",
@@ -8,15 +8,20 @@
  "zbierka": null,
  "stages": [
   {
-   "stage": "II. čítanie",
-   "text": "(NZ postúpil do II. čítania) grafické znázornenie procesu Návrh poslancov Národnej rady Slovenskej republiky Aleny NOVÁKOVEJ, Zdenky MAČICOVEJ, Jozefa CECHA a Ľubice LAŠŠÁKOVEJ na vydanie zákona, ktorým sa mení zákon č. 383/2013 Z. z. o príspevku pri narodení dieťaťa a príspevku na viac súčasne narodených detí a o zmen",
-   "result": "Zapísané rozhodnutie predsedu NR SR"
-  },
-  {
    "stage": "I. čítanie",
    "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1644 zo dňa 17. 9. 2026. NR SR uznesením rozhodla o výboroch Výbor NR SR pre financie a rozpočet, Ústavnoprávny výbor NR SR a Výbor NR SR pre sociálne veci s lehotou na prerokovanie 17. 11. 2026. NR SR uznesením rozhodla o gestorskom výbore Výbor NR SR pre sociál",
    "result": "Príprava informácie k NZ."
+  },
+  {
+   "stage": "II. čítanie",
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR dňa 8. 12. 2026.",
+   "result": "NZ postúpil do III. čítania."
+  },
+  {
+   "stage": "III. čítanie",
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR, uznesenie číslo 1777 zo dňa 8. 12. 2026",
+   "result": "NZ postupuje do redakcie."
   }
  ],
- "at": "2026-12-07T15:46:09+00:00"
+ "at": "2026-12-09T18:31:15+00:00"
 }
