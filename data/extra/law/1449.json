@@ -1,6 +1,6 @@
 {
- "state": "II. čítanie",
- "stateNote": "NZ postúpil do II. čítania",
+ "state": "Redakcia",
+ "stateNote": "NZ postúpil do redakcie",
  "delivered": "2026-08-28",
  "submitter": "vláda (Ministerstvo školstva, výskumu, vývoja a mládeže SR)",
  "gestor": "Výbor NR SR pre vzdelávanie, vedu, mládež, šport a cestovný ruch",
@@ -8,20 +8,20 @@
  "zbierka": null,
  "stages": [
   {
-   "stage": "II. čítanie",
-   "text": "(NZ postúpil do II. čítania) grafické znázornenie procesu Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony Novela zákona, parlamentná tlač 1449 Dát",
-   "result": "Zapísané rozhodnutie predsedu NR SR"
-  },
-  {
    "stage": "I. čítanie",
    "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1708 zo dňa 10. 11. 2026. NR SR uznesením rozhodla o výboroch Výbor NR SR pre financie a rozpočet, Ústavnoprávny výbor NR SR a Výbor NR SR pre vzdelávanie, vedu, mládež, šport a cestovný ruch s lehotou na prerokovanie 17. 11. 2026. NR SR uznesením rozhodla o gest",
    "result": "Príprava informácie k NZ."
   },
   {
    "stage": "II. čítanie",
-   "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1708 zo dňa 10. 11. 2026 Pozmeňujúce a doplňujúce návrhy: 02. 12. 2026 Gažovičová, Tina Detail návrhu 9_1449-Tina Gažovičová (149 KB) 02. 12. 2026 Puškárová, Paula Detail návrhu 9_1449-Paula Puškárová (159 KB) 02. 12. 2026 Horecký, Ján Detail návrhu 9_1449-Ján Ho",
-   "result": null
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR dňa 8. 12. 2026. Pozmeňujúce a doplňujúce návrhy: 02. 12. 2026 16:55 Gažovičová, Tina Detail návrhu 9_1449-Tina Gažovičová (149 KB) 08. 12. 2026 13:23 Puškárová, Paula Detail návrhu 9_1449-Paula Puškárová (159 KB) 02. 12. 2026 16:55 Horecký, Ján Detail návrhu 9_1449-Ján Horecký (",
+   "result": "NZ postúpil do III. čítania."
+  },
+  {
+   "stage": "III. čítanie",
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR, uznesenie číslo 1768 zo dňa 8. 12. 2026",
+   "result": "NZ postupuje do redakcie."
   }
  ],
- "at": "2026-12-07T07:46:04+00:00"
+ "at": "2026-12-09T10:31:14+00:00"
 }

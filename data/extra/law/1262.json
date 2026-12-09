@@ -1,6 +1,6 @@
 {
- "state": "II. čítanie",
- "stateNote": "NZ postúpil do II. čítania",
+ "state": "Redakcia",
+ "stateNote": "NZ postúpil do redakcie",
  "delivered": "2026-03-27",
  "submitter": "poslanci NR SR (A. Danko, M. Garaj, K. Farkašovský, A. Lučanský)",
  "gestor": "Výbor NR SR pre financie a rozpočet",
@@ -8,20 +8,20 @@
  "zbierka": null,
  "stages": [
   {
-   "stage": "II. čítanie",
-   "text": "(NZ postúpil do II. čítania) grafické znázornenie procesu Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO, Andreja DANKA a Adama LUČANSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov Novela zákona, parlamentná tlač 1262 Dátum ",
-   "result": "Zapísané rozhodnutie predsedu NR SR"
-  },
-  {
    "stage": "I. čítanie",
    "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1670 zo dňa 6. 10. 2026. NR SR uznesením rozhodla o výboroch Výbor NR SR pre financie a rozpočet, Výbor NR SR pre hospodárske záležitosti a Ústavnoprávny výbor NR SR s lehotou na prerokovanie 17. 11. 2026. NR SR uznesením rozhodla o gestorskom výbore Výbor NR SR ",
    "result": "Príprava informácie k NZ."
   },
   {
    "stage": "II. čítanie",
-   "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1670 zo dňa 6. 10. 2026 Pozmeňujúce a doplňujúce návrhy: 01. 12. 2026 Viskupič, Marián Detail návrhu 9_1262-Marián Viskupič (269 KB) 02. 12. 2026 Lučanský, Adam Detail návrhu 9_1262-Adam Lučanský (209 KB)",
-   "result": null
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR dňa 8. 12. 2026. Pozmeňujúce a doplňujúce návrhy: 01. 12. 2026 Viskupič, Marián Detail návrhu 9_1262-Marián Viskupič (269 KB) 02. 12. 2026 Lučanský, Adam Detail návrhu 9_1262-Adam Lučanský (209 KB)",
+   "result": "NZ postúpil do III. čítania."
+  },
+  {
+   "stage": "III. čítanie",
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR, uznesenie číslo 1779 zo dňa 8. 12. 2026",
+   "result": "NZ postupuje do redakcie."
   }
  ],
- "at": "2026-12-07T09:39:41+00:00"
+ "at": "2026-12-09T10:35:49+00:00"
 }
