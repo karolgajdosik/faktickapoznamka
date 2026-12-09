@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-08": 60
+"2026-12-09": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1036,5 +1036,53 @@
 "20261127134158-kleinert-dana": {
 "s": "Rečníčka tvrdí, že nie je vhodné prinášať legislatívu, ktorá by bola ušitá na výhodu konkrétneho človeka. Navrhuje, aby sa zodpovední za takúto legislatívu sami zodpovedali za svoje profesionálne rozhodnutia. Kritizuje prístup, ktorý sa používa pri tvorbe zákonov, a pýta sa, či je to efektívne využitie času a verejných financií.",
 "at": "2026-12-08"
+},
+"20261208140600-dubovicky-richard": {
+"s": "Rečník tvrdí, že Ministerstvo financií navrhuje zaviesť 100 % nezdaniteľnú časť základu dane z príjmov pre rodiča od 1. januára. Rečník kritizuje, že táto zmena nebude refundovaná samosprávam a pýta sa, či bola vypracovaná finančná analýza.",
+"at": "2026-12-09"
+},
+"20261208135901-dubovicky-richard": {
+"s": "Rečník kritizuje návrh zákona, ktorý podľa neho berie peniaze mestám a obciam. Navrhuje, aby sa pozrelo na to, odkiaľ samosprávy zobrú peniaze, keďže im boli odobrané desiatky miliónov € v rámci konsolidácie a teraz sa im berie ďalších 200 miliónov € na najbližšie 4 roky. Pýta sa, či je to správna sociálna a hospodárska politika, keď sa peniaze berú samosprávam a občanom zostáva nižší príjem v porovnaní so susednými krajinami.",
+"at": "2026-12-09"
+},
+"20261208112212-dej-david": {
+"s": "Rečník kritizuje ministra spravodlivosti, že jeho návrhy zákonov oslabujú právny štát. Navrhuje, aby sa zvyšovala možnosť uchádzať sa o funkciu sudcu na základe schopností a výsledkov, a nie kontaktoch. Tvrdí, že minister spravodlivosti sa snaží dosadiť sudcov, ktorí mu budú vyhovovať, a pýta sa, či je to naozaj cieľom návrhu zákona.",
+"at": "2026-12-09"
+},
+"20261127133629-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh, ktorý podľa nej ide proti odporúčaniam a protikorupčnému rámcu. Navrhuje, aby sa zabezpečilo, že investori budú musieť uviesť svoje činnosti do súladu so zákonom, a tvrdí, že návrh nesedí s týmto cieľom.",
+"at": "2026-12-09"
+},
+"20261127132225-mesterova-zuzana": {
+"s": "Rečníčka kritizuje vládnú koalíciu za zrušenie trestného činu, ktorý bol navrhnutý v súvislosti s obvinením poslanca Jána Ferenčáka. Rečníčka tvrdí, že zrušenie tohto trestného činu je len predprípravou na ďalšie deštrukčné návrhy zákonov a že vládna koalícia si týmto spôsobom kupuje hlasy poslancov. Rečníčka pýta sa, či táto vláda má dobrý úmysel, a navrhuje, aby sa pozornejšie pozeralo na jej činnosti.",
+"at": "2026-12-09"
+},
+"20261127131658-stevulova-zuzana": {
+"s": "Rečníčka kritizuje oneskorenú transpozíciu smernice o boji proti násiliu na ženách a pýta sa, kedy bude parlament môcť túto smernicu posúdiť. Navrhuje, aby minister zaujal postoj k zrušeniu trestného činu prikrmovania, aby sa mohol venovať podstatným bodom návrhu zákona.",
+"at": "2026-12-09"
+},
+"20261127125257-grendel-gabor": {
+"s": "Rečník kritizuje legislatívne zmeny v oblasti trestnej politiky a navrhuje vyškrtnúť jeden z paragrafov z Trestného zákona, ktorý kriminalizuje príslušníkov maďarskej národnostnej menšiny. Navrhuje, aby sa tento paragraf vypustil, pretože narušuje slovensko-maďarské vzťahy a nie je v súlade s požiadavkami Európskej komisie. Rečník tiež pýta sa, či je rozumné stíhať ľudí za kritiku historických dokumentov a vyzýva poslancov, aby podporili jeho pozmeňujúci návrh.",
+"at": "2026-12-09"
+},
+"20261127123503-dusenka-igor": {
+"s": "Rečník kritizuje vládnú koalíciu za to, že sa sústreďuje na represie voči zraniteľným skupinám, ako sú maloleté deti, ktoré nechodzą do školy, a súčasne navrhuje zrušenie trestného činu prikrmovania, ktorý je jeden z korupčných trestných činov. Rečník tvrdí, že tento návrh zákona bol navrhnutý v prospech konkrétnych osôb, ako sú Matúš Šutaj Eštok a Robert Fico, ktorí by z neho mohli profitovať. Rečník pýta sa, kto si vyžiadal tento návrh zákona, a kritizuje ministra Erika Tomáša za to, že navrhuje sankcie voči maloletým deťom, ktoré nedovŕšili 14 rokov veku.",
+"at": "2026-12-09"
+},
+"20261127123035-dusenka-igor": {
+"s": "Rečník kritizuje návrh zákona a tvrdí, že konanie navrhovateľov môže napĺňať skutkovú podstatu trestného činu poskytnutia nenáležitej výhody. Navrhuje, aby sa pozrel na definíciu nenáležitej výhody v Trestnom zákone a poukazuje na to, že návrh zákona môže spôsobiť neoprávnené zvýhodnenie verejného činiteľa.",
+"at": "2026-12-09"
+},
+"20261127122846-plavakova-lucia": {
+"s": "Rečníčka kritizuje posun účinnosti trestného činu o rok a pol a pýta sa, prečo sa týmto spôsobom pomáha niektorým podnikom. Navrhuje, aby bolo poskytnuté vysvetlenie, prečo sa táto legislatíva tvorí takýmto spôsobom, a tvrdí, že to môže spôsobiť škodu niektorým podnikom.",
+"at": "2026-12-09"
+},
+"20261127115207-stohlova-tamara": {
+"s": "Rečníčka tvrdí, že vládna koalícia ide opačným smerom v ochrane životného prostredia, navrhujúca zmeny, ktoré môžu spôsobiť ďalšie problémy. Kritizuje systematické zľahčovanie trestných činov vo vzťahu k životnému prostrediu a presun vyšetrovania envirokriminality z enviro polície na okresné úrady, čo môže mať za následok, že takéto činy už vôbec nevyšetrujú.",
+"at": "2026-12-09"
+},
+"20261127114616-mikulec-roman": {
+"s": "Rečník kritizuje súčasnú vládnú koalíciu za nečinnosť v oblasti ochrany životného prostredia. Navrhuje, aby sa riešili existujúce envirozáťaže, ako napríklad prípad Chemko-Strážske, kde bola jeho vláda úspešná v likvidácii záťaže, ale súčasná vláda už nie. Pýta sa, prečo vláda neháji záujmy ľudí a životného prostredia, keď má k tomu možnosti.",
+"at": "2026-12-09"
 }
 }
