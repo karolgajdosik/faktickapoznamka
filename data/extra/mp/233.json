@@ -261,6 +261,15 @@
     "2026-11-27"
    ],
    "reason": "iný dôvod (Dlhodobo plánované aktivity v regióne)"
+  },
+  {
+   "from": "2026-12-03",
+   "to": "2026-12-04",
+   "days": [
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "reason": "iný dôvod (Aktivity v regióne)"
   }
  ],
  "bills": [
@@ -447,5 +456,5 @@
   ],
   "userId": "BaskJaro"
  },
- "at": "2026-12-03T07:05:05+00:00"
+ "at": "2026-12-10T07:43:59+00:00"
 }
