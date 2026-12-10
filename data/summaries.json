@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-10": 22
+"2026-12-10": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1203,6 +1203,54 @@
 },
 "20261125181607-procko-jozef": {
 "s": "Rečník kritizuje predchádzajúce vystúpenia a navrhuje, aby sa vrátili k diskusii o zákonе. Pýta sa, ako štát zabezpečí, aby deti neboli postihnuté biedou a hladom, keď sa budú riešiť problémy ako záškoláctvo.",
+"at": "2026-12-10"
+},
+"20261125181234-hanuliakova-jana": {
+"s": "Rečníčka kritizuje ministra za jeho postoj k chudobe a nedostatočnej pomoci rodinám s deťmi. Pýta sa, či sa môže pozerať na túto situáciu po dlhé roky, keďže jeho vlády v minulosti zvýšili prídavky na dieťa len minimálne. Navrhuje, aby sa minister zameral na reálne riešenie problémov, namiesto toho, aby sa len vyhrážal pomocou.",
+"at": "2026-12-10"
+},
+"20261125181026-kosova-ingrid": {
+"s": "Rečníčka tvrdí, že jej výpovede boli prekrútené a že ona sama čítala pripomienky z dokumentu MPK. Navrhuje, aby sa pozreli na tieto pripomienky, ktoré sú dostupné na webe alebo na Slov-Lexe. Kritizuje ministra, že sa nevyjadril k niektorým bodom, ako je ochrana detí do 14 rokov a prezumpcia neviny, a pýta sa, či sa minister zaoberal riešením záškoláctva alebo len populistickými bodmi.",
+"at": "2026-12-10"
+},
+"20261125180628-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že jej politickí oponenti obmedzili ľuďom volebné právo, pretože sa obávajú, že nevyhrajú voľby. Kritizuje ich za predkladanie protiústavných zákonov a pýta sa, či je vhodné sa oháňať komisárom, ktorý podporoval aplikáciu, ktorá by mohla byť použita na hon na deti.",
+"at": "2026-12-10"
+},
+"20261125175314-tomas-erik": {
+"s": "Rečník kritizuje poslankyne z Progresívneho Slovenska za ich arogantný postoj a spôsob komunikácie. Navrhuje, aby sa rodičia, ktorí nezodpovedne vykonávajú svoje povinnosti, boli prinútení k zodpovednosti, a to tým, že im bude odobraný prídavok na dieťa, ak dieťa nechodí do školy. Pýta sa, či je možné, aby sa dieťa umelo zverilo do náhradnej starostlivosti a vyrastalo v tej istej domácnosti ako biologický rodič, a tvrdí, že štát by mal kontrolovať, či náhradná starostlivosť plní svoj účel.",
+"at": "2026-12-10"
+},
+"20261125174754-tomas-erik": {
+"s": "Rečník kritizuje prístup opozičných poslancov, najmä ich vyjadrenia o odbornej príčetnosti. Navrhuje, aby sa opoziční poslanci zaoberali faktami, namiesto toho, aby sa vysmievali odborníkom na ministerstve. Rečník tiež pýta sa, prečo opoziční poslanci nepodali podnet k Ústavnému súdu pred účinnosťou zákona, ale až po ôsmich mesiacoch.",
+"at": "2026-12-10"
+},
+"20261125174603-luscikova-darina": {
+"s": "Rečníčka kritizuje tlak na učiteľov a lekárov, ktorí čelia zastrašovaniu a vyhrážkam. Navrhuje, aby sa zohľadnili dôsledky prijatia zákona, a pýta sa, či minister zhodnotil možný nárast násilia a úžery.",
+"at": "2026-12-10"
+},
+"20261125171723-kosova-ingrid": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý považuje za represívny a neúčinný v riešení problému záškoláctva. Navrhuje, aby sa zákon zameriaval na riešenie objektívnych príčin záškoláctva, ako je generačná chudoba a zdravotný stav. Pýta sa, prečo minister školstva ignoroval pripomienky renomovaných inštitúcií a organizácií, ako je verejný ochranca práv alebo Národné stredisko pre ľudské práva. Tvrdí, že návrh zákona je v rozpore s Ústavou Slovenskej republiky a medzinárodnými dohodami.",
+"at": "2026-12-10"
+},
+"20261125170828-tomas-erik": {
+"s": "Rečník tvrdí, že proces odoberania dávky nastáva až po troch mesiacoch, ak sa nezlepši situácia a deti nezačnú chodiť do školy. Navrhuje, aby sa odoberanie prídavku na dieťa použilo ako silnejší prvok na zlepšenie situácie, a kritizuje opozičných poslancov, ktorí navrhujú len osobitného príjemcu. Pýta sa, či niektorí poslanci by nemali kritizovať svojho predsedu, ktorý presadil zákon, ktorý kráti rodičovský príspevok v prípade záškoláctva.",
+"at": "2026-12-10"
+},
+"20261125170419-dubovicky-richard": {
+"s": "Rečník kritizuje návrh zákona, tvrdí, že bude znevýhodňovať najchudobnejšiu vrstvu obyvateľov na Slovensku. Navrhuje, aby sa zameriavali na konkrétne kroky k zlepšeniu životnej úrovne, namiesto populistických reforiem, a pýta sa, ako môže takýto zákon pomôcť v budovaní lepších sociálnych istôt.",
+"at": "2026-12-10"
+},
+"20261125170215-pollak-peter": {
+"s": "Rečník kritizuje návrh zákona, ktorý ide trestať deti za zaškoláctvo. Navrhuje, aby sa počúvali ľudia s praktickými skúsenosťami, ako je Aneška Škopová, ktorá pracovala so zaškoláctvom vo vylúčených komunitách. Pýta sa, s ktorými Rómami minister Erik Tomáš rozprával o tomto návrhu zákona.",
+"at": "2026-12-10"
+},
+"20261125164136-skopova-anezka": {
+"s": "Rečníčka kritizuje návrh zákona \"Bez školy nebudú dávky\" a tvrdí, že môže ublížiť deťom z marginalizovaných komunít. Navrhuje, aby sa zákonom vypustili ustanovenia umožňujúce zastavenie výplaty prídavkov na deti, a pýta sa, čo má urobiť dieťa, ktorého rodič odmieta spolupracovať so školou. Rečníčka tiež upozorňuje na vážne ústavnoprávne riziká a na rozhodnutie Európskeho výboru pre sociálne práva, ktoré konštatovalo porušenie čl. 16 Európskej sociálnej charty v Bulharsku.",
+"at": "2026-12-10"
+},
+"20261125162716-ledecky-vladimir": {
+"s": "Rečník tvrdí, že problém záškoláctva a nefunkčných rodín vyžaduje komplexné riešenie. Navrhuje, aby osobitný príjemca rodinných prídavkov zostal, ale aby sa peniaze akumulovali na obecnom účte, ak dieťa nechodí do školy, a aby starosta a sociálni pracovníci boli nútení pracovať s rodičom a motivovať ho k tomu, aby dieťa chodilo do školy. Rečník kritizuje systém, ktorý umožňuje odobrať rodinné prídavky rodinám, ktoré nechodzą do školy, a pýta sa, ako týmto rodinám môžeme pomôcť, aby začali fungovať.",
 "at": "2026-12-10"
 }
 }
