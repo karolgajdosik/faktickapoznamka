@@ -1,6 +1,6 @@
 {
- "state": "II. čítanie",
- "stateNote": "NZ postúpil do II. čítania",
+ "state": "Redakcia",
+ "stateNote": "NZ postúpil do redakcie",
  "delivered": "2026-08-27",
  "submitter": "vláda (Ministerstvo pôdohospodárstva a rozvoja vidieka SR)",
  "gestor": "Výbor NR SR pre pôdohospodárstvo a životné prostredie",
@@ -8,15 +8,20 @@
  "zbierka": null,
  "stages": [
   {
-   "stage": "II. čítanie",
-   "text": "(NZ postúpil do II. čítania) grafické znázornenie procesu Vládny návrh zákona o Slovenskej lesníckej komore a o zmene a doplnení niektorých zákonov Návrh nového zákona, parlamentná tlač 1469 Dátum doručenia: 27. 8. 2026 Navrhovateľ: vláda (Ministerstvo pôdohospodárstva a rozvoja vidieka SR)",
-   "result": "Zapísané rozhodnutie predsedu NR SR"
-  },
-  {
    "stage": "I. čítanie",
    "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1629 zo dňa 17. 9. 2026. NR SR uznesením rozhodla o výboroch Výbor NR SR pre pôdohospodárstvo a životné prostredie a Ústavnoprávny výbor NR SR s lehotou na prerokovanie 17. 11. 2026. NR SR uznesením rozhodla o gestorskom výbore Výbor NR SR pre pôdohospodárstvo a ",
    "result": "Príprava informácie k NZ."
+  },
+  {
+   "stage": "II. čítanie",
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR dňa 8. 12. 2026.",
+   "result": "NZ postúpil do III. čítania."
+  },
+  {
+   "stage": "III. čítanie",
+   "text": "NZ bol prerokovaný na 66. schôdzi NR SR, uznesenie číslo 1764 zo dňa 8. 12. 2026",
+   "result": "NZ postupuje do redakcie."
   }
  ],
- "at": "2026-12-08T10:48:19+00:00"
+ "at": "2026-12-10T12:02:21+00:00"
 }
