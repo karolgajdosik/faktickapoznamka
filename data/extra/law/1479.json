@@ -1,6 +1,6 @@
 {
- "state": "Rokovanie gestorského výboru",
- "stateNote": "Zápis spoločnej správy výborov",
+ "state": "II. čítanie",
+ "stateNote": "NZ postúpil do II. čítania",
  "delivered": "2026-08-27",
  "submitter": "poslanci NR SR (P. Ľupták)",
  "gestor": "Výbor NR SR pre vzdelávanie, vedu, mládež, šport a cestovný ruch",
@@ -8,10 +8,15 @@
  "zbierka": null,
  "stages": [
   {
+   "stage": "II. čítanie",
+   "text": "(NZ postúpil do II. čítania) grafické znázornenie procesu Návrh poslanca Národnej rady Slovenskej republiky Pavla ĽUPTÁKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 310/2019 Z. z. o Fonde na podporu športu a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon č. 3",
+   "result": "Zapísané rozhodnutie predsedu NR SR"
+  },
+  {
    "stage": "I. čítanie",
    "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1671 zo dňa 6. 10. 2026. NR SR uznesením rozhodla o výboroch Výbor NR SR pre financie a rozpočet, Ústavnoprávny výbor NR SR a Výbor NR SR pre vzdelávanie, vedu, mládež, šport a cestovný ruch s lehotou na prerokovanie 17. 11. 2026. NR SR uznesením rozhodla o gesto",
    "result": "Príprava informácie k NZ."
   }
  ],
- "at": "2026-12-08T07:44:53+00:00"
+ "at": "2026-12-10T08:50:13+00:00"
 }
