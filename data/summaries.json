@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-09": 60
+"2026-12-10": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1156,5 +1156,53 @@
 "20261126090210-zahorcak-viliam": {
 "s": "Rečník predkladá spoločnú správu výborov Národnej rady Slovenskej republiky o prerokovaní vládneho návrhu zákona, ktorým sa mení a dopĺňa zákon o územnom plánovaní. Navrhuje, aby Národná rada Slovenskej republiky schvátila vládny návrh zákona v znení schválených pozmeňujúcich a doplňujúcich návrhov.",
 "at": "2026-12-09"
+},
+"20261208130453-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že legislatívny chaos sa prejavuje v situácii okolo zákona, ktorý sa pripravuje od júna. Navrhuje, aby sa lepšie strážili procesy, pretože koalícia ich má na starosti. Kritizuje, že poradne dostávajú stále viac povinností, vrátane deradikalizačného zákona a predčasným ukončovaním školskej dochádzky, a pýta sa, či budú mať primerané financovanie a personálne zabezpečenie.",
+"at": "2026-12-10"
+},
+"20261208130038-horecky-jan": {
+"s": "Rečník kritizuje legislatívny proces pri návrhu zákona, tvrdí, že bol veľmi rýchly a že poslanci nemali dostatočný čas na rozpracovanie zmien. Navrhuje, aby Úrad sociálnych vecí a práce bol koordinátorom rodinných, školských a sociálnych vecí, a aby vypracovával plány prevencie proti neospravedlnenej neprítomnosti žiakov. Pýta sa, kto má na starosti riešenie absencie v školách, či minister školstva alebo minister sociálnych vecí.",
+"at": "2026-12-10"
+},
+"20261208121937-hlina-alojz": {
+"s": "Rečník kritizuje návrh zákona o lesníctve, ktorý ustanovuje povinnú lesnícku komoru. Navrhuje, aby sa zriadili voľby orgánov tejto komory, namiesto toho, aby sa plynule pokračovalo s aktuálnym vedením, ktoré bolo zvolené len 150 delegátmi. Rečník pýta sa, či je legitímne, aby taký orgán mal disciplinárnu pravomoc nad 2500 členmi, keď jeho legitimita je slabá.",
+"at": "2026-12-10"
+},
+"20261125185746-tomas-erik": {
+"s": "Rečník tvrdí, že Igor Matovič bol autorom zákona, ktorý kráti rodičovský príspevok o 50 % v prípade záškoláctva. Navrhuje, aby hnutie Slovensko vysvetlilo, čo vlastne chce, keďže predtým chceli odoberať dávky za záškoláctvo, ale teraz to odmietajú. Kritizuje ich zmenu rétoriky a pýta sa, či sa musí vysporiadať so sebou samým.",
+"at": "2026-12-10"
+},
+"20261125184820-dusenka-igor": {
+"s": "Rečník kritizuje návrh zákona, ktorý podľa neho znamená zvýšenie represie voči zraniteľným skupinám obyvateľstva, najmä Rómom. Navrhuje, aby sa zachoval súčasný systém, ktorý funguje od roku 2010, a tvrdí, že nový návrh je príliš prísny. Rečník tiež pýta sa, prečo minister Tomáš navrhuje zrušiť priestupkovú zodpovednosť pre maloletých, ktorí nedovŕšili 14 rokov, a tvrdí, že to môže byť protiústavné.",
+"at": "2026-12-10"
+},
+"20261125184355-tomas-erik": {
+"s": "Rečník tvrdí, že posun účinnosti novely zákona nemá logický dôvod, ale dva dôvody, prvý je začiatok školského roka a druhý je súvisiaci s úpravou ministra Druckera v školskom zákone. Navrhuje, aby sa tieto dve novely zákona harmonizovali, a kritizuje politické poznámky na jeho adresu, najmä od pani poslankyne Turčanovej.",
+"at": "2026-12-10"
+},
+"20261125183824-lassakova-lubica": {
+"s": "Rečníčka absolútne schvaľuje predložený zákon a navrhuje pozmeňujúci návrh, ktorý upravuje technické procesy pri tomto zákone. Navrhuje posunutie účinnosti niektorých ustanovení zákona z 1. januára 2027 na 1. septembra 2027, aby sa zabezpečil potrebný časový priestor na zavedenie preventívnych mechanizmov v školskom systéme. Rečníčka tiež kritizuje niektoré vyjadrenia z opozičných radov, ktoré sa netrafili do zákona, o ktorom sa hovorí.",
+"at": "2026-12-10"
+},
+"20261125183604-hanuliakova-jana": {
+"s": "Rečníčka tvrdí, že súčasná situácia vylúčených komunitách je hanba spoločnosti a kritizuje vládu za obmedzovanie financií mimovládnym organizáciám, ktoré by mohli pomáhať. Navrhuje, aby sa vyčlenili viac financií na riešenie problémov v týchto komunitách, a pýta sa, či zoberanie prídavku rodičom naozaj vyrieši problémy s chudobou a životnými podmienkami.",
+"at": "2026-12-10"
+},
+"20261125183408-turcanova-andrea": {
+"s": "Rečníčka kritizuje stav infraštruktúry v rómskych osadách a spomína obec Milpoš, kde pôsobila ako koordinátorka národného projektu. Tvrdí, že situácia v tejto osade zostala po 20 rokoch stále zúfalá a pýta sa, ako môže štát zabudnúť na týchto ľudí. Navrhuje, aby sa situácia rómskych osád riešila komplexne, lebo odobratie prídavkov nie je riešením, aby deti z týchto osád chodili do školy.",
+"at": "2026-12-10"
+},
+"20261125182045-hanuliakova-jana": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý podľa nej nepomôže riešiť problémy s dochádzkou detí do školy, ale naopak môže viesť k ďalšej chudobe rodín. Navrhuje, aby sa problém riešil cez zlepšenie infraštruktúry v obciach a cez komunálnu reformu, ktorá by umožnila efektívnejší rozvoj územia a zlepšenie života obyvateľov. Pýta sa, prečo štát chce trestať chudobné rodiny, namiesto toho, aby pomáhal riešiť ich problémy.",
+"at": "2026-12-10"
+},
+"20261125181811-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že opozícia často nechce počúvať argumenty vlády, ale mimo pléna sa vedú rozumné debaty. Navrhuje, aby sa hovorilo aj o povinnostiach ľudí, najmä rodičov, voči svojim deťom a kritizuje opozíciu za neochotu prijať sankcie za zanedbávanie povinností. Pýta sa, prečo sa opozícia čuduje sankciám, keď sú bežné v iných štátoch.",
+"at": "2026-12-10"
+},
+"20261125181607-procko-jozef": {
+"s": "Rečník kritizuje predchádzajúce vystúpenia a navrhuje, aby sa vrátili k diskusii o zákonе. Pýta sa, ako štát zabezpečí, aby deti neboli postihnuté biedou a hladom, keď sa budú riešiť problémy ako záškoláctvo.",
+"at": "2026-12-10"
 }
 }
