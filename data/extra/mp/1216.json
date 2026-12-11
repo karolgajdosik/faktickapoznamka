@@ -432,7 +432,7 @@
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
    "tlac": "1442",
-   "state": "II. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-08-24",
    "approved": null,
    "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, R. Puci, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, I. Šimko, D. Tittel",
@@ -441,9 +441,9 @@
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 440/2015 Z. z. o športe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
    "tlac": "1413",
-   "state": "II. čítanie",
+   "state": "Redakcia",
    "delivered": "2026-06-09",
-   "approved": null,
+   "approved": "2026-12-08",
    "sponsors": "D. Demečko, P. Ľupták, R. Malatinec, I. Ševčík, D. Tittel, E. Vlček",
    "category": "Novela zákona"
   },
@@ -736,5 +736,5 @@
   ],
   "userId": "David.Demecko"
  },
- "at": "2026-12-04T10:11:49+00:00"
+ "at": "2026-12-11T11:00:08+00:00"
 }

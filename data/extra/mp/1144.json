@@ -178,9 +178,26 @@
     "2026-11-20"
    ],
    "reason": "iný dôvod (Osobné dôvody)"
+  },
+  {
+   "from": "2026-12-04",
+   "to": "2026-12-04",
+   "days": [
+    "2026-12-04"
+   ],
+   "reason": "iný dôvod (Osobné dôvody)"
   }
  ],
  "bills": [
+  {
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k rizikovým stykom vrcholných predstaviteľov Slovenskej republiky s predstaviteľmi spravodajských služieb Čínskej ľudovej republiky",
+   "tlac": "1600",
+   "state": "Rozhodnutie predsedu NR SR",
+   "delivered": "2026-12-08",
+   "approved": null,
+   "sponsors": "L. Bužo, I. Dušenka, G. Grendel, J. Jakab, M. Krajčí, R. Mikulec, P. Pollák, J. Pročko, M. Šipoš, A. Škopová",
+   "category": "Iný typ"
+  },
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Jurajovi BLANÁROVI, poverenému riadením Ministerstva zahraničných vecí a európskych záležitostí Slovenskej republiky",
    "tlac": "1589",
@@ -227,7 +244,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k poklesu reálnych miezd a prehlbovaniu rozdielov medzi politikmi a obyvateľmi",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k poklesu reálnych miezd a prehlbovaniu rozdielov medzi politikmi a obyvateľmi (Navrhovatelia vzali listom z 10. decembra 2026 svoj návrh na prijatie uznesenia späť.)",
    "tlac": "1546",
    "state": "Rozhodnutie predsedu NR SR",
    "delivered": "2026-09-15",
@@ -416,7 +433,7 @@
    "category": "Iný typ"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k politickým útokom a nenávistným prejavom proti verejnému ochrancovi práv",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k politickým útokom a nenávistným prejavom proti verejnému ochrancovi práv (Navrhovatelia vzali listom z 10. decembra 2026 svoj návrh na prijatie uznesenia späť.)",
    "tlac": "1397",
    "state": "Rokovanie NR SR",
    "delivered": "2026-05-26",
@@ -427,7 +444,7 @@
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k bezpečnostnej situácii na východnej hranici Slovenskej republiky",
    "tlac": "1396",
-   "state": "Rokovanie výboru",
+   "state": "Rokovanie NR SR",
    "delivered": "2026-05-26",
    "approved": null,
    "sponsors": "L. Bužo, G. Grendel, J. Jakab, M. Krajčí, I. Matovič, R. Mikulec, P. Pollák, M. Šipoš, A. Škopová",
@@ -488,7 +505,7 @@
    "category": "Iný typ"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon Národnej rady Slovenskej republiky č. 566/1992 Zb. o Národnej banke Slovenska v znení neskorších predpisov",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon Národnej rady Slovenskej republiky č. 566/1992 Zb. o Národnej banke Slovenska v znení neskorších predpisov (Navrhovatelia vzali listom z 10. decembra 2026 svoj návrh zákona späť.)",
    "tlac": "1356",
    "state": "I. čítanie",
    "delivered": "2026-05-08",
@@ -506,7 +523,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (Navrhovatelia vzali listom z 10. decembra 2026 svoj návrh ústavného zákona späť.)",
    "tlac": "1351",
    "state": "I. čítanie",
    "delivered": "2026-05-07",
@@ -515,7 +532,7 @@
    "category": "Ústavný zákon"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov (Navrhovatelia vzali listom z 10. decembra 2026 svoj návrh zákona späť.)",
    "tlac": "1350",
    "state": "I. čítanie",
    "delivered": "2026-05-07",
@@ -569,7 +586,7 @@
    "category": "Iný typ"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k chaosu s novou právnou úpravou daňového bonusu",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k chaosu s novou právnou úpravou daňového bonusu (Navrhovatelia vzali listom z 10. decembra 2026 svoj návrh na prijatie uznesenia späť.)",
    "tlac": "1291",
    "state": "Rokovanie NR SR",
    "delivered": "2026-04-14",
@@ -614,7 +631,7 @@
    "category": "Iný typ"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k presadzovaniu cudzích štátnych záujmov na úkor Slovenskej republiky",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k presadzovaniu cudzích štátnych záujmov na úkor Slovenskej republiky (Navrhovatelia vzali listom z 10. decembra 2026 svoj návrh na prijatie uznesenia späť.)",
    "tlac": "1286",
    "state": "Rokovanie NR SR",
    "delivered": "2026-04-14",
@@ -659,7 +676,7 @@
    "category": "Iný typ"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k porušovaniu ústavného zákona č. 493/2011 Z. z. o rozpočtovej zodpovednosti vládou Slovenskej republiky",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k porušovaniu ústavného zákona č. 493/2011 Z. z. o rozpočtovej zodpovednosti vládou Slovenskej republiky. (Navrhovatelia vzali listom z 8. decembra 2026 svoj návrh na prijatie uznesenia späť.)",
    "tlac": "1179",
    "state": "Rokovanie NR SR",
    "delivered": "2026-01-27",
@@ -668,7 +685,7 @@
    "category": "Iný typ"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k ochrane odkazu Slovenského národného povstania, boja proti fašizmu a nacizmu a ochrane demokratických hodnôt",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k ochrane odkazu Slovenského národného povstania, boja proti fašizmu a nacizmu a ochrane demokratických hodnôt (Navrhovatelia vzali listom z 10. decembra 2026 svoj návrh na prijatie uznesenia späť.)",
    "tlac": "1176",
    "state": "Rokovanie NR SR",
    "delivered": "2026-01-27",
@@ -875,7 +892,7 @@
    "category": "Novela zákona"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (Navrhovatelia vzali listom z 9. decembra 2026 svoj návrh ústavného zákona späť.)",
    "tlac": "967",
    "state": "I. čítanie",
    "delivered": "2025-08-22",
@@ -911,7 +928,7 @@
    "category": "Iný typ"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia k alarmujúcemu stavu narastajúcej chudoby na území Slovenskej republiky",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia k alarmujúcemu stavu narastajúcej chudoby na území Slovenskej republiky (Navrhovatelia vzali listom z 10. decembra 2026 svoj návrh na prijatie uznesenia späť.)",
    "tlac": "872",
    "state": "Rokovanie NR SR",
    "delivered": "2025-05-27",
@@ -920,7 +937,7 @@
    "category": "Iný typ"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k zneužitiu úspor dôchodcov na zníženie štátneho dlhu",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k zneužitiu úspor dôchodcov na zníženie štátneho dlhu (Navrhovatelia vzali listom z 10. decembra 2026 svoj návrh na prijatie uznesenia späť.)",
    "tlac": "871",
    "state": "Rokovanie NR SR",
    "delivered": "2025-05-27",
@@ -938,7 +955,7 @@
    "category": "Iný typ"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k rezignácii vlády Slovenskej republiky na pomoc ľuďom so zvyšujúcimi sa cenami potravín",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k rezignácii vlády Slovenskej republiky na pomoc ľuďom so zvyšujúcimi sa cenami potravín (Navrhovatelia vzali listom z 10. decembra 2026 svoj návrh na prijatie uznesenia späť.)",
    "tlac": "869",
    "state": "Rokovanie NR SR",
    "delivered": "2025-05-27",
@@ -2018,5 +2035,5 @@
   ],
   "userId": "Lukas.Buzo"
  },
- "at": "2026-12-04T10:10:56+00:00"
+ "at": "2026-12-11T10:58:56+00:00"
 }
