@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-11": 44
+"2026-12-11": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1371,6 +1371,30 @@
 },
 "20261125112758-plevikova-zuzana": {
 "s": "Rečníčka kritizuje vystúpenie poslanca Krúpu, tvrdí, že jeho prejav obsahoval osočovania a urážky. Navrhuje, aby sa diskusia sústredila na navrhovaný vládny zákon, pýta sa, prečo sa poslanec Krúpa nezaoberal týmto návrhom. Rečníčka tiež spomína, že minister sa nezúčastnil stretnutia ministrov, ale bol prítomný na iných dôležitých stretnutiach.",
+"at": "2026-12-11"
+},
+"20261125112556-dej-david": {
+"s": "Rečník kritizuje vládu a ministra zahraničných vecí, že podkopávajú členstvo Slovenska v EÚ a NATO. Navrhuje, aby sa vláda zameriavala na posilnenie vzťahov so spoľahlivými partnermi, namiesto otvárania zastupiteľstiev v krajinách, ako sú Malajzia a Tanzánia, kde nie je taký veľký počet slovenských občanov. Pýta sa, kto bude zodpovedný za procesovanie volieb poštou v týchto krajinách.",
+"at": "2026-12-11"
+},
+"20261125104412-krupa-juraj": {
+"s": "Rečník kritizuje návrh zákona a tvrdí, že obsahuje zmeny, ktoré môžu ohroziť profesionalitu a odbornosť ministerstva zahraničných vecí. Navrhuje, aby sa zmeny preskúmali a aby sa ministerstvo zahraničných vecí vrátilo k svojej pôvodnej forme. Pýta sa, čo je záujmom Ruska a prečo sa minister zahraničných vecí snaží rešpektovať jeho záujmy.",
+"at": "2026-12-11"
+},
+"20261125104119-luksa-michal": {
+"s": "Rečník navrhuje schváliť vládny návrh zákona o zahraničnej službe a o zmene a doplnení niektorých zákonov. Navrhuje hlasovať spoločne o pozmeňujúcich a doplňujúcich návrhoch a odporúča schváliť návrh zákona v znení schválených pozmeňujúcich a doplňujúcich návrhov.",
+"at": "2026-12-11"
+},
+"20261125103540-blanar-juraj": {
+"s": "Rečník navrhuje nový zákon o zahraničnej službe, ktorý komplexne upravuje túto oblasť a reaguje na medzinárodné udalosti a bezpečnostné výzvy. Navrhuje tiež zavedenie stabilizačných benefitov, ako sú voľno pred a po vyslaní, doplnková dovolenka a príplatky, aby sa zvýšila motivácia zamestnancov a zlepšila ich pracovná situácia.",
+"at": "2026-12-11"
+},
+"20261125103119-drucker-tomas": {
+"s": "Rečník tvrdí, že návrh zákona je kvalitne pripravený a potrebný pre ochranu škôl a zabezpečenie bezpečnosti žiakov a učiteľov. Navrhuje, aby Národná rada podporila tento zákon, a kritizuje súčasný stav, v ktorom inštitúcie nedokážu efektívne spolupracovať a zdieľať informácie o rizikách.",
+"at": "2026-12-11"
+},
+"20261125102900-hlina-alojz": {
+"s": "Rečník tvrdí, že mladí ľudia sú frustrovaní z toho, že im berieme budúcnosť. Navrhuje, aby sa pozornosť venovala tomu, čo sa deje v lesoch a kritizuje obmedzovanie mladých ľudí, ktorí chcú voliť, ale musia kvôli tomu opustiť zahraničie. Pýta sa, prečo sa týmto problémom nevenuje dostatočná pozornosť.",
 "at": "2026-12-11"
 }
 }
