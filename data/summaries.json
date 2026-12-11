@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-10": 60
+"2026-12-11": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1276,5 +1276,53 @@
 "20261125160132-macicova-zdenka": {
 "s": "Rečníčka kritizuje vyjadrenia kolegyne Petríkovej ohľadom zákona o prídavkoch na dieťa a tvrdí, že prídavok na dieťa je štátna sociálna dávka na výchovu a výživu detí. Navrhuje, aby sa riaditeľom škôl umožnilo nahlásiť záškoláctvo, a pýta sa, kto iný by mal túto povinnosť plniť.",
 "at": "2026-12-10"
+},
+"20261125155843-tomas-erik": {
+"s": "Rečník kritizuje pani poslankyňu Števulovú, že označila komisára Mikloška a iných za rasistov. Navrhuje, aby sa pani poslankyňa Petrík vyjadrovala k aktuálnej téme a nie k téme, ktorá nasleduje v ďalšom zákone. Rečník tvrdí, že sa postavil za sociálno-právnu ochranu a kuratel a že sa stretol s generálnym prokurátorom, kde sa ubezpečili, že žiadny zo zamestnancov sociálno-právnej ochrany a kurately nie je trestne stíhaný.",
+"at": "2026-12-11"
+},
+"20261125155639-kosova-ingrid": {
+"s": "Rečníčka tvrdí, že najväčší problém sú ľudia, ktorí poberajú dvojnásobný plat za polovičný výkon a využívajú populizmus. Navrhuje, aby sa pomoc poskytla rodičom, ktorí potrebujú podporu, namiesto toho, aby sa im zoberali rodinné prídavky. Pýta sa, ako môže štát pomôcť takým rodičom, ktorí nie sú nezodpovední, ale potrebujú pomoc.",
+"at": "2026-12-11"
+},
+"20261125155422-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý považuje za rasistický a tvrdí, že zhorší situáciu najchudobnejších detí. Navrhuje, aby sa peniaze určené na deti nevyberali, pretože to zasiahne najchudobnejšie deti žijúce v osadách, a pýta sa, ako môžu vládnuce strany predstavovať takýto návrh.",
+"at": "2026-12-11"
+},
+"20261125155220-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že predchádzajúce vystúpenie bolo skvelé a zhrnulo podstatu návrhu aj širší kontext problému. Kritizuje, že niektorí poslanci neberú do úvahy viacgeneračnú chudobu a základné potreby detí, a navrhuje, aby sa zaoberali motiváciou detí ísť do školy v kontexte ich socio-ekonomických podmienok.",
+"at": "2026-12-11"
+},
+"20261125154835-dubovicky-richard": {
+"s": "Rečník tvrdí, že situácia na kuratele je veľmi zlá a kritizuje vládu za nedostatok riešení v tejto oblasti. Navrhuje, aby sa riešila generačná chudoba, a pýta sa, akým spôsobom nový zákon môže zlepšiť túto situáciu.",
+"at": "2026-12-11"
+},
+"20261125151244-petrik-simona": {
+"s": "Rečníčka tvrdí, že návrh zákona je čistý a škodlivý populizmus, ktorým sa potrestajú najchudobnejšie deti za chyby dospelých. Navrhuje, aby sa namiesto finančných trestov riešili príčiny zaškoláctva, ako je generačná chudoba, šikana, choroby či rodinné krízy. Kritizuje, že štát nezabezpečuje dostatočné financovanie terénnej sociálnej práce a sociálnej kurately, čo by mohlo pomôcť riešiť problémy zaškoláctva. Pýta sa, ako môže finančný trest pomôcť šikanovanému dieťaťu alebo dieťaťu z vylúčenej komunity.",
+"at": "2026-12-11"
+},
+"20261125151020-tomas-erik": {
+"s": "Rečník tvrdí, že jeho vláda urobila mnoho pre rodiny, napríklad zaviedla príspevok pri narodení dieťaťa, predĺžila materskú dovolenku a zvýšila materskú dávku. Navrhuje, aby opozícia uznanla tieto úsilie a kritizuje opozičné strany, že nepodporili rodinné zákony. Pýta sa, prečo opozícia nepodporila tieto zákony, ktoré sú výhodné pre rodiny.",
+"at": "2026-12-11"
+},
+"20261125150622-hanuliakova-jana": {
+"s": "Rečníčka kritizuje prístup opozície k riešeniu problémov marginalizovaných komunít a navrhuje, aby sa viac venovali hľadaniu príčin problémov, ako je chýbajúca infraštruktúra. Pýta sa, koľko času strávili v osadách a s ľuďmi, ktorých tie problémy trápia, a tvrdí, že by sa mali sústrediť na riešenie základných potrieb, ako je vybudovanie chodníkov, ciest a vodovodov.",
+"at": "2026-12-11"
+},
+"20261125150209-galko-lubomir": {
+"s": "Rečník tvrdí, že návrh Igora Matoviča z roku 2010 sa líši od súčasného návrhu, hoci majú spoločný princíp podmieňovania sociálnej dávky školskou dochádzkou. Navrhuje, aby sa zohľadnili nové poznatky a právne stanoviská, ktoré sa objavili od roku 2010, a kritizuje rozšírenie sankčného mechanizmu.",
+"at": "2026-12-11"
+},
+"20261125145800-procko-jozef": {
+"s": "Rečník pýta sa, čo sa stane s peniazmi, ktoré štát zoberie nezodpovedným rodičom, a ako sa zabezpečí, aby deti chodili do školy. Kritizuje tiež bagatelizovanie pomoci rómskym deťom a rodinám. Navrhuje, aby sa zabezpečila pomoc pri obedoch a aby sa peniaze použili efektívne.",
+"at": "2026-12-11"
+},
+"20261125145559-pollak-peter": {
+"s": "Rečník kritizuje ministra za jeho vyjadrenia a návrhy. Navrhuje, aby sa najprv zabezpečili podmienky pre ľudí, aby sa mohli zamestnať a deti mohli chodievali do školy, a až potom sa mohol uplatniť zákon ako \"bič\" voči tým, ktorí sa nezamestnajú alebo deti nechodzą do školy. Pýta sa, akú kvalifikáciu má mať nevzdelaný človek, keď tá pracovná pozícia nevyžaduje vzdelanie.",
+"at": "2026-12-11"
+},
+"20261125144014-tomas-erik": {
+"s": "Rečník kritizuje hnutie OĽANO, že zmenilo názor na sociálne otázky a teraz kritizuje princíp, ktorý sami predtým podporovali. Navrhuje, aby sa ľudia, ktorí zneužívajú sociálny systém, museli zodpovedať a plniť povinnosti, ako napríklad posielať deti do školy. Pýta sa, prečo hnutie OĽANO teraz kritizuje tento princíp, keď ho predtým sami podporovali.",
+"at": "2026-12-11"
 }
 }
