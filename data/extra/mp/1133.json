@@ -494,10 +494,184 @@
    "category": "Iný typ"
   }
  ],
- "amendments": [],
- "interpellations": [],
- "trips": [],
+ "amendments": [
+  {
+   "date": "2025-05-27",
+   "by": "Veslárová, Veronika",
+   "tlac": "736",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 150/2013 Z. z. o Štátnom fonde rozvoja bývania v znení neskorších predpisov a ktorým sa mení zákon č. 443/2010 Z. z. o dotáciách na rozvoj bývania a o sociálnom bývaní v znení neskorších predpisov",
+   "session": 35,
+   "voteId": null,
+   "id": "4352"
+  },
+  {
+   "date": "2024-10-23",
+   "by": "Dubéci, Martin",
+   "tlac": "553",
+   "title": "Návrh na zmeny v zložení výboru Národnej rady Slovenskej republiky a overovateľov Národnej rady Slovenskej republiky",
+   "session": 22,
+   "voteId": null,
+   "id": "4238"
+  },
+  {
+   "date": "2024-07-16",
+   "by": "Jurík, Beáta",
+   "tlac": "375",
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 300/2005 Z. z. Trestný zákon v znení neskorších predpisov",
+   "session": 16,
+   "voteId": null,
+   "id": "4200"
+  },
+  {
+   "date": "2024-06-27",
+   "by": "Dubéci, Martin",
+   "tlac": "152",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 516/2008 Z. z. o Audiovizuálnom fonde a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "session": 15,
+   "voteId": null,
+   "id": "4199"
+  },
+  {
+   "date": "2024-06-21",
+   "by": "Kolíková, Mária",
+   "tlac": "364",
+   "title": "Vládny návrh zákona o niektorých opatreniach na zlepšenie bezpečnostnej situácie v Slovenskej republike",
+   "session": 15,
+   "voteId": null,
+   "id": "4195"
+  },
+  {
+   "date": "2024-06-20",
+   "by": "Dubéci, Martin",
+   "tlac": "278",
+   "title": "Vládny návrh zákona o Slovenskej televízii a rozhlase a o zmene niektorých zákonov",
+   "session": 15,
+   "voteId": null,
+   "id": "4191"
+  },
+  {
+   "date": "2024-04-24",
+   "by": "Dubéci, Martin",
+   "tlac": "151",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 284/2014 Z. z. o Fonde na podporu umenia a o zmene a doplnení zákona č. 434/2010 Z. z. o poskytovaní dotácií v pôsobnosti Ministerstva kultúry Slovenskej republiky v znení zákona č. 79/2013 Z. z. v znení neskorších predpisov",
+   "session": 12,
+   "voteId": null,
+   "id": "4139"
+  },
+  {
+   "date": "2024-02-09",
+   "by": "Dubéci, Martin",
+   "tlac": "181",
+   "title": "Návrh na voľbu poslankyne Národnej rady Slovenskej republiky za členku výboru Národnej rady Slovenskej republiky a voľbu poslanca Národnej rady Slovenskej republiky za náhradného člena výboru Národnej rady Slovenskej republiky",
+   "session": 9,
+   "voteId": null,
+   "id": "4123"
+  }
+ ],
+ "interpellations": [
+  {
+   "id": "2807",
+   "title": "vo veci technického vybavenia dopravnej polície",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "date": "2024-12-10",
+   "to": "Šutaj Eštok, Matúš"
+  },
+  {
+   "id": "2800",
+   "title": "vo veci personálneho stavu Policajného zboru",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "date": "2024-11-27",
+   "to": "Šutaj Eštok, Matúš"
+  },
+  {
+   "id": "2794",
+   "title": "vo veci nového grafikonu vlakovej dopravy",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "date": "2024-11-06",
+   "to": "Ráž, Jozef"
+  },
+  {
+   "id": "2756",
+   "title": "Vo veci personálneho stavu Policajného zboru",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "date": "2024-08-27",
+   "to": "Šutaj Eštok, Matúš"
+  },
+  {
+   "id": "2726",
+   "title": "Vo veci integrovaného dopravného systému",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "date": "2024-04-16",
+   "to": "Ráž, Jozef"
+  },
+  {
+   "id": "2711",
+   "title": "Vo veci cestnej infraštruktúry v správe samosprávnych krajov",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "date": "2024-02-27",
+   "to": "Ráž, Jozef"
+  }
+ ],
+ "trips": [
+  {
+   "from": "2026-12-06",
+   "to": "2026-12-07",
+   "desc": "Londýn - Predseda NR SR Richard Raši a podpredseda NR SR Martin Dubéci sa zúčastnia na Piatom parlamentnom summite Medzinárodnej krymskej platformy v Spojenom kráľovstve."
+  },
+  {
+   "from": "2026-09-13",
+   "to": "2026-09-15",
+   "desc": "Varšava - Podpredseda NR SR Martin Dubéci sa zúčastní zahraničnej návštevy na Europe Future Forum v Poľsku."
+  },
+  {
+   "from": "2026-09-07",
+   "to": "2026-09-08",
+   "desc": "Užhorod - Podpredseda NR SR Martin Dubéci sa zúčastní Návštevy Zakarpatskej oblasti na Ukrajine."
+  },
+  {
+   "from": "2026-05-11",
+   "to": "2026-05-13",
+   "desc": "Varšava - Podpredseda Národnej rady Slovenskej republiky Martin Dubéci sa zúčastní na pracovnej ceste v Poľskej republike."
+  },
+  {
+   "from": "2026-03-30",
+   "to": "2026-04-01",
+   "desc": "Kyjev - Poslanec NR SR Martin Dubéci navštívi UA pri príležitosti 2. parlamentného Buča samitu 31.3.2026."
+  },
+  {
+   "from": "2026-02-23",
+   "to": "2026-02-26",
+   "desc": "Kyjev- Podpredseda NR SR Martin Dubéci sa zúčastní návštevy Ukrajiny pri príležitosti štvrtého výročia začiatku plnohodnotnej ruskej invázie na Ukrajine."
+  },
+  {
+   "from": "2025-11-23",
+   "to": "2025-11-24",
+   "desc": "Štokholm-Podpredseda NR SR Martin Dubéci sa zúčastní na Štvrtom parlamentnom samite Medzinárodnej krymskej platformy vo Švédskom kráľovstve."
+  }
+ ],
  "offices": [],
- "declaration": null,
- "at": "2026-12-04T17:14:02+00:00"
+ "declaration": {
+  "year": 2025,
+  "filed": "k 30. aprílu",
+  "function": "poslanec Národnej rady Slovenskej republiky",
+  "incomePublic": 51599,
+  "incomeOther": 0,
+  "employment": "nevykonávam",
+  "business": "nevykonávam",
+  "roles": [],
+  "realEstateCount": 1,
+  "realEstateKinds": {
+   "Rodinný dom, dvor, záhrada": 1
+  },
+  "movablesCount": 0,
+  "movables": [],
+  "rights": [
+   "Úspory na účte"
+  ],
+  "obligations": [
+   "Hypotekárny úver"
+  ],
+  "userId": "Martin.Dubeci"
+ },
+ "at": "2026-12-11T18:06:34+00:00"
 }
