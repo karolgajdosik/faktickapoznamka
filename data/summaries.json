@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-11": 22
+"2026-12-11": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1323,6 +1323,54 @@
 },
 "20261125144014-tomas-erik": {
 "s": "Rečník kritizuje hnutie OĽANO, že zmenilo názor na sociálne otázky a teraz kritizuje princíp, ktorý sami predtým podporovali. Navrhuje, aby sa ľudia, ktorí zneužívajú sociálny systém, museli zodpovedať a plniť povinnosti, ako napríklad posielať deti do školy. Pýta sa, prečo hnutie OĽANO teraz kritizuje tento princíp, keď ho predtým sami podporovali.",
+"at": "2026-12-11"
+},
+"20261125143804-pollak-peter": {
+"s": "Rečník tvrdí, že štát musí zabezpečiť všetko potrebné, aby deti chodili do školy, inak zákon len trestá ľudí. Navrhuje, aby štát využil všetky možnosti, ako je zabezpečenie infraštruktúry a ciest, aby sa deti dostali do škôl. Kritizuje, že zákon neřeši zaškoláctvo, ale iba trestanie ľudí a odoberanie prídavkov. Pýta sa, ako štát zabezpečí, že deti budú chodiť do školy a kde skončia peniaze.",
+"at": "2026-12-11"
+},
+"20261125143601-procko-jozef": {
+"s": "Rečník tvrdí, že pracuje v treťom sektore od roku 1995 a má svoju neziskovú organizáciu, ktorá pomáha deťom. Rečník kritizuje politiku, ktorá rozdeľuje ľudí podľa ich pôvodu a navrhuje, aby sa zameriavala na pomoc tým, ktorí ju potrebujú, namiesto zoberania peniazí nezodpovedným rodičom. Rečník pýta sa, čo sa stane s deťmi, ktoré nebudú mať peniaze, ak sa ich rodičom zoberú.",
+"at": "2026-12-11"
+},
+"20261125143207-buzo-lukas": {
+"s": "Rečník kritizuje predchádzajúce vlády za nezvyšovanie rodinných prídavkov po šestnásť rokov. Navrhuje, aby sa dávky skrátili, ale nie odobrali celkom, ak rodičia neplnia svoje povinnosti, ako napríklad zabezpečenie dochádzky detí do školy. Tvrdí, že odobranie celých dávok len prehĺbi chudobu a nepomôže riešiť problém.",
+"at": "2026-12-11"
+},
+"20261125142720-kosova-ingrid": {
+"s": "Rečníčka kritizuje zovšeobecnenie, že za záškoláctvo môžu iba nezodpovední rodičia. Navrhuje, aby sa zohľadnili aj iné dôležité problémy, ako je zdravotný stav dieťaťa alebo rodiča, šikana alebo generačná chudoba. Pýta sa, či je správne prenášať zodpovednosť štátu za zlyhávajúci systém na plecia rodiča.",
+"at": "2026-12-11"
+},
+"20261125142503-tomas-erik": {
+"s": "Rečník tvrdí, že sociálne odkázaní musia mať povinnosti a kritizuje opozíciu, najmä hnutie OĽaNO, za pokrytectvo. Navrhuje, aby sa znižoval rodičovský príspevok pre rodičov, ktorých deti nechodia do školy, a pýta sa, prečo sa opozícia touto otázkou zaoberá len teraz.",
+"at": "2026-12-11"
+},
+"20261125140416-pollak-peter": {
+"s": "Rečník kritizuje návrh zákona, ktorý sa týka zaškoláctva, a tvrdí, že nerieši jeho podstatu, ale skôr nezodpovednosť rodičov. Navrhuje, aby sa štát zaoberal príčinami, prečo deti nechodia do školy, a pýta sa, či štát zabezpečil všetko preto, aby sa rómske deti dostali do škôl. Rečník tiež kritizuje ministra práce, sociálnych vecí a rodiny, že jeho návrh zákona neřeši chudobu, ale bojuje proti chudobným.",
+"at": "2026-12-11"
+},
+"20261125140046-cech-jozef": {
+"s": "Rečník tvrdí, že výbory Národnej rady Slovenskej republiky prerokovali a odporučili schváliť návrh zákona o prídavku na dieťa a o zmene a doplnení zákona o sociálnom poistení. Navrhuje, aby Národná rada Slovenskej republiky schválila návrh zákona, a informuje o výsledku rokovania výborov.",
+"at": "2026-12-11"
+},
+"20261125115002-tomas-erik": {
+"s": "Rečník tvrdí, že navrhovaný zákon má silnú podporu verejnosti a odborných kruhov, vrátane Úradu komisára pre deti a Ministerstva školstva. Navrhuje, aby sa prídavok na dieťa odoberal rodičom, ktorí nezodpovedne vykonávajú svoju rodičovskú povinnosť, najmä v prípade záškoláctva alebo páchania priestupkov na úrovni školy. Kritizuje ľudskoprávne organizácie, ktoré sa stavajú proti tomuto zákonu, a pýta sa, prečo nenapádali podobné opatrenia, ktoré už sú dávno v legislatíve.",
+"at": "2026-12-11"
+},
+"20261125113808-blanar-juraj": {
+"s": "Rečník kritizuje vystúpenie poslanca Krúpu, v ktorom vyjadruje živočíšnu nenávisť a potrebu ponižovať iných. Rečník tvrdí, že poslanec Krúpa nemá dôveru občanov Slovenskej republiky a navrhuje, aby sa sťažoval na Generálnu prokuratúru, ak je presvedčený o vlastizrade. Rečník pýta sa, prečo poslanec Krúpa nevyužil svoje vystúpenie na diskusiu o zákonnom návrhu, ale kritizoval jeho prácu.",
+"at": "2026-12-11"
+},
+"20261125113222-plavakova-lucia": {
+"s": "Rečníčka kritizuje predložený návrh zákona, ktorý obsahuje prílepky v rozpore s rokovacím poriadkom. Navrhuje, aby sa legislatívny proces riadil podľa stanovených pravidiel a aby sa vynechali prílepky, ktoré nesúvisia s prerokovaným návrhom zákona. Pýta sa, prečo sa nemohli návrhy riadne predložiť cez medzirezortné pripomienkové konanie.",
+"at": "2026-12-11"
+},
+"20261125113002-valasek-tomas": {
+"s": "Rečník kritizuje strany, ktoré útočia na Republiku a vyčíta im málo dôrazný postoj k vystúpeniu z NATO. Navrhuje, aby sa nepoďmali v debatách o neutralite, pretože tá by musela byť niekde zabezpečená. Pýta sa, či je možné garantovať neutralitu bez toho, aby sa podnikli konkrétne kroky, ako to robí Švajčiarsko, ktoré má dvojnásobne vyšší rozpočet a povinnú vojenskú službu.",
+"at": "2026-12-11"
+},
+"20261125112758-plevikova-zuzana": {
+"s": "Rečníčka kritizuje vystúpenie poslanca Krúpu, tvrdí, že jeho prejav obsahoval osočovania a urážky. Navrhuje, aby sa diskusia sústredila na navrhovaný vládny zákon, pýta sa, prečo sa poslanec Krúpa nezaoberal týmto návrhom. Rečníčka tiež spomína, že minister sa nezúčastnil stretnutia ministrov, ale bol prítomný na iných dôležitých stretnutiach.",
 "at": "2026-12-11"
 }
 }

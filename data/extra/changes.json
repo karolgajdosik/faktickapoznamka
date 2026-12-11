@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-10",
+  "mp": "Hargaš, Ján (PS)",
+  "mpId": "1142",
+  "status": "Mandát zaniknutý",
+  "reason": "Vzdal sa mandátu poslanca Národnej rady Slovenskej republiky"
+ },
+ {
   "date": "2026-10-01",
   "mp": "Taraba, Tomáš (-)",
   "mpId": "1072",
@@ -624,17 +631,17 @@
  },
  {
   "date": "2023-11-02",
-  "mp": "Mačicová, Zdenka (HLAS - SD)",
-  "mpId": "1211",
-  "status": "Mandát náhradníka získaný",
-  "reason": "Nastúpila ako náhradníčka na neuplatňovaný mandát poslanca Národnej rady SR (Rozhodnutie predsedu NR SR č. 15)."
- },
- {
-  "date": "2023-11-02",
   "mp": "Svoboda, Zdenko (HLAS - SD)",
   "mpId": "1087",
   "status": "Mandát náhradníka získaný",
   "reason": "Nastúpil ako náhradník na neuplatňovaný mandát poslanca Národnej rady SR (Rozhodnutie predsedu NR SR č. 16)."
+ },
+ {
+  "date": "2023-11-02",
+  "mp": "Mačicová, Zdenka (HLAS - SD)",
+  "mpId": "1211",
+  "status": "Mandát náhradníka získaný",
+  "reason": "Nastúpila ako náhradníčka na neuplatňovaný mandát poslanca Národnej rady SR (Rozhodnutie predsedu NR SR č. 15)."
  },
  {
   "date": "2023-11-02",
@@ -708,6 +715,13 @@
  },
  {
   "date": "2023-10-25",
+  "mp": "Hrubý, Ján (HLAS - SD)",
+  "mpId": "1202",
+  "status": "Mandát náhradníka zaniknutý",
+  "reason": "Mandát poslanca na neuplatňovaný mandát náhradníka zanikol (Rozhodnutie predsedu NR SR č. 16)."
+ },
+ {
+  "date": "2023-10-25",
   "mp": "Smatana, Jozef (-)",
   "mpId": "1162",
   "status": "Mandát sa neuplatňuje",
@@ -719,13 +733,6 @@
   "mpId": "1155",
   "status": "Mandát sa neuplatňuje",
   "reason": "Mandát neuplatňuje z dôvodu vymenovania za Vedúceho úradu vlády SR (Rozhodnutie predsedu NR SR č. 15)."
- },
- {
-  "date": "2023-10-25",
-  "mp": "Hrubý, Ján (HLAS - SD)",
-  "mpId": "1202",
-  "status": "Mandát náhradníka zaniknutý",
-  "reason": "Mandát poslanca na neuplatňovaný mandát náhradníka zanikol (Rozhodnutie predsedu NR SR č. 16)."
  },
  {
   "date": "2023-10-25",
