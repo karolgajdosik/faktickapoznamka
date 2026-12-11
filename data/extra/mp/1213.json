@@ -280,6 +280,15 @@
     "2026-11-27"
    ],
    "reason": "iný dôvod (Prac. povinnosti v regiónoch)"
+  },
+  {
+   "from": "2026-12-03",
+   "to": "2026-12-04",
+   "days": [
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "reason": "iný dôvod (Práca v regiónoch)"
   }
  ],
  "bills": [
@@ -629,5 +638,5 @@
   ],
   "userId": "Richard.Dubovicky"
  },
- "at": "2026-12-04T08:10:47+00:00"
+ "at": "2026-12-11T08:37:04+00:00"
 }
