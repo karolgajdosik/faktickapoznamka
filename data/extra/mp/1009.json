@@ -179,6 +179,14 @@
     "2026-11-27"
    ],
    "reason": "iný dôvod (Iné pracovné povinnosti )"
+  },
+  {
+   "from": "2026-12-04",
+   "to": "2026-12-04",
+   "days": [
+    "2026-12-04"
+   ],
+   "reason": "iný dôvod (Lekárske vyšetrenie)"
   }
  ],
  "bills": [
@@ -448,5 +456,5 @@
   "obligations": [],
   "userId": "Jozef.Habánik"
  },
- "at": "2026-12-05T05:40:46+00:00"
+ "at": "2026-12-12T21:16:29+00:00"
 }

@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-12": 44
+"2026-12-12": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1491,6 +1491,30 @@
 },
 "20261124173944-kratky-rastislav": {
 "s": "Rečník kritizuje súčasnú situáciu v ekonomike a tvrdí, že vláda sa nesústredí na podstatné veci. Navrhuje, aby sa vláda zamerala na čerpanie eurofondov a podporu ekonomického rastu, najmä v regiónoch ako Horná Nitra a banské regióny. Pýta sa, prečo ministerstvo nečerpá tieto projekty a čo sa stalo s podpísanými projektami.",
+"at": "2026-12-12"
+},
+"20261124173711-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že vystúpenie ministra Migaľa znamená, že by mal odstúpiť a rezignovať, a že toto je dôvod na vyslovenie nedôvery vláde. Navrhuje, aby minister odstúpil a dodal hlasy na vyslovenie nedôvery tejto vláde, lebo inak si zaslúži negatívne prívlastky. Kritizuje vládu, že jej ide len o kšefty, a pýta sa, či ešte existuje koaličná zmluva.",
+"at": "2026-12-12"
+},
+"20261124173326-jakab-julius": {
+"s": "Rečník kritizuje vládnú koalíciu a tvrdí, že jej členovia sa navzájom ohovárajú a linčujú. Navrhuje, aby sa pán Migaľ vysvetlil k draho plateným flekom pána Druckera a pýta sa, ako sa tam majú uchovať peniaze.",
+"at": "2026-12-12"
+},
+"20261124173124-dubovicky-richard": {
+"s": "Rečník kritizuje vládu a jej ministrov, tvrdí, že neurobili nič pozitívne pre parlament a krajину. Navrhuje, aby sa minister Migaľ a jeho štátneho tajomníka vrátili do parlamentu a pomohli ukončiť vládu, aby sa mohli uskutočniť predčasné voľby.",
+"at": "2026-12-12"
+},
+"20261124172920-dostal-ondrej": {
+"s": "Rečník kritizuje postup vlády a pýta sa pána ministra Migaľa, či ho baví byť v jednej vláde s ministrom, ktorého jeho kolega označí za hada. Navrhuje, aby sa pán minister Migaľ vrátil do parlamentu a pomohol ukončiť súčasnú vládu, ktorú považuje za nevhodnú pre krajinu.",
+"at": "2026-12-12"
+},
+"20261124172211-migal-samuel": {
+"s": "Rečník tvrdí, že minister Drucker je nebezpečný a sofistikovaný, ktorý sa snaží zneužiť ochranu detí na internete pre svoje vlastné ciele. Navrhuje, aby sa úrad podpredsedu vlády sfúzoval pod ministerstvo, namiesto toho, aby sa zneužíval zákon o ochrane detí pre zachovanie draho platených pozícií. Kritizuje ministra Druckera za jeho postup a pýta sa, ako mohol takýto zákon vzniknúť bez vedomia premiéra a iných vysokých predstaviteľov krajiny.",
+"at": "2026-12-12"
+},
+"20261124171604-procko-jozef": {
+"s": "Rečník tvrdí, že pôvodná myšlienka zákona bola dobrá, ale kritizuje prílepok, ktorý bol k nemu pridaný. Navrhuje, aby sa problém s Migaľom riešil iným spôsobom, a pýta sa, prečo vládna koalícia robí svoje kšefty týmto spôsobom.",
 "at": "2026-12-12"
 }
 }
