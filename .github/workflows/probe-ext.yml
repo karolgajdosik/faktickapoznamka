@@ -3,7 +3,7 @@ on:
   push:
     branches: [claude/nove-temy]
     paths: [".github/workflows/probe-ext.yml", "scraper/probe_ext.py"]
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -14,5 +14,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests playwright && python -m playwright install --with-deps chromium
       - run: python scraper/probe_ext.py || true
-      - uses: actions/upload-artifact@v4
-        with: { name: probe-ext, path: probe/ext }
+      - name: Commit samples to this branch
+        run: |
+          git config user.name "faktickapoznamka-bot"; git config user.email "bot@faktickapoznamka.sk"
+          git add -f probe/ext && git commit -qm "probe: external samples" && git push -q
