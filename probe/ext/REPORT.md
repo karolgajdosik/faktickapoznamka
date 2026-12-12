@@ -1,0 +1,24 @@
+- rpo_search: HTTP 503 text/html 190 B -> https://api.statistics.sk/rpo/v1/search?fullName=Slovnaft
+- rpo_search_ico: HTTP 503 text/html 190 B -> https://api.statistics.sk/rpo/v1/search?identifier=31322832
+- rpvs_meta: HTTP 200 application/xml; charset=utf-8 9275 B -> https://rpvs.gov.sk/opendatav2/$metadata
+- rpvs_ico: HTTP 400 application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8 1523 B -> https://rpvs.gov.sk/opendatav2/PartneriVerejnehoSektora?$filter=Ico%20eq%20%2731322832%27&$expand=KonecniUzivateliaVyhod,Partner
+- rpvs_kuv: HTTP 400 application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8 1032 B -> https://rpvs.gov.sk/opendatav2/KonecniUzivateliaVyhod?$top=3
+- crz_home: HTTP 200 text/html; charset=UTF-8 48358 B -> https://www.crz.gov.sk/
+- crz_ico: HTTP 200 text/html; charset=UTF-8 30467 B -> https://www.crz.gov.sk/zmluvy/?art_ico1=31322832
+- crz_export: HTTP 403 text/html; charset=iso-8859-1 239 B -> https://www.crz.gov.sk/export/
+- crz_opendata: HTTP 404 text/html; charset=UTF-8 31068 B -> https://www.crz.gov.sk/otvorene-data/
+- datahub_rpo: HTTP 401 application/json; charset=utf-8 29 B -> https://datahub.ekosystem.slovensko.digital/api/datahub/corporate_bodies/search?q=cin:31322832
+- datahub_crz: HTTP 200 application/json; charset=utf-8 152812 B -> https://datahub.ekosystem.slovensko.digital/api/data/crz/contracts/sync
+- minv_vs: HTTP 404 text/html; charset=UTF-8 84555 B -> https://www.minv.sk/?vyrocne-spravy-politickych-stran
+- minv_strany: HTTP 404 text/html; charset=UTF-8 84555 B -> https://www.minv.sk/?zoznam-politickych-stran
+- minv_financovanie: HTTP 404 text/html; charset=UTF-8 84555 B -> https://www.minv.sk/?financovanie-politickych-stran
+- volby: ERROR SSLError(MaxRetryError('HTTPSConnectionPool(host=\'www.volby.sk\', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for \'www.volby.sk\'. (_ssl.c:1011)")))'))
+- slovlex_static: HTTP 200 text/html 4928 B -> https://static.slov-lex.sk/
+- rokovania_home: HTTP 200 text/html; charset=utf-8 17464 B -> https://rokovania.gov.sk/
+- vlada_home: HTTP 200 text/html; charset=utf-8 105517 B -> https://www.vlada.gov.sk/
+- slovlex_home: ERROR TimeoutError('Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to "https://www.slov-lex.sk/", waiting until "networkidle"\n')
+- slovlex_lp: ERROR TimeoutError('Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to "https://www.slov-lex.sk/legislativne-procesy", waiting until "networkidle"\n')
+- slovlex_lp_detail: ERROR TimeoutError('Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to "https://www.slov-lex.sk/legislativne-procesy/SK/LP/2025/1", waiting until "networkidle"\n')
+- rokovania_rvl: https://rokovania.gov.sk/RVL/Negotiation 20481 B, 7 json calls
+- rokovania_mat: https://rokovania.gov.sk/RVL/Material 28983 B, 7 json calls
+- rokovania_res: https://rokovania.gov.sk/RVL/Resolution 94181 B, 7 json calls

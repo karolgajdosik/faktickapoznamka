@@ -1,0 +1,50 @@
+[
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-83X0DBNBRS&gtm=45je6ca0h2v9196391979za208zd9196391979xf1&_p=1797077851708&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=330860505.1797077670&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1280x720&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=sk-sk&_s=1&tag_exp=115616986~115938465~115938468~118012008~120213116~120385422~124706729~124706737&sid=1797077670&sct=1&seg=1&dl=https%3A%2F%2Fwww.slov-lex.sk%2Felegislativa%2Flegislativne-procesy%2FSK%2FLP%2F2025%2F1&dt=Slov-Lex&en=page_view&_ee=1&tfd=1919",
+  "method": "POST",
+  "post": null,
+  "status": 204,
+  "ct": "text/plain",
+  "body": ""
+ },
+ {
+  "url": "https://api-gateway.slov-lex.sk/internal/elegislativa/aktualny-pouzivatel",
+  "method": "GET",
+  "post": null,
+  "status": 200,
+  "ct": "",
+  "body": ""
+ },
+ {
+  "url": "https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/LP/2025/1",
+  "method": "GET",
+  "post": null,
+  "status": 200,
+  "ct": "application/json",
+  "body": "{\"uuid\":\"a48e0111-4f61-4b02-8313-e9baa796a923\",\"typ\":{\"uuid\":\"2649da38-b466-4cf4-993f-4843fc243934\",\"nazov\":\"Opatrenie\",\"uroven\":1,\"kod\":\"Opatrenie\",\"prefix\":\"LP\",\"legislativny\":true,\"platny\":true,\"existujeFormular\":null,\"generovanySystemom\":null,\"povolitZadavanieFormularom\":null},\"oblastList\":[{\"uuid\":\"9fbc3296-44d6-4ef8-855f-0cd2c31e1f7b\",\"nazov\":\"Bankové a finančné inštitúcie\",\"uroven\":3,\"kod\":\"BankoveAFinancneInstitucie\",\"prefix\":null,\"legislativny\":null,\"platny\":true,\"existujeFormular\":null,\"generovanySystemom\":null,\"povolitZadavanieFormularom\":null},{\"uuid\":\"62170f13-b69c-419c-b38a-b759f51aa4bb\",\"nazov\":\"Bankovníctvo a peňažníctvo\",\"uroven\":2,\"kod\":\"BankovnictvoAPenaznictvo\",\"prefix\":null,\"legislativny\":null,\"platny\":true,\"existujeFormular\":null,\"generovanySystemom\":null,\"povolitZadavanieFormularom\":null}],\"cisloLegislativnehoMaterialu\":\"LP/2025/1\",\"nazov\":\"Opatrenie Národnej banky Slovenska o predkladaní žiadostí v elektronickej podobe v niektorých konaniach v oblasti bankovníctva\",\"stadium\":{\"hodnota\":\"VYHLASENE_V_ZBIERKE\",\"nazov\":\"Vyhlásené v Zbierke zákonov SR\"},\"poslednaZmena\":\"2025-04-28\",\"rezortneCislo\":\"NBS1-000-101-731\",\"podnet\":\"iniciatívny materiál\",\"zodpovednyPredkladatel\":{\"uuid\":\"ab723741-8516-4085-a103-d57f25dd34e8\",\"celeMeno\":\"Ing. Peter Kažimír\"},\"aktualnyPredkladatel\":{\"uuid\":\"2a8ab472-9555-45a6-8af6-6ba4b6314426\",\"celeMeno\":\"Mgr. Katarína Klačanská\"},\"dalsiPredkladatelia\":[],\"zodpovednaInstitucia\":{\"uuid\":\"24e60072-56c4-4512-9815-1e8fa89f7dea\",\"skratenyNazov\":\"NBS\",\"nazov\":\"Národná banka Slovenska\",\"ldapUuid\":\"97121ff8-f93d-3df5-a21c-973e6f80bb52\",\"email\":\"oznamopk@nbs.sk\"},\"aktualnaInstitucia\":{\"uuid\":\"24e60072-56c4-4512-9815-1e8fa89f7dea\",\"skratenyNazov\":\"NBS\",\"nazov\":\"Národná banka Slovenska\",\"ldapUuid\":\"97121ff8-f93d-3df5-a21c-973e6f80bb52\",\"email\":\"oznamopk@nbs.sk\"},\"suvisiaceProcesy\":[],\"hlavnyNovelizovanyPredpis\":null,\"novelizovanePredpisy\":[],\"skrateneMpk\":false,\"datumZaciatkuPkMpk\":\"2025-01-02\",\"datumUkonceniaPkMpk\":\"2025-01-23\",\"sablonaProcesu\":{\"uuid\":\"5c710ffb-e05a-4e21-8fb1-3ae92d9d9137\",\"nazov\":\"Opatrenie\",\"processId\":\"Kat_3\",\"lehotaPrednastavenaHodnota\":15,\"lehotaOd\":15,\"lehotaDo\":60,\"lehotaSkratenaPrednastavenaHodnota\":14,\"lehotaSkratenaOd\":5,\"lehotaSkratenaDo\":14},\"sledovany\":false,\"dovodSkratenehoMpk\":null,\"dovodZruseniaMpk\":null,\"vysledokNrSr\":null,\"dovodUkoncenia\":null,\"aktEu\":null,\"stupenDolezitostiAktu\":null,\"gestor\":null,\"spolugestorList\":[],\"dovodOdmietnutiaGestora\":null,\"kategoriaAktu\":null,\"namietkaKuGestorstvu\":null,\"vlastnikAktivity\":null,\"opravneniePracovneKroky\":false,\"autorProcesu\":{\"uuid\":\"2a8ab472-9555-45a6-8af6-6ba4b6314426\",\"celeMeno\":\"Mgr. Katarína Klačanská\"},\"camundaId\":\"376eca0f-c8e8-11ef-aa17-ea3931b2e582\",\"dalsiPripomienkovatelia\":[],\"poradnyOrganVladyList\":[{\"uuid\":\"1b95232f-ec92-40e6-a83e-8a3d501f558d\",\"skratenyNazov\":null,\"nazov\":\"Stála pracovná komisia pre finančné právo pri Ministerstve financií Slovenskej republiky\",\"ldapUuid\":null,\"email\":\"katarina.kubisova@mfsr.sk\"}],\"opravnenieSprievodneDokumenty\":false,\"pracovnyKrokInZasobnikPrace\":null,\"vyhlasenyPodCislomList\":[{\"iri\":\"/SK/ZZ/2025/90\",\"menovka\":\"90/2025 Z. z.\",\"popis\":\"Oznámenie Národnej banky Slovenska o vydaní opatrenia z 24. marca 2025 č. 4/2025 o predkladaní žiadostí v elektronickej podobe v niektorých konaniach v oblasti bankovníctva\"}],\"zaciatokStadiaTime\":\"2025-04-28T08:49:55.201Z\",\"datumVytvoreniaProcesu\":\"2025-01-02T10:01:56.017Z\"}"
+ },
+ {
+  "url": "https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/LP/2025/1/pracovne-kroky",
+  "method": "GET",
+  "post": null,
+  "status": 200,
+  "ct": "application/json",
+  "body": "{\"pracovneKroky\":[]}"
+ },
+ {
+  "url": "https://api-gateway.slov-lex.sk/external/evidencna-aplikacia/legislativne-materialy/a48e0111-4f61-4b02-8313-e9baa796a923/historia",
+  "method": "GET",
+  "post": null,
+  "status": 200,
+  "ct": "application/json",
+  "body": "{\"historiaRecords\":[{\"uuid\":\"78489aed-349f-4560-8fd3-543e70fa8327\",\"stadium\":{\"hodnota\":\"PRIPRAVA_MATERIALU\",\"nazov\":\"Príprava materiálu\"},\"datumZacatia\":\"2025-01-02\",\"datumUkoncenia\":\"2025-01-02\",\"vlastnikAktivity\":{\"uuid\":\"24e60072-56c4-4512-9815-1e8fa89f7dea\",\"skratenyNazov\":\"NBS\",\"uplnyNazov\":\"Národná banka Slovenska\",\"ldapUuid\":\"97121ff8-f93d-3df5-a21c-973e6f80bb52\"}},{\"uuid\":\"c276c4de-3253-4375-9dd0-649eaf809587\",\"stadium\":{\"hodnota\":\"MPK\",\"nazov\":\"Pripomienkové konanie\"},\"datumZacatia\":\"2025-01-02\",\"datumUkoncenia\":\"2025-01-23\",\"vlastnikAktivity\":null},{\"uuid\":\"e251d248-a071-4806-882e-84aded4679d5\",\"stadium\":{\"hodnota\":\"VYHODNOTENIE_MPK\",\"nazov\":\"Vyhodnotenie pripomienkového konania\"},\"datumZacatia\":\"2025-01-24\",\"datumUkoncenia\":\"2025-01-29\",\"vlastnikAktivity\":{\"uuid\":\"24e60072-56c4-4512-9815-1e8fa89f7dea\",\"skratenyNazov\":\"NBS\",\"uplnyNazov\":\"Národná banka Slovenska\",\"ldapUuid\":\"97121ff8-f93d-3df5-a21c-973e6f80bb52\"}},{\"uuid\":\"ed2da273-0e3b-46ac-9aa4-cde4bd038a46\",\"stadium\":{\"hodnota\":\"SPRACOVANIE_PREDKLADATEL\",\"nazov\":\"Spracovanie predkladateľom\"},\"datumZacatia\":\"2025-01-29\",\"datumUkoncenia\":\"2025-01-29\",\"vlastnikAktivity\":{\"uuid\":\"24e60072-56c4-4512-9815-1e8fa89f7dea\",\"skratenyNazov\":\"NBS\",\"uplnyNazov\":\"Národná banka Slovenska\",\"ldapUuid\":\"97121ff8-f93d-3df5-a21c-973e6f80bb52\"}},{\"uuid\":\"aecc538e-b6f5-43aa-a6a8-04d8097af205\",\"stadium\":{\"hodnota\":\"ROKOVANIE_POV\",\"nazov\":\"Rokovanie poradných orgánov vlády SR\"},\"datumZacatia\":\"2025-01-29\",\"datumUkoncenia\":\"2025-02-18\",\"vlastnikAktivity\":null},{\"uuid\":\"58070541-11bc-4f6c-934e-2eb5da0b760e\",\"stadium\":{\"hodnota\":\"SPRACOVANIE_PREDKLADATEL\",\"nazov\":\"Spracovanie predkladateľom\"},\"datumZacatia\":\"2025-02-18\",\"datumUkoncenia\":\"2025-02-18\",\"vlastnikAktivity\":{\"uuid\":\"24e60072-56c4-4512-9815-1e8fa89f7dea\",\"skratenyNazov\":\"NBS\",\"uplnyNazov\":\"Národná banka Slovenska\",\"ldapUuid\":\"97121ff8-f93d-3df5-a21c-973e6f80bb52\"}},{\"uuid\":\"b950c7c8-6b8d-49b3-8920-0606b049c80a\",\"stadium\":{\"hodnota\":\"SCHVALOVANIE_MINISTER\",\"nazov\":\"Schvaľovanie zodpovedným predkladateľom\"},\"datumZacatia\":\"2025-02-18\",\"datumUkoncenia\":\"2025-03-27\",\"vlastnikAktivity\":null},{\"uuid\":\"d196ae6e-50ef-41cf-830a-20f831c70b7f\",\"stadium\":{\"hodnota\":\"PRED_VYHLASENIM_V_ZBIERKE\",\"nazov\":\"Pred vyhlásením v Zbierke zákonov SR\"},\"datumZacatia\":\"2025-03-27\",\"datumUkoncenia\":\"2025-04-28\",\"vlastnikAktivity\":{\"uuid\":\"0be298db-f02d-40be-b3a6-1a9d8f97142b\",\"skratenyNazov\":\"SEČ MS SR\",\"uplnyNazov\":\"Sekcia edičných činností\",\"ldapUuid\":\"a56410d2-bacd-3ddc-8cf0-90f2f7bc4f21\"}}]}"
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-83X0DBNBRS&gtm=45je6ca0h2v9196391979za200zd9196391979xf1&_p=1797077851708&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=330860505.1797077670&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1280x720&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=sk-sk&_s=2&tag_exp=115616986~115938465~115938468~118012008~120213116~120385422~124706729~124706737&sid=1797077670&sct=1&seg=1&dl=https%3A%2F%2Fwww.slov-lex.sk%2Felegislativa%2Flegislativne-procesy%2FSK%2FLP%2F2025%2F1&dt=Slov-Lex&en=scroll&epn.percent_scrolled=90&_et=4&tfd=6920",
+  "method": "POST",
+  "post": null,
+  "status": 204,
+  "ct": "text/plain",
+  "body": ""
+ }
+]

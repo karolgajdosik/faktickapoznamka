@@ -1,0 +1,17 @@
+https://idsk.gov.sk/
+https://static.slov-lex.sk/
+https://static.slov-lex.sk/static/SK/OP/
+https://static.slov-lex.sk/static/SK/ZZ/
+https://static.slov-lex.sk/static/new_icons/apple-touch-icon.png
+https://static.slov-lex.sk/static/new_icons/favicon.ico
+https://static.slov-lex.sk/static/new_icons/favicon.svg
+https://static.slov-lex.sk/static/predpis_subory/a.css
+https://static.slov-lex.sk/static/predpis_subory/a_002.css
+https://static.slov-lex.sk/static/predpis_subory/main.css
+https://static.slov-lex.sk/static/predpis_subory/predpis.css
+https://static.slov-lex.sk/static/stylesheet.css
+https://www.justice.gov.sk/
+https://www.slov-lex.sk
+mailto:helpdesk@slov-lex.sk
+tel:+421288891879
+tel:+421905338044

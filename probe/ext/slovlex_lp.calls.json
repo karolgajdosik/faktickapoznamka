@@ -1,0 +1,18 @@
+[
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-83X0DBNBRS&gtm=45je6ca0h2v9196391979za208zd9196391979xf1&_p=1797077760904&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=330860505.1797077670&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1280x720&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=sk-sk&_s=1&tag_exp=115938465~115938469~120213116~120385422~124706729~124706737&sid=1797077670&sct=1&seg=1&dl=https%3A%2F%2Fwww.slov-lex.sk%2Flegislativne-procesy&dt=Slov-Lex&en=page_view&_ee=1&tfd=1212",
+  "method": "POST",
+  "post": null,
+  "status": 204,
+  "ct": "text/plain",
+  "body": ""
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-83X0DBNBRS&gtm=45je6ca0h2v9196391979za200zd9196391979xf1&_p=1797077760904&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=330860505.1797077670&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1280x720&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=sk-sk&_s=2&tag_exp=115938465~115938469~120213116~120385422~124706729~124706737&sid=1797077670&sct=1&seg=1&dl=https%3A%2F%2Fwww.slov-lex.sk%2Flegislativne-procesy&dt=Slov-Lex&en=scroll&epn.percent_scrolled=90&_et=4&tfd=6213",
+  "method": "POST",
+  "post": null,
+  "status": 204,
+  "ct": "text/plain",
+  "body": ""
+ }
+]
