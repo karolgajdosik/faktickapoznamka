@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-11": 60
+"2026-12-12": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1396,5 +1396,53 @@
 "20261125102900-hlina-alojz": {
 "s": "Rečník tvrdí, že mladí ľudia sú frustrovaní z toho, že im berieme budúcnosť. Navrhuje, aby sa pozornosť venovala tomu, čo sa deje v lesoch a kritizuje obmedzovanie mladých ľudí, ktorí chcú voliť, ale musia kvôli tomu opustiť zahraničie. Pýta sa, prečo sa týmto problémom nevenuje dostatočná pozornosť.",
 "at": "2026-12-11"
+},
+"20261125102657-hanuliakova-jana": {
+"s": "Rečníčka kritizuje politickú scénu a tvrdí, že sa v spoločnosti hromadí nenávisť, ktorá často pochádza od politikov. Navrhuje, aby politici začali správať lepšie, aby mohli inšpirovať zmenu v spoločnosti, a pýta sa, ako môžu prispieť k zlepšeniu situácie.",
+"at": "2026-12-12"
+},
+"20261125102509-procko-jozef": {
+"s": "Rečník tvrdí, že zákon bol dehonestovaný prílepkom, ktorý považuje za odporný a nechutný. Navrhuje, aby sa verejnosť dozvedela o tomto prílepe, kritizuje opozíciu, že znečistila dobrý zákon.",
+"at": "2026-12-12"
+},
+"20261125102122-krupa-juraj": {
+"s": "Rečník tvrdí, že tí, ktorí zavádzajú pravidlá, by mali byť ich vzormi a dodržiavať ich. Navrhuje, aby sa začalo dodržiavať pravidlá a aby sa aj sociálne siete prinútili k ich dodržiavaniu. Kritizuje, že sa vytvárajú len ďalšie procesy a komisie, ktoré nevedú k efektívnemu riešeniu problému.",
+"at": "2026-12-12"
+},
+"20261125100755-hlina-alojz": {
+"s": "Rečník kritizuje súčasnú situáciu, kde sa ľudia, najmä deti, stretávajú s frustráciou a bezmocnosťou. Navrhuje, aby sa vláda venovala tejto problematike a urobila kroky na ochranu detí pred negatívnymi vplyvmi sociálnych sietí. Rečník tiež pýta sa, prečo sa niekedy niečo zakazuje, ako napríklad alkohol, a navrhuje, aby sa zakázal prístup detí k sociálnym sieťam, ktoré môžu byť škodlivé pre ich psychiku.",
+"at": "2026-12-12"
+},
+"20261125100014-kosova-ingrid": {
+"s": "Rečníčka tvrdí, že minister školstva Tomáš Drucker sa správa ako chladný politický kalkulár, ktorý sa za krásnymi slovami a marketingovými heslami skrýva prázdny obsah a nevymožiteľnosť jeho reformných plánov. Navrhuje, aby sa pozornosť venovala skutočnému obsahu jeho práce, ktorý kritizuje ako neefektívny a zameraný len na politický marketing. Pýta sa, prečo minister Drucker bol ticho, keď sa vyskytol problém, ktorý by si zaslúžil jeho reakciu.",
+"at": "2026-12-12"
+},
+"20261125094733-procko-jozef": {
+"s": "Rečník tvrdí, že ministerstvo stiahlo návrh zákona kvôli tlaku Roberta Fica a nie kvôli morálke alebo čestnosti. Navrhuje, aby sa obmedzil prístup detí na sociálne siete a aby sa prijali zákony, ktoré by kontrolovali obsah na týchto sieťach. Kritizuje Migaľa, ktorý podľa neho nemá chrbtovú kosť a zneužil pomoc covidovú na osobné ciele. Pýta sa, ako môže byť možné, že rodičia dávajú deťom tablety pri jedle a ako môže byť možné, že ľudia šíria nenávisť na sociálnych sieťach.",
+"at": "2026-12-12"
+},
+"20261125093218-jurik-beata": {
+"s": "Rečníčka kritizuje vládu za nesplnenie sľubov daných občanom, ako je lepší a bezpečnejší život. Navrhuje, aby občania už neuverili vládnym sľubom, a tvrdí, že ľudia sa cítia oklamaní tým, čo vláda predvádzajú.",
+"at": "2026-12-12"
+},
+"20261125093013-kleinert-dana": {
+"s": "Rečníčka kritizuje ministra školstva za jeho spôsob komunikácie a manipuláciu. Navrhuje, aby zvažoval slová a neskoril ľudí emočným vydieraniem, a pýta sa, ako sa minister pozrie do očí ľuďom, ktorých návrh zákona poškodil.",
+"at": "2026-12-12"
+},
+"20261124183837-mesterova-zuzana": {
+"s": "Rečníčka kritizuje vládnú koalíciu a jej ministrov, najmä ministra Druckera, za ich spôsob konania a za to, že sa viac zaujímajú o svoje osobné záujmy než o spravovanie štátu. Navrhuje, aby sa pozornosť sústredila na skutočné problémy štátu, ako je deštrukcia inštitúcií a korupcia. Pýta sa, ako môže vláda mať dôveru Národnej rady, keď jej ministri medzi sebou nemajú dôveru a bojujú o kompetencie.",
+"at": "2026-12-12"
+},
+"20261124183440-sipos-michal": {
+"s": "Rečník kritizuje ministra Druckera, že nehovorí pravdu a že do zákona vtiahli politiku. Navrhuje, aby sa minister venoval pôvodnému účelu zákona, ktorý mal pomôcť deťom, a aby stiahol prílepkový návrh. Rečník tiež pýta sa, či sa ľudia dajú oklamať ministerovými slovami a vzhľadom.",
+"at": "2026-12-12"
+},
+"20261124183241-truban-michal": {
+"s": "Rečník kritizuje súčasnú vládu a jej prístup k pripravovaným eurofondom. Tvrdí, že vláda sa viac zaoberá vlastnými záujmami než dobrým pripravovaním programov, a navrhuje, aby sa nová vláda musela vyrovnávať s týmto nedostatkom. Pýta sa, kto by mal byť zodpovedný za pripravovanie týchto fondov, či minister Migál alebo úrad podpredsedu vlády.",
+"at": "2026-12-12"
+},
+"20261124183038-dej-david": {
+"s": "Rečník tvrdí, že opozícia bola ochotná podporiť dobrý návrh zákona, ale prílepkom sa zhoršil. Navrhuje, aby sa legislatíva vytvárala transparentnejšie a bez prílepkov, ktoré môžu znížiť kvalitu zákona. Kritizuje postup koalície, ktorá pridáva prílepky, o ktorých často ani sami koaliční poslanci nevedia.",
+"at": "2026-12-12"
 }
 }

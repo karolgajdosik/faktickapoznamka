@@ -123,7 +123,7 @@
   {
    "title": "Návrh poslankýň Národnej rady Slovenskej republiky Tiny GAŽOVIČOVEJ, Ireny BIHARIOVEJ a Ingrid KOSOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 300/2025 Z. z. o vysokých školách a o zmene a doplnení niektorých zákonov (vysokoškolský zákon) v znení zákona č. 121/2026 Z. z.",
    "tlac": "1496",
-   "state": "I. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-08-28",
    "approved": null,
    "sponsors": "T. Gažovičová, I. Bihariová, I. Kosová",
@@ -608,6 +608,33 @@
  ],
  "trips": [],
  "offices": [],
- "declaration": null,
- "at": "2026-12-04T23:38:38+00:00"
+ "declaration": {
+  "year": 2025,
+  "filed": "k 30. aprílu",
+  "function": "poslanec Národnej rady Slovenskej republiky",
+  "incomePublic": 49380,
+  "incomeOther": 0,
+  "employment": "MINISTERSTVO ŠKOLSTVA, VÝSKUMU, VÝVOJA A MLÁDEŽE SR",
+  "business": "nevykonávam",
+  "roles": [
+   "ČLENKA KOMISIE (KOMISIA PRE VZDELÁVANIE, MLÁDEŽ A ŠPORT MIESTNY ÚRAD STARÉ MESTO)"
+  ],
+  "realEstateCount": 4,
+  "realEstateKinds": {
+   "Ostatná plocha": 1,
+   "Byt": 1,
+   "Garáž": 1,
+   "Rodinný dom": 1
+  },
+  "movablesCount": 1,
+  "movables": [
+   "Osobné vozidlo"
+  ],
+  "rights": [],
+  "obligations": [
+   "Hypotekárny úver"
+  ],
+  "userId": "Tina.Gazovicova"
+ },
+ "at": "2026-12-12T01:30:10+00:00"
 }

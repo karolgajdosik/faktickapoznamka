@@ -233,9 +233,9 @@
   {
    "title": "Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO, Romana MICHELKA a Andreja DANKA na vydanie zákona, ktorým sa mení zákon č. 385/2008 Z. z. o Tlačovej agentúre Slovenskej republiky a o zmene niektorých zákonov v znení neskorších predpisov",
    "tlac": "1365",
-   "state": "II. čítanie",
+   "state": "Redakcia",
    "delivered": "2026-05-08",
-   "approved": null,
+   "approved": "2026-12-08",
    "sponsors": "A. Danko, M. Garaj, K. Farkašovský, R. Michelko",
    "category": "Novela zákona"
   },
@@ -296,9 +296,9 @@
   {
    "title": "Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO, Andreja DANKA a Adama LUČANSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov",
    "tlac": "1262",
-   "state": "II. čítanie",
+   "state": "Redakcia",
    "delivered": "2026-03-27",
-   "approved": null,
+   "approved": "2026-12-08",
    "sponsors": "A. Danko, M. Garaj, K. Farkašovský, A. Lučanský",
    "category": "Novela zákona"
   },
@@ -711,5 +711,5 @@
   "obligations": [],
   "userId": "Milan.Garaj"
  },
- "at": "2026-12-04T23:33:53+00:00"
+ "at": "2026-12-12T01:21:16+00:00"
 }
