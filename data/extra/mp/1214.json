@@ -103,6 +103,14 @@
     "2026-11-20"
    ],
    "reason": "iný dôvod (Iné neodkladné povinnosti )"
+  },
+  {
+   "from": "2026-12-04",
+   "to": "2026-12-04",
+   "days": [
+    "2026-12-04"
+   ],
+   "reason": "iný dôvod (Neodkladné povinnosti)"
   }
  ],
  "bills": [
@@ -432,5 +440,5 @@
   ],
   "userId": "Richard.Gluck"
  },
- "at": "2026-12-04T23:41:51+00:00"
+ "at": "2026-12-12T05:45:38+00:00"
 }

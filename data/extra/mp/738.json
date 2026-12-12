@@ -101,6 +101,14 @@
     "2026-09-18"
    ],
    "reason": "iný dôvod (Iné pracovné povinnosti, dlhodobo plánované)"
+  },
+  {
+   "from": "2026-12-04",
+   "to": "2026-12-04",
+   "days": [
+    "2026-12-04"
+   ],
+   "reason": "iný dôvod (Návšteva lekára)"
   }
  ],
  "bills": [
@@ -283,5 +291,5 @@
   "obligations": [],
   "userId": "GogaPavo"
  },
- "at": "2026-12-04T23:42:32+00:00"
+ "at": "2026-12-12T05:47:25+00:00"
 }

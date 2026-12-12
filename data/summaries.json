@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-12": 22
+"2026-12-12": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1443,6 +1443,54 @@
 },
 "20261124183038-dej-david": {
 "s": "Rečník tvrdí, že opozícia bola ochotná podporiť dobrý návrh zákona, ale prílepkom sa zhoršil. Navrhuje, aby sa legislatíva vytvárala transparentnejšie a bez prílepkov, ktoré môžu znížiť kvalitu zákona. Kritizuje postup koalície, ktorá pridáva prílepky, o ktorých často ani sami koaliční poslanci nevedia.",
+"at": "2026-12-12"
+},
+"20261124182630-bitto-ciganikova-jana": {
+"s": "Rečníčka tvrdí, že by bola chyba pozmeňovák stiahnuť a navrhuje, aby sa riešil v súčasnosti. Kritizuje postup, ale pýta sa, či by stiahnutie nebolo ešte horšie a či by to nebolo v neprospech občanov.",
+"at": "2026-12-12"
+},
+"20261124182415-galko-lubomir": {
+"s": "Rečník kritizuje postup ministra a pýta sa, čo si minister dovolí, keď mentoruje poslancov a uráža ich. Navrhuje, aby minister zmenil spôsob svojho vystupovania a odporúča mu, aby sa ospravedlnil poslancom.",
+"at": "2026-12-12"
+},
+"20261124182108-gazovicova-tina": {
+"s": "Rečníčka kritizuje postup ministra pri predkladaní deradikalizačného zákona a tvrdí, že minister musel vedieť, aký bude výstup. Navrhuje, aby sa minister vrátil k pôvodnému zneniu zákona, na ktorom bola dosiahnutá dohoda. Pýta sa, či minister chce podraziť nohy koaličnému partnerovi a ostatným, ktorí na zákone pracovali.",
+"at": "2026-12-12"
+},
+"20261124181752-stefunko-ivan": {
+"s": "Rečník sa ospravedlňuje za skok do reči ministra a následne kritizuje prístup vlády k zákonu o porozumení. Navrhuje, aby sa kompetenčné veci riešili v skrátenom legislatívnom konaní, a pýta sa, prečo vláda pridala iné veci k zákonu, čo môže znemožniť jeho podporu.",
+"at": "2026-12-12"
+},
+"20261124181552-dostal-ondrej": {
+"s": "Rečník kritizuje postup ministra Druckera a tvrdí, že jeho reakcia na prirovnanie k úhorovi je nerovnaká. Navrhuje, aby sa legislatívny proces riadil kvalitou a nie iba formálnymi pravidlami, a pýta sa, prečo sa nevybral normálny legislatívný proces pri predkladaní návrhu zákona.",
+"at": "2026-12-12"
+},
+"20261124180539-drucker-tomas": {
+"s": "Rečník tvrdí, že zákon o deradikalizácii je dobrý a že bol pripravený rozumne. Navrhuje, aby sa prijal zákon a aby sa pripravil plán reforiem, ktorý je potrebný pre čerpanie finančných prostriedkov z Európskej únie. Kritizuje povrchné skratky a osobné invektívy, ktoré sa objavujú v diskusii, a pýta sa, či opozícia je pripravená podporiť dobrý zákon, alebo či sa bude politikárčiť.",
+"at": "2026-12-12"
+},
+"20261124180324-hargas-jan": {
+"s": "Rečník kritizuje ministra Migaľa za jeho vyjadrenie sa o kolegu Druckerovi. Navrhuje, aby minister Migaľ odstúpil z vlády, ak sa mu nechce sedieť s ním vo vláde. Pýta sa, prečo sa vláda zaoberá osobnými sporami namiesto riešenia závažných problémov, ako je ochrana detí pred radikalizáciou.",
+"at": "2026-12-12"
+},
+"20261124180137-sabo-michal": {
+"s": "Rečník kritizuje situáciu v Národnej rade, kde jeden minister nadáva druhému. Navrhuje, aby sa minister demitoval a vláda bola vyslovená nedôvera. Rečník tiež podporuje myšlienku predčasných volieb a pýta sa, kedy môžu byť uskutočnené.",
+"at": "2026-12-12"
+},
+"20261124175806-kosova-ingrid": {
+"s": "Rečníčka tvrdí, že vystúpenie ministra Migála odhalilo pravú tvár ministra Drucka. Navrhuje, aby sa pozornosť sústredila na skutočné motívy ministra Drucka, ktoré sú podľa nej súvisiace s bojom o moc a peniaze, a nie s ochranou detí alebo verejného záujmu. Kritizuje ministra Drucka, že sa navonok tvári ako obhajca verejného záujmu, ale v skutočnosti sa zaoberá vnútrokoaličnými sporami.",
+"at": "2026-12-12"
+},
+"20261124175059-mikulec-roman": {
+"s": "Rečník kritizuje návrh predložený poslancom Vlčkom a tvrdí, že je hanba pre koaličného poslanca. Navrhuje, aby minister školstva odstúpil z funkcie, pretože sa jeho priority nezameriavajú na problémy ľudí, ale iba na osobné záujmy. Pýta sa, čo robí premiér a vláda, keď sa zdá, že ich nezaujímajú problémy ľudí.",
+"at": "2026-12-12"
+},
+"20261124174136-kleinert-dana": {
+"s": "Rečníčka kritizuje súčasnú situáciu v Národnej rade SR a vláde, považuje ju za detinskú, únavnú, neprofesionálnu a nič neriešiace. Navrhuje, aby sa všetci poslanci, vrátane koalície, sústredili na riešenie vážnych problémov, ako je vzdelávanie a inovácie, a vykažlích sa na osobné útoky a špinavé veci. Pýta sa, ako môžu ľudia dôverovať vláde, keď sa zaoberá takými vecami.",
+"at": "2026-12-12"
+},
+"20261124173944-kratky-rastislav": {
+"s": "Rečník kritizuje súčasnú situáciu v ekonomike a tvrdí, že vláda sa nesústredí na podstatné veci. Navrhuje, aby sa vláda zamerala na čerpanie eurofondov a podporu ekonomického rastu, najmä v regiónoch ako Horná Nitra a banské regióny. Pýta sa, prečo ministerstvo nečerpá tieto projekty a čo sa stalo s podpísanými projektami.",
 "at": "2026-12-12"
 }
 }
