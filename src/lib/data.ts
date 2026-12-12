@@ -116,6 +116,12 @@ export function voteWhat(v: Vote) {
 /** One-line label for lists: detail first, law name second. */
 export const voteHeadline = (v: Vote) => (v.detail || stageOf(v) ? voteWhat(v) : lawTitle(v.title));
 export const voteContext = (v: Vote) => (v.detail || stageOf(v) ? lawTitle(v.title) : null);
+/** Shorten to at most n characters at a word boundary, with "…" when cut (for <title> and meta tags). */
+export const clip = (s: string, n: number) => {
+  if (s.length <= n) return s;
+  const cut = s.slice(0, n - 1), sp = cut.lastIndexOf(" ");
+  return (sp > n * 0.6 ? cut.slice(0, sp) : cut).replace(/[\s,;:–-]+$/, "") + "…";
+};
 export const isFinal = (v: Vote) => /celk|celok/i.test(v.detail ?? "") || (!v.detail && stageOf(v) === "tretie");
 
 /* ---------- debate (speeches) ---------- */

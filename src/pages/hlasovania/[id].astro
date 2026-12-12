@@ -4,7 +4,7 @@ import Hall from "../../components/Hall.astro";
 import ViewToggle from "../../components/ViewToggle.astro";
 import Counts from "../../components/Counts.astro";
 import EmbedButton from "../../components/EmbedButton.astro";
-import { voteWhat, lawTitle, lawByTlac, votes, clubs, mpById, clubColor, CODES, LABEL, cls, fmtDate, fmtTime, resultText, resultCls, type Vote, type Code } from "../../lib/data";
+import { voteWhat, voteContext, clip, lawTitle, lawByTlac, votes, clubs, mpById, clubColor, CODES, LABEL, cls, fmtDate, fmtTime, resultText, resultCls, type Vote, type Code } from "../../lib/data";
 export function getStaticPaths() { return votes.map((v) => ({ params: { id: v.id }, props: { v } })); }
 const { v } = Astro.props as { v: Vote };
 const clubOf = (id: string) => v.clubs?.[id] ?? mpById.get(id)?.club ?? "";
@@ -13,9 +13,11 @@ const byClub = clubs.map((c) => {
   for (const [id, code] of Object.entries(v.votes)) if (clubOf(id) === c.name) t[code]++;
   return { ...c, t, n: CODES.reduce((s, k) => s + t[k], 0) };
 }).filter((c) => c.n > 0);
+const ctx = voteContext(v);
+const counts = `${resultText(v).toLowerCase()} (za ${v.counts.Z}, proti ${v.counts.P}, zdržalo sa ${v.counts["?"]})`;
 const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=${v.id}`;
 ---
-<Base title={`${voteWhat(v)} – ${lawTitle(v.title).slice(0, 90)}`} description={`${lawTitle(v.title)}. ${voteWhat(v)}: ${resultText(v).toLowerCase()} (za ${v.counts.Z}, proti ${v.counts.P}, zdržalo sa ${v.counts["?"]}).`} ogImage={`/og/hlasovanie/${v.id}.png`}>
+<Base title={clip(ctx ? `${voteWhat(v)} – ${ctx}` : voteWhat(v), 120)} description={clip(ctx ? `${ctx}. ${voteWhat(v)}: ${counts}.` : `${voteWhat(v)}: ${counts}.`, 300)} ogImage={`/og/hlasovanie/${v.id}.png`}>
   <p class="meta-line">{fmtDate(v.datetime)}, {fmtTime(v.datetime)}{v.session && <>, <a href={`/schodze/${v.session}/`}>{v.session}. schôdza</a></>}{v.number && <>, hlasovanie č. {v.number}</>}</p>
   <h1 style="font-size:var(--step-2);max-width:60ch">{voteWhat(v)}</h1>
   <p class="lawline">{v.tlac && lawByTlac.has(v.tlac) ? <a href={`/zakony/${v.tlac}/`}>{v.title}</a> : v.title}</p>
