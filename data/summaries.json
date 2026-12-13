@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-12": 60
+"2026-12-13": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1516,5 +1516,53 @@
 "20261124171604-procko-jozef": {
 "s": "Rečník tvrdí, že pôvodná myšlienka zákona bola dobrá, ale kritizuje prílepok, ktorý bol k nemu pridaný. Navrhuje, aby sa problém s Migaľom riešil iným spôsobom, a pýta sa, prečo vládna koalícia robí svoje kšefty týmto spôsobom.",
 "at": "2026-12-12"
+},
+"20261124171150-jakab-julius": {
+"s": "Rečník kritizuje odmeňovanie úradníkov v štáte, kde niektorí dostávajú vysoké odmeny, až 100 000. Navrhuje, aby sa znova zavedla horná hranica maximálnej odmeny, ktorá bola predtým 20 % ročného príjmu. Pýta sa, či je normálne, že úradníci platí zo štátnej pokladnice súkromné výdaje, ako je Netflix.",
+"at": "2026-12-13"
+},
+"20261124165418-remisova-veronika": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý presúva kompetencie pod úrad podpredsedu vlády, a tvrdí, že tento typ riadenia nie je správny, pretože politici v tejto funkcii neniesu žiadnu zodpovednosť. Navrhuje, aby sa kompetencie riadili ministerstvom alebo štatutárom, ktorý za ne nesie hmotnoprávnu a trestnoprávnu zodpovednosť. Pýta sa, prečo sa chcú presúvať kompetencie touto cestou a navrhuje, aby sa predložil normálny návrh zákona s racionálnym jadrom.",
+"at": "2026-12-13"
+},
+"20261124165205-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že pre vládnucu koalíciu legislatívne pravidlá nič neznamenajú. Navrhuje, aby sa legislatívny proces riadil pravidlami, a kritizuje predkladanie pozmeňováků tesne pred hlasovaním, ktoré obchádza legislatívne pravidlá. Pýta sa, ako sa jednotlivé koaličné strany stavajú k prílepku, ktorý ohrozil širokú podporu zákona.",
+"at": "2026-12-13"
+},
+"20261124164844-kosova-ingrid": {
+"s": "Rečníčka kritizuje postup ministra pri tvorbe zákona a pýta sa, či mu naozaj záleží na jeho schválení. Navrhuje, aby bol zákon upravený, a tvrdí, že ministerov pozmeňovák ich postavil pred falošnú dilemu.",
+"at": "2026-12-13"
+},
+"20261124164641-dej-david": {
+"s": "Rečník tvrdí, že je prekvapený z rýchleho predkladania prílepkov k návrhu zákona, ktorý bol pôvodne pripravený v spolupráci s odbornou verejnosťou a opozíciou. Navrhuje, aby sa zákony tvorili transparentne a s ohľadom na potreby ľudí, a kritizuje koalíciu za presúvanie peňazí a funkcií medzi sebou. Pýta sa, čo je účelom takéhoto postupu, keď výsledkom je zákon, ktorý nepomáha ľuďom, ale iba koalícii.",
+"at": "2026-12-13"
+},
+"20261124163735-gazovicova-tina": {
+"s": "Rečníčka kritizuje vládnú koalíciu, že do zákona, ktorý bol výsledkom rokovej práce odborníkov, pridala prílepok, ktorý s týmto zákonom nesúvisí a rieši ich vnútorné kompetenčné spory. Navrhuje, aby sa vládna koalícia dohodla alebo vyhlásila predčasné voľby, lebo takýto spôsob legislatívy je hanba a podraz na odbornú verejnosť.",
+"at": "2026-12-13"
+},
+"20261124163535-bitto-ciganikova-jana": {
+"s": "Rečníčka kritizuje postup niektorých poslancov a tvrdí, že jej neverejné názory sú napádane. Navrhuje, aby sa poslanci zamerali na skutočné problémy, ako je 150% nárast zamestnancov a peňazí. Pýta sa, či by mala byť opozičná len vtedy, keď bude mlčať.",
+"at": "2026-12-13"
+},
+"20261124163039-remisova-veronika": {
+"s": "Rečníčka tvrdí, že úrad podpredsedu vlády mal stovky zamestnancov, ale problémom bola zodpovednosť jeho riaditeľov. Navrhuje, aby sa pozornosť sústredila na skutočné dôvody nabobtnania úradu, ako je presun zamestnancov z iných ministerstiev a úradov. Kritizuje konferenciu, ktorú zorganizovali jej oponenti, a pýta sa, prečo oni pokračujú v klamaní, hoci bola ich tvrdení vyvrátená Európskou komisiou.",
+"at": "2026-12-13"
+},
+"20261124162239-bitto-ciganikova-jana": {
+"s": "Rečníčka kritizuje vznik a činnosť Ministerstva investícií, regionálneho rozvoja a informatizácie (MIRRI) a jeho účinnosť pri čerpání eurofondov. Navrhuje, aby sa pozmeňovák, ktorý presúva eurofondy z MIRRI naspäť na Úrad vlády, podporil, pretože by to mohlo zlepšiť čerpanie eurofondov. Rečníčka tiež pýta sa, prečo MIRRI malo taký veľký nárast zamestnancov a výdavkov, a zdôrazňuje, že jeho účinnosť bola nižšia ako predchádzajúceho koordinačného centra eurofondov.",
+"at": "2026-12-13"
+},
+"20261124161732-vlcek-erik": {
+"s": "Rečník navrhuje zmenu v názve Úradu podpredsedu vlády Slovenskej republiky pre plán obnovy a znalostnú ekonomiku, konkrétne vypustenie slov \"plán obnovy\". Navrhuje tiež zmenu pôsobnosti úradu v súvislosti s novým viacročným finančným rámcom Európskej únie a zmenou jeho mechanizmu. Rečník kritizuje doterajší stav a navrhuje, aby úrad bol zverený nové pôsobnosti pre nové programové obdobie.",
+"at": "2026-12-13"
+},
+"20261124161216-drucker-tomas": {
+"s": "Rečník tvrdí, že súčasná legislatíva DSA určuje, čo platformy musia dodržať, a navrhuje, aby sa využil DSA pri regulácii vekovej hranice. Rečník kritizuje nejasnosť návrhu EU Kids Act a pýta sa, čo je na ňom nezrozumiteľné a čo sa nepáči.",
+"at": "2026-12-13"
+},
+"20261124160310-plavakova-lucia": {
+"s": "Rečníčka kritizuje návrh zákona a pýta sa, ako sa budú zohľadňovať rodové aspekty radikalizácie a extrémizmu v praxi. Navrhuje, aby sa zohľadnili návrhy na posilnenie ochrany detí pred násilím a nenávisťou, ktoré boli predstavené v tlačovke. Pýta sa tiež, ako sa bude nový systém prevencie radikalizácie vyvíjať a či bude zohľadňovať rodové aspekty a nenávistné faktory.",
+"at": "2026-12-13"
 }
 }
