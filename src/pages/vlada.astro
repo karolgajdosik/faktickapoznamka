@@ -1,0 +1,75 @@
+---
+// Government meetings (rokovania.gov.sk): programme, materials and resolutions, linked to Slov-Lex and to NR SR prints.
+import Base from "../layouts/Base.astro";
+import { shortTitle, plural } from "../lib/data";
+import { govMeetings, govAt, fmtDate } from "../lib/gov";
+
+const today = new Date().toISOString().slice(0, 10);
+const upcoming = govMeetings.filter((m) => (m.date ?? "") >= today).reverse();
+const past = govMeetings.filter((m) => (m.date ?? "") < today).slice(0, 40);
+const laws = govMeetings.flatMap((m) => m.items.filter((i) => /zákon/i.test(i.title) && !i.informative).map((i) => ({ m, i })));
+const reachedNrsr = laws.filter((x) => x.i.law).length;
+const who = (s: string | null) => (s ? s.replace(/^(\p{Ll})/u, (x) => x.toUpperCase()) : "");
+---
+<Base title="Rokovania vlády" description="Program, materiály a uznesenia schôdzí vlády SR, prepojené so zákonmi v príprave na Slov-Lexe a s tlačami v NR SR.">
+  <h1>Rokovania vlády</h1>
+  <p class="meta-line">Čo vláda schvaľuje predtým, ako to príde do parlamentu. Program a uznesenia podľa <a href="https://rokovania.gov.sk/RVL/Negotiation" rel="noopener">rokovania.gov.sk</a>.{govAt && ` Aktualizované ${fmtDate(govAt)}.`}</p>
+
+  {govMeetings.length === 0 ? <p class="empty">Údaje z portálu vlády sa práve načítavajú.</p> : (<>
+  <dl class="tiles" style="margin-top:1.25rem">
+    <div class="tile accent"><dt>Najbližšia schôdza</dt><dd>{upcoming[0] ? fmtDate(upcoming[0].date) : "–"}</dd></div>
+    <div class="tile"><dt>Schôdze v prehľade</dt><dd>{govMeetings.length}</dd></div>
+    <div class="tile"><dt>Návrhy zákonov</dt><dd>{laws.length}</dd></div>
+    <div class="tile"><dt>Z nich už v NR SR</dt><dd>{reachedNrsr}</dd></div>
+  </dl>
+
+  {[{ title: "Pripravované schôdze", list: upcoming }, { title: "Posledné schôdze", list: past }].filter((g) => g.list.length).map((g) => (
+    <section class="gv-sec">
+      <h2>{g.title}</h2>
+      {g.list.map((m) => (
+        <details class="gv-meet" open={g.list === upcoming || m === past[0]}>
+          <summary><b>{m.number && /^\d+$/.test(m.number) ? `${m.number}. schôdza` : m.number ?? "Schôdza"}</b> <span>{fmtDate(m.date)}</span>
+            <small>{m.items.length} {plural(m.items.length, "bod", "body", "bodov")}{m.resolutions.length > 0 && `, ${m.resolutions.length} ${plural(m.resolutions.length, "uznesenie", "uznesenia", "uznesení")}`}{m.state && ` · ${m.state}`}</small></summary>
+          <ol class="gv-items">
+            {m.items.map((i) => (
+              <li class:list={{ info: i.informative, law: /zákon/i.test(i.title) }}>
+                <span class="gv-n">{i.n}</span>
+                <div>
+                  <a href={i.url} rel="noopener">{shortTitle(i.title, 240)}</a>
+                  <small>{who(i.submitter)}{i.number && ` · ${i.number}`}</small>
+                  <span class="gv-links">
+                    {i.resolution && <a class="pill yes" href={i.resolutionUrl ?? m.url} rel="noopener">uznesenie {i.resolution}</a>}
+                    {i.draft && <a class="pill" href={i.draft.url} rel="noopener">Slov-Lex {i.draft.id}</a>}
+                    {i.law && <a class="pill" href={`/zakony/${i.law.tlac}/`}>v NR SR: tlač {i.law.tlac}, {i.law.status}</a>}
+                  </span>
+                </div>
+              </li>
+            ))}
+          </ol>
+          {m.resolutions.length > 0 && m.items.every((i) => !i.resolution) && (
+            <ul class="gv-res">{m.resolutions.map((r) => <li><b>{r.number}</b> {r.url ? <a href={r.url} rel="noopener">{shortTitle(r.title, 200)}</a> : shortTitle(r.title, 200)}</li>)}</ul>)}
+          <p class="meta-line"><a href={m.url} rel="noopener">Program a materiály na rokovania.gov.sk</a></p>
+        </details>
+      ))}
+    </section>
+  ))}
+  <p class="note">Body s písmenom sú informatívne materiály. Návrhy zákonov spájame s tlačou v NR SR podľa zhodného názvu a so Slov-Lexom podľa rezortného čísla, takže niektoré prepojenia môžu chýbať.</p>
+  </>)}
+</Base>
+<style>
+  .gv-sec { margin-top: 2rem; display: grid; gap: .6rem; }
+  .gv-meet { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: .7rem .9rem; }
+  .gv-meet summary { cursor: pointer; display: flex; flex-wrap: wrap; gap: .3rem .7rem; align-items: baseline; }
+  .gv-meet summary small { color: var(--muted); font-size: var(--step--2); }
+  .gv-items { list-style: none; padding: 0; margin: .8rem 0 .4rem; display: grid; gap: .55rem; }
+  .gv-items > li { display: grid; grid-template-columns: 1.8rem 1fr; gap: .4rem; }
+  .gv-items > li.info { opacity: .8; }
+  .gv-items > li.law > div > a { font-weight: 700; }
+  .gv-n { color: var(--accent); font-weight: 800; text-align: right; }
+  .gv-items a { color: var(--text); text-decoration: none; line-height: 1.35; }
+  .gv-items a:hover { color: var(--accent); }
+  .gv-items small { display: block; color: var(--muted); font-size: var(--step--2); }
+  .gv-links { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .25rem; font-size: var(--step--2); }
+  .gv-links a.pill { color: inherit; }
+  .gv-res { font-size: var(--step--1); padding-left: 1.1rem; }
+</style>

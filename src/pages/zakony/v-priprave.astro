@@ -1,0 +1,86 @@
+---
+// Bills before they reach parliament: the government's interministerial comment procedure on Slov-Lex.
+import Base from "../../layouts/Base.astro";
+import { shortTitle, plural } from "../../lib/data";
+import { drafts, draftsAt, isOpen, daysLeft, fmtDate } from "../../lib/gov";
+
+const day = 864e5, now = Date.now();
+const open = drafts.filter(isOpen).sort((a, b) => (a.commentTo ?? "").localeCompare(b.commentTo ?? ""));
+const inNrsr = drafts.filter((d) => d.law);
+const recent = drafts.filter((d) => !isOpen(d) && !d.law && d.commentTo && now - Date.parse(d.commentTo) < 120 * day);
+const submitters = [...new Set(drafts.map((d) => d.submitter).filter(Boolean) as string[])].sort((a, b) => a.localeCompare(b, "sk"));
+const massTotal = drafts.reduce((s, d) => s + d.mass.length, 0);
+const left = (d: (typeof drafts)[number]) => { const n = daysLeft(d); return n == null ? "" : n <= 0 ? "končí dnes" : `ešte ${n} ${plural(n, "deň", "dni", "dní")}`; };
+const sections = [
+  { key: "bezi", title: "Pripomienkovanie práve beží", desc: "Ministerstvá, úrady aj verejnosť môžu k návrhu podať pripomienky na Slov-Lexe do uvedeného dátumu.", items: open },
+  { key: "skoncene", title: "Nedávno skončené", desc: "Pripomienkovanie skončilo za posledné 4 mesiace. Návrh potom ide do vlády a odtiaľ do parlamentu.", items: recent },
+  { key: "nrsr", title: "Už v parlamente", desc: "Návrhy zo Slov-Lexu, ktoré vláda schválila a parlament ich už prerokúva alebo prijal.", items: inNrsr },
+];
+---
+<Base title="Zákony v príprave" description={`Čo pripravuje vláda: ${open.length} návrhov v pripomienkovom konaní na Slov-Lexe, termíny na pripomienky a hromadné pripomienky verejnosti.`}>
+  <p class="meta-line"><a href="/zakony/">Zákony a návrhy</a></p>
+  <h1>Zákony v príprave</h1>
+  <p class="meta-line">Zákony, nariadenia a vyhlášky ešte predtým, ako prídu do parlamentu: medzirezortné pripomienkové konanie podľa <a href="https://www.slov-lex.sk/elegislativa/legislativne-procesy" rel="noopener">Slov-Lexu</a>.{draftsAt && ` Aktualizované ${fmtDate(draftsAt)}.`}</p>
+
+  {drafts.length === 0 ? <p class="empty">Údaje zo Slov-Lexu sa práve načítavajú.</p> : (<>
+  <dl class="tiles" style="margin-top:1.25rem">
+    <div class="tile accent"><dt>Pripomienkovanie beží</dt><dd>{open.length}</dd></div>
+    <div class="tile"><dt>Končí do 7 dní</dt><dd>{open.filter((d) => (daysLeft(d) ?? 99) <= 7).length}</dd></div>
+    <div class="tile"><dt>Hromadné pripomienky</dt><dd>{massTotal}</dd></div>
+    <div class="tile"><dt>Už v parlamente</dt><dd>{inNrsr.length}</dd></div>
+  </dl>
+
+  <form class="fx" role="search" onsubmit="return false">
+    <label class="fx-search"><span class="sr-only">Hľadať</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Hľadať: „daň“, „Trestný zákon“, LP/2026/…" autocomplete="off" /></label>
+    <div class="fx-row"><select class="fx-sel" id="sub" aria-label="Predkladateľ"><option value="">Každý predkladateľ</option>{submitters.map((s) => <option>{s}</option>)}</select>
+      <label class="fx-label"><input type="checkbox" id="only-laws" /> len zákony</label></div>
+  </form>
+
+  {sections.map((s) => (
+    <section class="dr-sec" id={s.key}>
+      <h2>{s.title} <span>{s.items.length}</span></h2>
+      <p class="meta-line">{s.desc}</p>
+      {s.items.length === 0 ? <p class="muted">Momentálne nič.</p> : (
+      <ul class="dr-list">
+        {s.items.map((d) => (
+          <li data-q={`${d.id} ${d.title} ${d.submitter ?? ""}`.toLowerCase()} data-sub={d.submitter ?? ""} data-law={/zákon/i.test(d.kind ?? d.title) ? "1" : ""}>
+            <span class="dr-top"><a class="dr-id" href={d.url} rel="noopener">{d.id}</a>{d.kind && <span class="dr-kind">{d.kind}</span>}
+              {s.key === "bezi" && <span class:list={["pill", { no: (daysLeft(d) ?? 99) <= 3 }]}>{left(d)}</span>}
+              {d.mass.length > 0 && <span class="pill yes">{d.mass.length} {plural(d.mass.length, "hromadná pripomienka", "hromadné pripomienky", "hromadných pripomienok")}</span>}</span>
+            <a class="dr-title" href={d.url} rel="noopener">{shortTitle(d.title, 260)}</a>
+            <small>{d.submitter}{d.commentFrom && <> · pripomienky {fmtDate(d.commentFrom)} až {fmtDate(d.commentTo)}</>}{d.comments != null && <> · {d.comments} {plural(d.comments, "pripomienka", "pripomienky", "pripomienok")}</>}{d.stage && s.key !== "bezi" && <> · {d.stage}</>}</small>
+            {d.mass.length > 0 && <ul class="dr-mass">{d.mass.map((m) => <li>{m.title}{m.by && ` (${m.by})`}{m.signatures != null && <b> · {m.signatures.toLocaleString("sk-SK")} podpisov</b>}</li>)}</ul>}
+            {d.law && <a class="dr-nrsr" href={`/zakony/${d.law.tlac}/`}>V parlamente ako tlač {d.law.tlac}: {d.law.status}</a>}
+          </li>
+        ))}
+      </ul>)}
+    </section>
+  ))}
+  <p class="note">Pripomienku môže podať ktokoľvek priamo na Slov-Lexe. Hromadná pripomienka s aspoň 500 podpismi znamená, že predkladateľ ju musí s verejnosťou prerokovať. Zobrazujeme legislatívne materiály, nie koncepcie a správy.</p>
+  </>)}
+</Base>
+<script>
+  const q = document.getElementById("q") as HTMLInputElement | null, sub = document.getElementById("sub") as HTMLSelectElement | null, laws = document.getElementById("only-laws") as HTMLInputElement | null;
+  const apply = () => {
+    const t = (q?.value ?? "").trim().toLowerCase();
+    for (const li of document.querySelectorAll<HTMLElement>(".dr-list > li"))
+      li.hidden = (!!t && !li.dataset.q!.includes(t)) || (!!sub?.value && li.dataset.sub !== sub.value) || (!!laws?.checked && !li.dataset.law);
+  };
+  q?.addEventListener("input", apply); sub?.addEventListener("change", apply); laws?.addEventListener("change", apply);
+</script>
+<style>
+  .dr-sec { margin-top: 2rem; }
+  .dr-sec h2 span { color: var(--accent); }
+  .dr-list { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .6rem; }
+  .dr-list > li { display: grid; gap: .3rem; padding: .8rem .9rem; border-radius: var(--r-sm); background: var(--panel); border: 1px solid var(--line); }
+  .dr-top { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; font-size: var(--step--2); }
+  .dr-id { font-weight: 800; color: var(--accent); text-decoration: none; }
+  .dr-kind { color: var(--muted); }
+  .dr-title { font-weight: 700; color: var(--text); text-decoration: none; line-height: 1.35; }
+  .dr-title:hover { color: var(--accent); }
+  .dr-list small { color: var(--muted); font-size: var(--step--2); }
+  .dr-mass { margin: 0; padding-left: 1.1rem; font-size: var(--step--1); }
+  .dr-nrsr { font-size: var(--step--1); font-weight: 700; }
+</style>

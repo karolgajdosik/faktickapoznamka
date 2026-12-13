@@ -4,6 +4,7 @@
 import Ava from "./Ava.astro";
 import { absence, committeesOf, legis, similar, topics, isApproved, amendmentPassed, eur, mpExtra } from "../lib/extra";
 import { fmtShort, pct, shortTitle, clubColor, lawByTlac, type Mp } from "../lib/data";
+import { firmsOf, eur0, fmtDate } from "../lib/gov";
 interface Props { m: Mp }
 const { m } = Astro.props;
 const ab = absence.get(m.id);
@@ -12,7 +13,8 @@ const L = legis(m.id);
 const sim = similar(m.id);
 const kw = topics[m.id] ?? [];
 const d = L.declaration;
-const has = mpExtra.has(m.id);
+const firms = firmsOf(m.id);
+const has = mpExtra.has(m.id) || firms.length > 0;
 const nrsr = (sid: string, extra = "") => `https://www.nrsr.sk/web/Default.aspx?sid=${sid}&PoslanecID=${m.id}&CisObdobia=9${extra}`;
 const kinds = d ? Object.entries(d.realEstateKinds).sort((a, b) => b[1] - a[1]) : [];
 const grouped = (xs: string[]) => { const c = new Map<string, number>(); for (const x of xs) c.set(x, (c.get(x) ?? 0) + 1); return [...c.entries()].map(([k, n]) => (n > 1 ? `${k} (${n})` : k)).join(", "); };
@@ -160,10 +162,30 @@ const roleLabel = (r: string) => (r === "predseda" ? "predseda" : r === "podpred
       <p class="note">Presné polohy nehnuteľností (katastrálne územia, listy vlastníctva) tu zámerne neuvádzame. <a href={`https://www.nrsr.sk/web/Default.aspx?sid=vnf/oznamenie&UserId=${d.userId}`} rel="noopener">Celé oznámenie na nrsr.sk</a></p>
     </section>
   )}
+
+  {firms.length > 0 && (
+    <section id="firmy">
+      <h2>Firmy a zmluvy s verejným sektorom</h2>
+      <p class="note">Firmy a organizácie, pri ktorých Register partnerov verejného sektora uvádza poslanca(kyňu) ako konečného užívateľa výhod (pri neziskových a obecných organizáciách často ako štatutára), a ich zmluvy v Centrálnom registri zmlúv, kde sú dodávateľom. <a href="/prepojenia/">Všetky prepojenia</a></p>
+      <ul class="firms">
+        {firms.map((f) => (
+          <li>
+            <b>{f.name}</b> <small>{f.ico && `IČO ${f.ico}`}{f.since && ` · od ${fmtDate(f.since)}`}</small>
+            <span class="note">{f.contracts.count > 0 ? <>{f.contracts.capped ? "Najmenej " : ""}{f.contracts.count} zmlúv v CRZ za {eur0(f.contracts.sum)}</> : "Bez zmlúv v CRZ ako dodávateľ."}
+              {f.rpvsUrl && <> · <a href={f.rpvsUrl} rel="noopener">RPVS</a></>}{f.ico && <> · <a href={`https://www.crz.gov.sk/2171273-sk/centralny-register-zmluv/?art_ico=${f.ico}`} rel="noopener">CRZ</a></>}</span>
+            {f.contracts.top.length > 0 && <ul class="plain-list">{f.contracts.top.map((c) => <li><a href={c.url} rel="noopener">{shortTitle(c.subject, 110)}</a> · {c.buyer} · {eur0(c.amount)}{c.date && `, ${fmtDate(c.date)}`}</li>)}</ul>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 </article>
 )}
 
 <style>
+  .firms { list-style: none; padding: 0; margin: 0; display: grid; gap: .9rem; }
+  .firms small { color: var(--muted); }
+  .firms .note { display: block; margin: .2rem 0 0; }
   .extra { padding: clamp(1rem, 3vw, 1.75rem); margin-top: 1.25rem; display: grid; gap: 2rem; }
   .extra h2 { font-size: var(--step-1); margin: 0 0 .75rem; }
   .extra h3 { font-size: var(--step-0); margin: 1rem 0 .5rem; color: var(--muted); font-weight: 600; }

@@ -1,0 +1,60 @@
+---
+// MPs as beneficial owners of public-sector partners (RPVS) and those firms' contracts with the state (CRZ),
+// plus functions in companies and organisations they list in their asset declarations.
+import Base from "../layouts/Base.astro";
+import Ava from "../components/Ava.astro";
+import { mps, mpById, clubColor } from "../lib/data";
+import { mpExtra } from "../lib/extra";
+import { firmMps, firmsAt, eur0, fmtDate } from "../lib/gov";
+
+const owners = firmMps.map(([id, firms]) => ({ m: mpById.get(id)!, firms, sum: firms.reduce((s, f) => s + f.contracts.sum, 0), count: firms.reduce((s, f) => s + f.contracts.count, 0) }))
+  .filter((x) => x.m).sort((a, b) => b.sum - a.sum || b.firms.length - a.firms.length);
+// Functions in companies from the declarations: roles whose organisation looks like a company.
+const COMPANY = /\b(s\.\s?r\.\s?o\.|a\.\s?s\.|spol\.|k\.\s?s\.|v\.\s?o\.\s?s\.|družstvo|s\.\s?e\.)/i;
+const roles = mps.map((m) => ({ m, r: (mpExtra.get(m.id)?.declaration?.roles ?? []).filter((x) => COMPANY.test(x)) })).filter((x) => x.r.length)
+  .sort((a, b) => b.r.length - a.r.length || a.m.sortName.localeCompare(b.m.sortName, "sk"));
+---
+<Base title="Prepojenia poslancov na firmy" description="Poslanci NR SR ako koneční užívatelia výhod firiem v RPVS, zmluvy týchto firiem so štátom v CRZ a funkcie vo firmách z majetkových priznaní.">
+  <h1>Prepojenia poslancov na firmy</h1>
+  <p class="meta-line">Firmy a organizácie, pri ktorých <a href="https://rpvs.gov.sk/" rel="noopener">Register partnerov verejného sektora</a> uvádza poslanca ako konečného užívateľa výhod, ich zmluvy s verejným sektorom podľa <a href="https://www.crz.gov.sk/" rel="noopener">CRZ</a> a funkcie vo firmách, ktoré poslanci uvádzajú v majetkových priznaniach.{firmsAt && ` Aktualizované ${fmtDate(firmsAt)}.`}</p>
+
+  <section class="pj-sec">
+    <h2>Koneční užívatelia výhod <span>{owners.length}</span></h2>
+    {owners.length === 0 ? <p class="muted">{firmsAt ? "V RPVS sme nenašli žiadneho poslanca ako konečného užívateľa výhod." : "Údaje z RPVS sa práve načítavajú."}</p> : (
+    <ol class="pj-list">
+      {owners.map((o) => (
+        <li style={`--club:${clubColor(o.m.club)}`}>
+          <a class="who" href={`/poslanci/${o.m.id}/#firmy`}><Ava m={o.m} /><span>{o.m.name}<small>{o.m.club}</small></span></a>
+          <ul>{o.firms.map((f) => <li><b>{f.name}</b>{f.ico && <small> IČO {f.ico}</small>}<span>{f.contracts.count > 0 ? `${f.contracts.capped ? "najmenej " : ""}${f.contracts.count} zmlúv, ${eur0(f.contracts.sum)}` : "bez zmlúv v CRZ"}</span></li>)}</ul>
+        </li>
+      ))}
+    </ol>)}
+    <p class="note">Poslanca s firmou spájame podľa mena a dátumu narodenia v RPVS; ak dátum chýba, iba keď ho register označuje ako verejného funkcionára. Pri neziskových organizáciách, obecných firmách a zväzoch býva konečným užívateľom výhod štatutár (napríklad starosta či predseda), nie vlastník. Zmluvy sú tie, kde je organizácia v CRZ dodávateľom; zahŕňajú aj dotácie a granty. Pri viac ako 100 zmluvách uvádzame „najmenej“.</p>
+  </section>
+
+  <section class="pj-sec">
+    <h2>Funkcie vo firmách podľa majetkových priznaní <span>{roles.length}</span></h2>
+    {roles.length === 0 ? <p class="muted">Žiadny poslanec neuvádza funkciu vo firme.</p> : (
+    <ol class="pj-list">
+      {roles.map((x) => (
+        <li style={`--club:${clubColor(x.m.club)}`}>
+          <a class="who" href={`/poslanci/${x.m.id}/#majetok`}><Ava m={x.m} /><span>{x.m.name}<small>{x.m.club}</small></span></a>
+          <ul>{x.r.map((r) => <li>{r}</li>)}</ul>
+        </li>
+      ))}
+    </ol>)}
+    <p class="note">Podľa oznámení verejných funkcionárov na nrsr.sk. Uvádzame len funkcie v obchodných spoločnostiach a družstvách.</p>
+  </section>
+</Base>
+<style>
+  .pj-sec { margin-top: 2rem; }
+  .pj-sec h2 span { color: var(--accent); }
+  .pj-list { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .6rem; }
+  .pj-list > li { display: grid; grid-template-columns: minmax(12rem, 18rem) 1fr; gap: .5rem 1rem; padding: .7rem .9rem; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--club); border-radius: var(--r-sm); }
+  .pj-list .who { display: flex; gap: .6rem; align-items: center; text-decoration: none; color: var(--text); font-weight: 700; }
+  .pj-list .who small { display: block; color: var(--muted); font-weight: 400; font-size: var(--step--2); }
+  .pj-list ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; font-size: var(--step--1); }
+  .pj-list ul small, .pj-list ul span { color: var(--muted); }
+  .pj-list ul span { display: block; font-size: var(--step--2); }
+  @media (max-width: 640px) { .pj-list > li { grid-template-columns: 1fr; } }
+</style>

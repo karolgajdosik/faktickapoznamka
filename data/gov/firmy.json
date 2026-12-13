@@ -1,0 +1,1081 @@
+{
+ "at": "2026-12-13T03:24:56+00:00",
+ "mps": {
+  "233": [
+   {
+    "name": "Kreatívny inštitút Trenčín,n.o. Anglická verzia názvu je: Creative Institute Trenčín, n.o.",
+    "ico": "54345987",
+    "role": "konečný užívateľ výhod",
+    "since": "2022-02-22",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/40562",
+    "contracts": {
+     "count": 97,
+     "sum": 20612018.36,
+     "top": [
+      {
+       "subject": "Zmluva o poskytnutí príspevku prostredníctvom rozpočtovej kapitoly Ministerstva kultúry Slovenskej republiky na roky 2023 - 2027",
+       "url": "https://www.crz.gov.sk/zmluva/8389093/",
+       "amount": 15000000.0,
+       "buyer": "Ministerstvo kultúry SR",
+       "date": "2023-10-03"
+      },
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku",
+       "url": "https://www.crz.gov.sk/zmluva/12018905/",
+       "amount": 1500000.0,
+       "buyer": "Trenčiansky samosprávny kraj",
+       "date": "2026-02-20"
+      },
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku",
+       "url": "https://www.crz.gov.sk/zmluva/10808710/",
+       "amount": 860000.0,
+       "buyer": "Trenčiansky samosprávny kraj",
+       "date": "2025-05-19"
+      },
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku",
+       "url": "https://www.crz.gov.sk/zmluva/6373788/",
+       "amount": 840000.0,
+       "buyer": "Trenčiansky samosprávny kraj",
+       "date": "2022-04-26"
+      },
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku",
+       "url": "https://www.crz.gov.sk/zmluva/9355186/",
+       "amount": 767912.24,
+       "buyer": "Trenčiansky samosprávny kraj",
+       "date": "2024-06-05"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ],
+  "1187": [
+   {
+    "name": "RAB, s.r.o.",
+    "ico": "36528404",
+    "role": "konečný užívateľ výhod",
+    "since": "2017-04-22",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/11718",
+    "contracts": {
+     "count": 7,
+     "sum": 44258.34,
+     "top": [
+      {
+       "subject": "Zmluva o poskytnutí služby č. 99/2021/HY",
+       "url": "https://www.crz.gov.sk/zmluva/6224382/",
+       "amount": 12461.75,
+       "buyer": "Národné poľnohospodárske a potravinárske centrum",
+       "date": "2022-02-23"
+      },
+      {
+       "subject": "Zmluva o poskytnutí služby č. 32/2020/HYD",
+       "url": "https://www.crz.gov.sk/zmluva/5156879/",
+       "amount": 10902.6,
+       "buyer": "Plemenárske služby SR, š. p.",
+       "date": "2020-11-30"
+      },
+      {
+       "subject": "Zmluva č.DZN05927 o poskytnutí pomoci vo forme úľav na environmentálnych daniach",
+       "url": "https://www.crz.gov.sk/zmluva/6116217/",
+       "amount": 5977.55,
+       "buyer": "Pôdohospodárska platobná agentúra",
+       "date": "2021-12-21"
+      },
+      {
+       "subject": "Zmluva o poskytnutí služby č. 57/2020/ZE",
+       "url": "https://www.crz.gov.sk/zmluva/5441783/",
+       "amount": 5968.6,
+       "buyer": "Národné poľnohospodárske a potravinárske centrum",
+       "date": "2021-01-24"
+      },
+      {
+       "subject": "Zmluva č.DZN04257 o poskytnutí pomoci vo forme úľav na environmentálnych daniach",
+       "url": "https://www.crz.gov.sk/zmluva/5281060/",
+       "amount": 5691.78,
+       "buyer": "Pôdohospodárska platobná agentúra",
+       "date": "2020-12-12"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ],
+  "997": [
+   {
+    "name": "REGION LIPTOV",
+    "ico": "42219906",
+    "role": "konečný užívateľ výhod",
+    "since": "2019-09-05",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/25352",
+    "contracts": {
+     "count": 100,
+     "sum": 7253243.33,
+     "top": [
+      {
+       "subject": "Z M L U V A o poskytnutí dotácie z rozpočtovej kapitoly Ministerstva cestovného ruchu a športu Slovenskej republiky",
+       "url": "https://www.crz.gov.sk/zmluva/12563828/",
+       "amount": 1188125.0,
+       "buyer": "Ministerstvo cestovného ruchu a športu SR",
+       "date": "2026-07-08"
+      },
+      {
+       "subject": "Zmluva o poskytnutí dotácie z rozpočtovej kapitoly Ministerstva cestovného ruchu a športu Slovenskej republiky",
+       "url": "https://www.crz.gov.sk/zmluva/11010188/",
+       "amount": 1048226.0,
+       "buyer": "Ministerstvo cestovného ruchu a športu SR",
+       "date": "2025-07-02"
+      },
+      {
+       "subject": "Zmluva o poskytnutí dotácie z rozpočtovej kapitoly Ministerstva cestovného ruchu a športu Slovenskej republiky",
+       "url": "https://www.crz.gov.sk/zmluva/9424092/",
+       "amount": 1000768.0,
+       "buyer": "Ministerstvo cestovného ruchu a športu SR",
+       "date": "2024-06-21"
+      },
+      {
+       "subject": "Zmluva o poskytnutí dotácie z rozpočtovej kapitoly Ministerstva dopravy Slovenskej republiky",
+       "url": "https://www.crz.gov.sk/zmluva/8019243/",
+       "amount": 971942.0,
+       "buyer": "Ministerstvo dopravy SR",
+       "date": "2023-06-22"
+      },
+      {
+       "subject": "Zmluva o poskytnutí dotácie z rozpočtovej kapitoly Ministerstva dopravy a výstavby Slovenskej republiky",
+       "url": "https://www.crz.gov.sk/zmluva/6635078/",
+       "amount": 929816.83,
+       "buyer": "Ministerstvo dopravy a výstavby SR",
+       "date": "2022-06-30"
+      }
+     ],
+     "capped": true
+    }
+   }
+  ],
+  "790": [
+   {
+    "name": "AAD GROUP, a.s.",
+    "ico": "45398828",
+    "role": "konečný užívateľ výhod",
+    "since": "2025-04-30",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/52461",
+    "contracts": {
+     "count": 0,
+     "sum": 0,
+     "top": [],
+     "capped": false
+    }
+   }
+  ],
+  "1168": [
+   {
+    "name": "MORAT s.r.o.",
+    "ico": "47675471",
+    "role": "konečný užívateľ výhod",
+    "since": "2024-12-12",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/26153",
+    "contracts": {
+     "count": 1,
+     "sum": 0,
+     "top": [
+      {
+       "subject": "o poskytnutí finančného príspevkuv rámci projektu „Prvá pomoc“ - Opatrenie č. 1, 3A alebo 3Bpodľa § 54 ods. 1 písm. e) zákona č. 5/2004 Z. z. o službách zamestnanosti a o zmene a doplneníniektorých zákonov v znení neskorších predpisov",
+       "url": "https://www.crz.gov.sk/zmluva/5665324/",
+       "amount": 0.0,
+       "buyer": "Úrad práce, sociálnych vecí a rodiny Bratislava",
+       "date": "2021-04-08"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ],
+  "1008": [
+   {
+    "name": "Lesy mesta Kežmarok, s.r.o.",
+    "ico": "46119809",
+    "role": "konečný užívateľ výhod",
+    "since": "2017-11-14",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/23192",
+    "contracts": {
+     "count": 12,
+     "sum": 661862.16,
+     "top": [
+      {
+       "subject": "Zmluva o starostlivosti",
+       "url": "https://www.crz.gov.sk/zmluva/5947197/",
+       "amount": 319549.11,
+       "buyer": "Štátna ochrana prírody Slovenskej republiky",
+       "date": "2021-09-24"
+      },
+      {
+       "subject": "Zmluva o starostlivosti",
+       "url": "https://www.crz.gov.sk/zmluva/7054528/",
+       "amount": 115140.0,
+       "buyer": "Štátna ochrana prírody Slovenskej republiky",
+       "date": "2022-10-28"
+      },
+      {
+       "subject": "Zmluva č. 112304-2022/710 o poskytnutí podpory v lesnom hospodárstve na plnenie mimoprodukčných funkcií lesov",
+       "url": "https://www.crz.gov.sk/zmluva/6765633/",
+       "amount": 99650.0,
+       "buyer": "Pôdohospodárska platobná agentúra",
+       "date": "2022-08-09"
+      },
+      {
+       "subject": "Zmluva o starostlivosti",
+       "url": "https://www.crz.gov.sk/zmluva/5333637/",
+       "amount": 79554.16,
+       "buyer": "Štátna ochrana prírody Slovenskej republiky",
+       "date": "2020-12-18"
+      },
+      {
+       "subject": "ZMLUVA O POSKYTNUTÍ NENÁVRATNÉHO FINANČNÉHO PRÍSPEVKU  Č. 086PO700033",
+       "url": "https://www.crz.gov.sk/zmluva/10487742/",
+       "amount": 22546.12,
+       "buyer": "Pôdohospodárska platobná agentúra",
+       "date": "2025-02-27"
+      }
+     ],
+     "capped": false
+    }
+   },
+   {
+    "name": "Nemocnica Dr.Vojtecha Alexandra v Kežmarku n.o.",
+    "ico": "37886436",
+    "role": "konečný užívateľ výhod",
+    "since": "2019-05-31",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/18145",
+    "contracts": {
+     "count": 100,
+     "sum": 847015.96,
+     "top": [
+      {
+       "subject": "Zmluva o poskytnutí prostriedkov mechanizmu na podporu obnovy a odolnosti  č. 220/2025",
+       "url": "https://www.crz.gov.sk/zmluva/10886363/",
+       "amount": 806880.0,
+       "buyer": "Ministerstvo zdravotníctva SR",
+       "date": "2025-06-05"
+      },
+      {
+       "subject": "Darovacia zmluva",
+       "url": "https://www.crz.gov.sk/zmluva/12693482/",
+       "amount": 3633.86,
+       "buyer": "Zariadenie pre seniorov a Zariadenie opatrovateľskej služby",
+       "date": "2026-08-18"
+      },
+      {
+       "subject": "Darovacia zmluva",
+       "url": "https://www.crz.gov.sk/zmluva/12551700/",
+       "amount": 3097.0,
+       "buyer": "Zariadenie pre seniorov a Zariadenie opatrovateľskej služby",
+       "date": "2026-07-06"
+      },
+      {
+       "subject": "Darovacia zmluva",
+       "url": "https://www.crz.gov.sk/zmluva/12526402/",
+       "amount": 3097.0,
+       "buyer": "Zariadenie pre seniorov a Zariadenie opatrovateľskej služby",
+       "date": "2026-06-30"
+      },
+      {
+       "subject": "Darovacia zmluva",
+       "url": "https://www.crz.gov.sk/zmluva/12361457/",
+       "amount": 3097.0,
+       "buyer": "Zariadenie pre seniorov a Zariadenie opatrovateľskej služby",
+       "date": "2026-05-19"
+      }
+     ],
+     "capped": true
+    }
+   },
+   {
+    "name": "Spravbytherm s.r.o.",
+    "ico": "36690856",
+    "role": "konečný užívateľ výhod",
+    "since": "2026-04-19",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/24035",
+    "contracts": {
+     "count": 41,
+     "sum": 588381.44,
+     "top": [
+      {
+       "subject": "Zmluva o nájme nebytových priestorov č. 1/NP/CIZS/2022",
+       "url": "https://www.crz.gov.sk/zmluva/6704562/",
+       "amount": 246435.0,
+       "buyer": "Nemocnica Dr. Vojtecha Alexandra v Kežmarku n.o.",
+       "date": "2022-07-20"
+      },
+      {
+       "subject": "ZMLUVA O ZRIADENÍ ZÁLOŽNÉHO PRÁVA NA SÚČASNÉ A BUDÚCE POHĽADÁVKY FONDU PREVÁDZKY, ÚDRŽBY A OPRÁV",
+       "url": "https://www.crz.gov.sk/zmluva/12284231/",
+       "amount": 161000.0,
+       "buyer": "Štátny fond rozvoja bývania",
+       "date": "2026-04-29"
+      },
+      {
+       "subject": "Zmluva o úvere",
+       "url": "https://www.crz.gov.sk/zmluva/12226005/",
+       "amount": 161000.0,
+       "buyer": "Štátny fond rozvoja bývania",
+       "date": "2026-04-14"
+      },
+      {
+       "subject": "Zmluva o nájme nebytových priestorov č. 7/NP/ZDR/2023",
+       "url": "https://www.crz.gov.sk/zmluva/8323817/",
+       "amount": 13118.46,
+       "buyer": "Nemocnica Dr. Vojtecha Alexandra v Kežmarku n.o.",
+       "date": "2023-09-18"
+      },
+      {
+       "subject": "Zmluva o nájme nebytových priestorov č. 23/NP/CIZS/2023",
+       "url": "https://www.crz.gov.sk/zmluva/8238975/",
+       "amount": 2672.85,
+       "buyer": "Nemocnica Dr. Vojtecha Alexandra v Kežmarku n.o.",
+       "date": "2023-08-24"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ],
+  "1009": [
+   {
+    "name": "Kreatívny inštitút Trenčín,n.o. Anglická verzia názvu je: Creative Institute Trenčín, n.o.",
+    "ico": "54345987",
+    "role": "konečný užívateľ výhod",
+    "since": "2022-02-22",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/40562",
+    "contracts": {
+     "count": 97,
+     "sum": 20612018.36,
+     "top": [
+      {
+       "subject": "Zmluva o poskytnutí príspevku prostredníctvom rozpočtovej kapitoly Ministerstva kultúry Slovenskej republiky na roky 2023 - 2027",
+       "url": "https://www.crz.gov.sk/zmluva/8389093/",
+       "amount": 15000000.0,
+       "buyer": "Ministerstvo kultúry SR",
+       "date": "2023-10-03"
+      },
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku",
+       "url": "https://www.crz.gov.sk/zmluva/12018905/",
+       "amount": 1500000.0,
+       "buyer": "Trenčiansky samosprávny kraj",
+       "date": "2026-02-20"
+      },
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku",
+       "url": "https://www.crz.gov.sk/zmluva/10808710/",
+       "amount": 860000.0,
+       "buyer": "Trenčiansky samosprávny kraj",
+       "date": "2025-05-19"
+      },
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku",
+       "url": "https://www.crz.gov.sk/zmluva/6373788/",
+       "amount": 840000.0,
+       "buyer": "Trenčiansky samosprávny kraj",
+       "date": "2022-04-26"
+      },
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku",
+       "url": "https://www.crz.gov.sk/zmluva/9355186/",
+       "amount": 767912.24,
+       "buyer": "Trenčiansky samosprávny kraj",
+       "date": "2024-06-05"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ],
+  "859": [
+   {
+    "name": "Orava servis, s. r. o.",
+    "ico": "46141031",
+    "role": "konečný užívateľ výhod",
+    "since": "2024-07-24",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/35905",
+    "contracts": {
+     "count": 4,
+     "sum": 1836.0,
+     "top": [
+      {
+       "subject": "Zmluva o reklamnej spolupráci",
+       "url": "https://www.crz.gov.sk/zmluva/12893495/",
+       "amount": 1836.0,
+       "buyer": "Divadlo Pavla Országha Hviezdoslava n.o.",
+       "date": "2026-10-05"
+      },
+      {
+       "subject": "Zmluva o poskytovaní praktického vyučovania žiakom SOŠ v školskom roku 2024/2025",
+       "url": "https://www.crz.gov.sk/zmluva/9812886/",
+       "amount": 0.0,
+       "buyer": "Stredná odborná škola gastronómie a hotelových služieb, Farského 9, Bratislava",
+       "date": "2024-09-26"
+      },
+      {
+       "subject": "Zmluva o poskytovaní praktického vyučovania žiakom SOŠ v školskom roku 2023/2024",
+       "url": "https://www.crz.gov.sk/zmluva/8412574/",
+       "amount": 0.0,
+       "buyer": "Stredná odborná škola gastronómie a hotelových služieb, Farského 9, Bratislava",
+       "date": "2023-10-09"
+      },
+      {
+       "subject": "Dohoda o ukončení dohody o poskytnutí finančného príspevku v rámci projektu \" Prvá pomoc\" - Opatrenie č. 1 podľa § 54 ods. 1 písm. e) zákona č. 5/2004 Z.z. o službách zamestnanosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+       "url": "https://www.crz.gov.sk/zmluva/5601373/",
+       "amount": 0.0,
+       "buyer": "Úrad práce, sociálnych vecí a rodiny Lučenec",
+       "date": "2021-03-18"
+      }
+     ],
+     "capped": false
+    }
+   },
+   {
+    "name": "ORAVA - STAV, s.r.o.",
+    "ico": "35785357",
+    "role": "konečný užívateľ výhod",
+    "since": "2024-07-25",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/35904",
+    "contracts": {
+     "count": 3,
+     "sum": 14216.68,
+     "top": [
+      {
+       "subject": "Dodatok č. 2 k Zmluve o nájme pozemku č. 08 83 0236 14 00, ktorého predmetom sú pozemky registra „C“ KN parc. č.  19715/3 vo výmere 860  m2, parc.  č.  19598 vo výmere 2 821  m2, parc. č. 19599 vo 24 m2, parc. č. 19603/1 vo výmere 1 348 m2, spolu vo výmer",
+       "url": "https://www.crz.gov.sk/zmluva/9745709/",
+       "amount": 14216.68,
+       "buyer": "Hlavné mesto SR Bratislava",
+       "date": "2024-09-11"
+      },
+      {
+       "subject": "Memorandum o spolupráci",
+       "url": "https://www.crz.gov.sk/zmluva/9826569/",
+       "amount": 0.0,
+       "buyer": "Trenčianska univerzita Alexandra Dubčeka v Trenčíne",
+       "date": "2024-09-30"
+      },
+      {
+       "subject": "Dohoda o ukončení dohody o poskytnutí finančného príspevku v rámci projektu \" Prvá pomoc\" - Opatrenie č. 1 podľa § 54 ods. 1 písm. e) zákona č. 5/2004 Z.z. o službách zamestnanosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+       "url": "https://www.crz.gov.sk/zmluva/5384112/",
+       "amount": 0.0,
+       "buyer": "Úrad práce, sociálnych vecí a rodiny Lučenec",
+       "date": "2020-12-30"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ],
+  "873": [
+   {
+    "name": "Slovenský zväz protifašistických bojovníkov",
+    "ico": "00177431",
+    "role": "konečný užívateľ výhod",
+    "since": "2026-11-30",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/11304",
+    "contracts": {
+     "count": 55,
+     "sum": 1290119.0,
+     "top": [
+      {
+       "subject": "Zmluva č. 5/2023/2337 o poskytnutí príspevku zo štátneho rozpočtu prostredníctvom rozpočtu Ministerstva vnútra Slovenskej republiky na rok 2023 pre Slovenský zväz protifašistických bojovníkov",
+       "url": "https://www.crz.gov.sk/zmluva/7595983/",
+       "amount": 250000.0,
+       "buyer": "Ministerstvo vnútra SR (Sekcia verejnej správy)",
+       "date": "2023-03-08"
+      },
+      {
+       "subject": "Zmluva č. 55/2022/2337 o poskytnutí príspevku zo štátneho rozpočtu prostredníctvom rozpočtu Ministerstva vnútra Slovenskej republiky na rok 2022 pre Slovenský zväz protifašistických bojovníkov",
+       "url": "https://www.crz.gov.sk/zmluva/6591198/",
+       "amount": 250000.0,
+       "buyer": "Ministerstvo vnútra SR (Sekcia verejnej správy)",
+       "date": "2022-06-20"
+      },
+      {
+       "subject": "Zmluva č. 48/2020/2337 o poskytnutí príspevku zo štátneho rozpočtu prostredníctvom rozpočtu Ministerstva vnútra Slovenskej republiky na rok 2021 pre Slovenský zväz protifašistických bojovníkov",
+       "url": "https://www.crz.gov.sk/zmluva/5797720/",
+       "amount": 250000.0,
+       "buyer": "Ministerstvo vnútra SR (Sekcia verejnej správy)",
+       "date": "2021-06-14"
+      },
+      {
+       "subject": "Zmluva o poskytnutí príspevku zo štátneho rozpočtu prostredníctvom rozpočtu Ministerstva vnútra Slovenskej republiky na rok 2026 pre Slovenský zväz protifašistických bojovníkov",
+       "url": "https://www.crz.gov.sk/zmluva/12506505/",
+       "amount": 200000.0,
+       "buyer": "Ministerstvo vnútra SR",
+       "date": "2026-06-24"
+      },
+      {
+       "subject": "Zmluva č. 17/2025/2337 o poskytnutí príspevku zo štátneho rozpočtu prostredníctvom rozpočtu Ministerstva vnútra Slovenskej republiky na rok 2025 pre Slovenský zväz protifašistických bojovníkov",
+       "url": "https://www.crz.gov.sk/zmluva/11508346/",
+       "amount": 120000.0,
+       "buyer": "Ministerstvo vnútra Slovenskej republiky",
+       "date": "2025-10-29"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ],
+  "1200": [
+   {
+    "name": "Miestna akčná skupina Zemplín pod Vihorlatom, o.z.",
+    "ico": "42409179",
+    "role": "konečný užívateľ výhod",
+    "since": "2026-07-29",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/57685",
+    "contracts": {
+     "count": 7,
+     "sum": 4443755.2,
+     "top": [
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku č. 308040FYV3",
+       "url": "https://www.crz.gov.sk/zmluva/12711563/",
+       "amount": 2135421.32,
+       "buyer": "Pôdohospodárska platobná agentúra",
+       "date": "2026-08-24"
+      },
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku č. 308040FYV3",
+       "url": "https://www.crz.gov.sk/zmluva/12700089/",
+       "amount": 2135421.32,
+       "buyer": "Pôdohospodárska platobná agentúra",
+       "date": "2026-08-19"
+      },
+      {
+       "subject": "ZMLUVA O POSKYTNUTÍ NENÁVRATNÉHO FINANČNÉHO PRÍSPEVKU Č. NFP309190CPI7",
+       "url": "https://www.crz.gov.sk/zmluva/8288405/",
+       "amount": 135289.46,
+       "buyer": "Pôdohospodárska platobná agentúra",
+       "date": "2023-09-08"
+      },
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku IROP-CLLD-R026-512-002-002",
+       "url": "https://www.crz.gov.sk/zmluva/6877544/",
+       "amount": 19760.94,
+       "buyer": "Obec Bežovce",
+       "date": "2022-09-14"
+      },
+      {
+       "subject": "Zmluva o poskytnutí finančného príspevku",
+       "url": "https://www.crz.gov.sk/zmluva/7877968/",
+       "amount": 17862.16,
+       "buyer": "Obec Záhor",
+       "date": "2023-05-19"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ],
+  "1204": [
+   {
+    "name": "Jaroslav Mego, s. r. o.",
+    "ico": "50606409",
+    "role": "konečný užívateľ výhod",
+    "since": "2025-06-25",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/53117",
+    "contracts": {
+     "count": 1,
+     "sum": 265702.57,
+     "top": [
+      {
+       "subject": "Zmluva o dielo \" Oprava výplní stavebných otvorov obj. č.6 - ubytovňa pre odsúdených 2. etapa, obj. č.2 - zdravotné odd. a kuchyňa odsúdených, obj. č.17 - budova psovodov \"",
+       "url": "https://www.crz.gov.sk/zmluva/11031743/",
+       "amount": 265702.57,
+       "buyer": "Ústav na výkon trestu odňatia slobody a Ústav na výkon väzby Ilava",
+       "date": "2025-07-07"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ],
+  "1196": [
+   {
+    "name": "AN fors, spol. s r.o.",
+    "ico": "46429573",
+    "role": "konečný užívateľ výhod",
+    "since": "2023-11-17",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/23012",
+    "contracts": {
+     "count": 5,
+     "sum": 54910.14,
+     "top": [
+      {
+       "subject": "ZMLUVA O POSKYTNUTÍ SLUŽIEB výkon stavebného dozoru-AN fors, spol. s.r.o. Hrabovčík 120",
+       "url": "https://www.crz.gov.sk/zmluva/12727697/",
+       "amount": 28905.0,
+       "buyer": "Obec Mestisko",
+       "date": "2026-08-27"
+      },
+      {
+       "subject": "Zmluva o poskytnutí služieb- výkon stavebného dozoru",
+       "url": "https://www.crz.gov.sk/zmluva/12729275/",
+       "amount": 21000.0,
+       "buyer": "Obec Nová Polianka",
+       "date": "2026-08-31"
+      },
+      {
+       "subject": "Dohoda §54, Chyť sa svojej šance, Opatrenie 3",
+       "url": "https://www.crz.gov.sk/zmluva/6222240/",
+       "amount": 3406.14,
+       "buyer": "Úrad práce, sociálnych vecí a rodiny Bardejov",
+       "date": "2022-02-22"
+      },
+      {
+       "subject": "Zmluva o dielo",
+       "url": "https://www.crz.gov.sk/zmluva/12694431/",
+       "amount": 1599.0,
+       "buyer": "Obec Nižná Jedľová",
+       "date": "2026-08-18"
+      },
+      {
+       "subject": "Opatrenie 1 a 3 rok 2021 február a ďalšie mesiace",
+       "url": "https://www.crz.gov.sk/zmluva/5769539/",
+       "amount": 0.0,
+       "buyer": "Úrad práce, sociálnych vecí a rodiny Bardejov",
+       "date": "2021-05-27"
+      }
+     ],
+     "capped": false
+    }
+   },
+   {
+    "name": "Maiana Consulting, s.r.o.",
+    "ico": "46827285",
+    "role": "konečný užívateľ výhod",
+    "since": "2023-11-23",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/22988",
+    "contracts": {
+     "count": 7,
+     "sum": 95662.4,
+     "top": [
+      {
+       "subject": "ZMLUVA O POSKYTNUTÍ SLUŽIEB - Maiana Consulting, s.r.o. Hrabovčí",
+       "url": "https://www.crz.gov.sk/zmluva/12731413/",
+       "amount": 45150.0,
+       "buyer": "Obec Mestisko",
+       "date": "2026-08-28"
+      },
+      {
+       "subject": "Zmluva o poskytnutí služieb- externé riadenie projektu",
+       "url": "https://www.crz.gov.sk/zmluva/12729200/",
+       "amount": 43200.0,
+       "buyer": "Obec Nová Polianka",
+       "date": "2026-08-28"
+      },
+      {
+       "subject": "Dodatok č. 1 k   ZMLUVE O DIELO",
+       "url": "https://www.crz.gov.sk/zmluva/8725604/",
+       "amount": 7312.4,
+       "buyer": "Obec Hrušov, Obecný úrad Hrušov, 526, 991 42 Hrušov",
+       "date": "2023-12-18"
+      },
+      {
+       "subject": "Zmluva o poskytovaní služieb č. 5/2023",
+       "url": "https://www.crz.gov.sk/zmluva/8401114/",
+       "amount": 0.0,
+       "buyer": "Obec Roztoky",
+       "date": "2023-10-05"
+      },
+      {
+       "subject": "Opatrenie 1 a 3 rok 2021 február a ďalšie mesiace",
+       "url": "https://www.crz.gov.sk/zmluva/6250944/",
+       "amount": 0.0,
+       "buyer": "Úrad práce, sociálnych vecí a rodiny Bardejov",
+       "date": "2022-03-08"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ],
+  "1197": [
+   {
+    "name": "Rajecká dolina",
+    "ico": "42219281",
+    "role": "konečný užívateľ výhod",
+    "since": "2025-04-25",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/52427",
+    "contracts": {
+     "count": 73,
+     "sum": 806084.08,
+     "top": [
+      {
+       "subject": "Zmluva o poskytnutí dotácie z rozpočtovej kapitoly Ministerstva cestovného ruchu a športu Slovenskej republiky",
+       "url": "https://www.crz.gov.sk/zmluva/12560475/",
+       "amount": 121560.9,
+       "buyer": "Ministerstvo cestovného ruchu a športu SR",
+       "date": "2026-07-08"
+      },
+      {
+       "subject": "Zmluva o poskytnutí dotácie z rozpočtovej kapitoly Ministerstva cestovného ruchu a športu Slovenskej republiky",
+       "url": "https://www.crz.gov.sk/zmluva/11120709/",
+       "amount": 91798.13,
+       "buyer": "Ministerstvo cestovného ruchu a športu SR",
+       "date": "2025-07-28"
+      },
+      {
+       "subject": "Zmluva o poskytnutí dotácie z rozpočtovej kapitoly Ministerstva cestovného ruchu a športu Slovenskej republiky",
+       "url": "https://www.crz.gov.sk/zmluva/12560776/",
+       "amount": 60505.45,
+       "buyer": "Ministerstvo cestovného ruchu a športu SR",
+       "date": "2026-07-08"
+      },
+      {
+       "subject": "Zmluva a poskytnutí dotácie z rozpočtovej kapitoly Ministerstva dopravy a výstavby Slovenskej republiky",
+       "url": "https://www.crz.gov.sk/zmluva/6635064/",
+       "amount": 60211.0,
+       "buyer": "Ministerstvo dopravy a výstavby SR",
+       "date": "2022-06-30"
+      },
+      {
+       "subject": "Zmluva o poskytnutí dotácie z rozpočtovej kapitoly Ministerstva dopravy Slovenskej republiky",
+       "url": "https://www.crz.gov.sk/zmluva/8013505/",
+       "amount": 54554.0,
+       "buyer": "Ministerstvo dopravy SR",
+       "date": "2023-06-22"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ],
+  "1176": [
+   {
+    "name": "Slovenská kanoistika",
+    "ico": "50434101",
+    "role": "konečný užívateľ výhod",
+    "since": "2026-08-18",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/33275",
+    "contracts": {
+     "count": 100,
+     "sum": 18750058.9,
+     "top": [
+      {
+       "subject": "Zmluva o poskytnutí príspevku uznanému športu v roku 2023",
+       "url": "https://www.crz.gov.sk/zmluva/7407483/",
+       "amount": 2207414.0,
+       "buyer": "Ministerstvo školstva, vedy, výskumu a športu SR",
+       "date": "2023-01-19"
+      },
+      {
+       "subject": "Zmluva o poskytnutí príspevku uznanému športu v roku 2022",
+       "url": "https://www.crz.gov.sk/zmluva/6155440/",
+       "amount": 2157749.0,
+       "buyer": "Ministerstvo školstva, vedy, výskumu a športu SR",
+       "date": "2022-01-18"
+      },
+      {
+       "subject": "Zmluva o poskytnutí príspevku uznanému športu v roku 2025",
+       "url": "https://www.crz.gov.sk/zmluva/10346183/",
+       "amount": 2150853.0,
+       "buyer": "Ministerstvo cestovného ruchu a športu SR",
+       "date": "2025-01-27"
+      },
+      {
+       "subject": "Zmluva o poskytnutí príspevku uznanému športu v roku 2026",
+       "url": "https://www.crz.gov.sk/zmluva/11901951/",
+       "amount": 2118246.0,
+       "buyer": "Ministerstvo cestovného ruchu a športu SR",
+       "date": "2026-01-27"
+      },
+      {
+       "subject": "Zmluva o poskytnutí príspevku uznanému športu v roku 2024",
+       "url": "https://www.crz.gov.sk/zmluva/8846720/",
+       "amount": 2057617.0,
+       "buyer": "Ministerstvo školstva, vedy, výskumu a športu SR",
+       "date": "2024-01-22"
+      }
+     ],
+     "capped": true
+    }
+   }
+  ],
+  "1203": [
+   {
+    "name": "PT GROUP, s.r.o. ",
+    "ico": "44155727",
+    "role": "konečný užívateľ výhod",
+    "since": "2024-03-23",
+    "until": null,
+    "source": "rpvs",
+    "rpvs": true,
+    "rpvsUrl": "https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/18847",
+    "contracts": {
+     "count": 2,
+     "sum": 200.0,
+     "top": [
+      {
+       "subject": "Zmluva o zaradení reklamy do informačného systému na internete č.727/2025/CRZ-I",
+       "url": "https://www.crz.gov.sk/zmluva/11844310/",
+       "amount": 100.0,
+       "buyer": "MBB a.s.",
+       "date": "2026-01-13"
+      },
+      {
+       "subject": "Zmluva o zaradení reklamy do informačného systému na internete č.715/2024/CRZ-I",
+       "url": "https://www.crz.gov.sk/zmluva/10321828/",
+       "amount": 100.0,
+       "buyer": "MBB a.s.",
+       "date": "2025-01-22"
+      }
+     ],
+     "capped": false
+    }
+   }
+  ]
+ },
+ "checked": {
+  "1180": "2026-12-13T03:19:47+00:00",
+  "871": "2026-12-13T03:19:48+00:00",
+  "1207": "2026-12-13T03:19:49+00:00",
+  "233": "2026-12-13T03:19:58+00:00",
+  "1187": "2026-12-13T03:20:03+00:00",
+  "1119": "2026-12-13T03:20:04+00:00",
+  "976": "2026-12-13T03:20:05+00:00",
+  "885": "2026-12-13T03:20:06+00:00",
+  "238": "2026-12-13T03:20:07+00:00",
+  "997": "2026-12-13T03:20:16+00:00",
+  "1144": "2026-12-13T03:20:17+00:00",
+  "1195": "2026-12-13T03:20:18+00:00",
+  "790": "2026-12-13T03:20:22+00:00",
+  "929": "2026-12-13T03:20:23+00:00",
+  "1140": "2026-12-13T03:20:24+00:00",
+  "1216": "2026-12-13T03:20:25+00:00",
+  "1168": "2026-12-13T03:20:29+00:00",
+  "779": "2026-12-13T03:20:30+00:00",
+  "1164": "2026-12-13T03:20:31+00:00",
+  "1213": "2026-12-13T03:20:32+00:00",
+  "1133": "2026-12-13T03:20:34+00:00",
+  "1221": "2026-12-13T03:20:35+00:00",
+  "1123": "2026-12-13T03:20:36+00:00",
+  "1172": "2026-12-13T03:20:37+00:00",
+  "36": "2026-12-13T03:20:38+00:00",
+  "931": "2026-12-13T03:20:40+00:00",
+  "1008": "2026-12-13T03:20:57+00:00",
+  "40": "2026-12-13T03:20:58+00:00",
+  "966": "2026-12-13T03:20:59+00:00",
+  "656": "2026-12-13T03:21:00+00:00",
+  "785": "2026-12-13T03:21:01+00:00",
+  "1198": "2026-12-13T03:21:02+00:00",
+  "1154": "2026-12-13T03:21:04+00:00",
+  "892": "2026-12-13T03:21:05+00:00",
+  "1126": "2026-12-13T03:21:06+00:00",
+  "1155": "2026-12-13T03:21:07+00:00",
+  "1214": "2026-12-13T03:21:08+00:00",
+  "738": "2026-12-13T03:21:10+00:00",
+  "1222": "2026-12-13T03:21:11+00:00",
+  "910": "2026-12-13T03:21:12+00:00",
+  "971": "2026-12-13T03:21:13+00:00",
+  "1009": "2026-12-13T03:21:22+00:00",
+  "1181": "2026-12-13T03:21:23+00:00",
+  "874": "2026-12-13T03:21:24+00:00",
+  "1129": "2026-12-13T03:21:25+00:00",
+  "1142": "2026-12-13T03:21:26+00:00",
+  "1192": "2026-12-13T03:21:28+00:00",
+  "1136": "2026-12-13T03:21:29+00:00",
+  "859": "2026-12-13T03:21:35+00:00",
+  "1183": "2026-12-13T03:21:36+00:00",
+  "1219": "2026-12-13T03:21:37+00:00",
+  "1202": "2026-12-13T03:21:38+00:00",
+  "1148": "2026-12-13T03:21:40+00:00",
+  "1188": "2026-12-13T03:21:41+00:00",
+  "1169": "2026-12-13T03:21:42+00:00",
+  "961": "2026-12-13T03:21:43+00:00",
+  "61": "2026-12-13T03:21:44+00:00",
+  "1121": "2026-12-13T03:21:46+00:00",
+  "891": "2026-12-13T03:21:47+00:00",
+  "1128": "2026-12-13T03:21:48+00:00",
+  "1170": "2026-12-13T03:21:49+00:00",
+  "1153": "2026-12-13T03:21:50+00:00",
+  "1165": "2026-12-13T03:21:52+00:00",
+  "271": "2026-12-13T03:21:53+00:00",
+  "1137": "2026-12-13T03:21:54+00:00",
+  "880": "2026-12-13T03:21:55+00:00",
+  "1205": "2026-12-13T03:21:56+00:00",
+  "1158": "2026-12-13T03:21:58+00:00",
+  "1218": "2026-12-13T03:21:59+00:00",
+  "1125": "2026-12-13T03:22:00+00:00",
+  "1139": "2026-12-13T03:22:01+00:00",
+  "1023": "2026-12-13T03:22:02+00:00",
+  "1224": "2026-12-13T03:22:04+00:00",
+  "1025": "2026-12-13T03:22:05+00:00",
+  "1124": "2026-12-13T03:22:06+00:00",
+  "1151": "2026-12-13T03:22:07+00:00",
+  "1227": "2026-12-13T03:22:08+00:00",
+  "907": "2026-12-13T03:22:10+00:00",
+  "1210": "2026-12-13T03:22:11+00:00",
+  "1190": "2026-12-13T03:22:12+00:00",
+  "1032": "2026-12-13T03:22:13+00:00",
+  "668": "2026-12-13T03:22:14+00:00",
+  "1034": "2026-12-13T03:22:16+00:00",
+  "858": "2026-12-13T03:22:17+00:00",
+  "1166": "2026-12-13T03:22:18+00:00",
+  "671": "2026-12-13T03:22:19+00:00",
+  "873": "2026-12-13T03:22:27+00:00",
+  "1189": "2026-12-13T03:22:28+00:00",
+  "1081": "2026-12-13T03:22:29+00:00",
+  "1037": "2026-12-13T03:22:30+00:00",
+  "1200": "2026-12-13T03:22:34+00:00",
+  "733": "2026-12-13T03:22:35+00:00",
+  "1199": "2026-12-13T03:22:36+00:00",
+  "1134": "2026-12-13T03:22:37+00:00",
+  "1223": "2026-12-13T03:22:38+00:00",
+  "1184": "2026-12-13T03:22:40+00:00",
+  "1178": "2026-12-13T03:22:41+00:00",
+  "1173": "2026-12-13T03:22:42+00:00",
+  "1042": "2026-12-13T03:22:43+00:00",
+  "1159": "2026-12-13T03:22:44+00:00",
+  "808": "2026-12-13T03:22:46+00:00",
+  "1211": "2026-12-13T03:22:47+00:00",
+  "1156": "2026-12-13T03:22:48+00:00",
+  "1204": "2026-12-13T03:22:52+00:00",
+  "1157": "2026-12-13T03:22:53+00:00",
+  "1130": "2026-12-13T03:22:54+00:00",
+  "1149": "2026-12-13T03:22:55+00:00",
+  "1201": "2026-12-13T03:22:56+00:00",
+  "92": "2026-12-13T03:22:58+00:00",
+  "1046": "2026-12-13T03:22:59+00:00",
+  "1174": "2026-12-13T03:23:00+00:00",
+  "322": "2026-12-13T03:23:01+00:00",
+  "1212": "2026-12-13T03:23:02+00:00",
+  "974": "2026-12-13T03:23:04+00:00",
+  "1196": "2026-12-13T03:23:10+00:00",
+  "899": "2026-12-13T03:23:11+00:00",
+  "1225": "2026-12-13T03:23:12+00:00",
+  "1138": "2026-12-13T03:23:13+00:00",
+  "682": "2026-12-13T03:23:14+00:00",
+  "900": "2026-12-13T03:23:16+00:00",
+  "962": "2026-12-13T03:23:17+00:00",
+  "1116": "2026-12-13T03:23:18+00:00",
+  "1194": "2026-12-13T03:23:19+00:00",
+  "685": "2026-12-13T03:23:20+00:00",
+  "1088": "2026-12-13T03:23:22+00:00",
+  "1131": "2026-12-13T03:23:23+00:00",
+  "1054": "2026-12-13T03:23:24+00:00",
+  "879": "2026-12-13T03:23:25+00:00",
+  "1208": "2026-12-13T03:23:26+00:00",
+  "1220": "2026-12-13T03:23:28+00:00",
+  "761": "2026-12-13T03:23:29+00:00",
+  "905": "2026-12-13T03:23:30+00:00",
+  "689": "2026-12-13T03:23:31+00:00",
+  "1120": "2026-12-13T03:23:32+00:00",
+  "941": "2026-12-13T03:23:34+00:00",
+  "762": "2026-12-13T03:23:35+00:00",
+  "1163": "2026-12-13T03:23:36+00:00",
+  "1191": "2026-12-13T03:23:37+00:00",
+  "1197": "2026-12-13T03:23:46+00:00",
+  "1162": "2026-12-13T03:23:47+00:00",
+  "1206": "2026-12-13T03:23:48+00:00",
+  "1117": "2026-12-13T03:23:49+00:00",
+  "1182": "2026-12-13T03:23:50+00:00",
+  "1118": "2026-12-13T03:23:52+00:00",
+  "1058": "2026-12-13T03:23:53+00:00",
+  "1161": "2026-12-13T03:23:54+00:00",
+  "767": "2026-12-13T03:23:55+00:00",
+  "877": "2026-12-13T03:23:56+00:00",
+  "1087": "2026-12-13T03:23:58+00:00",
+  "1217": "2026-12-13T03:23:59+00:00",
+  "1147": "2026-12-13T03:24:00+00:00",
+  "1071": "2026-12-13T03:24:01+00:00",
+  "1145": "2026-12-13T03:24:02+00:00",
+  "1072": "2026-12-13T03:24:04+00:00",
+  "930": "2026-12-13T03:24:05+00:00",
+  "940": "2026-12-13T03:24:06+00:00",
+  "1115": "2026-12-13T03:24:07+00:00",
+  "1186": "2026-12-13T03:24:08+00:00",
+  "705": "2026-12-13T03:24:10+00:00",
+  "1075": "2026-12-13T03:24:11+00:00",
+  "1135": "2026-12-13T03:24:12+00:00",
+  "732": "2026-12-13T03:24:13+00:00",
+  "861": "2026-12-13T03:24:14+00:00",
+  "1141": "2026-12-13T03:24:16+00:00",
+  "991": "2026-12-13T03:24:17+00:00",
+  "1176": "2026-12-13T03:24:25+00:00",
+  "1193": "2026-12-13T03:24:26+00:00",
+  "293": "2026-12-13T03:24:28+00:00",
+  "1019": "2026-12-13T03:24:29+00:00",
+  "147": "2026-12-13T03:24:30+00:00",
+  "1179": "2026-12-13T03:24:31+00:00",
+  "1160": "2026-12-13T03:24:32+00:00",
+  "1203": "2026-12-13T03:24:36+00:00",
+  "1152": "2026-12-13T03:24:37+00:00",
+  "1175": "2026-12-13T03:24:38+00:00",
+  "1171": "2026-12-13T03:24:40+00:00",
+  "1150": "2026-12-13T03:24:41+00:00",
+  "1114": "2026-12-13T03:24:42+00:00",
+  "1177": "2026-12-13T03:24:43+00:00",
+  "918": "2026-12-13T03:24:44+00:00",
+  "1065": "2026-12-13T03:24:46+00:00",
+  "1146": "2026-12-13T03:24:47+00:00",
+  "862": "2026-12-13T03:24:48+00:00",
+  "1185": "2026-12-13T03:24:49+00:00",
+  "1143": "2026-12-13T03:24:50+00:00",
+  "1127": "2026-12-13T03:24:52+00:00",
+  "1132": "2026-12-13T03:24:53+00:00",
+  "769": "2026-12-13T03:24:54+00:00",
+  "1069": "2026-12-13T03:24:55+00:00",
+  "691": "2026-12-13T03:24:56+00:00"
+ }
+}
