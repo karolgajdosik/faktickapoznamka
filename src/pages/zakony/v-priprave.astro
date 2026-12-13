@@ -6,14 +6,15 @@ import { drafts, draftsAt, isOpen, daysLeft, fmtDate } from "../../lib/gov";
 
 const day = 864e5, now = Date.now();
 const open = drafts.filter(isOpen).sort((a, b) => (a.commentTo ?? "").localeCompare(b.commentTo ?? ""));
-const recent = drafts.filter((d) => !isOpen(d) && d.commentTo && now - Date.parse(d.commentTo) < 120 * day);
 const inNrsr = drafts.filter((d) => d.law);
+const recent = drafts.filter((d) => !isOpen(d) && !d.law && d.commentTo && now - Date.parse(d.commentTo) < 120 * day);
 const submitters = [...new Set(drafts.map((d) => d.submitter).filter(Boolean) as string[])].sort((a, b) => a.localeCompare(b, "sk"));
 const massTotal = drafts.reduce((s, d) => s + d.mass.length, 0);
 const left = (d: (typeof drafts)[number]) => { const n = daysLeft(d); return n == null ? "" : n <= 0 ? "končí dnes" : `ešte ${n} ${plural(n, "deň", "dni", "dní")}`; };
 const sections = [
   { key: "bezi", title: "Pripomienkovanie práve beží", desc: "Ministerstvá, úrady aj verejnosť môžu k návrhu podať pripomienky na Slov-Lexe do uvedeného dátumu.", items: open },
   { key: "skoncene", title: "Nedávno skončené", desc: "Pripomienkovanie skončilo za posledné 4 mesiace. Návrh potom ide do vlády a odtiaľ do parlamentu.", items: recent },
+  { key: "nrsr", title: "Už v parlamente", desc: "Návrhy zo Slov-Lexu, ktoré vláda schválila a parlament ich už prerokúva alebo prijal.", items: inNrsr },
 ];
 ---
 <Base title="Zákony v príprave" description={`Čo pripravuje vláda: ${open.length} návrhov v pripomienkovom konaní na Slov-Lexe, termíny na pripomienky a hromadné pripomienky verejnosti.`}>

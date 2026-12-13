@@ -316,7 +316,7 @@ def strany(deadline):
         r = http("GET", f"{MINV}?vyrocne-spravy-politickych-stran-a-politickych-hnuti-za-rok-{y}")
         if not r or not r.ok or "vyrocne-spravy" not in r.url: continue
         main = soup(r.text).find(id="hlavny-obsah") or soup(r.text)
-        for a in main.find_all("a", href=re.compile(r"\.pdf$", re.I)):
+        for a in main.find_all("a", href=re.compile(r"/30_annual_report/ar\d{4}/[^/]+\.pdf$", re.I)):
             u = urljoin(r.url, a["href"]); text = " ".join(a.get_text(" ", strip=True).split())
             name = (a.get("title") or re.sub(r"\s*\(PDF.*$", "", text)).strip()
             size = re.search(r"PDF,\s*([\d,]+\s*[kKMG]B)", text)

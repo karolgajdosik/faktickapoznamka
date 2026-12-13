@@ -47,17 +47,22 @@ const partiesF = file<At<{ reports: PartyReport[] }>>("strany", { at: null, repo
 /* ---------- linking government material to parliamentary prints ---------- */
 const norm = (s: string) => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
   .replace(/^(vladny )?navrh\s+/, "").replace(/\s+/g, " ").replace(/[^a-z0-9 ]/g, "").trim();
-const lawByTitle = new Map<string, Law>();
-for (const l of laws) { const k = norm(l.title); if (k.length > 30 && !lawByTitle.has(k)) lawByTitle.set(k, l); }
-/** The parliamentary print of a bill with this title, matched on the normalised title. */
-export const lawForTitle = (t: string) => lawByTitle.get(norm(t)) ?? null;
+const lawsByTitle = new Map<string, Law[]>();
+for (const l of laws) if (l.kind === "Vládny návrh") { const k = norm(l.title); if (k.length > 30) lawsByTitle.set(k, [...(lawsByTitle.get(k) ?? []), l]); }
+/** The government bill in NR SR with this title that parliament first dealt with after `after` (ISO date).
+ *  Amendments often share a title ("…mení a dopĺňa zákon č. 300/2005 Z. z. Trestný zákon…"), so the date keeps
+ *  an old print from being linked to a new draft; the earliest print after that date wins. */
+export const lawForTitle = (t: string, after: string | null) => {
+  if (!after || !/z[aá]kon/i.test(t) || /^n[aá]vrh (vyhl[aá]šky|nariadenia|opatrenia|v[yý]nosu)/i.test(t)) return null;
+  return (lawsByTitle.get(norm(t)) ?? []).filter((l) => l.first.slice(0, 10) >= after.slice(0, 10)).sort((a, b) => a.first.localeCompare(b.first))[0] ?? null;
+};
 
-export const drafts = draftsF.items.map((d) => ({ ...d, law: d.tlac ? laws.find((l) => l.tlac === d.tlac) ?? null : lawForTitle(d.title) }))
+export const drafts = draftsF.items.map((d) => ({ ...d, law: d.tlac ? laws.find((l) => l.tlac === d.tlac) ?? null : lawForTitle(d.title, d.commentFrom) }))
   .sort((a, b) => (b.commentFrom ?? "").localeCompare(a.commentFrom ?? ""));
 export const draftsAt = draftsF.at;
 const draftByDept = new Map(draftsF.items.filter((d) => d.deptNumber).map((d) => [norm(d.deptNumber!), d]));
 export const govMeetings = [...govF.meetings].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""))
-  .map((m) => ({ ...m, items: m.items.map((i) => ({ ...i, law: /zákon/i.test(i.title) ? lawForTitle(i.title) : null,
+  .map((m) => ({ ...m, items: m.items.map((i) => ({ ...i, law: lawForTitle(i.title, m.date),
     draft: i.deptNumber ? draftByDept.get(norm(i.deptNumber)) ?? null : null })) }));
 export const govAt = govF.at;
 export const firmsOf = (mpId: string) => firmsF.mps[mpId] ?? [];

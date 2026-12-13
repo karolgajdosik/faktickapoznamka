@@ -10,14 +10,20 @@ for (const m of mps) if (m.party) mpParties.set(m.party, (mpParties.get(m.party)
 const years = [...new Set(partyReports.map((r) => r.year))].sort((a, b) => b - a);
 const byParty = new Map<string, Map<number, (typeof partyReports)[number]>>();
 for (const r of partyReports) { const k = r.party; if (!byParty.has(k)) byParty.set(k, new Map()); byParty.get(k)!.set(r.year, r); }
+// Seats: the party on whose ballot current MPs were elected (nrsr.sk). Exact name, or the same name with a prefix
+// such as "KDH - Kresťanskodemokratické hnutie". Parties inside a coalition ballot are only flagged, not counted.
 const seats = (party: string) => {
-  const p = norm(party); let n = 0;
-  for (const [name, c] of mpParties) { const q = norm(name); if (q === p || q.startsWith(p + " ") || p.startsWith(q + " ") || q.includes(p) && p.length > 6) n += c; }
-  return n;
+  const p = norm(party); let n = 0; let coalition = false;
+  for (const [name, c] of mpParties) {
+    const q = norm(name);
+    if (name.length > 60) { if (new RegExp(`(^| )${p}( |$)`).test(q) && p.length > 3) coalition = true; continue; }   // coalition ballot
+    if (q === p || (p.endsWith(" " + q) && q.split(" ").length > 1) || (q.endsWith(" " + p) && p.split(" ").length > 1)) n += c;
+  }
+  return { n, coalition };
 };
-const rows = [...byParty.entries()].map(([party, ys]) => ({ party, ys, seats: seats(party), latest: Math.max(...ys.keys()) }))
-  .sort((a, b) => b.seats - a.seats || b.latest - a.latest || a.party.localeCompare(b.party, "sk"));
-const inParl = rows.filter((r) => r.seats > 0);
+const rows = [...byParty.entries()].map(([party, ys]) => { const st = seats(party); return { party, ys, seats: st.n, coalition: st.coalition, latest: Math.max(...ys.keys()) }; })
+  .sort((a, b) => b.seats - a.seats || Number(b.coalition) - Number(a.coalition) || b.latest - a.latest || a.party.localeCompare(b.party, "sk"));
+const inParl = rows.filter((r) => r.seats > 0 || r.coalition);
 const missing = years[0] ? inParl.filter((r) => !r.ys.has(years[0])).length : 0;
 ---
 <Base title="Financovanie politických strán" description="Výročné správy politických strán a hnutí: príjmy, dary, pôžičky a hospodárenie podľa Štátnej komisie pre voľby a kontrolu financovania politických strán.">
@@ -27,7 +33,7 @@ const missing = years[0] ? inParl.filter((r) => !r.ys.has(years[0])).length : 0;
   {rows.length === 0 ? <p class="empty">Zoznam výročných správ sa práve načítava.</p> : (<>
   <dl class="tiles" style="margin-top:1.25rem">
     <div class="tile accent"><dt>Strany so správou za {years[0]}</dt><dd>{partyReports.filter((r) => r.year === years[0]).length}</dd></div>
-    <div class="tile"><dt>Strany s poslancami v NR SR</dt><dd>{inParl.length}</dd></div>
+    <div class="tile"><dt>Strany dnešných poslancov</dt><dd>{inParl.length}</dd></div>
     <div class="tile"><dt>Z nich bez správy za {years[0]}</dt><dd>{missing}</dd></div>
     <div class="tile"><dt>Roky v prehľade</dt><dd>{years.length}</dd></div>
   </dl>
@@ -36,8 +42,8 @@ const missing = years[0] ? inParl.filter((r) => !r.ys.has(years[0])).length : 0;
       <thead><tr><th>Strana</th>{years.map((y) => <th>{y}</th>)}</tr></thead>
       <tbody>
         {rows.map((r, i) => (
-          <tr class:list={{ parl: r.seats > 0, sep: i === inParl.length && inParl.length > 0 }}>
-            <th>{r.party}{r.seats > 0 && <small>{r.seats} {plural(r.seats, "poslanec", "poslanci", "poslancov")} zvolených za stranu</small>}</th>
+          <tr class:list={{ parl: r.seats > 0 || r.coalition, sep: i === inParl.length && inParl.length > 0 }}>
+            <th>{r.party}{r.seats > 0 && <small>{r.seats} {plural(r.seats, "dnešný poslanec zvolený", "dnešní poslanci zvolení", "dnešných poslancov zvolených")} za stranu</small>}{r.seats === 0 && r.coalition && <small>na kandidátke koalície s dnešnými poslancami</small>}</th>
             {years.map((y) => { const x = r.ys.get(y); return <td>{x ? <a href={x.url} rel="noopener" title={x.note ?? undefined}>PDF{x.size && <small> {x.size}</small>}</a> : <span class="muted">–</span>}</td>; })}
           </tr>
         ))}
