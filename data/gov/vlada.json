@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T03:19:46+00:00",
+ "at": "2026-12-13T20:26:28+00:00",
  "meetings": [
   {
    "id": "1491",
@@ -76,7 +76,7 @@
     }
    ],
    "resolutions": [],
-   "at": "2026-12-13T03:12:31+00:00"
+   "at": "2026-12-13T20:25:37+00:00"
   },
   {
    "id": "1490",
@@ -125,7 +125,7 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23415/1"
     }
    ],
-   "at": "2026-12-13T03:12:36+00:00"
+   "at": "2026-12-13T20:25:40+00:00"
   },
   {
    "id": "1489",
@@ -602,7 +602,7 @@
      "url": null
     }
    ],
-   "at": "2026-12-13T03:13:49+00:00"
+   "at": "2026-12-13T20:25:46+00:00"
   },
   {
    "id": "1488",
@@ -716,7 +716,7 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23392/1"
     }
    ],
-   "at": "2026-12-13T03:14:00+00:00"
+   "at": "2026-12-13T20:25:49+00:00"
   },
   {
    "id": "1486",
@@ -1039,7 +1039,7 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23382/1"
     }
    ],
-   "at": "2026-12-13T03:14:28+00:00"
+   "at": "2026-12-13T20:25:53+00:00"
   },
   {
    "id": "1487",
@@ -1070,7 +1070,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23375/1"
     }
    ],
-   "at": "2026-12-13T03:14:32+00:00"
+   "at": "2026-12-13T03:14:32+00:00",
+   "final": true
   },
   {
    "id": "1485",
@@ -1679,7 +1680,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23365/1"
     }
    ],
-   "at": "2026-12-13T03:15:28+00:00"
+   "at": "2026-12-13T03:15:28+00:00",
+   "final": true
   },
   {
    "id": "1484",
@@ -2080,7 +2082,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23337/1"
     }
    ],
-   "at": "2026-12-13T03:16:04+00:00"
+   "at": "2026-12-13T03:16:04+00:00",
+   "final": true
   },
   {
    "id": "1483",
@@ -2163,7 +2166,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23328/1"
     }
    ],
-   "at": "2026-12-13T03:16:12+00:00"
+   "at": "2026-12-13T03:16:12+00:00",
+   "final": true
   },
   {
    "id": "1481",
@@ -2707,7 +2711,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23317/1"
     }
    ],
-   "at": "2026-12-13T03:17:03+00:00"
+   "at": "2026-12-13T03:17:03+00:00",
+   "final": true
   },
   {
    "id": "1482",
@@ -2908,7 +2913,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23289/1"
     }
    ],
-   "at": "2026-12-13T03:17:20+00:00"
+   "at": "2026-12-13T03:17:20+00:00",
+   "final": true
   },
   {
    "id": "1480",
@@ -3174,7 +3180,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23280/1"
     }
    ],
-   "at": "2026-12-13T03:17:42+00:00"
+   "at": "2026-12-13T03:17:42+00:00",
+   "final": true
   },
   {
    "id": "1479",
@@ -3448,7 +3455,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23272/1"
     }
    ],
-   "at": "2026-12-13T03:18:05+00:00"
+   "at": "2026-12-13T03:18:05+00:00",
+   "final": true
   },
   {
    "id": "1478",
@@ -3582,7 +3590,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23264/1"
     }
    ],
-   "at": "2026-12-13T03:18:16+00:00"
+   "at": "2026-12-13T03:18:16+00:00",
+   "final": true
   },
   {
    "id": "1477",
@@ -3879,7 +3888,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23254/1"
     }
    ],
-   "at": "2026-12-13T03:18:42+00:00"
+   "at": "2026-12-13T03:18:42+00:00",
+   "final": true
   },
   {
    "id": "1476",
@@ -4018,7 +4028,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23244/1"
     }
    ],
-   "at": "2026-12-13T03:18:53+00:00"
+   "at": "2026-12-13T03:18:53+00:00",
+   "final": true
   },
   {
    "id": "1475",
@@ -4067,7 +4078,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23271/1"
     }
    ],
-   "at": "2026-12-13T03:18:58+00:00"
+   "at": "2026-12-13T03:18:58+00:00",
+   "final": true
   },
   {
    "id": "1474",
@@ -4147,7 +4159,8 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23239/1"
     }
    ],
-   "at": "2026-12-13T03:19:05+00:00"
+   "at": "2026-12-13T03:19:05+00:00",
+   "final": true
   },
   {
    "id": "1473",
@@ -4858,7 +4871,422 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23229/1"
     }
    ],
-   "at": "2026-12-13T03:19:46+00:00"
+   "at": "2026-12-13T03:19:46+00:00",
+   "final": true
+  },
+  {
+   "id": "1472",
+   "number": "150",
+   "name": "schôdza vlády Slovenskej republiky",
+   "date": "2026-08-19",
+   "url": "https://rokovania.gov.sk/RVL/Negotiation/1472",
+   "state": "Ukončené",
+   "items": [
+    {
+     "n": "1",
+     "title": "Návrh na organizačné zabezpečenie podujatia pre verejnosť INTERNATIONAL MILITARY AIR DAYS – IMAD 2026 a Oslavy Dňa Ozbrojených síl SR",
+     "material": "32100",
+     "url": "https://rokovania.gov.sk/RVL/Material/32100/1",
+     "number": "UV-21995/2026",
+     "submitter": "podpredseda vlády a minister obrany",
+     "informative": false,
+     "deptNumber": "KaMO-14/2026-33",
+     "type": "Ostatné materiály",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "2",
+     "title": "Aktualizácia Akčného plánu transformácie uhoľného regiónu horná Nitra - návrh",
+     "material": "32028",
+     "url": "https://rokovania.gov.sk/RVL/Material/32028/1",
+     "number": "UV-17884/2026",
+     "submitter": "minister investícií, regionálneho rozvoja a informatizácie",
+     "informative": false,
+     "deptNumber": "018881/2026/oSST",
+     "type": "Ostatné materiály",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "3",
+     "title": "Návrh na zmenu člena Rady vlády Slovenskej republiky pre prevenciu kriminality",
+     "material": "32091",
+     "url": "https://rokovania.gov.sk/RVL/Material/32091/1",
+     "number": "UV-21695/2026",
+     "submitter": "minister vnútra a predseda Rady vlády SR pre prevenciu kriminality",
+     "informative": false,
+     "deptNumber": "KM-OPVA-2026/004319",
+     "type": "Personálny návrh",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "4",
+     "title": "Návrh Koncepcie činnosti Centra právnej pomoci na roky 2026 -2028",
+     "material": "32101",
+     "url": "https://rokovania.gov.sk/RVL/Material/32101/1",
+     "number": "UV-22013/2026",
+     "submitter": "minister spravodlivosti",
+     "informative": false,
+     "deptNumber": "S-MSSR-005740/2026",
+     "type": "Ostatné materiály",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "5",
+     "title": "Návrh rozšírenia ústavnej zdravotnej starostlivosti v rámci rozšíreného lôžkového fondu o lôžka v odbore fyziatria, balneológia a liečebná rehabilitácia pre potreby Ministerstva obrany Slovenskej republiky a Ministerstva vnútra Slovenskej republiky",
+     "material": "32104",
+     "url": "https://rokovania.gov.sk/RVL/Material/32104/1",
+     "number": "UV-22070/2026",
+     "submitter": "minister zdravotníctva",
+     "informative": false,
+     "deptNumber": "S14260-2026-OKR-003",
+     "type": "Ostatné materiály",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "6",
+     "title": "Návrh účasti delegácie Slovenskej republiky na 70. zasadnutí Generálnej konferencie Medzinárodnej agentúry pre atómovú energiu (MAAE) vo Viedni konanej v dňoch 14. – 18. septembra 2026 a na výkon funkcie guvernéra v Rade guvernérov MAAE",
+     "material": "32099",
+     "url": "https://rokovania.gov.sk/RVL/Material/32099/1",
+     "number": "UV-22077/2026",
+     "submitter": "predsedníčka Úradu jadrového dozoru SR",
+     "informative": false,
+     "deptNumber": "UJD SR 2250-2026 (Číslo: 3571/2026)",
+     "type": "Ostatné materiály",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "7",
+     "title": "Návrh na poverenie vyjednávačov a signatárov Kolektívnej zmluvy vyššieho stupňa v štátnej službe na rok 2027",
+     "material": "32107",
+     "url": "https://rokovania.gov.sk/RVL/Material/32107/1",
+     "number": "UV-22185/2026",
+     "submitter": "vedúci Úradu vlády SR",
+     "informative": false,
+     "deptNumber": "21665-5249/2026/SŠSVS",
+     "type": "Ostatné materiály",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "8",
+     "title": "Návrh na poverenie vyjednávačov a signatárov Kolektívnej zmluvy vyššieho stupňa pre zamestnávateľov, ktorí pri odmeňovaní postupujú podľa zákona č. 553/2003 Z. z. o odmeňovaní niektorých zamestnancov pri výkone práce vo verejnom záujme a o zmene a doplnení niektorých zákonov v znení neskorších predpisov na rok 2027",
+     "material": "32106",
+     "url": "https://rokovania.gov.sk/RVL/Material/32106/1",
+     "number": "UV-22184/2026",
+     "submitter": "vedúci Úradu vlády SR",
+     "informative": false,
+     "deptNumber": "21666-5249/2026/SŠSVS",
+     "type": "Ostatné materiály",
+     "resolution": "316/2026",
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23182/1"
+    },
+    {
+     "n": "9",
+     "title": "Návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov – nové znenie",
+     "material": "32115",
+     "url": "https://rokovania.gov.sk/RVL/Material/32115/1",
+     "number": "UV-22548/2026",
+     "submitter": "minister spravodlivosti",
+     "informative": false,
+     "deptNumber": "S-MSSR-005536/2025",
+     "type": "Ústavný zákon",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "10",
+     "title": "Návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti s ústavnými zmenami",
+     "material": "32116",
+     "url": "https://rokovania.gov.sk/RVL/Material/32116/1",
+     "number": "UV-22549/2026",
+     "submitter": "minister spravodlivosti",
+     "informative": false,
+     "deptNumber": "S-MSSR-000691/2026",
+     "type": "Zákon",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "11",
+     "title": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 757/2004 Z. z. o súdoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony – nové znenie",
+     "material": "32114",
+     "url": "https://rokovania.gov.sk/RVL/Material/32114/1",
+     "number": "UV-22546/2026",
+     "submitter": "minister spravodlivosti",
+     "informative": false,
+     "deptNumber": "S-MSSR-007083/2024",
+     "type": "Zákon",
+     "resolution": "317/2026",
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23183/1"
+    },
+    {
+     "n": "12",
+     "title": "Návrh zákona o justičných čakateľoch a o zmene a doplnení niektorých zákonov – nové znenie",
+     "material": "32113",
+     "url": "https://rokovania.gov.sk/RVL/Material/32113/1",
+     "number": "UV-22545/2026",
+     "submitter": "minister spravodlivosti",
+     "informative": false,
+     "deptNumber": "S-MSSR-009226/2025",
+     "type": "Zákon",
+     "resolution": "318/2026",
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23184/1"
+    },
+    {
+     "n": "13",
+     "title": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony – nové znenie",
+     "material": "32119",
+     "url": "https://rokovania.gov.sk/RVL/Material/32119/1",
+     "number": "UV-22544/2026",
+     "submitter": "minister spravodlivosti",
+     "informative": false,
+     "deptNumber": "S-MSSR-002492/2026",
+     "type": "Zákon",
+     "resolution": "319/2026",
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23185/1"
+    },
+    {
+     "n": "14",
+     "title": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 507/2023 Z. z. o dorovnávacej dani na zabezpečenie minimálnej úrovne zdanenia nadnárodných skupín podnikov a veľkých vnútroštátnych skupín a o doplnení zákona č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov v znení neskorších predpisov - nové znenie",
+     "material": "32111",
+     "url": "https://rokovania.gov.sk/RVL/Material/32111/1",
+     "number": "UV-22489/2026",
+     "submitter": "minister financií",
+     "informative": false,
+     "deptNumber": "MF/007262/2026-724",
+     "type": "Zákon",
+     "resolution": "320/2026",
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23186/1"
+    },
+    {
+     "n": "15",
+     "title": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 81/2025 Z. z., ktorým sa zabezpečuje vykonávanie niektorých opatrení Európskej únie na zmiernenie globálneho odlesňovania a ktorým sa menia a dopĺňajú niektoré zákony v znení zákona č. 416/2025 Z. z.",
+     "material": "32118",
+     "url": "https://rokovania.gov.sk/RVL/Material/32118/1",
+     "number": "UV-22541/2026",
+     "submitter": "minister pôdohospodárstva a rozvoja vidieka",
+     "informative": false,
+     "deptNumber": "6823/2026-410",
+     "type": "Zákon",
+     "resolution": "321/2026",
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23187/1"
+    },
+    {
+     "n": "16",
+     "title": "Návrh nariadenia vlády Slovenskej republiky o poskytnutí podpory v sektoroch mlieka a bravčového mäsa",
+     "material": "32117",
+     "url": "https://rokovania.gov.sk/RVL/Material/32117/1",
+     "number": "UV-22542/2026",
+     "submitter": "minister pôdohospodárstva a rozvoja vidieka",
+     "informative": false,
+     "deptNumber": "6777/2026-410",
+     "type": "Nariadenie vlády SR",
+     "resolution": "322/2026",
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23188/1"
+    },
+    {
+     "n": "17",
+     "title": "Návrh na vymenovanie námestníka generálneho riaditeľa Slovenského pozemkového fondu",
+     "material": "32120",
+     "url": "https://rokovania.gov.sk/RVL/Material/32120/1",
+     "number": "UV-22456/2026",
+     "submitter": "minister pôdohospodárstva a rozvoja vidieka",
+     "informative": false,
+     "deptNumber": "16506/2026, 7790/2026-210",
+     "type": "Personálny návrh",
+     "resolution": "323/2026",
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23189/1"
+    },
+    {
+     "n": "18",
+     "title": "Správa o pokroku v implementácii Plánu obnovy a odolnosti Slovenskej republiky – aktualizácia k 31. 07. 2026",
+     "material": "32087",
+     "url": "https://rokovania.gov.sk/RVL/Material/32087/1",
+     "number": "UV-21917/2026",
+     "submitter": "minister školstva, výskumu, vývoja a mládeže poverený výkonom funkcie podpredsedu vlády SR pre Plán obnovy  a znalostnú ekonomiku",
+     "informative": false,
+     "deptNumber": "29/2026/SPO",
+     "type": "Ostatné materiály",
+     "resolution": "324/2026",
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23190/1"
+    },
+    {
+     "n": "19",
+     "title": "Návrh na zmenu a doplnenie uznesenia vlády Slovenskej republiky č. 72 z 25. februára 2026 k návrhu na určenie investičného projektu \"Obnova Ústredného portálu verejnej správy slovensko.sk\" za strategickú investíciu",
+     "material": "32080",
+     "url": "https://rokovania.gov.sk/RVL/Material/32080/1",
+     "number": "UV-20212/2026",
+     "submitter": "minister investícií, regionálneho rozvoja a informatizácie",
+     "informative": false,
+     "deptNumber": "036636/2026-MIRRI-L",
+     "type": "Ostatné materiály",
+     "resolution": "325/2026",
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23191/1"
+    },
+    {
+     "n": "a",
+     "title": "Zabezpečenie európskych grantov a záruk zo zdrojov Investičného rámca pre Ukrajinu",
+     "material": "32105",
+     "url": "https://rokovania.gov.sk/RVL/Material/32105/1",
+     "number": "UV-22177/2026",
+     "submitter": "minister školstva, výskumu, vývoja a mládeže poverený výkonom funkcie podpredsedu vlády SR pre Plán obnovy  a znalostnú ekonomiku",
+     "informative": true,
+     "deptNumber": "4476/909/2026/SESI",
+     "type": "Ostatné materiály",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "b",
+     "title": "Informácia o priebežnom plnení úloh vyplývajúcich z Národného Akčného radónového plánu Slovenskej republiky 2022 – 2026 za rok 2025",
+     "material": "32076",
+     "url": "https://rokovania.gov.sk/RVL/Material/32076/1",
+     "number": "UV-18378/2026",
+     "submitter": "minister zdravotníctva",
+     "informative": true,
+     "deptNumber": "ÚVZSR/ORO/10073/35171/2026",
+     "type": "Informatívny materiál",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "c",
+     "title": "Informácia o plnení Dlhodobého plánu pre adresovanie výziev v cestnej doprave a inteligentnej mobilite na roky 2021 – 2030 a Akčného plánu pre adresovanie výziev v cestnej doprave a inteligentnej mobilite na roky 2021 – 2025",
+     "material": "32075",
+     "url": "https://rokovania.gov.sk/RVL/Material/32075/1",
+     "number": "UV-18352/2026",
+     "submitter": "minister dopravy",
+     "informative": true,
+     "deptNumber": "08525/2026/SCDPK/65179-M",
+     "type": "Informatívny materiál",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "d",
+     "title": "Informácia o priebehu a výsledkoch Desiatej konferencie ministrov FOREST EUROPE (2. a 3. jún 2026, Štokholm, Švédsko)",
+     "material": "32089",
+     "url": "https://rokovania.gov.sk/RVL/Material/32089/1",
+     "number": "UV-21567/2026",
+     "submitter": "minister pôdohospodárstva a rozvoja vidieka",
+     "informative": true,
+     "deptNumber": "7497/2026-710",
+     "type": "Informatívny materiál",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "e",
+     "title": "Správa z kontrolnej činnosti vykonanej Úradom vlády SR v 1. polroku 2026",
+     "material": "32082",
+     "url": "https://rokovania.gov.sk/RVL/Material/32082/1",
+     "number": "UV-20433/2026",
+     "submitter": "vedúci Úradu vlády SR",
+     "informative": true,
+     "deptNumber": "5130-18930/2026/OK",
+     "type": "Informatívny materiál",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "f",
+     "title": "Informácia o zámere uzatvárania zmlúv o poskytovaní finančných prostriedkov mimovládnym neziskovým organizáciám",
+     "material": "32109",
+     "url": "https://rokovania.gov.sk/RVL/Material/32109/1",
+     "number": "UV-22375/2026",
+     "submitter": "ministerka kultúry",
+     "informative": true,
+     "deptNumber": "MK–6565/2026-110/14738",
+     "type": "Informatívny materiál",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "g",
+     "title": "Informácia o poskytovaní finančných prostriedkov mimovládnym neziskovým organizáciám",
+     "material": "32108",
+     "url": "https://rokovania.gov.sk/RVL/Material/32108/1",
+     "number": "UV-22356/2026",
+     "submitter": "minister investícií, regionálneho rozvoja a informatizácie",
+     "informative": true,
+     "deptNumber": "074982/2026/RSP",
+     "type": "Informatívny materiál",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "h",
+     "title": "Informácia o zámere uzatvárania zmlúv o poskytnutí finančných prostriedkov mimovládnym neziskovým organizáciám v pôsobnosti Ministerstva školstva, výskumu, vývoja a mládeže SR",
+     "material": "32112",
+     "url": "https://rokovania.gov.sk/RVL/Material/32112/1",
+     "number": "UV-22533/2026",
+     "submitter": "minister školstva, výskumu, vývoja a mládeže",
+     "informative": true,
+     "deptNumber": "2026/5425:14-A2702",
+     "type": "Informatívny materiál",
+     "resolution": null,
+     "resolutionUrl": null
+    }
+   ],
+   "resolutions": [
+    {
+     "number": "325/2026",
+     "title": "k návrhu na zmenu a doplnenie uznesenia vlády Slovenskej republiky č. 72 z 25. februára 2026 k návrhu na určenie investičného projektu „Obnova Ústredného portálu verejnej správy slovensko.sk“ za strategickú investíciu",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23191/1"
+    },
+    {
+     "number": "324/2026",
+     "title": "k Správe o pokroku v implementácii Plánu obnovy a odolnosti Slovenskej republiky – aktualizácia k 31. 7. 2026",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23190/1"
+    },
+    {
+     "number": "323/2026",
+     "title": "k návrhu na vymenovanie námestníka generálneho riaditeľa Slovenského pozemkového fondu",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23189/1"
+    },
+    {
+     "number": "322/2026",
+     "title": "k návrhu nariadenia vlády Slovenskej republiky o poskytnutí podpory v sektoroch mlieka a bravčového mäsa",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23188/1"
+    },
+    {
+     "number": "321/2026",
+     "title": "k návrhu zákona, ktorým sa mení a dopĺňa zákon č. 81/2025 Z. z., ktorým sa zabezpečuje vykonávanie niektorých opatrení Európskej únie na zmiernenie globálneho odlesňovania a ktorým sa menia a dopĺňajú niektoré zákony v znení zákona č. 416/2025 Z. z.",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23187/1"
+    },
+    {
+     "number": "320/2026",
+     "title": "k návrhu zákona, ktorým sa mení a dopĺňa zákon č. 507/2023 Z. z. o dorovnávacej dani na zabezpečenie minimálnej úrovne zdanenia nadnárodných skupín podnikov a veľkých vnútroštátnych skupín a o doplnení zákona č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov v znení neskorších predpisov",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23186/1"
+    },
+    {
+     "number": "319/2026",
+     "title": "k návrhu zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23185/1"
+    },
+    {
+     "number": "318/2026",
+     "title": "k návrhu zákona o justičných čakateľoch a o zmene a doplnení niektorých zákonov",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23184/1"
+    },
+    {
+     "number": "317/2026",
+     "title": "k návrhu zákona, ktorým sa mení a dopĺňa zákon č. 757/2004 Z. z. o súdoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23183/1"
+    },
+    {
+     "number": "316/2026",
+     "title": "k návrhu na poverenie vyjednávačov a signatárov Kolektívnej zmluvy vyššieho stupňa pre zamestnávateľov, ktorí pri odmeňovaní postupujú podľa zákona č. 553/2003 Z. z. o odmeňovaní niektorých zamestnancov pri výkone práce vo verejnom záujme a o zmene a doplnení niektorých zákonov v znení neskorších predpisov na rok 2027",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23182/1"
+    }
+   ],
+   "at": "2026-12-13T20:26:28+00:00"
   }
  ]
 }

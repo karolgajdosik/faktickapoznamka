@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-13": 22
+"2026-12-13": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1563,6 +1563,54 @@
 },
 "20261124160310-plavakova-lucia": {
 "s": "Rečníčka kritizuje návrh zákona a pýta sa, ako sa budú zohľadňovať rodové aspekty radikalizácie a extrémizmu v praxi. Navrhuje, aby sa zohľadnili návrhy na posilnenie ochrany detí pred násilím a nenávisťou, ktoré boli predstavené v tlačovke. Pýta sa tiež, ako sa bude nový systém prevencie radikalizácie vyvíjať a či bude zohľadňovať rodové aspekty a nenávistné faktory.",
+"at": "2026-12-13"
+},
+"20261124155639-dej-david": {
+"s": "Rečník tvrdí, že mladí ľudia sa radikalizujú a čelia rôznym prekážkam, a navrhuje, aby štát robil niečo pre ich podporu. Rečník kritizuje súčasnú situáciu a pýta sa, ako by sa dalo riešiť to, aby deti a mládež boli chránené a cítili sa bezpečne.",
+"at": "2026-12-13"
+},
+"20261124155300-sabo-michal": {
+"s": "Rečník kritizuje stav, keď samosprávy suplujú štát a musia sa zapájať do činností, ktoré by mal zaisťovať štát. Navrhuje, aby sa štát viac angažoval v zabezpečovaní financovania mimovládnych organizácií, ktoré musia zbierať peniaze od ľudí na svoju činnosť. Rečník tiež pýta sa, prečo niektorí koaliční poslanci útočia na mimovládne organizácie, ktoré sa snažia pomáhať.",
+"at": "2026-12-13"
+},
+"20261124154240-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že deradikalizačný zákon bol vylepšený vďaka pozmeňujúcim návrhov, a preto by ho bola ochotná podporiť. Navrhuje, aby sa pri riešení radikalizácie nepristupovalo iba cez trestnoprávnu rovinu, ale aby sa pracovalo s mladými ľuďmi a poskytla im podpora, aby sa predišlo násiliu.",
+"at": "2026-12-13"
+},
+"20261124153319-gregorova-greta": {
+"s": "Rečníčka tvrdí, že koordinovaný systém ochrany pred radikalizáciou je krok, ktorý Slovensku dlho chýbal, a navrhuje, aby sa venoval prevencii a podpore organizácií, ktoré pracujú s mládežou. Kritizuje, že práca s mládežou na Slovensku je chronicky podfinancovaná a že štát nevidí mladého človeka, kým nie je neskoro. Pýta sa, ako môže strana, ktorá je súčasťou koalície, ktorá neraz používá agresívny jazyk, bojovať proti radikalizácii.",
+"at": "2026-12-13"
+},
+"20261124153047-puskarova-paula": {
+"s": "Rečníčka tvrdí, že čakanie na európske stanovisko nie je zmysluplné, pretože európsky konsenzus sa bude tvoriť veľmi dlho. Navrhuje, aby sa už teraz začalo s riešeniami, ktoré chránia deti pred škodlivým obsahom na internete, pretože systémové riešeniami sa nedá ovládať všetok škodlivý obsah. Kritizuje fakt, že členské krajiny a technologické firmy majú rozdielne názory na túto otázku.",
+"at": "2026-12-13"
+},
+"20261124152853-sabo-michal": {
+"s": "Rečník kritizuje vládu za nedostatok podpory v oblasti práce s mládežou. Navrhuje, aby sa do systému dostali odborne pripravení ľudia a aby sa zlepšila spolupráca medzi inštitúciami. Pýta sa, prečo vláda nevyužila možnosť dofinancovať projekt na posilnenie personálnych kapacít.",
+"at": "2026-12-13"
+},
+"20261124151249-drucker-tomas": {
+"s": "Rečník tvrdí, že návrh regulácie sociálnych sietí bol navrhnutý na vypustenie z dôvodu notifikácie. Navrhuje, aby sa zákon o deradikalizácii stal účinným okamžite, pretože inštitúcie na Slovensku potrebujú spolupracovať čo najskôr. Kritizuje pomalý legislatívny proces Európskej komisie a pýta sa, kedy môžeme očakávať novú legislatívu.",
+"at": "2026-12-13"
+},
+"20261124150016-jaurova-zora": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý sa týka zákazu sociálnych sietí pre deti do 16 rokov, a navrhuje, aby bol vyškrtnutý z legislatívy. Tvrdí, že Slovensko nemá notifikáciu z Európskej komisie na zaradenie týchto paragrafov do legislatívy a že ich účinnosť by bola až od roku 2028. Pýta sa, prečo ministerstvo chce riskovať rozpor s európskym právom a navrhuje, aby sa venovalo tejto téme v širšom kontexte, ako je len nejaká veková hranica.",
+"at": "2026-12-13"
+},
+"20261124145306-horecky-jan": {
+"s": "Rečník tvrdí, že je potrebné sa zamerať na procesnú a metodickú stránku zákona. Navrhuje, aby sa podporil pozmeňujúci návrh, ktorý bol prednesený, a pýta sa, či je možné zabezpečiť, aby aplikácia zákona bola v najlepšom záujme detí.",
+"at": "2026-12-13"
+},
+"20261124143441-bihariova-irena": {
+"s": "Rečníčka tvrdí, že zákon je dôležitý a potrebný, ale navrhuje jeho vylepšenie pomocou pozmeňujúcich návrhov. Kritizuje pôvodnú verziu zákona, ktorá podľa nej môže mať riziko neprechodu testom ústavnosti, a navrhuje pridanie osobitného ustanovenia, ktoré upravuje proces posudzovania rizika a pripravovania deradikalizačných opatrení. Pýta sa, či je možné nájsť balans medzi poistením testu ústavnosti a nesformalizovaním konania aktérov.",
+"at": "2026-12-13"
+},
+"20261124141345-horecky-jan": {
+"s": "Rečník tvrdí, že návrh zákona o deradikalizácii je potrebný nástroj na pomoc mladým ľuďom v riziku a navrhuje, aby sa preventívne a osvetové aktivity aplikovali nie len na individuálne osoby, ale aj na skupiny, v ktorých sa tieto osoby nachádzajú. Rečník kritizuje pôvodný návrh zákona za to, že sa sústreďuje len na individuálne osoby a navrhuje doplnenie zákona o možnosť aplikovať preventívne a osvetové aktivity na celú skupinu.",
+"at": "2026-12-13"
+},
+"20261124140957-vlcek-erik": {
+"s": "Rečník podáva spoločnú správu výborov Národnej rady Slovenskej republiky o výsledku prerokovania vládneho návrhu zákona o integrovanom systéme ochrany pred radikalizáciou a mobilizáciou k násiliu. Navrhuje, aby Národná rada schválila vládny návrh zákona v znení pozmeňujúcich a doplňujúcich návrhov uvedených v spoločnej správe.",
 "at": "2026-12-13"
 }
 }
