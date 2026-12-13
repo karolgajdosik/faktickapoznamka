@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Pravidlá automatického zlučovania
+        run: python3 .github/automatizacia/test_zlucovanie.py
       - name: Testy scrapera
         run: |
           pip install -q beautifulsoup4 lxml pypdf requests
