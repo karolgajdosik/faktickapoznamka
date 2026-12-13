@@ -1,0 +1,28 @@
+- sl_mpk_latest: HTTP 200 application/json 6142 B -> https://api-gateway.slov-lex.sk/external/elegislativa/legislativne-materialy/MPK/latest
+- sl_mpk_latest50: HTTP 200 application/json 6142 B -> https://api-gateway.slov-lex.sk/external/elegislativa/legislativne-materialy/MPK/latest?limit=50&size=50
+- sl_detail_internal: HTTP 200 application/json 3487 B -> https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/LP/2026/694
+- sl_detail_external: HTTP 200 application/json 2842 B -> https://api-gateway.slov-lex.sk/external/elegislativa/legislativne-materialy/LP/2026/694
+- rk_neg: HTTP 200 text/html; charset=utf-8 18471 B -> https://rokovania.gov.sk/RVL/Negotiation/1491
+- rk_neg_f0: HTTP 200 text/html; charset=utf-8 19455 B -> https://rokovania.gov.sk/RVL/Material/32474/1
+- rk_neg_f1: HTTP 200 text/html; charset=utf-8 20292 B -> https://rokovania.gov.sk/RVL/Material/32477/1
+- rk_res: HTTP 200 text/html; charset=utf-8 89237 B -> https://rokovania.gov.sk/RVL/Resolution?NegotiationID=1491
+- rk_neg_p2: HTTP 200 text/html; charset=utf-8 20027 B -> https://rokovania.gov.sk/RVL/Negotiation?page=2
+- crz_s1: HTTP 200 text/html; charset=UTF-8 49037 B -> https://www.crz.gov.sk/2171273-sk/centralny-register-zmluv/?art_ico=31322832&ID=2171273&frm_id_frm_filter_3=1&odoslat=Vyh%C4%BEada%C5%A5
+- crz_s1_f0: HTTP 200 text/html; charset=UTF-8 37269 B -> https://www.crz.gov.sk/zmluva/13092564/
+- crz_s2: HTTP 200 text/html; charset=UTF-8 30467 B -> https://www.crz.gov.sk/zmluvy/?art_ico=31322832
+- rpvs_kuv_vc: HTTP 400 application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8 2041 B -> https://rpvs.gov.sk/opendatav2/KonecniUzivateliaVyhod?$filter=JeVerejnyCinitel%20eq%20true&$expand=Partner($expand=PartneriVerejnehoSektora)
+- rpvs_kuv_name: HTTP 400 application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8 2041 B -> https://rpvs.gov.sk/opendatav2/KonecniUzivateliaVyhod?$filter=Priezvisko%20eq%20%27Matovi%C4%8D%27&$expand=Partner($expand=PartneriVerejnehoSektora)
+- rpvs_vf_name: HTTP 400 application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8 2041 B -> https://rpvs.gov.sk/opendatav2/VerejniFunkcionari?$filter=Priezvisko%20eq%20%27Matovi%C4%8D%27&$expand=Partner($expand=PartneriVerejnehoSektora)
+- rpvs_pvs_ico: HTTP 400 application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8 2041 B -> https://rpvs.gov.sk/opendatav2/PartneriVerejnehoSektora?$filter=Ico%20eq%20%2731322832%27&$expand=Partner($expand=KonecniUzivateliaVyhod)
+- rpo_1: HTTP 503 text/html 592 B -> https://api.statistics.sk/rpo/v1/search?fullName=Slovnaft&onlyActive=true
+- rpo_2: HTTP 503 text/html 592 B -> https://api.statistics.sk/rpo/v1/search?identifier=31322832
+- minv_komisia: HTTP 200 text/html; charset=UTF-8 52143 B -> https://www.minv.sk/?uvod-komisia-pre-volby
+- minv_komisia_f0: HTTP 200 text/html; charset=UTF-8 50435 B -> https://www.minv.sk/?informacie-komisia-pre-volby&sprava=dna-24-juna-2026-sa-zacala-volebna-kampan-pre-volby-do-organov-samospravy-obci-a-pre-volby-do-organov-samospravnych-krajov-ktore-sa-vykonaju-24-oktobra-2026
+- minv_komisia_f1: HTTP 200 text/html; charset=UTF-8 51413 B -> https://www.minv.sk/?samospravne-volby-2026-tlacove-spravy
+- minv_komisia_f2: HTTP 200 text/html; charset=UTF-8 46501 B -> https://www.minv.sk/?samospravne-volby-2026-tlacove-spravy&sprava=dna-24-juna-2026-sa-zacala-volebna-kampan-pre-volby-do-organov-samospravy-obci-a-pre-volby-do-organov-samospravnych-krajov-ktore-sa-vykonaju-24-oktobra-2026
+- minv_komisia_f3: HTTP 200 text/html; charset=UTF-8 48975 B -> https://www.minv.sk/?samospravne-volby-2026-tlacove-spravy&sprava=statna-komisia-potvrdila-vysledky-spojenych-samospravnych-volieb
+- minv_komisia_f4: HTTP 200 text/html 115395 B -> https://www.minv.sk/?sekcia-verejnej-spravy
+- minv_komisia_f5: HTTP 200 text/html; charset=UTF-8 97373 B -> https://www.minv.sk/?tlacove-spravy&sprava=call-centrum-mv-sr-informacny-kanal-na-komunikaciu-so-statnou-spravou-od-1-januara-2014
+- sl_list: https://www.slov-lex.sk/elegislativa/legislativne-procesy, 3 api calls
+- sl_detail: https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/694, 1 api calls
+- sl_detail_old: https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2025/500, 1 api calls
