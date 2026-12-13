@@ -1,0 +1,23 @@
+- sl_filter_all: HTTP 200 application/json 49980 B -> https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/filter?page=1&size=100&sortBy=MPK&sortDirection=DESC
+- sl_filter_mpk: HTTP 200 application/json 11461 B -> https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/filter?page=1&size=100&sortBy=MPK&sortDirection=DESC
+- sl_filter_p2: HTTP 200 application/json 51332 B -> https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/filter?page=2&size=100&sortBy=MPK&sortDirection=DESC
+- sl_x_pripomienky: HTTP 500  0 B -> https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/LP/2026/600/pripomienky
+- sl_x_pripomienky_statistika: HTTP 500  0 B -> https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/LP/2026/600/pripomienky/statistika
+- sl_x_hromadne-pripomienky: HTTP 500  0 B -> https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/LP/2026/600/hromadne-pripomienky
+- sl_x_dokumenty: HTTP 500  0 B -> https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/LP/2026/600/dokumenty
+- sl_x_sprievodne-dokumenty: HTTP 500  0 B -> https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/LP/2026/600/sprievodne-dokumenty
+- sl_x_historia: HTTP 500  0 B -> https://api-gateway.slov-lex.sk/internal/elegislativa/legislativne-materialy/LP/2026/600/historia
+- sl_ext_hist: HTTP 200 application/json 588 B -> https://api-gateway.slov-lex.sk/external/evidencna-aplikacia/legislativne-materialy/4d71a521-f988-4e3b-88ef-e34cc0fa99c0/historia
+- rpvs_kuv_name: HTTP 200 application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8 1304 B -> https://rpvs.gov.sk/opendatav2/KonecniUzivateliaVyhod?$filter=Priezvisko%20eq%20%27Matovi%C4%8D%27&$expand=Partner
+- rpvs_kuv_vc: HTTP 200 application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8 106 B -> https://rpvs.gov.sk/opendatav2/KonecniUzivateliaVyhod?$filter=JeVerejnyCinitel%20eq%20true%20and%20Priezvisko%20eq%20%27Kotl%C3%A1r%27&$expand=Partner
+- rpvs_partner: HTTP 200 application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8 949 B -> https://rpvs.gov.sk/opendatav2/Partneri(1)?$expand=PartneriVerejnehoSektora,KonecniUzivateliaVyhod
+- rpvs_vf: HTTP 200 application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8 102 B -> https://rpvs.gov.sk/opendatav2/VerejniFunkcionari?$filter=Priezvisko%20eq%20%27Matovi%C4%8D%27&$expand=Partner
+- minv_vs2024: HTTP 200 text/html; charset=UTF-8 54258 B -> https://www.minv.sk/?vyrocne-spravy-politickych-stran-a-politickych-hnuti-za-rok-2024
+- minv_vs2024_pdf0: HTTP 200 application/pdf 1041721 B -> https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/30_annual_report/ar2024/VS24r_APS.pdf
+- minv_vs2024_pdf1: HTTP 200 application/pdf 5115882 B -> https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/30_annual_report/ar2024/VS24r_KDH.pdf
+- minv_vs2025: HTTP 200 text/html; charset=UTF-8 53262 B -> https://www.minv.sk/?vyrocne-spravy-politickych-stran-a-politickych-hnuti-za-rok-2025
+- minv_vs2025_pdf0: HTTP 200 application/pdf 5115995 B -> https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/30_annual_report/ar2025/VS25_KDH_R.pdf
+- minv_vs2025_pdf1: HTTP 200 application/pdf 10436528 B -> https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/30_annual_report/ar2025/VS25r_PSS.pdf
+- crz_p2: HTTP 200 text/html; charset=UTF-8 46726 B -> https://www.crz.gov.sk/2171273-sk/centralny-register-zmluv/?art_ico=31322832&page=1
+- sl_list: 17 links, detail examples []
+- slovlex browser: ERROR TimeoutError('Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for get_by_text(re.compile(r"^Návrh")).first\n')
