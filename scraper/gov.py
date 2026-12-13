@@ -150,11 +150,11 @@ def rk_program(mid):
         a = fs.find("a", href=re.compile(r"/RVL/Material/\d+"))
         if not a: continue
         t = " ".join(a.get_text(" ", strip=True).split())
-        m = re.match(r"^([0-9]+|[a-z])\.\s*(.*)$", t)
+        m = re.match(r"^([0-9]+|[a-z]|[IVXLC]+)\.\s*(.*)$", t)
         info = {dt.get_text(strip=True).rstrip(":"): dd.get_text(" ", strip=True) for dt, dd in zip(fs.select("dt"), fs.select("dd"))}
         items.append({"n": m[1] if m else None, "title": m[2] if m else t, "material": re.search(r"/RVL/Material/(\d+)", a["href"])[1],
                       "url": urljoin(RK, a["href"]), "number": info.get("Číslo materiálu"), "submitter": info.get("Predkladateľ"),
-                      "informative": bool(m and m[1].isalpha())})
+                      "informative": bool(m and m[1].isalpha() and m[1].islower())})
     return {"state": state, "items": items}
 
 def rk_resolutions(mid):
@@ -175,14 +175,20 @@ def rk_material(mat):
     info = {dt.get_text(strip=True).rstrip(":"): dd.get_text(" ", strip=True) for dl in b.select("dl") for dt, dd in zip(dl.select("dt"), dl.select("dd"))}
     return {"dept": info.get("Rezort"), "deptNumber": info.get("Rezortné číslo"), "type": info.get("Typ materiálu"), "state": info.get("Stav materiálu")}
 
-def match_resolution(title, res):
-    """Resolutions are titled 'k návrhu zákona, ktorým…' or repeat the material title."""
-    t = norm(re.sub(r"^(vladny\s+)?navrh\s+", "", norm(title)))
+def _stems(t):
+    t = re.sub(r"^k\s+", "", norm(t))
+    return {w[:5] for w in re.findall(r"[a-z0-9]+", t) if len(w) > 3} - {"vlad", "navrh", "navrhu", "vladn"}
+def match_resolution(title, res, used=()):
+    """Resolutions are titled 'k návrhu zákona, ktorým…' / 'k Analýze …' (inflected) or repeat the material title:
+    compare word stems and take the best match above a threshold."""
+    a = _stems(title); best, score = None, 0.0
     for x in res:
-        rt = norm(re.sub(r"^k\s+(vladnemu\s+)?navrhu\s+", "", norm(x["title"])))
-        rt = re.sub(r"^(vladny\s+)?navrh\s+", "", rt)
-        if rt and t and (rt[:80] == t[:80]): return x
-    return None
+        if x["number"] in used: continue
+        b = _stems(x["title"])
+        if not a or not b: continue
+        j = len(a & b) / len(a | b)
+        if j > score: best, score = x, j
+    return best if score >= 0.6 else None
 
 def vlada(deadline):
     f = G / "vlada.json"; cur = rd(f, {"at": None, "meetings": []})
@@ -199,10 +205,11 @@ def vlada(deadline):
         prog = rk_program(m["id"])
         if not prog: continue
         res = rk_resolutions(m["id"])
-        items = []
+        items = []; used = set()
         for it in prog["items"]:
             if it["material"] not in mats and time.time() < deadline: mats[it["material"]] = rk_material(it["material"])
-            x = match_resolution(it["title"], res)
+            x = match_resolution(it["title"], res, used)
+            if x: used.add(x["number"])
             items.append({**it, **{k: v for k, v in mats.get(it["material"], {}).items() if k in ("deptNumber", "type")},
                           "resolution": x["number"] if x else None, "resolutionUrl": x["url"] if x else None})
         by[m["id"]] = {**m, "url": f"{RK}/RVL/Negotiation/{m['id']}", "state": prog["state"], "items": items,

@@ -15,7 +15,7 @@ Cloudflare Worker: statické súbory z dist/ + /api/live (čo sa práve rokuje, 
 |---|---|
 | `src/` | stránka (Astro, statický výstup) |
 | `data/` | dáta: `mps.json`, `meta.json`, `votes/<id>.json` |
-| `scraper/` | Python scraper nrsr.sk (`probe.py`, `parse.py`, `run.py`) |
+| `scraper/` | Python scraper nrsr.sk (`probe.py`, `parse.py`, `run.py`) a mimo parlamentu `gov.py`: Slov-Lex, rokovania vlády, RPVS + CRZ, výročné správy strán (do `data/gov/`) |
 | `worker/` | Cloudflare Worker |
 | `.github/workflows/` | `probe.yml` (ručne), `update.yml` (cron + deploy) |
 

@@ -1,0 +1,59 @@
+---
+// Party finance: annual reports filed with the State Commission for Elections and Control of Party Financing (minv.sk).
+import Base from "../layouts/Base.astro";
+import { mps, plural } from "../lib/data";
+import { partyReports, partiesAt, fmtDate } from "../lib/gov";
+
+const norm = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+const mpParties = new Map<string, number>();
+for (const m of mps) if (m.party) mpParties.set(m.party, (mpParties.get(m.party) ?? 0) + 1);
+const years = [...new Set(partyReports.map((r) => r.year))].sort((a, b) => b - a);
+const byParty = new Map<string, Map<number, (typeof partyReports)[number]>>();
+for (const r of partyReports) { const k = r.party; if (!byParty.has(k)) byParty.set(k, new Map()); byParty.get(k)!.set(r.year, r); }
+const seats = (party: string) => {
+  const p = norm(party); let n = 0;
+  for (const [name, c] of mpParties) { const q = norm(name); if (q === p || q.startsWith(p + " ") || p.startsWith(q + " ") || q.includes(p) && p.length > 6) n += c; }
+  return n;
+};
+const rows = [...byParty.entries()].map(([party, ys]) => ({ party, ys, seats: seats(party), latest: Math.max(...ys.keys()) }))
+  .sort((a, b) => b.seats - a.seats || b.latest - a.latest || a.party.localeCompare(b.party, "sk"));
+const inParl = rows.filter((r) => r.seats > 0);
+const missing = years[0] ? inParl.filter((r) => !r.ys.has(years[0])).length : 0;
+---
+<Base title="Financovanie politických strán" description="Výročné správy politických strán a hnutí: príjmy, dary, pôžičky a hospodárenie podľa Štátnej komisie pre voľby a kontrolu financovania politických strán.">
+  <h1>Financovanie politických strán</h1>
+  <p class="meta-line">Výročné správy, ktoré strany každý rok odovzdávajú <a href="https://www.minv.sk/?vyrocnespravyps" rel="noopener">Štátnej komisii pre voľby a kontrolu financovania politických strán</a>. Obsahujú účtovnú závierku, príjmy zo štátneho rozpočtu, dary, pôžičky a zoznam darcov.{partiesAt && ` Aktualizované ${fmtDate(partiesAt)}.`}</p>
+
+  {rows.length === 0 ? <p class="empty">Zoznam výročných správ sa práve načítava.</p> : (<>
+  <dl class="tiles" style="margin-top:1.25rem">
+    <div class="tile accent"><dt>Strany so správou za {years[0]}</dt><dd>{partyReports.filter((r) => r.year === years[0]).length}</dd></div>
+    <div class="tile"><dt>Strany s poslancami v NR SR</dt><dd>{inParl.length}</dd></div>
+    <div class="tile"><dt>Z nich bez správy za {years[0]}</dt><dd>{missing}</dd></div>
+    <div class="tile"><dt>Roky v prehľade</dt><dd>{years.length}</dd></div>
+  </dl>
+  <div class="st-wrap">
+    <table class="st">
+      <thead><tr><th>Strana</th>{years.map((y) => <th>{y}</th>)}</tr></thead>
+      <tbody>
+        {rows.map((r, i) => (
+          <tr class:list={{ parl: r.seats > 0, sep: i === inParl.length && inParl.length > 0 }}>
+            <th>{r.party}{r.seats > 0 && <small>{r.seats} {plural(r.seats, "poslanec", "poslanci", "poslancov")} zvolených za stranu</small>}</th>
+            {years.map((y) => { const x = r.ys.get(y); return <td>{x ? <a href={x.url} rel="noopener" title={x.note ?? undefined}>PDF{x.size && <small> {x.size}</small>}</a> : <span class="muted">–</span>}</td>; })}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Hore sú strany, za ktoré kandidovali dnešní poslanci (podľa údaja na nrsr.sk). Výročné správy sú skenované dokumenty, preto čísla z nich zatiaľ neprepisujeme a odkazujeme na originál. Strana podáva správu za predchádzajúci rok do 30. apríla.</p>
+  </>)}
+</Base>
+<style>
+  .st-wrap { overflow-x: auto; margin-top: 1.25rem; }
+  .st { border-collapse: collapse; width: 100%; font-size: var(--step--1); }
+  .st th, .st td { padding: .45rem .6rem; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  .st tbody th { white-space: normal; font-weight: 600; min-width: 14rem; }
+  .st tbody th small { display: block; color: var(--muted); font-weight: 400; font-size: var(--step--2); }
+  .st tr.parl th { font-weight: 800; }
+  .st tr.sep > * { border-top: 2px solid var(--line-2); }
+  .st td small { color: var(--muted); }
+</style>
