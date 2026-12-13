@@ -17,4 +17,4 @@ jobs:
       - name: Commit samples to this branch
         run: |
           git config user.name "faktickapoznamka-bot"; git config user.email "bot@faktickapoznamka.sk"
-          git add -f probe/ext && git commit -qm "probe: external samples" && git push -q
+          git add -f probe/ext probe/ext2 && git commit -qm "probe: external samples" && git push -q
