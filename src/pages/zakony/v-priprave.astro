@@ -30,7 +30,7 @@ const sections = [
     <div class="tile"><dt>Už v parlamente</dt><dd>{inNrsr.length}</dd></div>
   </dl>
 
-  <form class="fx" role="search" onsubmit="return false">
+  <form class="fx" role="search" id="dr-form">
     <label class="fx-search"><span class="sr-only">Hľadať</span>
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input id="q" type="search" placeholder="Hľadať: „daň“, „Trestný zákon“, LP/2026/…" autocomplete="off" /></label>
@@ -69,6 +69,7 @@ const sections = [
       li.hidden = (!!t && !li.dataset.q!.includes(t)) || (!!sub?.value && li.dataset.sub !== sub.value) || (!!laws?.checked && !li.dataset.law);
   };
   q?.addEventListener("input", apply); sub?.addEventListener("change", apply); laws?.addEventListener("change", apply);
+  document.getElementById("dr-form")?.addEventListener("submit", (e) => e.preventDefault());
 </script>
 <style>
   .dr-sec { margin-top: 2rem; }
