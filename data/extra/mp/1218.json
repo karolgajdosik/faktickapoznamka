@@ -6,28 +6,6 @@
  "interpellations": [],
  "trips": [],
  "offices": [],
- "declaration": {
-  "year": 2025,
-  "filed": "k 30. aprílu",
-  "function": "poslanec Národnej rady Slovenskej republiky",
-  "incomePublic": 49380,
-  "incomeOther": 0,
-  "employment": "nevykonávam",
-  "business": "nevykonávam",
-  "roles": [],
-  "realEstateCount": 16,
-  "realEstateKinds": {
-   "Rodinný dom": 1,
-   "Pozemok": 15
-  },
-  "movablesCount": 2,
-  "movables": [
-   "Automobil",
-   "Automobil"
-  ],
-  "rights": [],
-  "obligations": [],
-  "userId": "Jan.Kacmar"
- },
- "at": "2026-12-07T07:40:08+00:00"
+ "declaration": null,
+ "at": "2026-12-14T09:49:30+00:00"
 }
