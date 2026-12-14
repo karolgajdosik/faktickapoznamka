@@ -109,7 +109,7 @@
   {
    "title": "Návrh poslancov Národnej rady Slovenskej republiky Ondreja DOSTÁLA, Márie KOLÍKOVEJ, Martiny BAJO HOLEČKOVEJ a Mariána VISKUPIČA na vydanie zákona, ktorým sa mení zákon č. 300/2005 Z. z. Trestný zákon v znení neskorších predpisov",
    "tlac": "1375",
-   "state": "I. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-05-08",
    "approved": null,
    "sponsors": "M. Bajo Holečková, O. Dostál, M. Kolíková, M. Viskupič",
@@ -118,7 +118,7 @@
   {
    "title": "Návrh poslancov Národnej rady Slovenskej republiky Ondreja DOSTÁLA, Martiny BAJO HOLEČKOVEJ a Márie KOLÍKOVEJ na vydanie zákona, ktorým sa mení zákon č. 180/2014 Z. z. o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré ďalšie zákony",
    "tlac": "1373",
-   "state": "I. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-05-08",
    "approved": null,
    "sponsors": "M. Bajo Holečková, O. Dostál, M. Kolíková",
@@ -775,5 +775,5 @@
   "obligations": [],
   "userId": "KoliMari"
  },
- "at": "2026-12-07T08:34:50+00:00"
+ "at": "2026-12-14T11:01:27+00:00"
 }
