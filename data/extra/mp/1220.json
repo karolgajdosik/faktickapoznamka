@@ -6,31 +6,6 @@
  "interpellations": [],
  "trips": [],
  "offices": [],
- "declaration": {
-  "year": 2025,
-  "filed": "k 30. aprílu",
-  "function": "poslanec Národnej rady Slovenskej republiky",
-  "incomePublic": 40619,
-  "incomeOther": 0,
-  "employment": "nevykonávam",
-  "business": "nevykonávam",
-  "roles": [
-   "ČLEN (SLOVENSKÝ ZVÄZ PROTIFAŠISTICKÝCH BOJOVNÍKOV)"
-  ],
-  "realEstateCount": 7,
-  "realEstateKinds": {
-   "Trvalý trávnatý porast": 4,
-   "Orná pôda": 3
-  },
-  "movablesCount": 3,
-  "movables": [
-   "Osobné motorové vozidlo",
-   "Osobné motorové vozidlo",
-   "Osobné motorové vozidlo"
-  ],
-  "rights": [],
-  "obligations": [],
-  "userId": "Miroslav.Radacovsky"
- },
- "at": "2026-12-07T22:00:02+00:00"
+ "declaration": null,
+ "at": "2026-12-14T23:19:16+00:00"
 }
