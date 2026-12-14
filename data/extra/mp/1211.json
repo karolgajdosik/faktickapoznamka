@@ -277,31 +277,39 @@
     "2026-11-27"
    ],
    "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
+  },
+  {
+   "from": "2026-12-04",
+   "to": "2026-12-04",
+   "days": [
+    "2026-12-04"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
   }
  ],
  "bills": [
   {
    "title": "Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Zdenky MAČICOVEJ a Jozefa CECHA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov",
    "tlac": "1490",
-   "state": "II. čítanie",
+   "state": "Redakcia",
    "delivered": "2026-08-28",
-   "approved": null,
+   "approved": "2026-12-08",
    "sponsors": "J. Cech, Ľ. Laššáková, Z. Mačicová, A. Nováková",
    "category": "Novela zákona"
   },
   {
    "title": "Návrh poslancov Národnej rady Slovenskej republiky Aleny NOVÁKOVEJ, Zdenky MAČICOVEJ, Jozefa CECHA a Ľubice LAŠŠÁKOVEJ na vydanie zákona, ktorým sa mení zákon č. 383/2013 Z. z. o príspevku pri narodení dieťaťa a príspevku na viac súčasne narodených detí a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
    "tlac": "1489",
-   "state": "II. čítanie",
+   "state": "Redakcia",
    "delivered": "2026-08-28",
-   "approved": null,
+   "approved": "2026-12-08",
    "sponsors": "J. Cech, Ľ. Laššáková, Z. Mačicová, A. Nováková",
    "category": "Novela zákona"
   },
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
    "tlac": "1442",
-   "state": "II. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-08-24",
    "approved": null,
    "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, R. Puci, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, I. Šimko, D. Tittel",
@@ -652,5 +660,5 @@
   "obligations": [],
   "userId": "Zdenka.Macicova"
  },
- "at": "2026-12-07T14:45:39+00:00"
+ "at": "2026-12-14T16:30:47+00:00"
 }

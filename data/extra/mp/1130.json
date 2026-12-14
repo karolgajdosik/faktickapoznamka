@@ -97,6 +97,14 @@
     "2026-11-06"
    ],
    "reason": "iný dôvod (Pracovné povinnosti)"
+  },
+  {
+   "from": "2026-12-04",
+   "to": "2026-12-04",
+   "days": [
+    "2026-12-04"
+   ],
+   "reason": "iný dôvod (Osobné dôvody)"
   }
  ],
  "bills": [
@@ -121,7 +129,7 @@
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa dopĺňa zákon č. 180/2014 Z. z. o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
    "tlac": "1504",
-   "state": "I. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-08-28",
    "approved": null,
    "sponsors": "I. Bihariová, B. Jurík, Z. Mesterová, L. Plaváková, J. Spišiak, M. Šimečka, Z. Števulová, B. Vančo",
@@ -130,7 +138,7 @@
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov",
    "tlac": "1503",
-   "state": "I. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-08-28",
    "approved": null,
    "sponsors": "I. Bihariová, B. Jurík, Z. Mesterová, L. Plaváková, J. Spišiak, M. Šimečka, Z. Števulová, B. Vančo",
@@ -139,7 +147,7 @@
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona o ústavných orgánoch kontroly hospodárskych záujmov Slovenskej republiky, a ktorým sa mení Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
    "tlac": "1502",
-   "state": "I. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-08-28",
    "approved": null,
    "sponsors": "I. Bihariová, B. Jurík, Z. Mesterová, L. Plaváková, J. Spišiak, M. Šimečka, Z. Števulová, B. Vančo",
@@ -148,7 +156,7 @@
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon Národnej rady Slovenskej republiky č. 350/1996 Z. z. o rokovacom poriadku Národnej rady Slovenskej republiky v znení neskorších predpisov",
    "tlac": "1501",
-   "state": "I. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-08-28",
    "approved": null,
    "sponsors": "I. Bihariová, B. Jurík, Z. Mesterová, L. Plaváková, J. Spišiak, M. Šimečka, Z. Števulová, B. Vančo",
@@ -157,7 +165,7 @@
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 181/2014 Z. z. o volebnej kampani a o zmene a doplnení zákona č. 85/2005 Z. z. o politických stranách a politických hnutiach v znení neskorších predpisov v znení neskorších predpisov",
    "tlac": "1500",
-   "state": "I. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-08-28",
    "approved": null,
    "sponsors": "I. Bihariová, B. Jurík, Z. Mesterová, L. Plaváková, J. Spišiak, M. Šimečka, Z. Števulová, B. Vančo",
@@ -166,7 +174,7 @@
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení zákon č. 153/2001 Z. z. o prokuratúre v znení neskorších predpisov",
    "tlac": "1499",
-   "state": "I. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-08-28",
    "approved": null,
    "sponsors": "I. Bihariová, B. Jurík, Z. Mesterová, L. Plaváková, J. Spišiak, M. Šimečka, Z. Števulová, B. Vančo",
@@ -175,7 +183,7 @@
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
    "tlac": "1498",
-   "state": "I. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-08-28",
    "approved": null,
    "sponsors": "I. Bihariová, B. Jurík, Z. Mesterová, L. Plaváková, J. Spišiak, M. Šimečka, Z. Števulová, B. Vančo",
@@ -828,5 +836,5 @@
   ],
   "userId": "Zuzana.Mesterova"
  },
- "at": "2026-12-07T15:46:04+00:00"
+ "at": "2026-12-14T16:40:14+00:00"
 }
