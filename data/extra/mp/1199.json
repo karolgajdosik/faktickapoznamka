@@ -208,7 +208,7 @@
   {
    "title": "Návrh poslancov Národnej rady Slovenskej republiky Adama LUČANSKÉHO, Karola FARKAŠOVSKÉHO, Andreja DANKA a Romana MICHELKA na vydanie zákona o licenciách samostatne zárobkovo činných osôb a o zmene a doplnení niektorých zákonov (Navrhovateľ vzal listom z 27. októbra 2026 svoj návrh zákona späť.)",
    "tlac": "1270",
-   "state": "I. čítanie",
+   "state": "Uzavretá úloha",
    "delivered": "2026-03-27",
    "approved": null,
    "sponsors": "A. Danko, K. Farkašovský, A. Lučanský, R. Michelko",
@@ -253,9 +253,9 @@
   {
    "title": "Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO, Andreja DANKA a Adama LUČANSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov",
    "tlac": "1262",
-   "state": "II. čítanie",
+   "state": "Redakcia",
    "delivered": "2026-03-27",
-   "approved": null,
+   "approved": "2026-12-08",
    "sponsors": "A. Danko, M. Garaj, K. Farkašovský, A. Lučanský",
    "category": "Novela zákona"
   },
@@ -847,5 +847,5 @@
   ],
   "userId": "Adam.Lucansky"
  },
- "at": "2026-12-07T13:31:59+00:00"
+ "at": "2026-12-14T14:42:43+00:00"
 }
