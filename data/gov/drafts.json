@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T11:03:00+00:00",
+ "at": "2026-12-14T11:50:49+00:00",
  "items": [
   {
    "id": "LP/2026/694",
@@ -2215,6 +2215,31 @@
    ],
    "changed": "2026-12-09",
    "detailAt": "2026-12-13T03:10:16+00:00"
+  },
+  {
+   "id": "LP/2026/512",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/512",
+   "mass": [],
+   "comments": null,
+   "kind": "Poslanecký návrh zákona",
+   "title": "Návrh poslanca Národnej rady Slovenskej republiky Daniela KARASA na vydanie zákona, ktorým sa dopĺňa zákon č. 35/2019 Z. z. o finančnej správe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa dopĺňa zákon č. 563/2009 Z. z. o správe daní (daňový poriadok) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (tlač 1443)",
+   "stage": "Proces ukončený",
+   "stageCode": "PROCES_UKONCENY",
+   "commentTo": "2026-10-13",
+   "uuid": "231a629f-5df9-4a43-848e-55687fc69b21",
+   "submitter": "Ministerstvo financií Slovenskej republiky",
+   "submitterShort": "MFSR",
+   "commentFrom": "2026-10-05",
+   "short": false,
+   "shortReason": null,
+   "finished": true,
+   "resultNrsr": null,
+   "deptNumber": "MF/017555/2026-75",
+   "areas": [
+    "Správne právo"
+   ],
+   "changed": "2026-12-14",
+   "detailAt": "2026-12-14T11:50:49+00:00"
   },
   {
    "id": "LP/2026/496",
