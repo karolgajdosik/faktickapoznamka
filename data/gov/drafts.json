@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T14:47:41+00:00",
+ "at": "2026-12-14T16:02:09+00:00",
  "items": [
   {
    "id": "LP/2026/696",
@@ -2472,8 +2472,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh vyhlášky Ministerstva zdravotníctva Slovenskej republiky, ktorou sa mení vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 99/2016 Z. z. o podrobnostiach o ochrane zdravia pred záťažou teplom a chladom pri práci v znení neskorších predpisov",
-   "stage": "Rokovanie poradných orgánov vlády SR",
-   "stageCode": "ROKOVANIE_POV",
+   "stage": "Schvaľovanie zodpovedným predkladateľom",
+   "stageCode": "SCHVALOVANIE_MINISTER",
    "commentTo": "2026-09-16",
    "uuid": "02fea933-1fec-4d28-a42b-392559e9f358",
    "submitter": "Ministerstvo zdravotníctva Slovenskej republiky",
