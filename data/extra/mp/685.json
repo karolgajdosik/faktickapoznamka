@@ -196,6 +196,14 @@
     "2026-10-16"
    ],
    "reason": "iný dôvod (Dlhodobo plánované pracovné povinnosti)"
+  },
+  {
+   "from": "2026-12-04",
+   "to": "2026-12-04",
+   "days": [
+    "2026-12-04"
+   ],
+   "reason": "iný dôvod (Dlhodobo plánovaný pracovný program)"
   }
  ],
  "bills": [
@@ -433,5 +441,5 @@
   ],
   "userId": "PodmaJan"
  },
- "at": "2026-12-07T21:24:07+00:00"
+ "at": "2026-12-14T21:46:59+00:00"
 }
