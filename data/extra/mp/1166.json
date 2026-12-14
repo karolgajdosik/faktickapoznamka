@@ -6,32 +6,6 @@
  "interpellations": [],
  "trips": [],
  "offices": [],
- "declaration": {
-  "year": 2025,
-  "filed": "k 30. aprílu",
-  "function": "štátny tajomník",
-  "incomePublic": 67670,
-  "incomeOther": 61904,
-  "employment": "SLOVENSKÁ ZDRAVOTNÍCKA UNIVERZITA V BRATISLAVE",
-  "business": "nevykonávam",
-  "roles": [],
-  "realEstateCount": 5,
-  "realEstateKinds": {
-   "Ostatná plocha": 1,
-   "Rekreačný dom a zastavaná plocha": 1,
-   "Byt": 1,
-   "Pozemok na ktorom je bytová budova": 1,
-   "Byt a pozemok na ktorom je bytová budova": 1
-  },
-  "movablesCount": 1,
-  "movables": [
-   "Motorové vozidlo"
-  ],
-  "rights": [],
-  "obligations": [
-   "Hypotekárny úver"
-  ],
-  "userId": "Lucia.Kurilovska"
- },
- "at": "2026-12-07T10:38:13+00:00"
+ "declaration": null,
+ "at": "2026-12-14T13:29:54+00:00"
 }

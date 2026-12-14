@@ -1,6 +1,32 @@
 {
- "at": "2026-12-14T12:54:10+00:00",
+ "at": "2026-12-14T13:39:43+00:00",
  "items": [
+  {
+   "id": "LP/2026/696",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/696",
+   "mass": [],
+   "comments": null,
+   "kind": "Zákon",
+   "title": "Zákon, ktorým sa mení a dopĺňa zákon č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon č. 328/2002 Z. z. o sociálnom zabezpečení policajtov a vojakov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "stage": "Pripomienkové konanie",
+   "stageCode": "MPK",
+   "commentTo": "2027-01-07",
+   "uuid": "334c0248-3bf1-40cb-a57d-92592cfe3937",
+   "submitter": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
+   "submitterShort": "MPSVRSR",
+   "commentFrom": "2026-12-14",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "35439/2026-M_OdVPA",
+   "areas": [
+    "Dôchodkové zabezpečenie",
+    "Sociálne poistenie"
+   ],
+   "changed": "2026-12-14",
+   "detailAt": "2026-12-14T13:39:43+00:00"
+  },
   {
    "id": "LP/2026/694",
    "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/694",
@@ -405,8 +431,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh VYHLÁŠKY Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky, ktorou sa mení a dopĺňa vyhláška Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 51/2025 Z. z., ktorou sa vykonávajú niektoré ustanovenia zákona č. 376/2024 Z. z. o integrovanej posudkovej činnosti a o zmene a doplnení niektorých zákonov a zákona č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
-   "stage": "Vyhodnotenie pripomienkového konania",
-   "stageCode": "VYHODNOTENIE_MPK",
+   "stage": "Spracovanie predkladateľom",
+   "stageCode": "SPRACOVANIE_PREDKLADATEL",
    "commentTo": "2026-12-07",
    "uuid": "4caf5692-fee3-42c4-81db-9223ed20bdf9",
    "submitter": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
