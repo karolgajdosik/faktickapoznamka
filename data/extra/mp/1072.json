@@ -59,7 +59,35 @@
    "reason": "iný dôvod (Iný závažný dôvod)"
   }
  ],
- "bills": [],
+ "bills": [
+  {
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Tomáša TARABU, Petra SLYŠKA a Romana MALATINCA na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu transparentnosti využívania platobných kariet a nakladania s verejnými finančnými prostriedkami",
+   "tlac": "1609",
+   "state": "Rokovanie NR SR",
+   "delivered": "2026-12-11",
+   "approved": null,
+   "sponsors": "T. Taraba, P. Slyško, R. Malatinec",
+   "category": "Iný typ"
+  },
+  {
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Tomáša TARABU, Petra SLYŠKA a Romana MALATINCA na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu hospodárnosti a primeraného odmeňovania členov predstavenstva spoločnosti Slovenská pošta, a.s.",
+   "tlac": "1608",
+   "state": "Rokovanie NR SR",
+   "delivered": "2026-12-11",
+   "approved": null,
+   "sponsors": "T. Taraba, P. Slyško, R. Malatinec",
+   "category": "Iný typ"
+  },
+  {
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Tomáša TARABU, Petra SLYŠKA a Romana MALATINCA na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu hospodárnosti, transparentnosti a primeraného odmeňovania vrcholového manažmentu štátnych spoločnosti, podnikov, organizácií a verejnoprávnych inštitúcií",
+   "tlac": "1607",
+   "state": "Rokovanie NR SR",
+   "delivered": "2026-12-11",
+   "approved": null,
+   "sponsors": "T. Taraba, P. Slyško, R. Malatinec",
+   "category": "Iný typ"
+  }
+ ],
  "amendments": [],
  "interpellations": [],
  "trips": [],
@@ -120,5 +148,5 @@
   ],
   "userId": "Tomáš.Taraba"
  },
- "at": "2026-12-08T10:46:15+00:00"
+ "at": "2026-12-15T11:39:25+00:00"
 }
