@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T13:51:28+00:00",
+ "at": "2026-12-15T14:40:44+00:00",
  "items": [
   {
    "id": "LP/2026/696",
@@ -1205,8 +1205,8 @@
    "comments": null,
    "kind": "Nariadenie vlády Slovenskej republiky",
    "title": "Návrh Nariadenie vlády, ktorým sa mení nariadenie vlády Slovenskej republiky č. 131/2022 Z. z. o niektorých opatreniach v oblasti dotácií v pôsobnosti Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky v čase mimoriadnej situácie, núdzového stavu alebo výnimočného stavu vyhláseného v súvislosti s hromadným prílevom cudzincov na územie Slovenskej republiky spôsobeným ozbrojeným konfliktom na území Ukrajiny v znení neskorších predpisov",
-   "stage": "Rokovanie poradných orgánov vlády SR",
-   "stageCode": "ROKOVANIE_POV",
+   "stage": "Rokovanie vlády SR",
+   "stageCode": "ROKOVANIE_VLADA",
    "commentTo": "2026-11-16",
    "uuid": "de6a06d8-d2f7-40b2-8e31-300becdabb58",
    "submitter": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
