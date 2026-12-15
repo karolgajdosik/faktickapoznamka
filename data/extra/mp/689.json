@@ -4,7 +4,13 @@
  "bills": [],
  "amendments": [],
  "interpellations": [],
- "trips": [],
+ "trips": [
+  {
+   "from": "2026-06-16",
+   "to": "2026-06-17",
+   "desc": "Praha - Predseda NR SR Richard Raši, podpredseda NR SR Tibor Gašpar a poslanci NR SR Peter Kalivoda, Miroslav Čellár, Róbert Puci, Ján Richter, Marián Kéry a Paula Puškárová sa zúčastnia pracovnej návštevy v Českej republike."
+  }
+ ],
  "offices": [
   "Službyt Nitra, s.r.o., Farská ul. 5, Nitra"
  ],
@@ -33,5 +39,5 @@
   "obligations": [],
   "userId": "RichtJan"
  },
- "at": "2026-12-08T05:50:05+00:00"
+ "at": "2026-12-15T06:51:10+00:00"
 }

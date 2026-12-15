@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-15": 44
+"2026-12-15": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1755,6 +1755,30 @@
 },
 "20261120131435-dej-david": {
 "s": "Rečník ďakuje za predchádzajúce vystúpenie a kritizuje financovanie politickej strany SMER. Navrhuje, aby bolo zabezpečené transparentné financovanie politických strán, aby sa mohli občania rozhodovať informovane vo voľbách.",
+"at": "2026-12-15"
+},
+"20261120131124-jurik-beata": {
+"s": "Rečníčka kritizuje fungovanie politickej strany Smer, konkrétne zriaďovanie s. r. o. za účelom presunu finančných prostriedkov, pričom nie je jasné, komu a za čo sú tieto peniaze vyplácané. Navrhuje, aby boli transparentné informácie o financovaní strany, aby ľudia mohli vidieť, ako sú použité štátne peniaze.",
+"at": "2026-12-15"
+},
+"20261120125458-mesterova-zuzana": {
+"s": "Rečníčka tvrdí, že návrh zákona má za cieľ podporiť transparentnosť verejnej kontroly pri činnosti politických strán. Navrhuje, aby obchodné spoločnosti zriadené politickými stranami mali povinnosť viesť financovanie politickej kampane na transparentnom účte, aby sa zabránilo obchádzaniu zákonných povinností. Kritizuje politické strany, ktoré využívajú obchodné spoločnosti na vedenie kampaní a tým obchádzajú pravidlá transparentnosti. Pýta sa, či je možné, aby sa politické strany vyhnuli zákonným povinnostiam a aby sa zabezpečila férovosť a transparentnosť vo volebných kampaniach.",
+"at": "2026-12-15"
+},
+"20261120123908-plavakova-lucia": {
+"s": "Rečníčka kritizuje koaličných poslancov, že nepredložili žiadne argumenty proti návrhu zákona a že sa ich vyjadrenia nezhodujú s ich hlasovaním. Navrhuje, aby sa pozreli na svoje vlastné činy a vyjadrenia, ktoré podnecujú nenávisť v spoločnosti, a pýta sa, ako môžu obviňovať iných z extrémizmu a radikalizácie.",
+"at": "2026-12-15"
+},
+"20261120123417-mesterova-zuzana": {
+"s": "Rečníčka tvrdí, že návrh zákona nie je zameraný len na dvoch konkrétnych ľudí, ale chce poukázať na potrebu vylepšenia systému. Navrhuje dvojročnú lehôtú, aby sa zabránilo bezprostrednému nadväzovaniu väzieb medzi funkciami, a kritizuje možný konflikt záujmov v prípade, že by sa advokát stal generálnym prokurátorom a mal hodnotiť obchody ministerstva obrany. Pýta sa, ako by mohol objektívne posudzovať tieto obchody, keď má nemalé príjmy z advokátskej kancelárie, ktorá má väzby na ministerstvo obrany.",
+"at": "2026-12-15"
+},
+"20261120123151-grendel-gabor": {
+"s": "Rečník tvrdí, že strana SMER bola v minulosti proti tomu, aby generálnym prokurátorom mohol byť aj neprokurátor, ale navrhujú kandidáta, ktorý nie je kariérnym prokurátorom. Navrhuje, aby sa zohľadnil fakt, že strana SMER ponechala túto možnosť v zákone o prokuratúre aj po svojom víťazstve vo voľbách v roku 2023.",
+"at": "2026-12-15"
+},
+"20261120121708-jurik-beata": {
+"s": "Rečníčka kritizuje vládnú väčšinu za jej postup pri predkladaní návrhu zákona a pýta sa, či je to v súlade s ich prisahou na ústavu. Navrhuje, aby sa rešpektovala nestrannosť generálneho prokurátora a jeho úloha v ochrane právneho štátu. Rečníčka tiež kritizuje možných kandidátov na generálneho prokurátora, Mareka Paru a Davida Lindtnera, a pýta sa, či sú vhodnými kandidátmi pre túto pozíciu.",
 "at": "2026-12-15"
 }
 }

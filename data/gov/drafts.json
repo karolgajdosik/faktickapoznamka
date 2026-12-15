@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T05:38:10+00:00",
+ "at": "2026-12-15T07:01:35+00:00",
  "items": [
   {
    "id": "LP/2026/696",
@@ -1778,8 +1778,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh vyhlášky Ministerstva dopravy Slovenskej republiky z ... 2026, ktorou sa mení vyhláška Ministerstva dopravy a výstavby Slovenskej republiky č. 181/2019 Z. z. o výške dotácie na obstaranie nájomného bytu, obstaranie technickej vybavenosti a odstránenie systémovej poruchy bytového domu a o výške oprávnených nákladov na obstaranie nájomného bytu v znení neskorších predpisov",
-   "stage": "Pred vyhlásením v Zbierke zákonov SR",
-   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
    "commentTo": "2026-11-12",
    "uuid": "98e4512e-cfa7-45c4-b775-866ddead6701",
    "submitter": "Ministerstvo dopravy Slovenskej republiky",
