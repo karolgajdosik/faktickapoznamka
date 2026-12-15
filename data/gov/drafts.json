@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T11:40:19+00:00",
+ "at": "2026-12-15T13:51:28+00:00",
  "items": [
   {
    "id": "LP/2026/696",
@@ -1230,8 +1230,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh Vyhláška Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky o poskytovaní sociálnej služby vo všeobecnom hospodárskom záujme",
-   "stage": "Vyhodnotenie pripomienkového konania",
-   "stageCode": "VYHODNOTENIE_MPK",
+   "stage": "Spracovanie predkladateľom",
+   "stageCode": "SPRACOVANIE_PREDKLADATEL",
    "commentTo": "2026-11-26",
    "uuid": "1689168b-0287-4df0-98ce-1a7965904d73",
    "submitter": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
@@ -1526,8 +1526,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Vyhláška Ministerstva dopravy Slovenskej republiky, ktorou sa mení a dopĺňa vyhláška Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky č. 284/2013 Z. z. o podrobnostiach o výške poskytovanej podpory zo Štátneho fondu rozvoja bývania, o všeobecných podmienkach poskytnutia podpory a o obsahu žiadosti v znení neskorších predpisov",
-   "stage": "Spracovanie predkladateľom",
-   "stageCode": "SPRACOVANIE_PREDKLADATEL",
+   "stage": "Pred vyhlásením v Zbierke zákonov SR",
+   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
    "commentTo": "2026-11-19",
    "uuid": "87bf93a7-ef45-42c8-8b74-3cd9f409c4e3",
    "submitter": "Ministerstvo dopravy Slovenskej republiky",

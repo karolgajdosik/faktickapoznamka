@@ -6,6 +6,31 @@
  "interpellations": [],
  "trips": [],
  "offices": [],
- "declaration": null,
- "at": "2026-12-08T10:39:52+00:00"
+ "declaration": {
+  "year": 2025,
+  "filed": "k 30. aprílu",
+  "function": "poslanec Národnej rady Slovenskej republiky",
+  "incomePublic": 49380,
+  "incomeOther": 7550,
+  "employment": "BRATISLAVSKÝ SAMOSPRÁVNY KRAJ",
+  "business": "nevykonávam",
+  "roles": [
+   "RIADITEĽ (STREDOEURÓPSKY INŠTITÚT PRE ZDRAVOTNÚ POLITIKU- HPI)"
+  ],
+  "realEstateCount": 2,
+  "realEstateKinds": {
+   "Byt": 1,
+   "Spoločné časti, prislušenstvo, pozemok": 1
+  },
+  "movablesCount": 0,
+  "movables": [],
+  "rights": [
+   "Spoločník spoločnosti s ručením obmedzeným"
+  ],
+  "obligations": [
+   "Hypotéka na byt"
+  ],
+  "userId": "Tomas.Szalay"
+ },
+ "at": "2026-12-15T13:41:24+00:00"
 }
