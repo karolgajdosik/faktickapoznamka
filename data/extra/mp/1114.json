@@ -6,32 +6,6 @@
  "interpellations": [],
  "trips": [],
  "offices": [],
- "declaration": {
-  "year": 2025,
-  "filed": "k 30. aprílu",
-  "function": "poslanec Národnej rady Slovenskej republiky",
-  "incomePublic": 49380,
-  "incomeOther": 0,
-  "employment": "nevykonávam",
-  "business": "nevykonávam",
-  "roles": [
-   "PREDSEDA (PROGRESÍVNE SLOVENSKO)"
-  ],
-  "realEstateCount": 1,
-  "realEstateKinds": {
-   "Byt": 1
-  },
-  "movablesCount": 1,
-  "movables": [
-   "Osobné motorové vozidlo"
-  ],
-  "rights": [
-   "Prostriedky na bežnom účte"
-  ],
-  "obligations": [
-   "Hypotekárny úver"
-  ],
-  "userId": "Michal.Simecka"
- },
- "at": "2026-12-08T15:40:12+00:00"
+ "declaration": null,
+ "at": "2026-12-15T17:39:20+00:00"
 }
