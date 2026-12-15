@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T08:59:56+00:00",
+ "at": "2026-12-15T09:51:43+00:00",
  "items": [
   {
    "id": "LP/2026/696",
@@ -25,7 +25,7 @@
     "Sociálne poistenie"
    ],
    "changed": "2026-12-14",
-   "detailAt": "2026-12-14T13:39:43+00:00"
+   "detailAt": "2026-12-15T09:51:43+00:00"
   },
   {
    "id": "LP/2026/694",
@@ -431,8 +431,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh VYHLÁŠKY Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky, ktorou sa mení a dopĺňa vyhláška Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 51/2025 Z. z., ktorou sa vykonávajú niektoré ustanovenia zákona č. 376/2024 Z. z. o integrovanej posudkovej činnosti a o zmene a doplnení niektorých zákonov a zákona č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
-   "stage": "Spracovanie predkladateľom",
-   "stageCode": "SPRACOVANIE_PREDKLADATEL",
+   "stage": "Rokovanie poradných orgánov vlády SR",
+   "stageCode": "ROKOVANIE_POV",
    "commentTo": "2026-12-07",
    "uuid": "4caf5692-fee3-42c4-81db-9223ed20bdf9",
    "submitter": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
