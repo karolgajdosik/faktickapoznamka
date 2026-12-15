@@ -129,6 +129,15 @@
     "2026-11-27"
    ],
    "reason": "iný dôvod (Rodinné dôvody)"
+  },
+  {
+   "from": "2026-12-03",
+   "to": "2026-12-04",
+   "days": [
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "reason": "iný dôvod (Iné pracovné povinnosti v regióne)"
   }
  ],
  "bills": [
@@ -375,5 +384,5 @@
   "obligations": [],
   "userId": "ZigaPete"
  },
- "at": "2026-12-08T17:54:03+00:00"
+ "at": "2026-12-15T19:45:01+00:00"
 }
