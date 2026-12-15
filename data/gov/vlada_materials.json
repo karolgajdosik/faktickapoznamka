@@ -1991,5 +1991,47 @@
   "deptNumber": "NBS1-000-127-018",
   "type": "Ostatné materiály",
   "state": "Zaradený"
+ },
+ "32525": {
+  "dept": "Ministerstvo obrany Slovenskej republiky",
+  "deptNumber": "",
+  "type": "Ostatné materiály",
+  "state": "Zaradený"
+ },
+ "32519": {
+  "dept": "Ministerstvo obrany Slovenskej republiky",
+  "deptNumber": "",
+  "type": "Ostatné materiály",
+  "state": "Zaradený"
+ },
+ "32520": {
+  "dept": "Ministerstvo obrany Slovenskej republiky",
+  "deptNumber": "",
+  "type": "Ostatné materiály",
+  "state": "Zaradený"
+ },
+ "32528": {
+  "dept": "Úrad podpredsedu vlády pre Plán obnovy a znalostnú ekonomiku",
+  "deptNumber": "",
+  "type": "Personálny návrh",
+  "state": "Zaradený"
+ },
+ "32523": {
+  "dept": "Ministerstvo dopravy Slovenskej republiky",
+  "deptNumber": "09591/2026/SRF/13440-M",
+  "type": "Ostatné materiály",
+  "state": "Zaradený"
+ },
+ "32526": {
+  "dept": "Ministerstvo cestovného ruchu a športu Slovenskej republiky",
+  "deptNumber": "13260/2026",
+  "type": "Informatívny materiál",
+  "state": "Zaradený"
+ },
+ "32527": {
+  "dept": "Ministerstvo cestovného ruchu a športu Slovenskej republiky",
+  "deptNumber": "",
+  "type": "Informatívny materiál",
+  "state": "Zaradený"
  }
 }

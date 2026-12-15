@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T17:45:09+00:00",
+ "at": "2026-12-15T18:41:20+00:00",
  "meetings": [
   {
    "id": "1491",
@@ -335,6 +335,71 @@
      "resolutionUrl": null
     },
     {
+     "n": "26",
+     "title": "Návrh na vyslovenie súhlasu vlády Slovenskej republiky s prítomnosťou zahraničných ozbrojených síl na území Slovenskej republiky a s vyslaním Ozbrojených síl Slovenskej republiky mimo územia Slovenskej republiky na účel vojenských cvičení v 1. polroku 2027",
+     "material": "32525",
+     "url": "https://rokovania.gov.sk/RVL/Material/32525/1",
+     "number": "UV-35496/2026",
+     "submitter": "podpredseda vlády a minister obrany",
+     "informative": false,
+     "deptNumber": "",
+     "type": "Ostatné materiály",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "27",
+     "title": "Plán prípravy ministerstiev, ostatných ústredných orgánov štátnej správy, ďalších orgánov štátnej správy s celoštátnou pôsobnosťou a miestnych orgánov štátnej správy na úseku obrany štátu na roky 2027 – 2028",
+     "material": "32519",
+     "url": "https://rokovania.gov.sk/RVL/Material/32519/1",
+     "number": "UV-35494/2026",
+     "submitter": "podpredseda vlády a minister obrany",
+     "informative": false,
+     "deptNumber": "",
+     "type": "Ostatné materiály",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "28",
+     "title": "Dlhodobý plán rozvoja ministerstva obrany s výhľadom do roku 2040",
+     "material": "32520",
+     "url": "https://rokovania.gov.sk/RVL/Material/32520/1",
+     "number": "UV-35495/2026",
+     "submitter": "podpredseda vlády a minister obrany",
+     "informative": false,
+     "deptNumber": "",
+     "type": "Ostatné materiály",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "29",
+     "title": "Návrh na vymenovanie členov Rady vlády Slovenskej republiky pre vedu, techniku a inovácie",
+     "material": "32528",
+     "url": "https://rokovania.gov.sk/RVL/Material/32528/1",
+     "number": "UV-35502/2026",
+     "submitter": "minister školstva, výskumu, vývoja a mládeže poverený výkonom funkcie podpredsedu vlády SR pre Plán obnovy  a znalostnú ekonomiku",
+     "informative": false,
+     "deptNumber": "",
+     "type": "Personálny návrh",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "30",
+     "title": "Návrh na zmenu účelu použitia finančných prostriedkov poskytnutých kapitole Ministerstva dopravy SR podľa uznesenia vlády SR č. 46 z 4. februára 2026 k informácii o priebehu 3. spoločného rokovania vlády Slovenskej republiky a kabinetu ministrov Ukrajiny, Košice, Slovenská republika, 17. októbra 2025",
+     "material": "32523",
+     "url": "https://rokovania.gov.sk/RVL/Material/32523/1",
+     "number": "UV-35480/2026",
+     "submitter": "minister dopravy",
+     "informative": false,
+     "deptNumber": "09591/2026/SRF/13440-M",
+     "type": "Ostatné materiály",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
      "n": "I",
      "title": "Návrh na odvolanie z funkcie vedúceho diplomatickej misie Slovenskej republiky",
      "material": "32492",
@@ -437,10 +502,36 @@
      "type": "Ostatné materiály",
      "resolution": null,
      "resolutionUrl": null
+    },
+    {
+     "n": "h",
+     "title": "Informácia o zámere uzatvárania zmlúv o poskytnutí finančných prostriedkov mimovládnym neziskovým organizáciám",
+     "material": "32526",
+     "url": "https://rokovania.gov.sk/RVL/Material/32526/1",
+     "number": "UV-35499/2026",
+     "submitter": "minister cestovného ruchu a športu",
+     "informative": true,
+     "deptNumber": "13260/2026",
+     "type": "Informatívny materiál",
+     "resolution": null,
+     "resolutionUrl": null
+    },
+    {
+     "n": "i",
+     "title": "Informácia o zámere uzatvárania zmlúv o poskytnutí finančných prostriedkov mimovládnym neziskovým organizáciám",
+     "material": "32527",
+     "url": "https://rokovania.gov.sk/RVL/Material/32527/1",
+     "number": "",
+     "submitter": "minister cestovného ruchu a športu",
+     "informative": true,
+     "deptNumber": "",
+     "type": "Informatívny materiál",
+     "resolution": null,
+     "resolutionUrl": null
     }
    ],
    "resolutions": [],
-   "at": "2026-12-15T16:44:52+00:00"
+   "at": "2026-12-15T18:41:04+00:00"
   },
   {
    "id": "1490",
@@ -489,7 +580,7 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23415/1"
     }
    ],
-   "at": "2026-12-15T16:44:56+00:00"
+   "at": "2026-12-15T18:41:07+00:00"
   },
   {
    "id": "1489",
@@ -966,7 +1057,7 @@
      "url": null
     }
    ],
-   "at": "2026-12-15T16:45:13+00:00"
+   "at": "2026-12-15T18:41:12+00:00"
   },
   {
    "id": "1488",
@@ -1080,7 +1171,7 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23392/1"
     }
    ],
-   "at": "2026-12-15T16:45:17+00:00"
+   "at": "2026-12-15T18:41:15+00:00"
   },
   {
    "id": "1486",
@@ -1403,7 +1494,7 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23382/1"
     }
    ],
-   "at": "2026-12-15T16:45:30+00:00"
+   "at": "2026-12-15T18:41:20+00:00"
   },
   {
    "id": "1487",
