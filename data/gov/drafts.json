@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T15:54:23+00:00",
+ "at": "2026-12-15T16:44:07+00:00",
  "items": [
   {
    "id": "LP/2026/696",
@@ -529,8 +529,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh vyhlášky Ministerstva zdravotníctva Slovenskej republiky, ktorou sa mení vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 62/2025 Z. z., ktorou sa definujú podmienky úhrady a úhrada podľa klasifikačného systému pre definovanú časť diagnosticko-terapeutických skupín",
-   "stage": "Vyhodnotenie pripomienkového konania",
-   "stageCode": "VYHODNOTENIE_MPK",
+   "stage": "Spracovanie predkladateľom",
+   "stageCode": "SPRACOVANIE_PREDKLADATEL",
    "commentTo": "2026-12-08",
    "uuid": "4c85243e-a786-41ba-a63f-65852fee07b5",
    "submitter": "Ministerstvo zdravotníctva Slovenskej republiky",
