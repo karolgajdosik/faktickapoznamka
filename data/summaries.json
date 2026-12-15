@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-14": 22
+"2026-12-15": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1660,5 +1660,53 @@
 "20261120153332-bihariova-irena": {
 "s": "Rečníčka tvrdí, že SMER čelí podozreniam z problematického financovania od svojho vzniku, ale nebolo právoplatne preukázané, že by porušil zákon. Navrhuje, aby sa zabezpečila transparentnosť financovania, aby sa mohly overiť prípady porušenia zákona, a kritizuje netransparentnosť v tomto ohľade.",
 "at": "2026-12-14"
+},
+"20261120153127-plevikova-zuzana": {
+"s": "Rečníčka kritizuje poslankyňu Mesterovú, že je nervózna a že sa sama obvinila z pokrytectva. Navrhuje, aby si dala pozor na rodinných zamestnancov, aby im nedávali preplácať faktúry. Rečníčka tiež pýta sa, prečo sa poslankyňa Mesterová vyčítava iným, keď sama robila podobné veci.",
+"at": "2026-12-15"
+},
+"20261120152922-salon-marian": {
+"s": "Rečník tvrdí, že financovanie strany SMER-u je transparentné a audítori nikdy nekonštatovali porušenie zákona. Navrhuje, aby sa porovnali financovanie poslaneckých kancelárií a asistentov oboch strán, pretože podľa neho robia to isté, len s rozdielom v percepcii. Kritizuje rozdielny názor na financovanie asistentov cez stranu a štát.",
+"at": "2026-12-15"
+},
+"20261120150834-mesterova-zuzana": {
+"s": "Rečníčka kritizuje príspevok poslanca Mašguta, ktorý podľa nej nepriniesol nič nové, ale len zopakoval verejne dostupné informácie. Navrhuje, aby sa venovali skutočným problémom a transparentnosti, a pýta sa, prečo pán Mašgut číta z ich záverečných správ, keď tieto informácie sú verejne dostupné. Rečníčka tiež tvrdí, že jej strana dodržiava zákon a zverejňuje informácie transparentne, a navrhuje, aby sa podporil návrh zákona, ktorý by ešte viac posilnil transparentnosť.",
+"at": "2026-12-15"
+},
+"20261120150554-mazgut-jan": {
+"s": "Rečník tvrdí, že poslankyne Progresívneho Slovenska klamú, a kritizuje ich výpady. Navrhuje, aby sa zaoberali faktami, a pýta sa, čo ho môže zaujímať v byte, v ktorom býva.",
+"at": "2026-12-15"
+},
+"20261120150350-cavojova-marcela": {
+"s": "Rečníčka kritizuje opozíciu, že často vyslovuje závažné obvinenia, ale niekedy nedodáva konkrétné dôkazy. Navrhuje, aby sa opozícia zamerala na faktické informácie namiesto šírenia nepravdivých informácií. Rečníčka tiež pýta sa, či sa niekto z opozície omluvil za nepravdivé články a statusy, ktoré boli zverejnené.",
+"at": "2026-12-15"
+},
+"20261120150147-jurik-beata": {
+"s": "Rečníčka kritizuje využitie poslaneckých kancelárií a pýta sa, ako sú využité priestory v Liptovskom Mikuláši a Bratislave. Navrhuje, aby sa preskúmala transparentnosť financovania týchto priestorov, pretože sa domnieva, že môžu slúžiť ako krytie pre financovanie regionálnych štruktúr strany SMER.",
+"at": "2026-12-15"
+},
+"20261120145708-matejickova-zuzana": {
+"s": "Rečníčka kritizuje vystúpenie poslanca Mažgúta a tvrdí, že Progresívne Slovensko nedokáže spracovať pravdu. Navrhuje, aby sa Mažgút dozvedel viac o fungovaní strany a pýta sa, prečo si strana vzala pôžičky od určitých osôb, keď dostala štátny príspevok vo výške 18 miliónov eur.",
+"at": "2026-12-15"
+},
+"20261120145505-gazovicova-tina": {
+"s": "Rečníčka kritizuje predchádzajúce vystúpenie, v ktorom boli menovaní ľudia pracujúci pre jej politickú stranu. Pýta sa, aký význam má čítať mená týchto ľudí a tvrdí, že sa tým snaží ohádzať iných. Navrhuje, aby sa zaoberali podstatnými vecami, ako sú majetkové pomery, namiesto čítania mien ľudí, o ktorých nič nevedia.",
+"at": "2026-12-15"
+},
+"20261120145143-mesterova-zuzana": {
+"s": "Rečníčka tvrdí, že jej výpovede vychádzali z majetkového priznania za rok 2024, nie 2025. Navrhuje, aby sa poslanec Mažgút vyjadril podrobnejšie k užívanému bytu vo vlastníctve tretej strany v rámci rozpravy. Kritizuje, že poslanec Mažgút neuvedol užívanie bytu vo vlastníctve tretej strany v majetkovom priznaní.",
+"at": "2026-12-15"
+},
+"20261120142708-mazgut-jan": {
+"s": "Rečník kritizuje transparentnosť Progresívneho Slovenska a uvádza príklady spoločností a osôb, ktoré získali finančné prostriedky od tejto strany. Navrhuje, aby sa diskutovalo o týchto finančných transakciách a aby sa poskytli vysvetlenia. Pýta sa, či tieto finančné prostriedky boli využité v súlade so zákonmi a či boli odvedené dane.",
+"at": "2026-12-15"
+},
+"20261120142339-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že existuje konsenzus v mnohých veciach, ale kritizuje opozíciu za to, že sa bráni a nechce sa ospravedlniť premiérovi synovi. Navrhuje, aby sa opozícia zamerala aj na pána Korčeka, ktorý bol štátnym tajomníkom a mal údajne blízky vzťah k vláde. Pýta sa, prečo opozícia nezverejňuje informácie o Korčokovej činnosti a finančných transakciách.",
+"at": "2026-12-15"
+},
+"20261120141451-mesterova-zuzana": {
+"s": "Rečníčka kritizuje neprítomného podpredsedu a navrhuje, aby sa transparentnosť financovania politických strán posilnila. Navrhuje, aby aj obchodné spoločnosti zriaďované politickými stranami viedli transparentné účty, aby mohla byť vykonaná verejná kontrola. Rečníčka tiež pýta sa, prečo by sa mal návrh zákona odmietnuť, a očakáva, že vládna koalícia bude transparentná vo svojom financovaní.",
+"at": "2026-12-15"
 }
 }
