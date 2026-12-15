@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-15": 22
+"2026-12-15": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1707,6 +1707,54 @@
 },
 "20261120141451-mesterova-zuzana": {
 "s": "Rečníčka kritizuje neprítomného podpredsedu a navrhuje, aby sa transparentnosť financovania politických strán posilnila. Navrhuje, aby aj obchodné spoločnosti zriaďované politickými stranami viedli transparentné účty, aby mohla byť vykonaná verejná kontrola. Rečníčka tiež pýta sa, prečo by sa mal návrh zákona odmietnuť, a očakáva, že vládna koalícia bude transparentná vo svojom financovaní.",
+"at": "2026-12-15"
+},
+"20261120141046-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že jej strana si cení diskusiu o transparentnosti a kritizuje finančné operácie strany Progresívne Slovensko. Navrhuje, aby sa preskúmali finančné zdroje a dary tejto strany, a pýta sa, prečo potrebovali finančné zdroje a dary od určitých osôb, keď mali dostatok financií z voľby.",
+"at": "2026-12-15"
+},
+"20261120140831-gaspar-tibor": {
+"s": "Rečník kritizuje Progresívne Slovensko, konkrétne jeho postoj k verejnej kontrole a transparentnosti. Navrhuje, aby sa poslankyňa Mesterová pozrela na svoje vlastné majetkové pomery a vysvetlila ich.",
+"at": "2026-12-15"
+},
+"20261120140506-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že kolegyňa Mesterová je rovnako prísna aj voči členom jej strany. Navrhuje, aby sa transparentne zverejňovali informácie a prijímala zodpovednosť, kritizuje však absenciu konzekvencií u opozícii, pýta sa, prečo nie sú vyvodzované žiadne konzekvencie, aj keď existuje obžaloba.",
+"at": "2026-12-15"
+},
+"20261120134123-mesterova-zuzana": {
+"s": "Rečníčka tvrdí, že jej strana chce zvyšovať transparentnosť financovania politických strán a kritizuje opozičné strany, že sa bránia verejnej kontrole. Navrhuje, aby sa zavedla rovnaká verejná kontrola pre obchodné spoločnosti zriadené politickými stranami ako pre samotné politické strany. Pýta sa, prečo opozičné strany kritizujú jej stranu za vylúčenie člena, ktorý nepodľahol interným štandardom pre transparentnosť, zatiaľ čo oni sami zvolili obžalovaného podpredsedu.",
+"at": "2026-12-15"
+},
+"20261120133848-gaspar-tibor": {
+"s": "Rečník kritizuje rétoriku a výrazy použité poslancom Vančom. Navrhuje, aby sa poslanec Vančo zamyslel nad obsahom predkladaných zákonov, ktoré považuje za totalitné. Tvrdí, že financovanie spoločností s ručením obmedzeným môžu kontrolovať daňové úrady a že poslanec Vančo má vážne problémy so zrozumením práva.",
+"at": "2026-12-15"
+},
+"20261120133513-matejickova-zuzana": {
+"s": "Rečníčka kritizuje opozičné poslankyňe za ich vyrušovanie a vyhukovanie. Navrhuje, aby sa zaoberali vážnymi problémami, ako sú státisícové dlhy pána Naďa, ktoré budú musieť riešiť. Pýta sa, prečo ignorujú takéto verejné zistenia a opakujú nepravdivé informácie o praní špinavých peňazí a zrušení premiérovho účtu.",
+"at": "2026-12-15"
+},
+"20261120133312-gazovicova-tina": {
+"s": "Rečníčka kritizuje odchod poslanca Mašguta, ktorý dostal výzvu vysvetliť otázky okolo svojho financovania. Navrhuje, aby strany dodržiavali pravidlá a transparentnosť, ako to urobila jej strana, ktorá prijala zodpovednosť za chybu a zaplatila pokutu. Pýta sa, či strana SMER bude konalo rovnako v prípade podozrenia z nepravidielného financovania.",
+"at": "2026-12-15"
+},
+"20261120132427-vanco-branislav": {
+"s": "Rečník tvrdí, že zákon je potrebný, aby sa zabránilo obchádzaniu zákonov politickými stranami, ktoré skrývajú svoje výdavky na kampaň. Navrhuje, aby sa zákony aplikovali tak, aby sa zabezpečila transparentnosť a poctivá politická súťaž. Kritizuje strany, ktoré zneužívajú zákony a skrývajú svoje financovanie, a pýta sa, prečo niektorí politici nepredstavili žiadny vecný argument proti návrhu zákona.",
+"at": "2026-12-15"
+},
+"20261120132018-salon-marian": {
+"s": "Rečník nadväzuje na svoju kolegyňu a uvádzajú zdroj informácií o pokute strany PS. Tvrdí, že strana PS dostala pokutu 110 eur za protiprávne prijatie drobných peňažných darov z Českej republiky. Kritizuje porušenie zákona o politických stranách a pýta sa, pre koho je predkladaný zákon, keďže strana PS ho porušila. Navrhuje, aby sa pozrelo na porušenie zákona aj u iných strán, ako napríklad SMER.",
+"at": "2026-12-15"
+},
+"20261120131757-gaspar-tibor": {
+"s": "Rečník tvrdí, že predkladané zákony by mohli byť nahradené jednou zmenou v ústave a kritizuje Progresívne Slovensko za netransparentnosť a totalizmus. Navrhuje, aby sa pozrel na financovanie strany a jej fungovanie, a pýta sa, či iný názor môže zaznieť v rozprave.",
+"at": "2026-12-15"
+},
+"20261120131558-cavojova-marcela": {
+"s": "Rečníčka kritizuje financovanie politickej strany PS a pýta sa, aké pravidlá majú politické strany na overovanie zdrojov financovania. Navrhuje, aby sa preskúmali financie strany, pretože podľa jej názoru môžu byť neprimerané.",
+"at": "2026-12-15"
+},
+"20261120131435-dej-david": {
+"s": "Rečník ďakuje za predchádzajúce vystúpenie a kritizuje financovanie politickej strany SMER. Navrhuje, aby bolo zabezpečené transparentné financovanie politických strán, aby sa mohli občania rozhodovať informovane vo voľbách.",
 "at": "2026-12-15"
 }
 }
