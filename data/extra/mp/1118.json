@@ -46,6 +46,15 @@
  ],
  "bills": [
   {
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Jany HANULIAKOVEJ, Mareka LACKOVIČA, Dariny LUŠČÍKOVEJ a Tamary STOHLOVEJ na prijatie uznesenia Národnej rady Slovenskej republiky k mimoriadnemu poklesu hladiny vodnej nádrže Veľká Domaša",
+   "tlac": "1601",
+   "state": "Rozhodnutie predsedu NR SR",
+   "delivered": "2026-12-08",
+   "approved": null,
+   "sponsors": "J. Hanuliaková, M. Lackovič, D. Luščíková, T. Stohlová",
+   "category": "Iný typ"
+  },
+  {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Jurajovi BLANÁROVI, poverenému riadením Ministerstva zahraničných vecí a európskych záležitostí Slovenskej republiky",
    "tlac": "1589",
    "state": "Rokovanie NR SR",
@@ -592,5 +601,5 @@
   "obligations": [],
   "userId": "Tamara.Stohlova"
  },
- "at": "2026-12-08T07:43:45+00:00"
+ "at": "2026-12-15T07:49:28+00:00"
 }
