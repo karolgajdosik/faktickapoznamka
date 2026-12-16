@@ -1,6 +1,31 @@
 {
- "at": "2026-12-16T10:33:14+00:00",
+ "at": "2026-12-16T11:50:50+00:00",
  "items": [
+  {
+   "id": "LP/2026/705",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/705",
+   "mass": [],
+   "comments": null,
+   "kind": "Opatrenie",
+   "title": "Návrh opatrenia Národnej banky Slovenska z..... 2027, ktorým sa mení a dopĺňa opatrenie Národnej banky Slovenska z 3. decembra 2025 č. 9/2025 o predkladaní výkazov, hlásení a správ poisťovňou, na ktorú sa neuplatňuje osobitný režim, zaisťovňou, pobočkou poisťovne z iného členského štátu alebo pobočkou zaisťovne z iného členského štátu",
+   "stage": "Pripomienkové konanie",
+   "stageCode": "MPK",
+   "commentTo": "2027-01-11",
+   "uuid": "3037a05a-aca1-4fd9-b030-c38aba971df9",
+   "submitter": "Národná banka Slovenska",
+   "submitterShort": "NBS",
+   "commentFrom": "2026-12-16",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "100-001-327-937",
+   "areas": [
+    "Finančné právo"
+   ],
+   "changed": "2026-12-16",
+   "detailAt": "2026-12-16T11:50:50+00:00"
+  },
   {
    "id": "LP/2026/696",
    "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/696",

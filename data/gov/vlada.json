@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T10:33:40+00:00",
+ "at": "2026-12-16T11:51:27+00:00",
  "meetings": [
   {
    "id": "1491",
@@ -531,7 +531,7 @@
     }
    ],
    "resolutions": [],
-   "at": "2026-12-16T10:33:23+00:00"
+   "at": "2026-12-16T11:50:59+00:00"
   },
   {
    "id": "1490",
@@ -580,7 +580,7 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23415/1"
     }
    ],
-   "at": "2026-12-16T10:33:25+00:00"
+   "at": "2026-12-16T11:51:05+00:00"
   },
   {
    "id": "1489",
@@ -885,7 +885,7 @@
      "deptNumber": "KM-OPVA-2026/005913",
      "type": "Personálny návrh",
      "resolution": "542/2026",
-     "resolutionUrl": null
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23412/1"
     },
     {
      "n": "24",
@@ -898,7 +898,7 @@
      "deptNumber": "01397/2026/471",
      "type": "Ostatné materiály",
      "resolution": "543/2026",
-     "resolutionUrl": null
+     "resolutionUrl": "https://rokovania.gov.sk/RVL/Resolution/23413/1"
     },
     {
      "n": "I",
@@ -1013,13 +1013,13 @@
     },
     {
      "number": "543/2026",
-     "title": "Návrh neodkladných opatrení v súvislosti s kritickým znížením hladiny vody na vodnej nádrži Veľká Domaša",
-     "url": null
+     "title": "k návrhu neodkladných opatrení v súvislosti s kritickým znížením hladiny vody na vodnej nádrži Veľká Domaša",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23413/1"
     },
     {
      "number": "542/2026",
-     "title": "Návrh na odvolanie a na vymenovanie prednostky Okresného úradu Krupina",
-     "url": null
+     "title": "k návrhu na odvolanie a na vymenovanie prednostky Okresného úradu Krupina",
+     "url": "https://rokovania.gov.sk/RVL/Resolution/23412/1"
     },
     {
      "number": "541/2026",
@@ -1057,7 +1057,7 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23405/1"
     }
    ],
-   "at": "2026-12-16T10:33:32+00:00"
+   "at": "2026-12-16T11:51:12+00:00"
   },
   {
    "id": "1488",
@@ -1171,7 +1171,7 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23392/1"
     }
    ],
-   "at": "2026-12-16T10:33:35+00:00"
+   "at": "2026-12-16T11:51:14+00:00"
   },
   {
    "id": "1486",
@@ -1494,7 +1494,7 @@
      "url": "https://rokovania.gov.sk/RVL/Resolution/23382/1"
     }
    ],
-   "at": "2026-12-16T10:33:40+00:00"
+   "at": "2026-12-16T11:51:27+00:00"
   },
   {
    "id": "1487",
