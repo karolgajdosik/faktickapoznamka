@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-16": 22
+"2026-12-16": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1827,6 +1827,54 @@
 },
 "20261120113547-vanco-branislav": {
 "s": "Rečník tvrdí, že zákony predložené koalíciou neřešia zneužívanie trestného práva proti opozícii. Navrhuje, aby sa zmenili zákony, aby nedochádzalo k zneužívaniu trestného práva, a kritizuje koalíciu, že sa zaujíma len o zneužívanie trestného práva voči ľuďom zo SMER-u a im blízkym. Pýta sa, či sa koalícia naozaj zaujíma o prevenciu zneužívania trestného práva, alebo len o obhajobu svojich vlastných záujmov.",
+"at": "2026-12-16"
+},
+"20261120113313-plavakova-lucia": {
+"s": "Rečníčka kritizuje hlasovanie poslancov zo SMER-u proti návrhu, ktorý mal posilniť možnosť Národnej rady SR vo vzťahu k disciplinárnym postihom. Pýta sa, prečo hlasovali proti, keďže sa zaujímali o zodpovednosť za výkon funkcie generálneho prokurátora. Rečníčka tiež kritizuje vyjadrenie podpredsedu parlamentu Tibora Gašpara, ktorý podľa nej ukázal, že koalícia sa snaží odstrániť nepohodlných ľudí z významných funkcií.",
+"at": "2026-12-16"
+},
+"20261120112853-jurik-beata": {
+"s": "Rečníčka kritizuje koaličných poslancov, že netušia, o čom hlasujú. Navrhuje, aby si poslanci čítali materiály, aby vedeli, o čom hlasujú, a pýta sa, či je to možné v súčasnom parlamente.",
+"at": "2026-12-16"
+},
+"20261120112328-stevulova-zuzana": {
+"s": "Rečníčka kritizuje predchádzajúce vystúpenie a tvrdí, že bola uvedená v omyl. Navrhuje, aby sa overovali fakty, najmä pri vyjadrovaní sa ako ústavná činiteľka. Pýta sa, či bola faktická poznámka písaná sama alebo niekým iným a upozorňuje, že jej strana už dvakrát navrhovala zmenu kvóra pre podanie disciplinárneho návrhu na generálneho prokurátora.",
+"at": "2026-12-16"
+},
+"20261120112108-mesterova-zuzana": {
+"s": "Rečníčka tvrdí, že pán Gašpar sám zo seba urobil politickú tému, keď vstúpil do politiky, aby očistil svoje meno. Navrhuje dvojročné obdobie, aby sa pretrhli väzby medzi politikmi a generálnym prokurátorom, a kritizuje možnosť zneužívania moci.",
+"at": "2026-12-16"
+},
+"20261120111518-cavojova-marcela": {
+"s": "Rečníčka kritizuje návrh zákona a pýta sa, prečo sa v ňom sústreďuje pozornosť predovšetkým na výber generálneho prokurátora. Navrhuje, aby existovala jasná kontrola rozhodovania generálneho prokurátora počas jeho výkonu funkcie, a tvrdí, že dôveryhodnosť sa nemeria iba slovami, ale aj skutkami.",
+"at": "2026-12-16"
+},
+"20261120111314-stevulova-zuzana": {
+"s": "Rečníčka kritizuje situáciu, keď štátny aparát žaluje človeka v trestnom procese a premiér si za poradcu zvolí jeho obhajcu. Rečníčka pýta sa, či sa to nemôže stať a tvrdí, že to je konflikt záujmov.",
+"at": "2026-12-16"
+},
+"20261120105838-mesterova-zuzana": {
+"s": "Rečníčka kritizuje súčasnú vládnú moc a jej vplyv na činnosť generálneho prokurátora. Navrhuje, aby každý kandidát na generálneho prokurátora bol oslobodený od vplyvu politickej moci, aby bola zabezpečená jeho nezávislosť. Pýta sa, ako by asi dopadla spravodlivosť, keby sa generálnym prokurátorom stal niekto, kto má blízky vzťah k vláde a premiérovi.",
+"at": "2026-12-16"
+},
+"20261120103510-spisiak-jaroslav": {
+"s": "Rečník tvrdí, že generálny prokurátor má veľkú moc v trestnom konaní a navrhuje, aby sa touto problematikou zaoberal návrh zákona. Kritizuje súčasný systém riadenia prokuratúry, ktorý považuje za socialistický a komunistický. Pýta sa, prečo žiadna politická strana nezmenila tento systém, a tvrdí, že to vyhovuje organizovanej kriminalite.",
+"at": "2026-12-16"
+},
+"20261120103002-hargas-jan": {
+"s": "Rečník tvrdí, že koalícia má rôzne prístupy ku témam a kritizuje ich neúprimnosť. Navrhuje, aby boli úprimnejší a na rovinu povedali, čo chcú, ako to urobil pán Michelko, ktorý priamo povedal, prečo sa ruší voľba poštou.",
+"at": "2026-12-16"
+},
+"20261120102805-dej-david": {
+"s": "Rečník kritizuje koaličnú nervozitu pri návrzoch zákonov, ktoré posilňujú právny štát. Navrhuje, aby inštitúcie slúžili všetkým ľuďom bez rozdielu a aby boli vedené odborne vyspeľými ľuďmi.",
+"at": "2026-12-16"
+},
+"20261120102406-vanco-branislav": {
+"s": "Rečník kritizuje predchádzajúce vystúpenie a tvrdí, že jeho kolegovia berú vec osobne a nie sú ochotní brať osobnú politickú zodpovednosť za svoje rozhodnutia. Navrhuje, aby sa vzali vážne varovania opozície, ktorá upozorňuje na možné negatívne dôsledky ich rozhodnutí, ako sa to stalo v prípade promafiánskych noviel trestných zákonov. Pýta sa, čo by sa stalo, keby bola schválená renta a prezident by ju podpísal, a navrhuje konkrétny preventívny nástroj, ktorý by bol dobrý pre všetkých ľudí.",
+"at": "2026-12-16"
+},
+"20261120102011-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že predchádzajúci príspevok jasne pomenoval problémy vo vzťahu k právnejmu štátu a navrhuje, aby vládna koalícia poskytla vecnú reakciu. Kritizuje štandardnú reakciu vlády, ktorá sa začína vetou \"ale vy\" a nasleduje obvinenia, a pýta sa, prečo sa vládna koalícia neobráňa vecnými argumentami.",
 "at": "2026-12-16"
 }
 }
