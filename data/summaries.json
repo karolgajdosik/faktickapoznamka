@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-15": 60
+"2026-12-16": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1780,5 +1780,53 @@
 "20261120121708-jurik-beata": {
 "s": "Rečníčka kritizuje vládnú väčšinu za jej postup pri predkladaní návrhu zákona a pýta sa, či je to v súlade s ich prisahou na ústavu. Navrhuje, aby sa rešpektovala nestrannosť generálneho prokurátora a jeho úloha v ochrane právneho štátu. Rečníčka tiež kritizuje možných kandidátov na generálneho prokurátora, Mareka Paru a Davida Lindtnera, a pýta sa, či sú vhodnými kandidátmi pre túto pozíciu.",
 "at": "2026-12-15"
+},
+"20261215095850-dubovicky-richard": {
+"s": "Rečník tvrdí, že súčasný minister Huliak je nekompetentný a neurobil nič pre cestovný ruch. Navrhuje, aby minister podal demisiu a odišiel, pretože jeho kroky sú škodlivé. Kritizuje tiež spôsob rozdeľovania peňazí z Fondu pre podporu cestovného ruchu a pýta sa, akým spôsobom minister naštartoval cestovný ruch.",
+"at": "2026-12-16"
+},
+"20261215095649-galko-lubomir": {
+"s": "Rečník kritizuje návrh, ktorý podľa neho umožňuje mocenské ovládnutie fondu, keď minister môže odvolať členov fondu bez udania dôvodu. Navrhuje, aby sa zmenil spôsob nominácie a odvolávania členov fondu, aby bola zabezpečená jeho nezávislosť. Pýta sa, prečo niektorí poslanci podporujú takýto návrh, hoci môže poškodiť demokraciu a transparentnosť.",
+"at": "2026-12-16"
+},
+"20261215095445-luptak-pavel": {
+"s": "Rečník kritizuje vystúpenie kolegyne, tvrdí, že sa nezakladá na pravde a vytvára neopodstatnený dojem o korupcii a mocenskom ovládnutí fondu. Navrhuje, aby sa skutočnosť overila, a pýta sa, aké mocenské ovládnutie fondu môže byť, keď minister menuje len troch členov zo dvanástich.",
+"at": "2026-12-16"
+},
+"20261215095038-dej-david": {
+"s": "Rečník tvrdí, že návrh nie je určený na pomoc športu, ale len na to, aby minister Huliak mohol ovládnuť fond na podporu športu. Navrhuje, aby sa o tomto návrhu ani nerokovalo, pretože by nepomohol žiadnemu športu ani športovcovi na Slovensku. Kritizuje proces prijatia tohto návrhu, ktorý bol podľa neho nezvládnutý a obsahuje absurdné zdôvodnenia.",
+"at": "2026-12-16"
+},
+"20261215091832-nash-natalia": {
+"s": "Rečníčka kritizuje návrh zákona o Fonde na podporu športu a tvrdí, že nedáva žiadnu odpoveď na zlyhania vo fonde. Navrhuje, aby sa znížili odmeny radových členov správnej a dozornej rady, ale pýta sa, prečo sa predsedovi správnej rady necháva kráľovský trojnásobok priemernej mzdy. Rečníčka tiež upozorňuje na personálnu nestabilitu a neuveriteľné zlyhania vo fonde, ako napríklad nedostatky vysokej závažnosti pri finančnej kontrole a netransparentné rozdeľovanie dotácií.",
+"at": "2026-12-16"
+},
+"20261215091445-michelko-roman": {
+"s": "Rečník tvrdí, že výbor pre vzdelanie, vedu, mládež a šport a cestovný ruch podáva spoločnú správu výborov o výsledku prerokovania návrhu zákona. Navrhuje, aby Národná rada prerokovala návrh zákona v druhom čítaní, a konštatuje, že gestorský výbor nedostal žiadne stanoviská od poslancov ani stanovisko vlády.",
+"at": "2026-12-16"
+},
+"20261215091213-luptak-pavel": {
+"s": "Rečník navrhuje, aby sa zmenil a doplnil zákon o fonde na podporu športu a o fonde na podporu cestovného ruchu, čím sa upravujú kompetencie orgánov fondov a proces posudzovania žiadosti o príspevok. Navrhuje, aby sa týmto zefektívnilo čerpanie finančných prostriedkov z oboch fondov.",
+"at": "2026-12-16"
+},
+"20261215090114-rasi-richard": {
+"s": "Rečník otvára 67. schôdzu Národnej rady Slovenskej republiky a konštatuje, že je uznášaniaschopná. Navrhuje, aby sa prerokoval návrh programu, ktorý sa týka zákona o Fonde na podporu športu a Fonde na podporu cestovného ruchu. Pýta sa, či poslanci sú schopní sa uznášať a následne dáva hlasovať o návrhu programu.",
+"at": "2026-12-16"
+},
+"20261120121137-vanco-branislav": {
+"s": "Rečník kritizuje opozičných poslancov, ktorí hlasovali proti návrhu zákona, hoci sa sťažovali na zneužívanie trestného práva. Navrhuje, aby sa pozreli na konanie svojich partnerov, ako je pán Taraba a jeho najbližší človek, ktorý údajne zneužíval štátne peniaze na súkromné účely. Pýta sa, čo si o tomto myslia, a tvrdí, že takýto spôsob konania je neuveriteľnou drzosťou.",
+"at": "2026-12-16"
+},
+"20261120120704-matejickova-zuzana": {
+"s": "Rečníčka kritizuje spôsob, akým sa niektorí poslanci venujú určitým témam a ignorujú iné. Navrhuje, aby sa diskutovalo o dôveryhodnosti a integrite generálneho prokurátora, a pripomína prípad darovania stíhačiek na Ukrajinu, ktorý bol kritizovaný NKÚ. Rečníčka tiež pýta sa, ako môžu niektorí poslanci tvrdiť, že nič nevedia o určitých veciach, keď sa zdá, že sú informovaní o iných.",
+"at": "2026-12-16"
+},
+"20261120114833-mesterova-zuzana": {
+"s": "Rečníčka kritizuje vládnú koalíciu za jej postup voči nezávislým inštitúciám, ako je Generálna prokuratúra a Ústavný súd. Navrhuje, aby sa chránila nezávislosť týchto inštitúcií pred zneužívaním moci. Pýta sa, či vládna koalícia rozumie demokracii a rešpektuje práva opozície.",
+"at": "2026-12-16"
+},
+"20261120113547-vanco-branislav": {
+"s": "Rečník tvrdí, že zákony predložené koalíciou neřešia zneužívanie trestného práva proti opozícii. Navrhuje, aby sa zmenili zákony, aby nedochádzalo k zneužívaniu trestného práva, a kritizuje koalíciu, že sa zaujíma len o zneužívanie trestného práva voči ľuďom zo SMER-u a im blízkym. Pýta sa, či sa koalícia naozaj zaujíma o prevenciu zneužívania trestného práva, alebo len o obhajobu svojich vlastných záujmov.",
+"at": "2026-12-16"
 }
 }

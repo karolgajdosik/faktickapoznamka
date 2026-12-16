@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T21:40:14+00:00",
+ "at": "2026-12-16T01:42:34+00:00",
  "items": [
   {
    "id": "LP/2026/696",
@@ -50,7 +50,7 @@
     "Advokácia a notárstvo"
    ],
    "changed": "2026-12-11",
-   "detailAt": "2026-12-15T04:24:20+00:00"
+   "detailAt": "2026-12-16T01:41:32+00:00"
   },
   {
    "id": "LP/2026/690",
@@ -75,7 +75,7 @@
     "Finančné právo"
    ],
    "changed": "2026-12-09",
-   "detailAt": "2026-12-15T04:24:21+00:00"
+   "detailAt": "2026-12-16T01:41:33+00:00"
   },
   {
    "id": "LP/2026/689",
@@ -100,7 +100,7 @@
     "Cestná doprava"
    ],
    "changed": "2026-12-09",
-   "detailAt": "2026-12-15T04:24:23+00:00"
+   "detailAt": "2026-12-16T01:41:34+00:00"
   },
   {
    "id": "LP/2026/679",
@@ -126,7 +126,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-12-09",
-   "detailAt": "2026-12-15T04:24:24+00:00"
+   "detailAt": "2026-12-16T01:41:36+00:00"
   },
   {
    "id": "LP/2026/686",
@@ -151,7 +151,7 @@
     "Finančné právo"
    ],
    "changed": "2026-12-08",
-   "detailAt": "2026-12-15T04:24:25+00:00"
+   "detailAt": "2026-12-16T01:41:37+00:00"
   },
   {
    "id": "LP/2026/681",
@@ -160,8 +160,8 @@
    "comments": null,
    "kind": "Zákon",
    "title": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 444/2002 Z. z. o dizajnoch v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
-   "stage": "Pripomienkové konanie",
-   "stageCode": "MPK",
+   "stage": "Vyhodnotenie pripomienkového konania",
+   "stageCode": "VYHODNOTENIE_MPK",
    "commentTo": "2026-12-15",
    "uuid": "e570ddab-547c-49f0-9096-d7e23f2876a6",
    "submitter": "Úrad priemyselného vlastníctva Slovenskej republiky",
@@ -173,8 +173,8 @@
    "resultNrsr": null,
    "deptNumber": "00532/2026/82",
    "areas": [],
-   "changed": "2026-12-07",
-   "detailAt": "2026-12-15T04:24:26+00:00"
+   "changed": "2026-12-16",
+   "detailAt": "2026-12-16T01:41:38+00:00"
   },
   {
    "id": "LP/2026/676",
@@ -199,7 +199,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-12-12",
-   "detailAt": "2026-12-15T04:24:27+00:00"
+   "detailAt": "2026-12-16T01:41:44+00:00"
   },
   {
    "id": "LP/2026/675",
@@ -222,7 +222,7 @@
    "deptNumber": "08545/2026/SRD/OLM-005",
    "areas": [],
    "changed": "2026-12-03",
-   "detailAt": "2026-12-15T04:24:29+00:00"
+   "detailAt": "2026-12-16T01:41:45+00:00"
   },
   {
    "id": "LP/2026/671",
@@ -247,7 +247,7 @@
     "Životné prostredie"
    ],
    "changed": "2026-12-02",
-   "detailAt": "2026-12-15T04:24:30+00:00"
+   "detailAt": "2026-12-16T01:41:46+00:00"
   },
   {
    "id": "LP/2026/670",
@@ -272,7 +272,7 @@
     "Životné prostredie"
    ],
    "changed": "2026-12-10",
-   "detailAt": "2026-12-15T04:24:31+00:00"
+   "detailAt": "2026-12-16T01:41:47+00:00"
   },
   {
    "id": "LP/2026/668",
@@ -297,7 +297,7 @@
     "Správne právo"
    ],
    "changed": "2026-12-01",
-   "detailAt": "2026-12-15T04:24:32+00:00"
+   "detailAt": "2026-12-16T01:41:48+00:00"
   },
   {
    "id": "LP/2026/665",
@@ -322,7 +322,7 @@
     "Životné prostredie"
    ],
    "changed": "2026-12-05",
-   "detailAt": "2026-12-15T04:24:33+00:00"
+   "detailAt": "2026-12-16T01:41:49+00:00"
   },
   {
    "id": "LP/2026/662",
@@ -347,7 +347,7 @@
     "Finančné právo"
    ],
    "changed": "2026-12-01",
-   "detailAt": "2026-12-15T04:24:35+00:00"
+   "detailAt": "2026-12-16T01:41:51+00:00"
   },
   {
    "id": "LP/2026/661",
@@ -372,7 +372,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-12-09",
-   "detailAt": "2026-12-15T04:24:36+00:00"
+   "detailAt": "2026-12-16T01:41:52+00:00"
   },
   {
    "id": "LP/2026/659",
@@ -397,7 +397,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-11-30",
-   "detailAt": "2026-12-15T04:24:37+00:00"
+   "detailAt": "2026-12-16T01:41:53+00:00"
   },
   {
    "id": "LP/2026/657",
@@ -422,7 +422,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-12-08",
-   "detailAt": "2026-12-15T04:24:38+00:00"
+   "detailAt": "2026-12-16T01:41:54+00:00"
   },
   {
    "id": "LP/2026/656",
@@ -456,8 +456,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh vyhlášky Ministerstva spravodlivosti Slovenskej republiky o hodnotách výstrojných súčastí pre príslušníkov Zboru väzenskej a justičnej stráže na rok 2027",
-   "stage": "Pripomienkové konanie",
-   "stageCode": "MPK",
+   "stage": "Vyhodnotenie pripomienkového konania",
+   "stageCode": "VYHODNOTENIE_MPK",
    "commentTo": "2026-12-15",
    "uuid": "eba278bc-554d-4fb8-ab11-c4977a1e4cc5",
    "submitter": "Ministerstvo spravodlivosti Slovenskej republiky",
@@ -471,8 +471,8 @@
    "areas": [
     "Polícia, Zbor väzenskej a justičnej stráže"
    ],
-   "changed": "2026-11-25",
-   "detailAt": "2026-12-15T04:24:39+00:00"
+   "changed": "2026-12-16",
+   "detailAt": "2026-12-16T01:41:55+00:00"
   },
   {
    "id": "LP/2026/645",
@@ -495,7 +495,7 @@
    "deptNumber": "SL-OBL-2026/007886-002",
    "areas": [],
    "changed": "2026-12-01",
-   "detailAt": "2026-12-15T04:24:41+00:00"
+   "detailAt": "2026-12-16T01:41:57+00:00"
   },
   {
    "id": "LP/2026/644",
@@ -520,7 +520,7 @@
     "Správne právo"
    ],
    "changed": "2026-12-01",
-   "detailAt": "2026-12-15T04:24:42+00:00"
+   "detailAt": "2026-12-16T01:41:58+00:00"
   },
   {
    "id": "LP/2026/643",
@@ -595,7 +595,7 @@
     "Informácie a informačný systém"
    ],
    "changed": "2026-12-09",
-   "detailAt": "2026-12-15T04:24:44+00:00"
+   "detailAt": "2026-12-16T01:41:59+00:00"
   },
   {
    "id": "LP/2026/636",
@@ -798,7 +798,7 @@
     "Trestné právo procesné"
    ],
    "changed": "2026-12-05",
-   "detailAt": "2026-12-15T04:24:45+00:00"
+   "detailAt": "2026-12-16T01:42:00+00:00"
   },
   {
    "id": "LP/2026/624",
@@ -873,7 +873,7 @@
     "Pošta"
    ],
    "changed": "2026-12-04",
-   "detailAt": "2026-12-15T04:24:47+00:00"
+   "detailAt": "2026-12-16T01:42:01+00:00"
   },
   {
    "id": "LP/2026/621",
@@ -898,7 +898,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-11-24",
-   "detailAt": "2026-12-15T04:24:48+00:00"
+   "detailAt": "2026-12-16T01:42:03+00:00"
   },
   {
    "id": "LP/2026/619",
@@ -948,7 +948,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-11-21",
-   "detailAt": "2026-12-15T04:24:49+00:00"
+   "detailAt": "2026-12-16T01:42:04+00:00"
   },
   {
    "id": "LP/2026/615",
@@ -973,7 +973,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-11-19",
-   "detailAt": "2026-12-15T04:24:50+00:00"
+   "detailAt": "2026-12-16T01:42:05+00:00"
   },
   {
    "id": "LP/2026/614",
@@ -998,7 +998,7 @@
     "Predškolská výchova"
    ],
    "changed": "2026-12-01",
-   "detailAt": "2026-12-15T04:24:51+00:00"
+   "detailAt": "2026-12-16T01:42:06+00:00"
   },
   {
    "id": "LP/2026/613",
@@ -1023,7 +1023,7 @@
     "Školstvo a vzdelávanie"
    ],
    "changed": "2026-12-01",
-   "detailAt": "2026-12-15T04:24:53+00:00"
+   "detailAt": "2026-12-16T01:42:07+00:00"
   },
   {
    "id": "LP/2026/562",
@@ -1048,7 +1048,7 @@
     "Školstvo a vzdelávanie"
    ],
    "changed": "2026-12-01",
-   "detailAt": "2026-12-15T04:24:54+00:00"
+   "detailAt": "2026-12-16T01:42:09+00:00"
   },
   {
    "id": "LP/2026/611",
@@ -1073,7 +1073,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-11-18",
-   "detailAt": "2026-12-15T04:24:55+00:00"
+   "detailAt": "2026-12-16T01:42:10+00:00"
   },
   {
    "id": "LP/2026/610",
@@ -1098,7 +1098,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-11-18",
-   "detailAt": "2026-12-15T04:24:56+00:00"
+   "detailAt": "2026-12-16T01:42:11+00:00"
   },
   {
    "id": "LP/2026/609",
@@ -1123,7 +1123,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-11-18",
-   "detailAt": "2026-12-15T04:24:57+00:00"
+   "detailAt": "2026-12-16T01:42:12+00:00"
   },
   {
    "id": "LP/2026/608",
@@ -1196,7 +1196,7 @@
    "deptNumber": "SL-OBL-2026/007723",
    "areas": [],
    "changed": "2026-11-27",
-   "detailAt": "2026-12-15T04:24:59+00:00"
+   "detailAt": "2026-12-16T01:42:13+00:00"
   },
   {
    "id": "LP/2026/605",
@@ -1271,7 +1271,7 @@
     "Správne právo"
    ],
    "changed": "2026-11-25",
-   "detailAt": "2026-12-15T04:25:01+00:00"
+   "detailAt": "2026-12-16T01:42:15+00:00"
   },
   {
    "id": "LP/2026/598",
@@ -1296,7 +1296,7 @@
     "Ochrana životného prostredia"
    ],
    "changed": "2026-11-24",
-   "detailAt": "2026-12-15T04:25:02+00:00"
+   "detailAt": "2026-12-16T01:42:16+00:00"
   },
   {
    "id": "LP/2026/597",
@@ -1344,7 +1344,7 @@
    "deptNumber": "SL-OBL-2026/7514",
    "areas": [],
    "changed": "2026-11-24",
-   "detailAt": "2026-12-15T04:25:03+00:00"
+   "detailAt": "2026-12-16T01:42:17+00:00"
   },
   {
    "id": "LP/2026/594",
@@ -1369,7 +1369,7 @@
     "Životné prostredie"
    ],
    "changed": "2026-11-24",
-   "detailAt": "2026-12-15T04:25:05+00:00"
+   "detailAt": "2026-12-16T01:42:18+00:00"
   },
   {
    "id": "LP/2026/593",
@@ -1417,7 +1417,7 @@
    "deptNumber": "SL-OBL-2026/007493-002",
    "areas": [],
    "changed": "2026-11-24",
-   "detailAt": "2026-12-15T04:25:06+00:00"
+   "detailAt": "2026-12-16T01:42:19+00:00"
   },
   {
    "id": "LP/2026/513",
@@ -1442,7 +1442,7 @@
     "Občianske súdne konanie"
    ],
    "changed": "2026-11-24",
-   "detailAt": "2026-12-15T04:25:07+00:00"
+   "detailAt": "2026-12-16T01:42:26+00:00"
   },
   {
    "id": "LP/2026/592",
@@ -1467,7 +1467,7 @@
     "Školstvo a vzdelávanie"
    ],
    "changed": "2026-11-14",
-   "detailAt": "2026-12-15T04:25:08+00:00"
+   "detailAt": "2026-12-16T01:42:26+00:00"
   },
   {
    "id": "LP/2026/591",
@@ -1517,7 +1517,7 @@
     "Správne právo"
    ],
    "changed": "2026-11-20",
-   "detailAt": "2026-12-15T04:25:09+00:00"
+   "detailAt": "2026-12-16T01:42:27+00:00"
   },
   {
    "id": "LP/2026/581",
@@ -1592,7 +1592,7 @@
     "Exekúcie a výkon rozhodnutí"
    ],
    "changed": "2026-11-19",
-   "detailAt": "2026-12-15T04:25:11+00:00"
+   "detailAt": "2026-12-16T01:42:28+00:00"
   },
   {
    "id": "LP/2026/579",
@@ -1642,7 +1642,7 @@
     "Požiarna ochrana"
    ],
    "changed": "2026-11-19",
-   "detailAt": "2026-12-15T04:25:12+00:00"
+   "detailAt": "2026-12-16T01:42:30+00:00"
   },
   {
    "id": "LP/2026/576",
@@ -1692,7 +1692,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-11-17",
-   "detailAt": "2026-12-15T04:25:13+00:00"
+   "detailAt": "2026-12-16T01:42:31+00:00"
   },
   {
    "id": "LP/2026/571",
@@ -1742,7 +1742,7 @@
     "Cestná doprava"
    ],
    "changed": "2026-11-14",
-   "detailAt": "2026-12-15T04:25:14+00:00"
+   "detailAt": "2026-12-16T01:42:32+00:00"
   },
   {
    "id": "LP/2026/568",
@@ -3036,7 +3036,7 @@
     "Veterinárna starostlivosť"
    ],
    "changed": "2026-11-17",
-   "detailAt": "2026-12-15T04:25:15+00:00"
+   "detailAt": "2026-12-16T01:42:33+00:00"
   },
   {
    "id": "LP/2026/526",
@@ -3061,7 +3061,7 @@
     "Poľnohospodárstvo"
    ],
    "changed": "2026-11-13",
-   "detailAt": "2026-12-15T04:25:17+00:00"
+   "detailAt": "2026-12-16T01:42:34+00:00"
   }
  ]
 }
