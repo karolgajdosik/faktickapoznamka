@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-16": 44
+"2026-12-16": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1875,6 +1875,30 @@
 },
 "20261120102011-gazovicova-tina": {
 "s": "Rečníčka tvrdí, že predchádzajúci príspevok jasne pomenoval problémy vo vzťahu k právnejmu štátu a navrhuje, aby vládna koalícia poskytla vecnú reakciu. Kritizuje štandardnú reakciu vlády, ktorá sa začína vetou \"ale vy\" a nasleduje obvinenia, a pýta sa, prečo sa vládna koalícia neobráňa vecnými argumentami.",
+"at": "2026-12-16"
+},
+"20261120100203-mesterova-zuzana": {
+"s": "Rečníčka kritizuje vládnú koalíciu za pokusy ovládnuť Úrad generálneho prokurátora a oslabiť jeho nezávislosť. Navrhuje, aby generálnym prokurátorom nemohol byť človek, ktorý má bezprostredne predtým väzby na politickú moc, a poukazuje na príklad advokáta Marka Páru, ktorý by mohol byť menovaný za generálneho prokurátora hneď po tom, čo zastupoval obžalovaného podpredsedu Národnej rady. Rečníčka pýta sa, ako by mohol byť takýto človek objektívny v rozhodovaní o kauzách, ktoré súvisia s politikou.",
+"at": "2026-12-16"
+},
+"20261120095613-plavakova-lucia": {
+"s": "Rečníčka kritizuje koaličných poslancov za ich správanie v parlamente, ktoré označuje za infantilné. Navrhuje, aby sa koaliční poslanci zamysleli nad tým, čo je demokracia a ako by sa mali správne správať v parlamente. Tvrdí, že ich práca je v rozpore s ústavou a že spôsobili paralyzovanie boja proti korupcii a extrémizmu.",
+"at": "2026-12-16"
+},
+"20261120095217-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že sa už unudila diskusiou o Tiborovi Gašparovi a Danielovi Lipšicovi. Navrhuje, aby sa začala diskusia o reálnych veciach a legislatíve, ktorá by pomohla väčšiemu počtu ľudí. Kritizuje predložené zmeny legislatívy, ktoré by mohli pomôcť konkrétnym osobám, ako je Tibor Gašpar alebo Dušan Kováčik.",
+"at": "2026-12-16"
+},
+"20261120094303-plavakova-lucia": {
+"s": "Rečníčka kritizuje pokusy koalície o odstránenie generálneho prokurátora z funkcie, konkrétne návrh zákona, ktorý by mu poskytol rentu po štyroch rokoch. Navrhuje, aby sa zabránilo možnému vplyvu premiéra na generálneho prokurátora, a navrhuje zákon, ktorý by garantoval, že generálny prokurátor nebude v blízkom vzťahu s premiérom. Pýta sa, čo koalícia plánuje ďalej urobiť v tejto veci, keďže mandát generálneho prokurátora skončí koncom roka.",
+"at": "2026-12-16"
+},
+"20261120093357-stevulova-zuzana": {
+"s": "Rečníčka kritizuje praktiky, ktoré sa začínajú rozmáhať v parlamente, konkrétne násilné ukončovanie rozpráv a debát. Navrhuje, aby sa dalo výborom dostatok času na diskusiu o návrhoch zákonov. Rečníčka tiež navrhuje poistku, aby sa mohli vylúčiť osoby, ktoré by nemali byť generálnym prokurátorom, a aby sa sprísnili ustanovenia pre výkon prokurátorskej funkcie.",
+"at": "2026-12-16"
+},
+"20261120093144-jurik-beata": {
+"s": "Rečníčka kritizuje spôsob vyjadrovania svojich kolegov, tvrdí, že neustále \"mumľajú\" a nevyjadrujú sa normálne. Navrhuje, aby sa vyjadrovali vecne a odborne, alebo opustili sálu, pýta sa, či nedokážu vyjadriť sa k zákonu, ktorý sa predkladá.",
 "at": "2026-12-16"
 }
 }
