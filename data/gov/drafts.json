@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T11:50:50+00:00",
+ "at": "2026-12-16T12:30:24+00:00",
  "items": [
   {
    "id": "LP/2026/705",
@@ -481,8 +481,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh vyhlášky Ministerstva spravodlivosti Slovenskej republiky o hodnotách výstrojných súčastí pre príslušníkov Zboru väzenskej a justičnej stráže na rok 2027",
-   "stage": "Vyhodnotenie pripomienkového konania",
-   "stageCode": "VYHODNOTENIE_MPK",
+   "stage": "Spracovanie predkladateľom",
+   "stageCode": "SPRACOVANIE_PREDKLADATEL",
    "commentTo": "2026-12-15",
    "uuid": "eba278bc-554d-4fb8-ab11-c4977a1e4cc5",
    "submitter": "Ministerstvo spravodlivosti Slovenskej republiky",
@@ -1853,8 +1853,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh vyhlášky Úradu pre reguláciu sieťových odvetví, ktorou sa dopĺňa vyhláška Úradu pre reguláciu sieťových odvetví č. 312/2022 Z. z., ktorou sa ustanovuje cenová regulácia v tepelnej energetike v znení neskorších predpisov",
-   "stage": "Rokovanie poradných orgánov vlády SR",
-   "stageCode": "ROKOVANIE_POV",
+   "stage": "Pred vyhlásením v Zbierke zákonov SR",
+   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
    "commentTo": "2026-11-06",
    "uuid": "b71542ac-e194-4b4b-a0c6-02f349b4b0ba",
    "submitter": "Úrad pre reguláciu sieťových odvetví",
@@ -2514,6 +2514,31 @@
    ],
    "changed": "2026-11-19",
    "detailAt": "2026-12-13T03:12:14+00:00"
+  },
+  {
+   "id": "LP/2026/442",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/442",
+   "mass": [],
+   "comments": null,
+   "kind": "Vyhláška",
+   "title": "Návrh vyhlášky Ministerstva zdravotníctva Slovenskej republiky o minimálnych požiadavkách na materiálno-technické vybavenie vybraných druhov ústavných zdravotníckych zariadení",
+   "stage": "Spracovanie predkladateľom",
+   "stageCode": "SPRACOVANIE_PREDKLADATEL",
+   "commentTo": "2026-09-11",
+   "uuid": "87ceb321-e85d-4c89-84e0-68d4d3e44c72",
+   "submitter": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "submitterShort": "MZSR",
+   "commentFrom": "2026-08-24",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "S22446-2026-OL",
+   "areas": [
+    "Správne právo"
+   ],
+   "changed": "2026-12-16",
+   "detailAt": "2026-12-16T12:30:24+00:00"
   },
   {
    "id": "LP/2026/423",
