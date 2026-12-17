@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T14:37:10+00:00",
+ "at": "2026-12-17T15:07:03+00:00",
  "items": [
   {
    "id": "LP/2026/706",
@@ -3112,6 +3112,31 @@
    ],
    "changed": "2026-11-16",
    "detailAt": "2026-12-13T03:12:09+00:00"
+  },
+  {
+   "id": "LP/2026/131",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/131",
+   "mass": [],
+   "comments": null,
+   "kind": "Zákon",
+   "title": "Návrh zákona o energetickej efektívnosti a o zmene a doplnení niektorých zákonov",
+   "stage": "Rokovanie Národnej rady SR",
+   "stageCode": "ROKOVANIE_NRSR",
+   "commentTo": "2026-05-29",
+   "uuid": "664a8f29-13a7-43bf-8d7b-629a594b939c",
+   "submitter": "Ministerstvo hospodárstva Slovenskej republiky",
+   "submitterShort": "MHSR",
+   "commentFrom": "2026-05-11",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "12512/2026-2062-06044",
+   "areas": [
+    "Hospodárske právo"
+   ],
+   "changed": "2026-12-17",
+   "detailAt": "2026-12-17T15:07:03+00:00"
   },
   {
    "id": "LP/2026/224",
