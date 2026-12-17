@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-16": 60
+"2026-12-17": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -1900,5 +1900,53 @@
 "20261120093144-jurik-beata": {
 "s": "Rečníčka kritizuje spôsob vyjadrovania svojich kolegov, tvrdí, že neustále \"mumľajú\" a nevyjadrujú sa normálne. Navrhuje, aby sa vyjadrovali vecne a odborne, alebo opustili sálu, pýta sa, či nedokážu vyjadriť sa k zákonu, ktorý sa predkladá.",
 "at": "2026-12-16"
+},
+"20261215100836-jaurova-zora": {
+"s": "Rečníčka kritizuje novelu zákonov o fondoch na podporu športu a cestovného ruchu, tvrdí, že jej jediným zmyslom je dať ministrovi úplnú kontrolu nad týmito fondami. Navrhuje, aby sa zachovala nezávislosť týchto inštitúcií od priameho vládneho vplyvu, pýta sa, prečo táto vládna koalícia tak zasadla práve na tieto verejnoprávne fondy.",
+"at": "2026-12-17"
+},
+"20261215100611-nash-natalia": {
+"s": "Rečníčka tvrdí, že členovia v správnych a dozorných radách budú strachovať z odvolania, ak sa vyjadria kriticky. Navrhuje, aby sa zmenil systém nominácií, pretože minister bude môcť odvolať kohokoľvek bez udania dôvodu, čo považuje za politické ovládnutie fondu. Kritizuje túto možnosť ako autocenzúru a ovládnutie organizácií. Pýta sa, či je to podľa nich normálne.",
+"at": "2026-12-17"
+},
+"20261215100049-plavakova-lucia": {
+"s": "Rečníčka kritizuje návrh, ktorý podľa nej umožňuje mocenský tlak a koncentráciu moci v rukách jedného človeka. Navrhuje, aby sa zmena legislatívy robila s cieľom zlepšiť šport a pomôcť ľuďom na Slovensku, a nie iba pre osobné záujmy. Pýta sa, prečo niektorí poslanci, ako napríklad pán Danko, podporujú tento návrh.",
+"at": "2026-12-17"
+},
+"20261120092914-mesterova-zuzana": {
+"s": "Rečníčka kritizuje vládnú koalíciu a tvrdí, že oni nesú ťarchu rozhodovania. Navrhuje, aby sa poslanci zapojili do rozpravy a prispeli k zlepšeniu inštitútu generálnej prokuratúry. Pýta sa, prečo sa niektorí poslanci neupokojia a prestanú dehonestovať Národnú radu.",
+"at": "2026-12-17"
+},
+"20261120091859-vanco-branislav": {
+"s": "Rečník kritizuje návrh zákona týkajúceho sa prokuratúry a tvrdí, že bol predložený v prospech konkrétnych osôb. Navrhuje, aby žiadny poradca alebo politicky blízky človek nemohol byť generálnym prokurátorom, a pýta sa, či je možné, aby takýto človek bol neovplyvniteľný. Rečník tiež navrhuje zavedenie predpokladov prokurátorskej spôsobilosti, ktoré by zahrňovali preverenie väzieb, konfliktov záujmov a kontaktoch s podsvetím.",
+"at": "2026-12-17"
+},
+"20261120090653-mesterova-zuzana": {
+"s": "Rečníčka kritizuje súčasnú vládnú koalíciu za jej vplyv na Generálnu prokuratúru a navrhuje, aby sa upravili podmienky na funkciu generálneho prokurátora, konkrétne aby nemohol byť človek, ktorý posledné 2 roky pred vymenovaním vykonával určitú funkciu v štáte alebo bol v blízkom vzťahu s politikmi. Rečníčka tvrdí, že takýto krok by pomohol ochrániť nezávislosť Generálnej prokuratúry a zabrániť politickému vplyvu na jej rozhodnutia.",
+"at": "2026-12-17"
+},
+"20261120090122-mesterova-zuzana": {
+"s": "Rečníčka tvrdí, že je nutné ochrániť právny štát pred vládami, ktoré by chceli búrať jeho základy. Navrhuje, aby sa zabezpečila nezávislosť generálneho prokurátora a jeho nepodliehanie vládnej moci, pretože jeho postavenie je veľmi silné a môže ovplyvniť trestné konanie. Kritizuje snahy vlády zbaviť sa súčasného generálneho prokurátora a vymenovať nového, a pýta sa, prečo je to tak dôležité, aby bol generálny prokurátor nezávislý.",
+"at": "2026-12-17"
+},
+"20261119185411-bajo-holeckova-martina": {
+"s": "Rečníčka tvrdí, že je smutné, že sa Národná rada musí zaoberať návrhom týkajúcim sa postavenia obžalovaného Tibora Gašpara. Navrhuje, aby sa venovala vážnejším problémom krajiny, kritizuje Gašparove návrhy zákonov, ktoré sa týkajú jeho osoby a pôsobenia. Pýta sa, či je normálne, že jeden činiteľ môže prispôsobovať zákony svojim záujmom.",
+"at": "2026-12-17"
+},
+"20261119185205-valasek-tomas": {
+"s": "Rečník kritizuje vyjadrenia niektorých ústavných činiteľov, ktoré môžu legitimizovať negatívne postoje voči Ukrajine a ku spolupráci s Ruskom. Navrhuje, aby sa venovali väčšiu pozornosť vzdelávaniu o histórii a hrdinoch Slovenska, ako sú Milan Rastislav Štefánik, maršal Hadík alebo generál Viest, ktorí by mohli inšpirovať ľudí k lepším postojom.",
+"at": "2026-12-17"
+},
+"20261119183000-mesterova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona a tvrdí, že reprezentuje obdobie štvrtej vlády Roberta Fica, ktorú považuje za prokorupčnú. Navrhuje, aby sa zmenil spôsob, akým sa vytvára legislatíva, a aby sa rešpektovali práva politickej menšiny. Pýta sa, či je vládna väčšina schopná vyvodiť aj vlastnú politickú zodpovednosť a zreflektovať vlastné chyby.",
+"at": "2026-12-17"
+},
+"20261119182738-jurik-beata": {
+"s": "Rečníčka kritizuje stranu SMER za normalizáciu extrémistickej strany Republika a tvrdí, že táto strana sa javí ako potenciálny koaličný partner. Navrhuje, aby sa pozornosť venovala otázke unesených ukrajinských detí a pýta sa, čo doteraz v Európskom parlamente dokázal europoslanec Erik Kaliňák.",
+"at": "2026-12-17"
+},
+"20261119180540-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že návrh zákona, ktorý by zakázal osobám obvineným z korupcie a trestných činov verejných funkcionárov zastávať vysoké funkcie v Národnej rade, nie je zameraný len na Tibora Gašpara, ale je všeobecným opatrením na ochranu integrity verejných funkcionárov. Navrhuje, aby Tibor Gašpar odstúpil z funkcie podpredsedu Národnej rady, aby sa vyhol konfliktu záujmov a aby sa zabránilo tomu, že by mohol ovplyvňovať súdne procesy. Kritizuje strану Smer za to, že neustále prináša návrhy zákonov, ktoré pomáhajú Tiborovi Gašparovi a ďalším osobám, ktoré čelia obvineniam zo závažných zločinov. Pýta sa, prečo str",
+"at": "2026-12-17"
 }
 }
