@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T10:30:08+00:00",
+ "at": "2026-12-17T11:44:28+00:00",
  "items": [
   {
    "id": "LP/2026/706",
@@ -2566,6 +2566,31 @@
    "detailAt": "2026-12-16T12:30:24+00:00"
   },
   {
+   "id": "LP/2026/437",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/437",
+   "mass": [],
+   "comments": null,
+   "kind": "Opatrenie",
+   "title": "Návrh opatrenia Národnej banky Slovenska z ... 2026 o registri finančných agentov, finančných poradcov, finančných sprostredkovateľov z iného členského štátu v sektore poistenia alebo zaistenia a finančných sprostredkovateľov z iného členského štátu v oblasti poskytovania úverov na bývanie ,",
+   "stage": "Schvaľovanie zodpovedným predkladateľom",
+   "stageCode": "SCHVALOVANIE_MINISTER",
+   "commentTo": "2026-09-08",
+   "uuid": "c642bd20-5c65-4386-8e7e-65a19ab66ae4",
+   "submitter": "Národná banka Slovenska",
+   "submitterShort": "NBS",
+   "commentFrom": "2026-08-19",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "100-001-245-754",
+   "areas": [
+    "Finančné právo"
+   ],
+   "changed": "2026-12-17",
+   "detailAt": "2026-12-17T11:44:26+00:00"
+  },
+  {
    "id": "LP/2026/423",
    "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/423",
    "mass": [],
@@ -2912,6 +2937,31 @@
    ],
    "changed": "2026-11-17",
    "detailAt": "2026-12-13T03:12:02+00:00"
+  },
+  {
+   "id": "LP/2026/316",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/316",
+   "mass": [],
+   "comments": null,
+   "kind": "Zákon",
+   "title": "Zákon o kybernetickej bezpečnosti produktov s digitálnymi prvkami (zákon o kybernetickej odolnosti) a o zmene a doplnení niektorých zákonov",
+   "stage": "Pred vyhlásením v Zbierke zákonov SR",
+   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
+   "commentTo": "2026-06-26",
+   "uuid": "42dc3adf-98cd-4997-97a6-e663eb1fa2a7",
+   "submitter": "Národný bezpečnostný úrad",
+   "submitterShort": "NBÚ",
+   "commentFrom": "2026-06-05",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": "Materiál schválený",
+   "deptNumber": "03919/2026/SRD/OLM-012",
+   "areas": [
+    "Verejná správa"
+   ],
+   "changed": "2026-12-17",
+   "detailAt": "2026-12-17T11:44:28+00:00"
   },
   {
    "id": "LP/2026/302",
