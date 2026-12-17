@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T09:01:02+00:00",
+ "at": "2026-12-17T09:35:30+00:00",
  "items": [
   {
    "id": "LP/2026/706",
@@ -24,7 +24,7 @@
     "Ľudské práva"
    ],
    "changed": "2026-12-16",
-   "detailAt": "2026-12-16T13:35:22+00:00"
+   "detailAt": "2026-12-17T09:35:30+00:00"
   },
   {
    "id": "LP/2026/705",
@@ -1953,8 +1953,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh vyhlášky Ministerstva zdravotníctva Slovenskej republiky, ktorou sa mení a dopĺňa vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 531/2023 Z. z. o kategorizácii ústavnej zdravotnej starostlivosti v znení neskorších predpisov",
-   "stage": "Rokovanie poradných orgánov vlády SR",
-   "stageCode": "ROKOVANIE_POV",
+   "stage": "Schvaľovanie zodpovedným predkladateľom",
+   "stageCode": "SCHVALOVANIE_MINISTER",
    "commentTo": "2026-11-05",
    "uuid": "5e129a93-4a60-4842-8239-e54528e90ff7",
    "submitter": "Ministerstvo zdravotníctva Slovenskej republiky",
