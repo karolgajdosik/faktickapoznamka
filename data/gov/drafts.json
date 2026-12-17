@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T06:35:31+00:00",
+ "at": "2026-12-17T07:36:10+00:00",
  "items": [
   {
    "id": "LP/2026/706",
@@ -2099,8 +2099,8 @@
    "comments": null,
    "kind": "Opatrenie",
    "title": "Návrh opatrenia Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky o úprave súm a koeficientov kompenzačného príspevku baníkom",
-   "stage": "Pred vyhlásením v Zbierke zákonov SR",
-   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
    "commentTo": "2026-11-02",
    "uuid": "26b00a2e-c545-4891-b07e-6a563b39f583",
    "submitter": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
@@ -2522,8 +2522,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh vyhlášky Ministerstva zdravotníctva Slovenskej republiky, ktorou sa mení vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 99/2016 Z. z. o podrobnostiach o ochrane zdravia pred záťažou teplom a chladom pri práci v znení neskorších predpisov",
-   "stage": "Schvaľovanie zodpovedným predkladateľom",
-   "stageCode": "SCHVALOVANIE_MINISTER",
+   "stage": "Pred vyhlásením v Zbierke zákonov SR",
+   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
    "commentTo": "2026-09-16",
    "uuid": "02fea933-1fec-4d28-a42b-392559e9f358",
    "submitter": "Ministerstvo zdravotníctva Slovenskej republiky",
@@ -2664,6 +2664,31 @@
    "detailAt": "2026-12-13T03:11:31+00:00"
   },
   {
+   "id": "LP/2026/383",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/383",
+   "mass": [],
+   "comments": null,
+   "kind": "Zákon",
+   "title": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 5/2004 Z. z. o službách zamestnanosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
+   "commentTo": "2026-07-24",
+   "uuid": "60e6057e-aacc-4e85-b5ff-cf1a53350518",
+   "submitter": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
+   "submitterShort": "MPSVRSR",
+   "commentFrom": "2026-07-06",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": "Materiál schválený",
+   "deptNumber": "20665/2026-M_OdVPA",
+   "areas": [
+    "Pracovné právo"
+   ],
+   "changed": "2026-12-17",
+   "detailAt": "2026-12-17T07:36:10+00:00"
+  },
+  {
    "id": "LP/2026/365",
    "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/365",
    "mass": [],
@@ -2712,6 +2737,31 @@
    ],
    "changed": "2026-12-03",
    "detailAt": "2026-12-13T03:10:48+00:00"
+  },
+  {
+   "id": "LP/2026/361",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/361",
+   "mass": [],
+   "comments": null,
+   "kind": "Zákon",
+   "title": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 431/2002 Z. z. o účtovníctve v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon č. 423/2015 Z. z. o štatutárnom audite a o zmene a doplnení zákona č. 431/2002 Z. z. o účtovníctve v znení neskorších predpisov v znení neskorších predpisov",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
+   "commentTo": "2026-07-10",
+   "uuid": "108bd598-e341-4e3f-9204-a78808c9ad64",
+   "submitter": "Ministerstvo financií Slovenskej republiky",
+   "submitterShort": "MFSR",
+   "commentFrom": "2026-06-22",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": "Materiál schválený",
+   "deptNumber": "MF/009433/2026-74",
+   "areas": [
+    "Účtovníctvo"
+   ],
+   "changed": "2026-12-17",
+   "detailAt": "2026-12-17T07:36:09+00:00"
   },
   {
    "id": "LP/2026/357",
