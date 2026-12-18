@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-18": 44
+"2026-12-18": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2115,6 +2115,30 @@
 },
 "20261119101551-matovic-igor": {
 "s": "Rečník kritizuje vládu za nesplnenie predvolebných sľubov, ako napríklad lacnejšie potraviny, energie a benzín. Navrhuje, aby sa vláda zamerala na splnenie týchto sľubov a pýta sa, prečo vláda chce ukradnúť ľuďom volebné právo. Tvrdí, že vláda podviedla svojich voličov a že jej politika vyhnala státisíce ľudí do zahraničia.",
+"at": "2026-12-18"
+},
+"20261119101328-dostal-ondrej": {
+"s": "Rečník kritizuje skracované legislatívne konania, najmä pri novele Trestného zákona, ktoré považuje za neopodstatnené. Navrhuje, aby sa zopakovali otázky, ktoré mal na predsedu Slovenskej národnej strany, najmä ohľadom šesťmesačného obmedzenia účasti v parlamentných voľbách pre ľudí zo zahraničia. Pýta sa, čo tým koalícia získa a či sa SNS nehanbí za svoj podiel na tomto návrhu.",
+"at": "2026-12-18"
+},
+"20261119095909-dostal-ondrej": {
+"s": "Rečník kritizuje vládnú koalíciu za zrušenie voľby poštou a navrhuje, aby sa rešpektoval rokovací poriadok. Pýta sa, prečo bola do rokovacieho poriadku zapísaná podmienka, že ak dvakrát prepadne návrh zákona, má sa o ňom rokovať až o šesť mesiacov, keď vládna koalícia sama túto podmienku nechce rešpektovať. Navrhuje, aby podpredseda Národnej rady vysvetlil, prečo bola táto podmienka zapísaná do zákona. Rečník tiež pýta, koľko mandátov očakáva vládna koalícia, že získa zrušením voľby poštou, a či Slovenská národná strana bude v tejto veci za handru.",
+"at": "2026-12-18"
+},
+"20261119095354-vasecka-richard": {
+"s": "Rečník tvrdí, že návrh zákona ide proti záujmom občanov, a navrhuje, aby sa zachovali štyri krúžky, ktorými sa môžu občania aktívne zapojiť do volieb. Kritizuje obmedzenie krúžkov a pýta sa, prečo by sa mali obmedzovať možnosti občanov zapojiť sa do volieb.",
+"at": "2026-12-18"
+},
+"20261119092231-caucik-marian": {
+"s": "Rečník kritizuje vládnú koalíciu za ohýbanie pravidiel vo svoj prospech, najmä pri návrhu zákona o voľbách. Navrhuje, aby sa zákony menili len v prípade jasného preukázania potreby a primeranosti takej zmeny. Pýta sa, prečo chce vládna koalícia obmedziť účast občanov na voľbách a obmedziť ich možnosti vybrať si konkrétnych ľudí, ktorých chcú vidieť v parlamente. Tvrdí, že návrh zákona bude obmedzovať možnosť ľuďom zo zahraničia hlasovať, najmä tým, ktorí žijú ďaleko od zastupiteľských úradov.",
+"at": "2026-12-18"
+},
+"20261119091240-dubeci-martin": {
+"s": "Rečník kritizuje postup kolegov, ktorí podľa neho porušili rokovací poriadok a prepadli zákon bez ospravedlnenia. Navrhuje, aby sa pravidlá platili rovnako pre všetkých a aby sa vzali zodpovednosť za vlastné chyby. Pýta sa, prečo sa kolegovia boja hlasov zo zahraničia a výsledkov volieb.",
+"at": "2026-12-18"
+},
+"20261119085908-danko-andrej": {
+"s": "Rečník otvára 30. rokovací deň 61. schôdze Národnej rady Slovenskej republiky a oznamuje ospravedlnenia niekoľkých poslancov. Navrhuje pokračovať v prerušenej rozprave v druhom čítaní návrhu zákona, ktorým sa mení a dopĺňa zákon č. 180/2014 o podmienkach výkonu volebného práva.",
 "at": "2026-12-18"
 }
 }

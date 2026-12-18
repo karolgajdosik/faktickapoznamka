@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:45:11+00:00",
+ "at": "2026-12-18T06:44:41+00:00",
  "items": [
   {
    "id": "LP/2026/706",
@@ -1576,8 +1576,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Vyhláška Ministerstva dopravy Slovenskej republiky, ktorou sa mení a dopĺňa vyhláška Ministerstva dopravy, výstavby a regionálneho rozvoja Slovenskej republiky č. 284/2013 Z. z. o podrobnostiach o výške poskytovanej podpory zo Štátneho fondu rozvoja bývania, o všeobecných podmienkach poskytnutia podpory a o obsahu žiadosti v znení neskorších predpisov",
-   "stage": "Pred vyhlásením v Zbierke zákonov SR",
-   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
    "commentTo": "2026-11-19",
    "uuid": "87bf93a7-ef45-42c8-8b74-3cd9f409c4e3",
    "submitter": "Ministerstvo dopravy Slovenskej republiky",
