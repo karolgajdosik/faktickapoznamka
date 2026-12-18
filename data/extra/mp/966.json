@@ -296,6 +296,33 @@
  ],
  "amendments": [
   {
+   "date": "2026-12-12",
+   "by": "Galek, Karol",
+   "tlac": "1607",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Tomáša TARABU, Petra SLYŠKA a Romana MALATINCA na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu hospodárnosti, transparentnosti a primeraného odmeňovania vrcholového manažmentu štátnych spoločnosti, podnikov, organizácií a verejnoprávnych inštitúcií",
+   "session": 61,
+   "voteId": null,
+   "id": "4666"
+  },
+  {
+   "date": "2026-12-12",
+   "by": "Galek, Karol",
+   "tlac": "1608",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Tomáša TARABU, Petra SLYŠKA a Romana MALATINCA na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu hospodárnosti a primeraného odmeňovania členov predstavenstva spoločnosti Slovenská pošta, a.s.",
+   "session": 61,
+   "voteId": null,
+   "id": "4667"
+  },
+  {
+   "date": "2026-12-12",
+   "by": "Galek, Karol",
+   "tlac": "1609",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Tomáša TARABU, Petra SLYŠKA a Romana MALATINCA na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu transparentnosti využívania platobných kariet a nakladania s verejnými finančnými prostriedkami",
+   "session": 61,
+   "voteId": null,
+   "id": "4668"
+  },
+  {
    "date": "2026-12-02",
    "by": "Galek, Karol",
    "tlac": "1474",
@@ -327,7 +354,7 @@
   {
    "id": "4045",
    "title": "vo veci predkupného práva Slovenskej republiky na akcie spoločnosti Slovenské elektrárne, a. s.",
-   "state": "Príjem odpovede na interpeláciu",
+   "state": "Rokovanie o interpelácii",
    "date": "2026-10-28",
    "to": "Saková, Denisa"
   }
@@ -372,5 +399,5 @@
   ],
   "userId": "Karol.Galek"
  },
- "at": "2026-12-11T22:29:56+00:00"
+ "at": "2026-12-18T23:22:08+00:00"
 }

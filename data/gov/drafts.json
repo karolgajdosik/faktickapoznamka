@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T21:31:49+00:00",
+ "at": "2026-12-18T23:25:55+00:00",
  "items": [
   {
    "id": "LP/2026/707",
@@ -456,8 +456,8 @@
    "comments": null,
    "kind": "Zákon",
    "title": "Návrh zákona o regulácii zdravotníckych pomôcok a diagnostických zdravotníckych pomôcok in vitro a o zmene a doplnení niektorých zákonov",
-   "stage": "Pripomienkové konanie",
-   "stageCode": "MPK",
+   "stage": "Vyhodnotenie pripomienkového konania",
+   "stageCode": "VYHODNOTENIE_MPK",
    "commentTo": "2026-12-18",
    "uuid": "80b06182-9af4-4b0b-8beb-55ff4017494a",
    "submitter": "Ministerstvo zdravotníctva Slovenskej republiky",
