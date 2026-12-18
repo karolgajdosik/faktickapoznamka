@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-17": 60
+"2026-12-18": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2020,5 +2020,53 @@
 "20261119161031-dubovicky-richard": {
 "s": "Rečník kritizuje vládnú koalíciu a tvrdí, že jej poslanci hlasujú vlastnými záujmami a nie v záujme obyvateľov. Navrhuje, aby sa nezmenili zákony kvôli malému počtu ľudí, čo považuje za amorálne. Pýta sa, čo urobila vláda dobre pre obyvateľov Slovenska.",
 "at": "2026-12-17"
+},
+"20261119160713-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že by sa nemusel riešiť problém Tibora Gašpara, ak by bol samozrejmý zákaz výkonu funkcie podpredsedu Národnej rady pre osoby obžalované z závažných trestných činov. Navrhuje, aby sa zameriavali na riešenie závažnejších vecí, ako je ochrana detí alebo lepšie riadenie vysokých škôl. Kritizuje vedenie Národnej rady, kde sedí obžalovaný podpredseda, a pýta sa, preč to nevidia.",
+"at": "2026-12-18"
+},
+"20261119160512-jurik-beata": {
+"s": "Rečníčka tvrdí, že by sa mali vyvarovať trápnučným rečiam a kritizuje opakované spomínania jej mena v faktických poznámkach. Navrhuje, aby sa vrátili k meritu veci a pýta sa, či je logické, že osoba obžalovaná z niečoho môže zastávať funkciu podpredsedu Národnej rady.",
+"at": "2026-12-18"
+},
+"20261119160326-plevikova-zuzana": {
+"s": "Rečníčka kritizuje pani poslankyňu Plavákovou, že je úplne mimo reality a nevie, o čom je reálny svet. Navrhuje, aby sa pani poslankyňa zamerala na problémy, ktoré vznikli v rokoch 2020 až 2023, keď bol hon na oponentov a nepohodlných ľudí. Pýta sa, kde je ľútosť poslankyň k rodinám tých, ktorí boli nezákonne vo väzbe a trpeli.",
+"at": "2026-12-18"
+},
+"20261119160121-kleinert-dana": {
+"s": "Rečníčka kritizuje niektorých poslankyň, že buď nečítali zákon alebo ho nechápu. Navrhuje, aby sa zamestnanci Národnej rady riadili zásadou, že čo nechcú, aby sa robilo jim, nemali by to robiť iným. Pýta sa, odkiaľ majú niektorí poslanci luxusné byty, ktoré si nemohli zarobiť.",
+"at": "2026-12-18"
+},
+"20261119154735-plavakova-lucia": {
+"s": "Rečníčka kritizuje zvolenie Tibora Gašpara, obžalovaného v korupčnej kauze, do funkcie podpredsedu parlamentu. Navrhuje, aby sa do zákona zakotvila povinnosť, že osoby obžalované z korupcie alebo iných trestných činov nemôžu byť zvolené do vysokých funkcií. Tvrdí, že takýto krok by prispel k posilneniu dôveryhodnosti demokratických inštitúcií a ochrane verejného záujmu. Pýta sa, ako je možné, že poslanci zvolili obžalovaného človeka do takejto funkcie, a tvrdí, že táto samoregulácia očividne nezafungovala.",
+"at": "2026-12-18"
+},
+"20261119154523-mesterova-zuzana": {
+"s": "Rečníčka tvrdí, že návrh zákona je určený pre ľubovoľného obžalovaného z korupcie, aby nemohol zastávať funkciu podpredsedu Národnej rady. Navrhuje, aby sa zamedzilo reprezentovaniu Národnej rady osobám obžalovaným z vážnych skutkov, čo považuje za dehonestujúce pre túto inštitúciu. Kritizuje tiež reakcie kolegov zo SMER-u, ktorí sa usmievajú na vážnu vec, ako je obžaloba zo založenia organizovanej zločineckej skupiny.",
+"at": "2026-12-18"
+},
+"20261119154219-gaspar-tibor": {
+"s": "Rečník tvrdí, že poslankyňa Mesterová prišla s návrhom zákona, ktorý sa týka jednej osoby, a kritizuje jej za klamstvo. Navrhuje, aby poslanci z jej strany verejne vysvetlili svoje majetky a pôvod ich nadobudnutia, a pýta sa, ako splácajú úvery a fungovali v mimovládnych organizáciách.",
+"at": "2026-12-18"
+},
+"20261119153746-plevikova-zuzana": {
+"s": "Rečníčka kritizuje predchádzajúce vystúpenie, pýta sa, čo vlastne rečník navrhuje a tvrdí, že sa rečník zaoberá len osobou Tibora Gašpara. Navrhuje, aby sa rečník sústredil na podstatu problému a nie len na urážanie a dehonestovanie. Rečníčka tiež kritizuje laxný prístup rečníka k určitým kauzám a pýta sa, či ho netrápi osud postihnutých.",
+"at": "2026-12-18"
+},
+"20261119153541-dubovicky-richard": {
+"s": "Rečník tvrdí, že Národná rada sa dostala do kritického stavu, keďže jeden z jej podpredsedov je obžalovaný z závažných trestných činov. Navrhuje, aby sa zmenili zákony tak, aby sa chránili občania, a nie aby sa očisťovali mená určitých osôb. Kritizuje koalíciu, že sa postavila za obžalovaného podpredsedu parlamentu, a pýta sa, kedy sa koalícia postaví za obyvateľov Slovenska, ktorí sa potýkajú s chudobou a ekonomickými problémami.",
+"at": "2026-12-18"
+},
+"20261119153155-kleinert-dana": {
+"s": "Rečníčka kritizuje koalíciu za jej postup v kauze obžalovaného podpredsedu vlády Tibora Gašpara. Navrhuje, aby v politike fungovala morálka a slušnosť, a pýta sa, ako pán Gašpar, bývalý telocvikár, učil deti fair play, keď sám ohýba pravidlá.",
+"at": "2026-12-18"
+},
+"20261119150123-mesterova-zuzana": {
+"s": "Rečníčka kritizuje vládnú koalíciu za jej legislatívne návrhy, ktoré podľa nej sú zamerané na pomoc obžalovaným osobám, ako je Tibor Gašpar. Navrhuje, aby poslanci, ktorí sú obžalovaní z trestných činov, nemohli zastávať vedenie Národnej rady, aby bola zabezpečená dôveryhodnosť inštitúcie. Rečníčka tvrdí, že Tibor Gašpar ako podpredseda Národnej rady zneužíva svoju funkciu na ovplyvňovanie rozpráv a legislatívy v svoj prospech.",
+"at": "2026-12-18"
+},
+"20261119143718-kosova-ingrid": {
+"s": "Rečníčka kritizuje politizáciu školstva na Slovensku a tvrdí, že niektorí rektori vysokých škôl sú priamo naviazaní na politické strany. Navrhuje, aby bol zakázaný súbeh funkcie rektora a dekana s mandátom poslanca Národnej rady či člena vlády, aby sa zachovala akademická sloboda a autonómia vysokých škôl. Pýta sa, ako môže poslanec vládnej strany objektívne kontrolovať ministerstvo, keď jeho univerzita závisí od prerozdeľovania finančných prostriedkov.",
+"at": "2026-12-18"
 }
 }

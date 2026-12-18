@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T21:45:19+00:00",
+ "at": "2026-12-18T00:01:38+00:00",
  "items": [
   {
    "id": "LP/2026/706",
@@ -134,8 +134,8 @@
    "comments": null,
    "kind": "Poslanecký návrh zákona",
    "title": "Návrh poslancov NR SR Romana MICHELKA, Adama LUČANSKÉHO a Dagmar KRAMPLOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 8/2009 Z. z. o cestnej premávke a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1539)",
-   "stage": "Pripomienkové konanie",
-   "stageCode": "MPK",
+   "stage": "Vyhodnotenie pripomienkového konania",
+   "stageCode": "VYHODNOTENIE_MPK",
    "commentTo": "2026-12-17",
    "uuid": "546ddfd0-66a4-4a5e-ac6c-0dcbc42c7c70",
    "submitter": "Ministerstvo vnútra Slovenskej republiky",
@@ -159,8 +159,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh vyhlášky Ministerstva zdravotníctva Slovenskej republiky o požiadavkách na prírodnú minerálnu vodu, pramenitú vodu a balenú pitnú vodu",
-   "stage": "Pripomienkové konanie",
-   "stageCode": "MPK",
+   "stage": "Vyhodnotenie pripomienkového konania",
+   "stageCode": "VYHODNOTENIE_MPK",
    "commentTo": "2026-12-17",
    "uuid": "9d64f70b-a3de-4a81-bfa1-a44cdf4ab245",
    "submitter": "Ministerstvo zdravotníctva Slovenskej republiky",
