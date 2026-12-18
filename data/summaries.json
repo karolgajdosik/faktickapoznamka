@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-18": 22
+"2026-12-18": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2067,6 +2067,54 @@
 },
 "20261119143718-kosova-ingrid": {
 "s": "Rečníčka kritizuje politizáciu školstva na Slovensku a tvrdí, že niektorí rektori vysokých škôl sú priamo naviazaní na politické strany. Navrhuje, aby bol zakázaný súbeh funkcie rektora a dekana s mandátom poslanca Národnej rady či člena vlády, aby sa zachovala akademická sloboda a autonómia vysokých škôl. Pýta sa, ako môže poslanec vládnej strany objektívne kontrolovať ministerstvo, keď jeho univerzita závisí od prerozdeľovania finančných prostriedkov.",
+"at": "2026-12-18"
+},
+"20261119141406-kamenicky-ladislav": {
+"s": "Rečník kritizuje opozičné strany, že ich program je nekonkrétny a že budú brať peniaze najchudobnejším ľuďom a seniorom, aby ich dali najbohatším firmám a ľuďom. Navrhuje, aby sa pozornosť venovala tomu, koľko bude ich program stáť a kto bude musieť zaplatiť za zníženie daní najbohatším.",
+"at": "2026-12-18"
+},
+"20261119140955-kamenicky-ladislav": {
+"s": "Rečník tvrdí, že vláda Slovenskej republiky pomáha ľuďom s energiami a kritizuje opozíciu, ktorá tvrdí, že energopomoc nie je potrebná. Navrhuje, aby sa pokračovalo v pomoci ľuďom, najmä v oblasti cien energií a dopravy, a pýta sa, prečo by sa mala zrušiť energopomoc, ktorá znižuje infláciu o 1 %.",
+"at": "2026-12-18"
+},
+"20261119140340-kamenicky-ladislav": {
+"s": "Rečník tvrdí, že vývoj inflácie je priaznivý, najmä v porovnaní s obdobím bývalej vlády. Navrhuje, aby sa pozrel na infláciu v roku 2022 a 2023, kedy bola najvyššia za posledné roky. Kritizuje predchádzajúcu vládu za vysoké zdražovanie, najmä potravín, a pýta sa, či si poslanci pamätajú na túto skutočnosť.",
+"at": "2026-12-18"
+},
+"20261119114619-plevikova-zuzana": {
+"s": "Rečníčka tvrdí, že opozícia nemá čo povedať k návrhom zákona a vyčerpáva čas, aby mohla hovoriť o všetkom možnom, len nie o merite veci. Navrhuje, aby sa zabezpečilo, aby voľby prebiehali slobodne, tajne a bez možnosti manipulácie, a kritizuje opozíciu za šírenie klamstiev a hoaxov.",
+"at": "2026-12-18"
+},
+"20261119113944-vasecka-richard": {
+"s": "Rečník tvrdí, že Slovensko ide opačným smerom, keďže chce zrušiť voľbu poštou, ktorá bola dobrým príkladom pre iné krajiny. Navrhuje, aby poslanci nezrušovali túto možnosť, pretože môže byť Ústavným súdom vrátená, a pýta sa, či je vhodné rušiť legitímne právo ľudí zo zahraničia voliť poštou.",
+"at": "2026-12-18"
+},
+"20261119113447-caucik-marian": {
+"s": "Rečník tvrdí, že vlastenectvo sa nemeria tým, ako hlasno o ňom hovoríme, ale tým, ako sa správame k vlastným ľuďom. Navrhuje, aby sa umožnilo krajánom v zahraničí voliť korešpondenčne, a kritizuje súčasný stav, kedy musia cestovať na ambasády, aby mohli voliť. Pýta sa, čo je silnejším prejavom vzťahu s materskou vlasťou než účasť krajánov na voľbách.",
+"at": "2026-12-18"
+},
+"20261119113206-skripek-branislav": {
+"s": "Rečník kritizuje návrh, ktorý môže znížiť možnosť voliť v zahraničí. Navrhuje, aby sa zamedzilo zníženiu kvality demokracie. Pýta sa, či je možné, aby sa tisícom ľudí zabránilo vykonať ústavné právo.",
+"at": "2026-12-18"
+},
+"20261119112207-vasecka-richard": {
+"s": "Rečník kritizuje návrh na obmedzenie volebnej pošty a navrhuje, aby sa zachovala súčasná forma volebného systému, ktorá umožňuje občanom vybrať si svojich zástupcov. Tvrdí, že pápež ako americký občan využil svoje právo voliť poštou a pýta sa, či je rozumné obmedzovať toto právo pre občanov Slovenska. Navrhuje, aby sa zachovali preferenčné hlasy, ktoré umožňujú občanom vybrať si konkrétnych kandidátov.",
+"at": "2026-12-18"
+},
+"20261119111038-krupa-juraj": {
+"s": "Rečník tvrdí, že predkladaný zákon je aj o ľudskej dôstojnosti a rešpektovaní ľudí, a kritizuje koalíciu za zmenu volebného zákona, ktorá obmedzuje volebné právo tisíckam občanov žijúcich v zahraničí. Navrhuje, aby sa zmena zákona predložila Ústavnému súdu, pretože bola prijatá menej ako rok pred voľbami a bola v rozpore s rokovacím poriadkom. Pýta sa, či koalícia uvedomuje si, akým spôsobom pristupuje k týmto veciam a aké následky to bude mať pre občanov žijúcich v zahraničí.",
+"at": "2026-12-18"
+},
+"20261119110720-hazucha-ivan": {
+"s": "Rečník tvrdí, že voľba poštou je jednoducho a takmer nedokázateľne manipulovateľná. Navrhuje, aby sa zvýšila transparentnosť volieb na Slovensku, a pýta sa, či nie je nefér, aby výsledok volieb bol ovplyvnený manipulovanými hlasmi zo zahraničia.",
+"at": "2026-12-18"
+},
+"20261119102906-skripek-branislav": {
+"s": "Rečník kritizuje postup koalície pri zrušení voľby poštou zo zahraničia, tvrdí, že sa jedná o zneužitie parlamentných pravidiel a ohnutie demokracie. Navrhuje, aby sa koalícia zamyslela nad tým, či jej voliči by jej za takýto postup dali hlas, a pýta sa, či sa koalícia naozaj bojí, že niekto schopný sa jej tam prekrúžkuje.",
+"at": "2026-12-18"
+},
+"20261119101551-matovic-igor": {
+"s": "Rečník kritizuje vládu za nesplnenie predvolebných sľubov, ako napríklad lacnejšie potraviny, energie a benzín. Navrhuje, aby sa vláda zamerala na splnenie týchto sľubov a pýta sa, prečo vláda chce ukradnúť ľuďom volebné právo. Tvrdí, že vláda podviedla svojich voličov a že jej politika vyhnala státisíce ľudí do zahraničia.",
 "at": "2026-12-18"
 }
 }
