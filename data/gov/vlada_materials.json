@@ -2033,5 +2033,41 @@
   "deptNumber": "",
   "type": "Informatívny materiál",
   "state": "Zaradený"
+ },
+ "32530": {
+  "dept": "Úrad vlády Slovenskej republiky",
+  "deptNumber": "",
+  "type": "Ostatné materiály",
+  "state": "Zaradený"
+ },
+ "32524": {
+  "dept": "Ministerstvo hospodárstva Slovenskej republiky",
+  "deptNumber": "39041/2026-2063-116245",
+  "type": "Ostatné materiály",
+  "state": "Zaradený"
+ },
+ "32531": {
+  "dept": "Ministerstvo obrany Slovenskej republiky",
+  "deptNumber": "SEMOD-184-OSE",
+  "type": "Ostatné materiály",
+  "state": "Zaradený"
+ },
+ "32529": {
+  "dept": "Ministerstvo financií Slovenskej republiky",
+  "deptNumber": "MF/020801/2026-371",
+  "type": "Ostatné materiály",
+  "state": "Zaradený"
+ },
+ "32522": {
+  "dept": "Ministerstvo dopravy Slovenskej republiky",
+  "deptNumber": "",
+  "type": "Ostatné materiály",
+  "state": "Zaradený"
+ },
+ "32540": {
+  "dept": "Ministerstvo školstva, výskumu, vývoja a mládeže Slovenskej republiky",
+  "deptNumber": "2026/27782-D3000",
+  "type": "Ostatné materiály",
+  "state": "Zaradený"
  }
 }
