@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T10:35:52+00:00",
+ "at": "2026-12-18T11:40:14+00:00",
  "items": [
   {
    "id": "LP/2026/707",
@@ -1330,8 +1330,8 @@
    "comments": null,
    "kind": "Nariadenie vlády Slovenskej republiky",
    "title": "Návrh nariadenia vlády Slovenskej republiky, ktorým sa zrušuje nariadenie vlády Slovenskej republiky č. 436/2008 Z. z., ktorým sa ustanovujú podrobnosti o technických požiadavkách a postupoch posudzovania zhody na strojové zariadenia v znení neskorších predpisov",
-   "stage": "Vyhodnotenie pripomienkového konania",
-   "stageCode": "VYHODNOTENIE_MPK",
+   "stage": "Rokovanie vlády SR",
+   "stageCode": "ROKOVANIE_VLADA",
    "commentTo": "2026-11-24",
    "uuid": "47c5fe55-659b-4423-8e7f-e531b07e5b4d",
    "submitter": "Úrad pre normalizáciu,  metrológiu a skúšobníctvo Slovenskej republiky",
@@ -2672,8 +2672,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh vyhlášky, ktorou sa mení a dopĺňa vyhláška Úradu pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky č. 76/2019 Z. z. o výške úhrady za poskytovanie technickej normy",
-   "stage": "Spracovanie predkladateľom",
-   "stageCode": "SPRACOVANIE_PREDKLADATEL",
+   "stage": "Pred vyhlásením v Zbierke zákonov SR",
+   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
    "commentTo": "2026-08-18",
    "uuid": "a17373f9-4d08-42f1-9455-48a51a73756e",
    "submitter": "Úrad pre normalizáciu,  metrológiu a skúšobníctvo Slovenskej republiky",
