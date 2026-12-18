@@ -1,6 +1,31 @@
 {
- "at": "2026-12-18T06:44:41+00:00",
+ "at": "2026-12-18T07:43:39+00:00",
  "items": [
+  {
+   "id": "LP/2026/707",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/707",
+   "mass": [],
+   "comments": null,
+   "kind": "Vyhláška",
+   "title": "Vyhláška Úradu pre územné plánovanie a výstavbu Slovenskej republiky o všeobecných stavebno-technických požiadavkách na výstavbu a o stavebno-technických požiadavkách na bezbariérové užívanie stavieb",
+   "stage": "Pripomienkové konanie",
+   "stageCode": "MPK",
+   "commentTo": "2027-01-13",
+   "uuid": "19116d7b-b366-4920-861d-e6fe5b623cd3",
+   "submitter": "Ministerstvo dopravy Slovenskej republiky",
+   "submitterShort": "MDSR",
+   "commentFrom": "2026-12-18",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "31570/2026/SBPS/",
+   "areas": [
+    "Stavebníctvo"
+   ],
+   "changed": "2026-12-18",
+   "detailAt": "2026-12-18T07:43:39+00:00"
+  },
   {
    "id": "LP/2026/706",
    "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/706",
