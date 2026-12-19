@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-18": 60
+"2026-12-19": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2140,5 +2140,53 @@
 "20261119085908-danko-andrej": {
 "s": "Rečník otvára 30. rokovací deň 61. schôdze Národnej rady Slovenskej republiky a oznamuje ospravedlnenia niekoľkých poslancov. Navrhuje pokračovať v prerušenej rozprave v druhom čítaní návrhu zákona, ktorým sa mení a dopĺňa zákon č. 180/2014 o podmienkach výkonu volebného práva.",
 "at": "2026-12-18"
+},
+"20261118185740-kosova-ingrid": {
+"s": "Rečníčka kritizuje vládnú koalíciu, že robí opak toho, čo deklarovala, a to bojuje proti politizácii školstva. Navrhuje, aby sa zabránilo politickému vplyvu na univerzitách a vysokých školách, a pýta sa, prečo vládna koalícia udržiava poslušných rektorov a dekanov, ktorí sú politicky naviazaní na vládnucu koalíciu.",
+"at": "2026-12-19"
+},
+"20261118183257-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že kvalita vysokých škôl je dôležitá pre budúcnosť krajiny a kritizuje súčasný vysokoškolský zákon, ktorý nepriebežne rieši kľúčové otázky riadenia vysokých škôl. Navrhuje, aby sa počet funkčných období pre rektorov a dekanov obmedzil na dve a aby sa vyhodil prechodný článok, ktorý umožňuje obcházať túto úpravu. Rečníčka tiež pýta sa, či je vhodné, aby jeden človek zastával funkcie rektora a poslanca súčasne, a navrhuje, aby sa touto otázkou zaoberal zákon.",
+"at": "2026-12-19"
+},
+"20261118182442-kleinert-dana": {
+"s": "Rečníčka tvrdí, že najhoršia vec je ľahostajnosť koalície voči návrhom zákonov, ktoré by mohli pomôcť týraným ženám, deťom a iným skupinám. Navrhuje, aby koalícia prebrala návrhy zákonov od opozície, ale kritizuje ich neochotu robiť tak. Pýta sa, či sa dá niečo viac očakávať od tejto koalície.",
+"at": "2026-12-19"
+},
+"20261118181954-jurik-beata": {
+"s": "Rečníčka tvrdí, že minister spravodlivosti buď nevedel, čo hovorí, alebo si to nezistil, keď odpovedal na ich otázku o detskom certifikáte. Navrhuje, aby minister spravodlivosti prebral návrh zákona, ktorý spoločne predkladajú, a kritizuje nedostatky v súčasnej úprave, ktoré bránia efektívnemu a účinnému použitiu detského certifikátu.",
+"at": "2026-12-19"
+},
+"20261118175141-bihariova-irena": {
+"s": "Rečníčka tvrdí, že návrh zákona nie je politicky motivovaný a jeho cieľom je zabezpečiť bezpečnosť detí. Navrhuje, aby sa zoznam trestných činov, ktoré sa nezahladzujú, stal súčasťou zákona a bol prístupný verejnosti, aby osoby, ktoré chcú pracovať s mládežou, vedeli, či ich trestná minulosť môže byť prekážkou. Kritizuje súčasný stav, kedy je zoznam trestných činov obsiahnutý vo vyhláške, ktorá nie je ľahko prístupná, a navrhuje, aby bol zoznam rozšírený o ďalšie trestné činy, ktoré sú relevantné vo vzťahu k bezpečnosti detí.",
+"at": "2026-12-19"
+},
+"20261118174726-jurik-beata": {
+"s": "Rečníčka kritizuje postup koalície a tvrdí, že bránia hlasovaniu o dôležitých návrhu zákona, ktorého cieľom je zvýšiť bezpečnosť detí. Navrhuje, aby sa pozornosť venovala opozičným návrhom, ktoré môžu pomôcť ľuďom na Slovensku, a pýta sa, prečo niekto nepodporí takéto návrhy.",
+"at": "2026-12-19"
+},
+"20261118173128-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že návrh zákona o detskom certifikáte má za cieľ zvýšiť ochranu detí pred rizikom sexuálneho zneužívania a iných foriem trestných činov. Navrhuje, aby sa rozšíril zoznam dotknutých trestných činov, na ktoré sa má vzťahovať detský certifikát, a kritizuje súčasnú právnu úpravu za nedostatočnú. Pýta sa, prečo koalícia nepodporila návrh zákona, ktorý mal za cieľ zabrániť premlčaniu trestných činov proti deťom.",
+"at": "2026-12-19"
+},
+"20261118164158-nash-natalia": {
+"s": "Rečníčka navrhuje novelu zákona o detskom certifikáte, ktorá by rozširila jeho použitie na ďalšie oblasti, ako sú letné tábory, centrá voľného času, školské zariadenia a iné. Tvrdí, že súčasná právna úprava je deravá a umožňuje, aby osoby s trestnou históriou pracovali s deťmi. Kritizuje systém, ktorý stojí len na dôvere a zatváraní očí, a navrhuje, aby sa zaviedla povinnosť preukazovať bezúhonnosť pre ľudí, ktorí sú v priamom kontakte s deťmi. Pýta sa, akú cenu má pre nás bezpečnosť dieťaťa a či je cena za bezpečnosť detí jeden papier navyše.",
+"at": "2026-12-19"
+},
+"20261118161144-bihariova-irena": {
+"s": "Rečníčka tvrdí, že návrh zákona sa zaoberá prísnejším výpisom z registra trestov pre osoby, ktoré sa uchádzajú o prácu s deťmi. Navrhuje, aby sa tento výpis rozšíril na viac trestných činov, ako sú napríklad úkladná vražda, obchodovanie s ľuďmi alebo trestné činy proti rodine a mládeži. Kritizuje súčasnú úpravu, ktorá obsahuje zoznam trestných činov v predpise s nižšou právnou silou, čo môže znížiť jeho publicitu a dostupnosť voči verejnosti. Pýta sa, prečo by sa malo obmedziť len na malé množstvo vybraných trestných činov, keď existuje mnoho ďalších, ktoré môžu byť rovnako nebezpečné pre",
+"at": "2026-12-19"
+},
+"20261118155627-plavakova-lucia": {
+"s": "Rečníčka kritizuje postup koaličných poslancov a tvrdí, že ich konanie je v rozpore so zákonmi a ústavou. Navrhuje, aby sa pozrelo na stanovisko Ministerstva spravodlivosti k návrhu a pýta sa, či koaliční poslanci vôbec čítali ústavu, ktorá garantuje zhromažďovacie právo.",
+"at": "2026-12-19"
+},
+"20261118154638-bihariova-irena": {
+"s": "Rečníčka kritizuje postup koaličnej väčšiny a tvrdí, že väčšina musí rešpektovať zákon, ktorý sama schválila. Navrhuje, aby sa zákon schválil iným spôsobom, aby sa zabránilo urážaniu vôle väčšiny. Pýta sa, či je možné, aby sa väčšina bránila účinkom zákona, ktorý sama schválila, a kritizuje postup predsedu, ktorý sa jej zdá byť účelový a manipulatívny.",
+"at": "2026-12-19"
+},
+"20261118154205-stevulova-zuzana": {
+"s": "Rečník kritizuje postup vládnnej väčšiny v Národnej rade SR, konkrétne v ústavnoprávnom výbore, kde sa snažili presvedčiť poslancov o opačnom výklade skutočnosti. Rečník tvrdí, že takýto postup je v rozpore s platným rokovacím poriadkom a že z nepráva nemôže vzniknúť právo.",
+"at": "2026-12-19"
 }
 }
