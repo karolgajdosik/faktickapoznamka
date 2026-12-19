@@ -30,10 +30,10 @@ jobs:
             -q '[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.display_title | test("skúška") | not)] | length')
           echo "skip=$([ "${n:-0}" -gt 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
           [ "${n:-0}" -gt 0 ] && echo "::notice::Already sent in the last 20 hours, skipping." || true
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         if: steps.dup.outputs.skip != 'true'
         with: { sparse-checkout: "scripts\ndata/mps.json\ndata/votes", fetch-depth: 1 }
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         if: steps.dup.outputs.skip != 'true'
         with: { python-version: "3.12" }
       - name: Štatistiky za posledný týždeň → e-mail
