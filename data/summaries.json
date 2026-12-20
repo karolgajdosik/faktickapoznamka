@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-19": 44
+"2026-12-20": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2236,5 +2236,53 @@
 "20261118140736-bihariova-irena": {
 "s": "Rečníčka navrhuje vydanie zákona, ktorým sa mení a dopĺňa zákon č. 162 z roku 2015 Z. z. Správny súdny poriadok. Navrhuje, aby sa upravili procesné možnosti výboru Národnej rady, ktorý preskúmava rozhodnutí MBU vo vzťahu k Najvyššiemu správnemu súdu, aby mohol plniť svoje funkcie podľa ústavného zákona.",
 "at": "2026-12-19"
+},
+"20261118115848-stevulova-zuzana": {
+"s": "Rečníčka kritizuje záložníctvo, tvrdí, že nahrádza služby bankového sektora za prísnych podmienok, hoci regulácia záložní takmer nie je. Pýta sa, ako sa dá nahradiť služba bankového sektora a navrhuje, aby sa k tejto otázke vyjadril poslanec Erik Vlček, ktorý má skúsenosti s prevádzkovaním záložne. Navrhuje, aby bola vyslovená nedôvera premiérovi Ficovi a celej vláde, kritizuje ich podozrenia z prania špinavých peňazí a korupcie.",
+"at": "2026-12-20"
+},
+"20261118115650-kleinert-dana": {
+"s": "Rečníčka kritizuje možný úžer v prípade Michala Fica, syna premiéra. Navrhuje, aby sa preskúmalo, ako mohol kúpiť dva byty v centre Bratislavy bez hypotekárneho úveru a pýta sa, či je v poriadku, že manželka Michala Fica, dcéra podnikateľa s daňovými úľavami, môže mať výhody z legislatívnych návrhů.",
+"at": "2026-12-20"
+},
+"20261118115447-procko-jozef": {
+"s": "Rečník kritizuje fungovanie strany SMER a jej vodcu Roberta Fica, tvrdí, že táto strana funguje ako jedna organizovaná skupina. Navrhuje, aby sa pozornosť venovala ich spôsobu správania, pýta sa, či poslanci SMER-u súhlasia s kritikou.",
+"at": "2026-12-20"
+},
+"20261118114205-mesterova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona týkajúci sa záložní a úžerníckych úrokov, ktorý môže spôsobiť finančné problémy ľuďom na Slovensku. Navrhuje, aby sa venovala pozornosť tomuto problému a aby sa predišlo opätovnému vzniku exekúcií a finančných problémov, ako tomu bolo v minulosti. Pýta sa, prečo koalícia nevenuje pozornosť tomuto závažnému problému a čiastočne sa mu venuje, keďže má dosť času na to, aby sa popri vlastných cieľoch venovala aj niečomu podstatnému.",
+"at": "2026-12-20"
+},
+"20261118114004-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že návrh zákona sa týka regulácie záložní, ktoré sú sociálnym, ekonomickým a bezpečnostným problémom. Navrhuje, aby sa sprísnili opatrenia proti praniu špinavých peňazí, konkrétne zrušila podmienka nahlasovania transakcií nad 10 000. Kritizuje prípad syna premiéra, ktorého študentský účet bol zrušený pre podozrenie z prania špinavých peňazí.",
+"at": "2026-12-20"
+},
+"20261118113804-krupa-juraj": {
+"s": "Rečník kritizuje sociálnu demokraciu na Slovensku, tvrdí, že sa stará len o svojich, a navrhuje, aby sa zaoberala aj bežnými ľuďmi. Pýta sa, či je to normálne, že sa peniaze posielajú na účty v zahraničí, ako napríklad v Nemecku alebo Dubaji.",
+"at": "2026-12-20"
+},
+"20261118113420-jurik-beata": {
+"s": "Rečníčka kritizuje vládu a tvrdí, že jej jediné sociálne opatrenie je výhoda pre ľudí blízko k vládnúcej strane. Navrhuje, aby sa pozornejšie pozrel na financie syna Roberta Fica, ktoré považuje za nezvyčajné. Pýta sa, či sa vláda nehanbí za svoje konanie a či ju nevyrušujú informácie o synovi premiéra.",
+"at": "2026-12-20"
+},
+"20261118104800-procko-jozef": {
+"s": "Rečník kritizuje možné nepravosti okolo Michala Fica a jeho blízkych. Navrhuje, aby sa vyšetrilo možné pranie špinavých peňazí, a pýta sa, prečo sa niektorí ľudia nezaobídu o podobné problémy u iných politikov.",
+"at": "2026-12-20"
+},
+"20261118104212-gazovicova-tina": {
+"s": "Rečníčka kritizuje kontrast medzi chudobou a bohatstvom na Slovensku. Navrhuje, aby sa vytvoril systém mikropôžičiek a finančného poradenstva pre rodiny a jednotlivcov v biede. Pýta sa, čo sa stalo s podozrením z prania špinavých peňazí v súvislosti s financovaním štúdia syna premiéra.",
+"at": "2026-12-20"
+},
+"20261118103753-srobova-veronika": {
+"s": "Rečníčka tvrdí, že vládnúcu koalíciu a jej poslancov netrápi riziko záložní a nebezpečenstvo v okolí obyvateľov. Navrhuje, aby sa venujú problémom ľudí na Slovensku, ako je chudoba, a kritizuje predchádzajúce vlády za nekompetentnosť a nesprávné využitie finančných prostriedkov z Európskej únie. Pýta sa, kam sa dotiahla situácia v roku 2026, keď ľudia sú v chudobe a zúfalí.",
+"at": "2026-12-20"
+},
+"20261118103550-nash-natalia": {
+"s": "Rečníčka kritizuje fungovanie určitých skupín na Slovensku a tvrdí, že niektorí ľudia sa majú veľmi dobre. Navrhuje, aby bol podporený zákon, ktorý by mal regulovať neрегulované živnosti, ako sú záložne, ktoré fungujú ako franšíza a poskytujú mikropôžičky s vysokými úrokmi. Pýta sa, ako môžu orgány efektívne vypátrať a regulovať takéto činnosti, keď ich štruktúra vlastníctva je neprehľadná.",
+"at": "2026-12-20"
+},
+"20261118100645-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že záložne na Slovensku predstavujú obrovský neregulovaný problém, ktorý sa týka nielen ekonomických, ale aj sociálnych a bezpečnostných aspektov. Navrhuje, aby sa riešil problém regulácie záložní, pretože súčasný stav umožňuje záložnám fungovať ako nejaké frančízy, ktoré môžu slúžiť na pranie špinavých peňazí. Kritizuje vládu, že neurobila dostatočne veľa pre reguláciu záložní a pýta sa, odkiaľ pochádza kapitál, ktorý záložne potrebujú na svoju činnosť.",
+"at": "2026-12-20"
 }
 }
