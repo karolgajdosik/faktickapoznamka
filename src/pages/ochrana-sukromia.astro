@@ -9,6 +9,7 @@ const sections = [
   ["navstevnici", "Údaje návštevníkov stránky"],
   ["odber", "Odber e-mailov"],
   ["upozornenia", "Upozornenia v prehliadači"],
+  ["aplikacia", "Mobilná aplikácia"],
   ["spracovatelia", "Kto sa podieľa na prevádzke"],
   ["prava", "Vaše práva a opravy"],
   ["ai", "Umelá inteligencia a automatické výpočty"],
@@ -65,6 +66,13 @@ const sections = [
       <h2>Upozornenia v prehliadači</h2>
       <p>Ak na stránke Sledujem zapnete upozornenia, uložíme technickú adresu na doručovanie upozornení, ktorú vytvorí váš prehliadač (adresa push služby Google, Mozilla, Apple alebo Microsoft a šifrovacie kľúče), zoznam čísel sledovaných poslancov a dátum zapnutia. Meno ani e-mail nepotrebujeme. Právnym základom je váš súhlas (čl. 6 ods. 1 písm. a) GDPR), ktorý dávate zapnutím a povolením v prehliadači.</p>
       <p>Obsah upozornení je šifrovaný, push služba prehliadača ho nevie prečítať. Súhlas odvoláte tlačidlom „Vypnúť upozornenia“ (záznam okamžite vymažeme) alebo zablokovaním upozornení v nastaveniach prehliadača; neplatné adresy prestaneme používať automaticky. Záznamy sú uložené v úložisku Cloudflare (Workers KV).</p>
+    </section>
+
+    <section id="aplikacia">
+      <h2>Mobilná aplikácia</h2>
+      <p>Aplikácia Faktická poznámka pre iPhone a Android nepoužíva reklamu, sledovanie ani analytické nástroje a nevyžaduje účet. Sťahuje tie isté verejné údaje ako stránka (hlasovania, poslanci, ich aktivita) zo servera faktickapoznamka.sk; Cloudflare pritom technicky spracúva IP adresu (pozri vyššie).</p>
+      <p>Sledovaných poslancov, zvolenú obec a nastavenie upozornení si aplikácia pamätá len v telefóne. Upozornenia na nové hlasovania a aktivitu sledovaných poslancov vytvára priamo telefón: systém občas spustí kontrolu verejných údajov na stránke a pri novinke zobrazí miestne upozornenie. Na server neposielame zoznam sledovaných poslancov ani žiadny identifikátor zariadenia. Upozornenia vypnete v aplikácii alebo v nastaveniach telefónu, všetky údaje vymažete odinštalovaním aplikácie.</p>
+      <p>Niektoré časti (napríklad mená poslancov pri hlasovaní alebo celý profil) aplikácia zobrazuje priamo zo stránky faktickapoznamka.sk; platia pre ne rovnaké pravidlá ako pre web. Aktualizácie obsahu aplikácie sa sťahujú zo služby Expo (650 Industries, Inc., USA), ktorá pritom technicky spracúva IP adresu a typ zariadenia.</p>
     </section>
 
     <section id="spracovatelia">
