@@ -1,6 +1,56 @@
 {
- "at": "2026-12-21T12:41:37+00:00",
+ "at": "2026-12-21T13:34:58+00:00",
  "items": [
+  {
+   "id": "LP/2026/714",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/714",
+   "mass": [],
+   "comments": null,
+   "kind": "Vyhláška",
+   "title": "Návrh vyhlášky Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky, ktorou sa mení vyhláška Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 22/2011 Z. z., ktorou sa vykonávajú niektoré ustanovenia zákona č. 544/2010 Z. z. o dotáciách v pôsobnosti Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky v znení neskorších predpisov",
+   "stage": "Pripomienkové konanie",
+   "stageCode": "MPK",
+   "commentTo": "2026-12-31",
+   "uuid": "45c2c6ae-5352-4894-bcbb-a1b303a3f2f1",
+   "submitter": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
+   "submitterShort": "MPSVRSR",
+   "commentFrom": "2026-12-21",
+   "short": true,
+   "shortReason": "Skrátené medzirezortné pripomienkové konanie sa navrhuje z dôvodu naliehavosti prijatia predkladaného návrhu vyhlášky, ktorá vyplýva z potreby zabezpečiť súlad vykonávacieho právneho predpisu s novelizovaným znením zákona č. 544/2010 Z. z., ktoré bolo schválená Národnou radou Slovenskej republiky 1. decembra 2026. Vzhľadom na potrebu zabezpečiť včasnú úpravu vykonávacieho právneho predpisu v nadväznosti na schválené legislatívne zmeny nie je možné dodržať štandardnú lehotu na pripomienkové konanie podľa čl. 14 ods. 6 Legislatívnych pravidiel vlády Slovenskej republiky. Zároveň sa návrh vyhlášky predkladá mimo Plánu legislatívnych úloh vlády Slovenskej republiky. Z uvedených dôvodov sa navrhuje uskutočniť medzirezortné pripomienkové konanie v skrátenej forme.\n",
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "35016/2026-M_OSPSSP",
+   "areas": [
+    "Sociálna pomoc"
+   ],
+   "changed": "2026-12-21",
+   "detailAt": "2026-12-21T13:34:54+00:00"
+  },
+  {
+   "id": "LP/2026/712",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/712",
+   "mass": [],
+   "comments": null,
+   "kind": "Vyhláška",
+   "title": "Návrh vyhlášky Ministerstva zdravotníctva Slovenskej republiky o metodike na vypracovanie a hodnotenie farmako-ekonomického rozboru lieku",
+   "stage": "Pripomienkové konanie",
+   "stageCode": "MPK",
+   "commentTo": "2027-01-14",
+   "uuid": "59b3d147-8aa3-4cb0-b4b0-176e588c0ebd",
+   "submitter": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "submitterShort": "MZSR",
+   "commentFrom": "2026-12-21",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "S27526-2026-OL",
+   "areas": [
+    "Zdravotníctvo"
+   ],
+   "changed": "2026-12-21",
+   "detailAt": "2026-12-21T13:34:55+00:00"
+  },
   {
    "id": "LP/2026/707",
    "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/707",
@@ -3062,6 +3112,31 @@
    ],
    "changed": "2026-12-01",
    "detailAt": "2026-12-20T05:51:25+00:00"
+  },
+  {
+   "id": "LP/2026/282",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/282",
+   "mass": [],
+   "comments": null,
+   "kind": "Zákon",
+   "title": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 222/2004 Z. z. o dani z pridanej hodnoty v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
+   "commentTo": "2026-06-16",
+   "uuid": "e6e39568-e393-47e3-811a-421bedc68afe",
+   "submitter": "Ministerstvo financií Slovenskej republiky",
+   "submitterShort": "MFSR",
+   "commentFrom": "2026-05-27",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": "Materiál schválený",
+   "deptNumber": "MF/005668/2026-731",
+   "areas": [
+    "Daňové právo"
+   ],
+   "changed": "2026-12-21",
+   "detailAt": "2026-12-21T13:34:58+00:00"
   },
   {
    "id": "LP/2026/265",
