@@ -1,6 +1,29 @@
 {
- "at": "2026-12-21T14:01:15+00:00",
+ "at": "2026-12-21T14:39:15+00:00",
  "items": [
+  {
+   "id": "LP/2026/715",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/715",
+   "mass": [],
+   "comments": null,
+   "kind": "Zákon",
+   "title": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 8/2009 Z. z. o cestnej premávke a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "stage": "Pripomienkové konanie",
+   "stageCode": "MPK",
+   "commentTo": "2027-01-14",
+   "uuid": "dac37e6e-5712-428f-87ac-826fc90464d3",
+   "submitter": "Ministerstvo vnútra Slovenskej republiky",
+   "submitterShort": "MVSR",
+   "commentFrom": "2026-12-21",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "SL-OBL-2026/008127",
+   "areas": [],
+   "changed": "2026-12-21",
+   "detailAt": "2026-12-21T14:39:12+00:00"
+  },
   {
    "id": "LP/2026/714",
    "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/714",
@@ -3387,6 +3410,56 @@
    ],
    "changed": "2026-12-14",
    "detailAt": "2026-12-20T05:51:34+00:00"
+  },
+  {
+   "id": "LP/2026/76",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/76",
+   "mass": [],
+   "comments": null,
+   "kind": "Vyhláška",
+   "title": "Návrh vyhlášky Ministerstva hospodárstva Slovenskej republiky o podrobnostiach výdavkov na hospodársku mobilizáciu z prostriedkov štátneho rozpočtu",
+   "stage": "Pred vyhlásením v Zbierke zákonov SR",
+   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
+   "commentTo": "2026-03-16",
+   "uuid": "7972dbcc-421e-49e3-9624-1a576b71cf06",
+   "submitter": "Ministerstvo hospodárstva Slovenskej republiky",
+   "submitterShort": "MHSR",
+   "commentFrom": "2026-02-24",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "16292/2026-206-84734",
+   "areas": [
+    "Hospodárske právo"
+   ],
+   "changed": "2026-12-21",
+   "detailAt": "2026-12-21T14:39:13+00:00"
+  },
+  {
+   "id": "LP/2026/17",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/17",
+   "mass": [],
+   "comments": null,
+   "kind": "Zákon",
+   "title": "Návrh zákona o umelej inteligencii a európskej dátovej regulácii a o zmene a doplnení niektorých zákonov",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
+   "commentTo": "2026-02-04",
+   "uuid": "6fc22e4f-dc5c-4304-86c1-6fbe62fc483c",
+   "submitter": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky",
+   "submitterShort": "MIRRI SR",
+   "commentFrom": "2026-01-27",
+   "short": true,
+   "shortReason": "Z dôvodu nevyhnutnosti zabezpečiť včasnú implementáciu vybraných nariadení Európskej únie",
+   "finished": false,
+   "resultNrsr": "Materiál schválený",
+   "deptNumber": "016840/2026/OLG",
+   "areas": [
+    "Informácie a informačný systém"
+   ],
+   "changed": "2026-12-21",
+   "detailAt": "2026-12-21T14:39:14+00:00"
   },
   {
    "id": "LP/2026/13",
