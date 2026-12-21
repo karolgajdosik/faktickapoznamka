@@ -6,6 +6,36 @@
  "interpellations": [],
  "trips": [],
  "offices": [],
- "declaration": null,
- "at": "2026-12-13T20:17:32+00:00"
+ "declaration": {
+  "year": 2025,
+  "filed": "k 30. aprílu",
+  "function": "poslanec Národnej rady Slovenskej republiky",
+  "incomePublic": 49380,
+  "incomeOther": 6491,
+  "employment": "ST FORWARDING S.R.O.",
+  "business": "nevykonávam",
+  "roles": [],
+  "realEstateCount": 3,
+  "realEstateKinds": {
+   "Rodinný dom": 1,
+   "Orná pôda": 1,
+   "Záhrada": 1
+  },
+  "movablesCount": 2,
+  "movables": [
+   "Osobné vozidlo",
+   "Osobné vozidlo"
+  ],
+  "rights": [
+   "Ii. pilier",
+   "Akciový fond",
+   "Akciový fond",
+   "Akciový fond"
+  ],
+  "obligations": [
+   "Hypotekárny úver"
+  ],
+  "userId": "Jana.Hanuliakova"
+ },
+ "at": "2026-12-21T06:40:13+00:00"
 }
