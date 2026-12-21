@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T13:34:58+00:00",
+ "at": "2026-12-21T14:01:15+00:00",
  "items": [
   {
    "id": "LP/2026/714",
@@ -24,7 +24,7 @@
     "Sociálna pomoc"
    ],
    "changed": "2026-12-21",
-   "detailAt": "2026-12-21T13:34:54+00:00"
+   "detailAt": "2026-12-21T14:01:10+00:00"
   },
   {
    "id": "LP/2026/712",
@@ -49,7 +49,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-12-21",
-   "detailAt": "2026-12-21T13:34:55+00:00"
+   "detailAt": "2026-12-21T14:01:11+00:00"
   },
   {
    "id": "LP/2026/707",
@@ -3064,14 +3064,39 @@
    "detailAt": "2026-12-17T11:44:28+00:00"
   },
   {
+   "id": "LP/2026/304",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/304",
+   "mass": [],
+   "comments": null,
+   "kind": "Zákon",
+   "title": "Zákon o oficiálnej štatistike a o zmene a doplnení niektorých zákonov (zákon o oficiálnej štatistike)",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
+   "commentTo": "2026-06-19",
+   "uuid": "e71972a0-3a17-401a-b42d-4dccc49790f0",
+   "submitter": "Štatistický úrad Slovenskej republiky",
+   "submitterShort": "ŠÚSR",
+   "commentFrom": "2026-06-01",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": "Materiál schválený",
+   "deptNumber": "10410-844/2026",
+   "areas": [
+    "Štatistika"
+   ],
+   "changed": "2026-12-21",
+   "detailAt": "2026-12-21T14:01:12+00:00"
+  },
+  {
    "id": "LP/2026/302",
    "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/302",
    "mass": [],
    "comments": null,
    "kind": "Zákon",
    "title": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 491/2001 Z. z. o organizovaní trhu s vybranými poľnohospodárskymi výrobkami v znení neskorších predpisov",
-   "stage": "Rokovanie Národnej rady SR",
-   "stageCode": "ROKOVANIE_NRSR",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
    "commentTo": "2026-06-19",
    "uuid": "f91d458e-28e2-4671-a4d3-ba1380ef0894",
    "submitter": "Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky",
@@ -3136,7 +3161,7 @@
     "Daňové právo"
    ],
    "changed": "2026-12-21",
-   "detailAt": "2026-12-21T13:34:58+00:00"
+   "detailAt": "2026-12-21T14:01:15+00:00"
   },
   {
    "id": "LP/2026/265",

@@ -4,8 +4,39 @@
  "bills": [],
  "amendments": [],
  "interpellations": [],
- "trips": [],
+ "trips": [
+  {
+   "from": "2024-10-13",
+   "to": "2024-10-15",
+   "desc": "Brusel - Poslankyňa NR SR Zuzana Plevíková a poslanci NR SR Gábor Grendel, Juraj Krúpa a Dávid Demečko sa zúčastnina Návšteve sídla NATO v Belgicku."
+  }
+ ],
  "offices": [],
- "declaration": null,
- "at": "2026-12-21T13:26:11+00:00"
+ "declaration": {
+  "year": 2025,
+  "filed": "k 30. aprílu",
+  "function": "poslanec Národnej rady Slovenskej republiky",
+  "incomePublic": 49380,
+  "incomeOther": 0,
+  "employment": "nevykonávam",
+  "business": "nevykonávam",
+  "roles": [],
+  "realEstateCount": 2,
+  "realEstateKinds": {
+   "Apartmán, spoluvlastníctvo, podiel k nebytovému priestoru": 1,
+   "Spoluvlastníctvo, podiel k pozemkom": 1
+  },
+  "movablesCount": 1,
+  "movables": [
+   "Osobné motorové vozidlo"
+  ],
+  "rights": [
+   "Finančné prostriedky na bankovom účte"
+  ],
+  "obligations": [
+   "Hypotéka"
+  ],
+  "userId": "Juraj.Krúpa"
+ },
+ "at": "2026-12-21T13:51:13+00:00"
 }
