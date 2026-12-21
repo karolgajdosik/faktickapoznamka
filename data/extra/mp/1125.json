@@ -1,6 +1,201 @@
 {
  "id": "1125",
- "excuses": [],
+ "excuses": [
+  {
+   "from": "2023-11-28",
+   "to": "2023-11-28",
+   "days": [
+    "2023-11-28"
+   ],
+   "reason": "iný dôvod (Lekár)"
+  },
+  {
+   "from": "2023-12-21",
+   "to": "2023-12-21",
+   "days": [
+    "2023-12-21"
+   ],
+   "reason": "iný dôvod (Rodinné záležitosti)"
+  },
+  {
+   "from": "2023-12-22",
+   "to": "2023-12-22",
+   "days": [
+    "2023-12-22"
+   ],
+   "reason": "iný dôvod (Rodinné dôvody)"
+  },
+  {
+   "from": "2024-02-02",
+   "to": "2024-02-02",
+   "days": [
+    "2024-02-02"
+   ],
+   "reason": "iný dôvod (Rodinné dôvody)"
+  },
+  {
+   "from": "2024-06-14",
+   "to": "2024-06-14",
+   "days": [
+    "2024-06-14"
+   ],
+   "reason": "iný dôvod (Osobné dôvody)"
+  },
+  {
+   "from": "2024-06-21",
+   "to": "2024-06-21",
+   "days": [
+    "2024-06-21"
+   ],
+   "reason": "iný dôvod (Rodinné dôvody)"
+  },
+  {
+   "from": "2024-08-20",
+   "to": "2024-08-21",
+   "days": [
+    "2024-08-20",
+    "2024-08-21"
+   ],
+   "reason": "iný dôvod (Osobné dôvody)"
+  },
+  {
+   "from": "2024-11-04",
+   "to": "2024-11-05",
+   "days": [
+    "2024-11-04",
+    "2024-11-05"
+   ],
+   "reason": "iný dôvod (Zdravotné dôvody - operácia)"
+  },
+  {
+   "from": "2024-11-07",
+   "to": "2024-11-07",
+   "days": [
+    "2024-11-07"
+   ],
+   "reason": "iný dôvod (Zdravotné dôvody - operácia)"
+  },
+  {
+   "from": "2025-02-05",
+   "to": "2025-02-05",
+   "days": [
+    "2025-02-05"
+   ],
+   "reason": "iný dôvod (Choroba)"
+  },
+  {
+   "from": "2025-03-25",
+   "to": "2025-03-28",
+   "days": [
+    "2025-03-25",
+    "2025-03-26",
+    "2025-03-27",
+    "2025-03-28"
+   ],
+   "reason": "iný dôvod (Zdravotné dôvody)"
+  },
+  {
+   "from": "2025-04-01",
+   "to": "2025-04-04",
+   "days": [
+    "2025-04-01",
+    "2025-04-02",
+    "2025-04-03",
+    "2025-04-04"
+   ],
+   "reason": "iný dôvod (Zdravotné dôvody)"
+  },
+  {
+   "from": "2025-04-08",
+   "to": "2025-04-09",
+   "days": [
+    "2025-04-08",
+    "2025-04-09"
+   ],
+   "reason": "iný dôvod (Zdravotné dôvody)"
+  },
+  {
+   "from": "2025-04-10",
+   "to": "2025-04-16",
+   "days": [
+    "2025-04-10",
+    "2025-04-11",
+    "2025-04-12",
+    "2025-04-13",
+    "2025-04-14",
+    "2025-04-15",
+    "2025-04-16"
+   ],
+   "reason": "choroba"
+  },
+  {
+   "from": "2025-06-13",
+   "to": "2025-06-13",
+   "days": [
+    "2025-06-13"
+   ],
+   "reason": "iný dôvod (Účasť na konferencii)"
+  },
+  {
+   "from": "2025-09-29",
+   "to": "2025-09-30",
+   "days": [
+    "2025-09-29",
+    "2025-09-30"
+   ],
+   "reason": "iný dôvod (Pracovný výjazd do regiónov)"
+  },
+  {
+   "from": "2025-10-01",
+   "to": "2025-10-01",
+   "days": [
+    "2025-10-01"
+   ],
+   "reason": "iný dôvod (Pracovný výjazd do regiónov)"
+  },
+  {
+   "from": "2026-02-06",
+   "to": "2026-02-06",
+   "days": [
+    "2026-02-06"
+   ],
+   "reason": "iný dôvod (Rodinné dôvody)"
+  },
+  {
+   "from": "2026-03-17",
+   "to": "2026-03-18",
+   "days": [
+    "2026-03-17",
+    "2026-03-18"
+   ],
+   "reason": "iný dôvod (Pracovné dôvody)"
+  },
+  {
+   "from": "2026-04-29",
+   "to": "2026-04-29",
+   "days": [
+    "2026-04-29"
+   ],
+   "reason": "iný dôvod (Pracovné dôvody-reg. výjazd)"
+  },
+  {
+   "from": "2026-05-28",
+   "to": "2026-05-29",
+   "days": [
+    "2026-05-28",
+    "2026-05-29"
+   ],
+   "reason": "iný dôvod (Rodinné dôvody)"
+  },
+  {
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "days": [
+    "2026-10-16"
+   ],
+   "reason": "iný dôvod (Pracovné povinnosti v regiónoch)"
+  }
+ ],
  "bills": [
   {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 297/2008 Z. z. o ochrane pred legalizáciou príjmov z trestnej činnosti a o ochrane pred financovaním terorizmu a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
@@ -465,18 +660,7 @@
   }
  ],
  "interpellations": [],
- "trips": [
-  {
-   "from": "2024-03-17",
-   "to": "2024-03-18",
-   "desc": "Brusel - poslanci NR SR Peter Kalivoda, Zdenko Svoboda a Štefan Kišš sa zúčastnia na medziparlamentnej konferencii Circular Economy."
-  },
-  {
-   "from": "2024-02-12",
-   "to": "2024-02-13",
-   "desc": "Brusel - Poslankyňa NR SR Simona Petrík a poslanci NR SR Štefan Kišš a Ján Hargaš sa zúčastnia na medziparlamentnej konferencii Európsky parlamentný týždeň."
-  }
- ],
+ "trips": [],
  "offices": [],
  "declaration": {
   "year": 2025,
@@ -509,5 +693,5 @@
   ],
   "userId": "Stefan.Kiss"
  },
- "at": "2026-12-14T09:51:57+00:00"
+ "at": "2026-12-21T11:00:13+00:00"
 }

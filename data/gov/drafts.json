@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T09:44:31+00:00",
+ "at": "2026-12-21T11:02:44+00:00",
  "items": [
   {
    "id": "LP/2026/707",
@@ -3287,6 +3287,31 @@
    ],
    "changed": "2026-12-14",
    "detailAt": "2026-12-20T05:51:34+00:00"
+  },
+  {
+   "id": "LP/2026/13",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/13",
+   "mass": [],
+   "comments": null,
+   "kind": "Zákon",
+   "title": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 222/2004 Z. z. o dani z pridanej hodnoty v znení neskorších predpisov",
+   "stage": "Proces ukončený",
+   "stageCode": "PROCES_UKONCENY",
+   "commentTo": "2026-01-22",
+   "uuid": "e2e08006-2e60-400a-a68c-c3ecf6249f27",
+   "submitter": "Ministerstvo financií Slovenskej republiky",
+   "submitterShort": "MFSR",
+   "commentFrom": "2026-01-14",
+   "short": true,
+   "shortReason": "Navrhované opatrenia v zákone o DPH prispejú k efektívnemu boju proti daňovým únikom, majú potenciál znížiť daňovú medzeru na dani z pridanej hodnoty a zlepšiť výber dane, teda eliminovať konania, ktoré spôsobujú významné straty verejných financií. Opatrenia sú navrhnuté so zameraním sa len na tie osoby, s ktorými správca dane spája riziko vzniku prípadných budúcich nedoplatkov na dani z pridanej hodnoty s ohľadom na ich súčasné (minulé) nedoplatky na daniach a ich daňovú minulosť. Vzhľadom na naliehavosť, aby sa zabránilo ďalším hospodárskym škodám a zabezpečila sa ochrana štátneho rozpočtu, je skrátené MPK nevyhnutné na zabezpečenie čo najskoršej možnej účinnosti navrhovaných opatrení.",
+   "finished": true,
+   "resultNrsr": null,
+   "deptNumber": "MF/005668/2026-731",
+   "areas": [
+    "Daňové právo"
+   ],
+   "changed": "2026-12-21",
+   "detailAt": "2026-12-21T11:02:44+00:00"
   },
   {
    "id": "LP/2026/5",
