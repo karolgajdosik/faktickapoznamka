@@ -345,7 +345,30 @@
    "desc": "Praha - Predseda Výboru NR SR pre obranu a bezpečnosť Tibor Gašpar, poslankyňa NR SR Andrea Turčanová a poslanec NR SR Samuel Migaľ sa zúčastnia na Stretnutí parlamentných výborov pre obranu a bezpečnosť krajín V4 v Českej republike."
   }
  ],
- "offices": [],
- "declaration": null,
- "at": "2026-12-19T05:37:11+00:00"
+ "offices": [
+  "Agentúra SMER, s.r.o.-, Komenského 6, Žilina"
+ ],
+ "declaration": {
+  "year": 2025,
+  "filed": "k 30. aprílu",
+  "function": "poslanec Národnej rady Slovenskej republiky",
+  "incomePublic": 53861,
+  "incomeOther": 0,
+  "employment": "nevykonávam",
+  "business": "nevykonávam",
+  "roles": [],
+  "realEstateCount": 6,
+  "realEstateKinds": {
+   "Byt": 1,
+   "Zastavaná plocha a nádvorie": 2,
+   "Záhrada": 2,
+   "Trvalý trávnatý porast": 1
+  },
+  "movablesCount": 0,
+  "movables": [],
+  "rights": [],
+  "obligations": [],
+  "userId": "Tibor.Gaspar"
+ },
+ "at": "2026-12-12T01:24:18+00:00"
 }

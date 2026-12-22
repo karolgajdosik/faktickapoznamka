@@ -4,13 +4,13 @@ import Timeline from "../../components/Timeline.astro";
 import SpeechList from "../../components/SpeechList.astro";
 import { lawProcess, committees } from "../../lib/extra";
 import lawSummaries from "../../../data/lawsummaries.json";
-import { laws, stageOf, fmtShort, fmtDate, fmtDur, mpById, clubColor, speakerLabel, CHAIR, resultText, type Law } from "../../lib/data";
+import { laws, stageOf, fmtShort, fmtDate, fmtDur, mpById, clubColor, speakerLabel, isChairing, resultText, type Law } from "../../lib/data";
 export function getStaticPaths() { return laws.map((l) => ({ params: { tlac: l.tlac }, props: { l } })); }
 const { l } = Astro.props as { l: Law };
 const stages = [
   { key: "prvé", label: "Prvé čítanie" }, { key: "druhé", label: "Druhé čítanie" }, { key: "tretie", label: "Tretie čítanie" }, { key: null, label: "Ostatné hlasovania" },
 ].map((s) => ({ ...s, votes: l.votes.filter((v) => stageOf(v) === s.key) })).filter((s) => s.votes.length);
-const real = l.speeches.filter((x) => x.kind !== CHAIR);
+const real = l.speeches.filter((x) => !isChairing(x));
 const bySpeaker = new Map<string, { label: string; mpId?: string; sec: number }>();
 for (const x of real) { const e = bySpeaker.get(x.speaker) ?? { label: speakerLabel(x), mpId: x.mpId, sec: 0 }; e.sec += x.dur; bySpeaker.set(x.speaker, e); }
 const top = [...bySpeaker.values()].sort((a, b) => b.sec - a.sec).slice(0, 10);
