@@ -5,7 +5,10 @@
  "amendments": [],
  "interpellations": [],
  "trips": [],
- "offices": [],
+ "offices": [
+  "Agentúra SMER, s.r.o., Hurbanova č. 517/28, Senica",
+  "Dom Matice slovenskej Galanta, Bratislavská 1458/71, Galanta"
+ ],
  "declaration": {
   "year": 2025,
   "filed": "k 30. aprílu",
@@ -38,5 +41,5 @@
   "obligations": [],
   "userId": "ValoJoze"
  },
- "at": "2026-12-15T14:30:01+00:00"
+ "at": "2026-12-22T14:41:10+00:00"
 }

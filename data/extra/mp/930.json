@@ -250,6 +250,11 @@
  "interpellations": [],
  "trips": [
   {
+   "from": "2026-12-16",
+   "to": "2026-12-18",
+   "desc": "Nikózia - Predseda NR SR Richard Raši a poslanci NR SR Igor Janckulík, Peter Kalivoda, Marián Saloň a Dušan Tittel sa zúčastnia na oficiálnej návšteve predsedu NR SR v Cyperskej republike."
+  },
+  {
    "from": "2026-02-15",
    "to": "2026-02-16",
    "desc": "Budapešť- Poslanci NR SR Michal Stuška, Dušan Tittel, Branislav Škripek a poslankyňa NR SR Beata Jurík sa zúčastnia na Stretnutí parlamentných výborov krajín V4 pre európske záležitosti v Maďarsku."
@@ -324,5 +329,5 @@
   ],
   "userId": "Dušan.Tittel"
  },
- "at": "2026-12-15T13:43:21+00:00"
+ "at": "2026-12-22T14:32:43+00:00"
 }
