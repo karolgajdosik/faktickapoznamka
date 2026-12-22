@@ -1,6 +1,31 @@
 {
- "at": "2026-12-22T11:40:59+00:00",
+ "at": "2026-12-22T12:33:32+00:00",
  "items": [
+  {
+   "id": "LP/2026/711",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/711",
+   "mass": [],
+   "comments": null,
+   "kind": "Vyhláška",
+   "title": "Návrh vyhlášky Ministerstva zdravotníctva Slovenskej republiky, ktorou sa ustanovuje spôsob a podrobnosti určenia verejných prostriedkov na úhradu liekov, zdravotníckych pomôcok a dietetických potravín",
+   "stage": "Pripomienkové konanie",
+   "stageCode": "MPK",
+   "commentTo": "2027-01-15",
+   "uuid": "c71ccf35-62c2-4167-b934-a486176e3c81",
+   "submitter": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "submitterShort": "MZSR",
+   "commentFrom": "2026-12-22",
+   "short": false,
+   "shortReason": null,
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "S26645-2026-OL",
+   "areas": [
+    "Zdravotníctvo"
+   ],
+   "changed": "2026-12-22",
+   "detailAt": "2026-12-22T12:33:31+00:00"
+  },
   {
    "id": "LP/2026/715",
    "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/715",
