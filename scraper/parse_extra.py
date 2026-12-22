@@ -1,6 +1,6 @@
 """Parsers for MP activity pages, committees, changes, law process, calendar and
 asset declarations on nrsr.sk. Tests: test_parse_extra.py (real pages in fixtures/)."""
-import re, datetime
+import re, datetime, json, pathlib
 from bs4 import BeautifulSoup
 
 def _soup(h): return BeautifulSoup(h, "lxml")
@@ -142,6 +142,20 @@ def parse_law(html: str) -> dict:
     }
 
 # ---------- asset declarations (published part only; no property locations) ----------
+def _places() -> set[str]:
+    """Municipality names and their last word ("Zvolenská Slatina" -> "slatina"), lower case."""
+    f = pathlib.Path(__file__).parent.parent / "data" / "obce.json"
+    names = [o[0].lower() for o in json.loads(f.read_text(encoding="utf-8"))["obce"]]
+    return set(names) | {n.split()[-1] for n in names}
+PLACES = _places()
+
+def real_estate_kind(raw: str) -> str:
+    """Only the kind of real estate: no cadastral area, LV number, house number or municipality."""
+    kind = raw.split(";")[0].strip().capitalize()
+    kind = re.sub(r"[\s,]*\b(?:č\.?\s*(?:s|p|d)?|(?:s|p)\.?\s*č)\.?\s*\d+(?:/\d+)?\w?\b", "", kind, flags=re.I).strip()
+    m = re.match(r"((?:rodinný |bytový |rekreačný )?(?:byt|dom|pozemok|chata|garáž))(?: (?:v|vo|na|pri))? (.+)$", kind, re.I)
+    return m.group(1) if m and m.group(2).lower() in PLACES else kind
+
 def parse_declaration(html: str) -> dict | None:
     text = _soup(html).get_text("\n")
     k = text.find("Interné číslo:")
@@ -170,7 +184,7 @@ def parse_declaration(html: str) -> dict | None:
     real = items("vlastníctvo nehnuteľnej veci")
     kinds: dict[str, int] = {}
     for r in real:
-        kind = r.split(";")[0].strip().capitalize()   # keep only the kind, never the cadastral area or LV number
+        kind = real_estate_kind(r)
         if kind: kinds[kind] = kinds.get(kind, 0) + 1
     movables = items("vlastníctvo hnuteľnej veci")
     return {

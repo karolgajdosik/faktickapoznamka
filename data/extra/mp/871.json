@@ -340,10 +340,9 @@
   "roles": [],
   "realEstateCount": 7,
   "realEstateKinds": {
-   "Byt banská bystrica": 1,
+   "Byt": 1,
    "Rodinný dom, záhrada": 1,
-   "Pozemok slatina": 1,
-   "Pozemok": 2,
+   "Pozemok": 3,
    "Pozemok, záhrada": 1,
    "Rekreačný dom": 1
   },

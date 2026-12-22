@@ -1,0 +1,40 @@
+---
+// Contents of one asset declaration: jobs, kinds of property, rights, obligations and roles.
+// Used in the profile of an MP and in the list on /majetok/. Locations of real estate are left out on purpose.
+import type { Declaration } from "../lib/extra";
+interface Props { d: Declaration }
+const { d } = Astro.props;
+const count = (xs: string[]) => { const c = new Map<string, number>(); for (const x of xs) c.set(x, (c.get(x) ?? 0) + 1); return [...c.entries()]; };
+const groups = ([
+  ["Nehnuteľnosti", Object.entries(d.realEstateKinds)],
+  ["Hnuteľné veci", count(d.movables)],
+  ["Majetkové práva", count(d.rights)],
+  ["Záväzky", count(d.obligations)],
+] as [string, [string, number][]][]).filter(([, xs]) => xs.length).map(([t, xs]) => [t, xs.sort((a, b) => b[1] - a[1])] as const);
+---
+<div class="priznanie">
+  <dl>
+    {d.employment && <div><dt>Zamestnanie</dt><dd>{d.employment}</dd></div>}
+    {d.business && <div><dt>Podnikanie</dt><dd>{d.business}</dd></div>}
+    {groups.map(([t, xs]) => (
+      <div class="wide"><dt>{t}</dt><dd><ul>{xs.map(([k, n]) => <li>{k}{n > 1 && <b>{n}×</b>}</li>)}</ul></dd></div>
+    ))}
+  </dl>
+  {d.roles.length > 0 && (
+    <details><summary>Funkcie a členstvá ({d.roles.length})</summary><ul class="roles">{d.roles.map((r) => <li>{r}</li>)}</ul></details>
+  )}
+  <p>Presné polohy nehnuteľností (katastrálne územia, listy vlastníctva) tu zámerne neuvádzame. <a href={`https://www.nrsr.sk/web/Default.aspx?sid=vnf/oznamenie&UserId=${encodeURIComponent(d.userId)}`} rel="noopener">Celé oznámenie na nrsr.sk</a></p>
+</div>
+<style>
+  dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .9rem 1.5rem; margin: 0; }
+  .wide { grid-column: 1 / -1; }
+  dt { font-size: var(--step--2); color: var(--muted); font-weight: 600; }
+  dd { margin: .15rem 0 0; font-weight: 600; overflow-wrap: anywhere; }
+  dd ul { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 0; padding: 0; }
+  dd li { border: 1px solid var(--line-2); border-radius: .6rem; background: var(--panel-2); padding: .3rem .65rem; font-size: var(--step--1); font-weight: 500; }
+  dd b { margin-left: .4rem; color: var(--accent); font-variant-numeric: tabular-nums; }
+  details { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .6rem; }
+  summary { cursor: pointer; font-weight: 600; }
+  .roles { margin: .5rem 0 0; padding-left: 1.1rem; font-size: var(--step--1); overflow-wrap: anywhere; }
+  p { color: var(--muted); font-size: var(--step--1); margin: .9rem 0 0; max-width: 70ch; }
+</style>

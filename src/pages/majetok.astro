@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import Ava from "../components/Ava.astro";
+import Priznanie from "../components/Priznanie.astro";
 import { mpExtra, eur } from "../lib/extra";
 import { mps, clubColor } from "../lib/data";
 const rows = mps.map((m) => ({ m, d: mpExtra.get(m.id)?.declaration ?? null })).filter((r) => r.d)
@@ -32,18 +33,25 @@ const year = rows.map((r) => r.d.year).filter(Boolean).sort().pop();
   <ol class="assets" id="assets">
     {rows.map((r) => (
       <li data-club={r.m.club} data-name={r.m.sortName} data-other={r.other} data-pub={r.pub} data-re={r.re} data-mov={r.mov} data-obl={r.obl}>
-        <a href={`/poslanci/${r.m.id}/#majetok`} style={`--club:${clubColor(r.m.club)}`}>
+        <details style={`--club:${clubColor(r.m.club)}`}>
+        <summary><span class="row">
           <span class="who"><Ava m={r.m} /><span>{r.m.name}<small>{r.m.club}</small></span></span>
           <span class="n" data-l="Z funkcie">{eur(r.d.incomePublic)}</span>
           <span class="n strong" data-l="Iné príjmy">{eur(r.d.incomeOther)}</span>
           <span class="n" data-l="Nehnuteľnosti">{r.re}</span>
           <span class="n" data-l="Hnuteľné veci">{r.mov}</span>
           <span class="n" data-l="Záväzky">{r.obl}</span>
-        </a>
+        </span></summary>
+        <div class="detail">
+          <p class="src">Oznámenie{r.d.year && ` za rok ${r.d.year}`}{r.d.filed && `, podané ${r.d.filed}`}</p>
+          <Priznanie d={r.d} />
+          <a class="more" href={`/poslanci/${r.m.id}/`}>Profil a hlasovania poslanca</a>
+        </div>
+        </details>
       </li>
     ))}
   </ol>
-  <p class="meta-line">Počty sú počty položiek v oznámení (napríklad jeden list vlastníctva môže zahŕňať viac parciel). Iné príjmy zahŕňajú všetky príjmy mimo výkonu verejnej funkcie. Kliknutím otvoríte detail poslanca s odkazom na celé oznámenie.</p>
+  <p class="meta-line">Počty sú počty položiek v oznámení (napríklad jeden list vlastníctva môže zahŕňať viac parciel). Iné príjmy zahŕňajú všetky príjmy mimo výkonu verejnej funkcie. Kliknutím na poslanca rozbalíte jeho priznanie s odkazom na celé oznámenie.</p>
   </>)}
 </Base>
 <script>
@@ -59,12 +67,25 @@ const year = rows.map((r) => r.d.year).filter(Boolean).sort().pop();
 <style>
   .ctl { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; margin: 1.5rem 0 .75rem; font-size: var(--step--1); color: var(--muted); }
   .ctl select { margin-left: .4rem; font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line-2); border-radius: .5rem; padding: .35rem .5rem; }
-  .head-row, .assets a { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem 7.5rem 4.5rem 4.5rem 4.5rem; gap: .75rem; align-items: center; }
+  .head-row, .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem 7.5rem 4.5rem 4.5rem 4.5rem; gap: .75rem; align-items: center; }
   .head-row { font-size: var(--step--2); color: var(--muted); padding: 0 .7rem .4rem; border-bottom: 1px solid var(--line); }
   .head-row span:not(:first-child) { text-align: right; }
   .assets { list-style: none; padding: 0; margin: 0 0 1rem; }
-  .assets a { padding: .55rem .7rem; text-decoration: none; color: inherit; border-bottom: 1px solid var(--line); border-left: 3px solid var(--club); }
-  .assets a:hover { background: var(--panel); }
+  .assets details { border-bottom: 1px solid var(--line); border-left: 3px solid var(--club); }
+  .assets details[open] { background: var(--panel); }
+  .assets summary { display: block; cursor: pointer; }
+  .assets summary::-webkit-details-marker { display: none; }
+  .assets summary:hover { background: var(--panel); }
+  .row { padding: .55rem .7rem; }
+  .who::after { content: ""; flex: none; width: .5rem; height: .5rem; margin: 0 .35rem 0 auto; border: solid var(--muted); border-width: 0 2px 2px 0; transform: translateY(-.12rem) rotate(45deg); transition: transform .25s; }
+  details[open] .who::after { transform: translateY(.12rem) rotate(225deg); }
+  .detail { padding: .4rem .7rem 1.1rem; }
+  .src { margin: 0 0 .9rem; color: var(--muted); font-size: var(--step--1); }
+  .detail .more { display: inline-block; margin-top: .9rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    details[open] > .detail { animation: rozbal .28s ease-out; }
+    @keyframes rozbal { from { opacity: 0; transform: translateY(-.5rem); } }
+  }
   .who { display: flex; align-items: center; gap: .6rem; min-width: 0; }
   .who > span { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
   .who small { color: var(--muted); font-size: var(--step--1); }
@@ -72,10 +93,9 @@ const year = rows.map((r) => r.d.year).filter(Boolean).sort().pop();
   .n.strong { font-weight: 700; }
   @media (max-width: 44rem) {
     .head-row { display: none; }
-    .assets a { grid-template-columns: repeat(3, 1fr); gap: .35rem .75rem; padding: .75rem .7rem; }
+    .row { grid-template-columns: repeat(3, 1fr); gap: .35rem .75rem; padding: .75rem .7rem; }
     .who { grid-column: 1 / -1; }
     .n { text-align: left; }
     .n::before { content: attr(data-l); display: block; color: var(--muted); font-size: var(--step--2); font-weight: 400; }
-    .n:nth-child(5), .n:nth-child(6) { }
   }
 </style>
