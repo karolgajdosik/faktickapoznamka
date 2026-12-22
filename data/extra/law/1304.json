@@ -1,11 +1,11 @@
 {
- "state": "Redakcia",
- "stateNote": "NZ postúpil do redakcie",
+ "state": "Uzavretá úloha",
+ "stateNote": "Zákon vyšiel v Zbierke zákonov",
  "delivered": "2026-04-27",
  "submitter": "vláda (Ministerstvo financií SR)",
  "gestor": "Výbor NR SR pre financie a rozpočet",
  "returnedByPresident": true,
- "zbierka": null,
+ "zbierka": "85/2026",
  "stages": [
   {
    "stage": "II. čítanie",
@@ -16,7 +16,12 @@
    "stage": "III. čítanie",
    "text": "NZ bol prerokovaný na 49. schôdzi NR SR, uznesenie číslo 1456 zo dňa 28. 4. 2026",
    "result": "NZ postupuje do redakcie."
+  },
+  {
+   "stage": "Redakcia",
+   "text": "Zákon bol 12. 5. 2026 odoslaný do Zbierky zákonov. Zákon vyšiel v Zbierke zákonov. (13. 5. 2026), číslo 85/2026.",
+   "result": null
   }
  ],
- "at": "2026-12-20T11:16:26+00:00"
+ "at": "2026-12-22T11:40:38+00:00"
 }
