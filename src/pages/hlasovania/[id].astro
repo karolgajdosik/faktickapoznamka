@@ -1,4 +1,5 @@
 ---
+import Ukaz from "../../components/Ukaz.astro";
 import Base from "../../layouts/Base.astro";
 import Hall from "../../components/Hall.astro";
 import ViewToggle from "../../components/ViewToggle.astro";
@@ -13,6 +14,7 @@ const byClub = clubs.map((c) => {
   for (const [id, code] of Object.entries(v.votes)) if (clubOf(id) === c.name) t[code]++;
   return { ...c, t, n: CODES.reduce((s, k) => s + t[k], 0) };
 }).filter((c) => c.n > 0);
+const clubKey = (n: string) => `klub-${clubs.findIndex((c) => c.name === n)}`;
 const ctx = voteContext(v);
 const counts = `${resultText(v).toLowerCase()} (za ${v.counts.Z}, proti ${v.counts.P}, zdržalo sa ${v.counts["?"]})`;
 const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=${v.id}`;
@@ -32,13 +34,13 @@ const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlaskl
         <h2 style="font-size:var(--step-0);margin:0 0 .8rem">Ako hlasovali kluby</h2>
         <div class="clubbars">
           {byClub.map((c) => (
-            <div class="r" style={`--club:${clubColor(c.name)}`}>
+            <a class="r" href={`?ukaz=${clubKey(c.name)}`} style={`--club:${clubColor(c.name)}`}>
               <b><i aria-hidden="true"></i>{c.name}</b>
               <span class="bar" role="img" aria-label={CODES.map((k) => `${LABEL[k]} ${c.t[k]}`).join(", ")}>
                 {CODES.map((k) => c.t[k] > 0 && <span class={`v-${cls(k)}`} style={`flex-grow:${c.t[k]}`} />)}
               </span>
               <span>{c.t.Z} za, {c.t.P} proti, {c.t["?"]} zdržal</span>
-            </div>
+            </a>
           ))}
         </div>
       </div>
@@ -51,14 +53,15 @@ const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlaskl
   </div>
 
   <div class="section-head"><h2>Kto ako hlasoval</h2></div>
+  <Ukaz labels={Object.fromEntries(byClub.map((c) => [clubKey(c.name), `Klub ${c.name}`]))} />
   <div class="names">
     {CODES.map((c) => {
       const list = Object.entries(v.votes).filter(([, k]) => k === c).map(([id]) => mpById.get(id)).filter(Boolean)
         .sort((a, b) => a!.sortName.localeCompare(b!.sortName, "sk"));
       return list.length > 0 && (
-        <section>
+        <section id={`kto-${cls(c)}`}>
           <h3><span class={`dot v-${cls(c)}`} aria-hidden="true" />{LABEL[c]} ({list.length})</h3>
-          <ul>{list.map((m) => <li><a href={`/poslanci/${m!.id}/`} style={`--club:${clubColor(clubOf(m!.id))}`} title={clubOf(m!.id)}>{m!.name}</a></li>)}</ul>
+          <ul>{list.map((m) => <li data-ukaz={clubKey(clubOf(m!.id))}><a href={`/poslanci/${m!.id}/`} style={`--club:${clubColor(clubOf(m!.id))}`} title={clubOf(m!.id)}>{m!.name}</a></li>)}</ul>
         </section>
       );
     })}

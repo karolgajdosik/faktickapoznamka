@@ -150,7 +150,7 @@ const data = { days, planned, list, today };
       html += ds.map((x) => `
         <article class="sd">
           <a class="sd-n" href="/schodze/${x.n}/">${x.n}. schôdza</a>
-          <p class="sd-stats">${x.votes ? `${plural(x.votes, "hlasovanie", "hlasovania", "hlasovaní")}${x.passed ? `, <span class="ok">${x.passed} schválených</span>` : ""}${x.failed ? `, <span class="no">${x.failed} neschválených</span>` : ""}` : "bez hlasovania"}${x.speeches ? `, ${plural(x.speeches, "vystúpenie", "vystúpenia", "vystúpení")}` : ""}</p>
+          <p class="sd-stats">${x.votes ? `<a href="/hlasovania/?session=${x.n}&when=${k}">${plural(x.votes, "hlasovanie", "hlasovania", "hlasovaní")}</a>${x.passed ? `, <a class="ok" href="/hlasovania/?session=${x.n}&when=${k}&res=1">${x.passed} schválených</a>` : ""}${x.failed ? `, <a class="no" href="/hlasovania/?session=${x.n}&when=${k}&res=0">${x.failed} neschválených</a>` : ""}` : "bez hlasovania"}${x.speeches ? `, ${plural(x.speeches, "vystúpenie", "vystúpenia", "vystúpení")}` : ""}</p>
           ${x.top.length ? `<ul>${x.top.map((t) => `<li><a href="/hlasovania/${t.id}/"><i class="${t.ok ? "ok" : "no"}" aria-hidden="true"></i><span>${t.t}<small>${t.w}, ${t.ok ? "schválené" : "neschválené"}</small></span></a></li>`).join("")}</ul>` : ""}
           <p class="sd-links"><a href="/schodze/${x.n}/">Celá schôdza</a>${x.debate ? `<a href="/rozprava/${x.n}/${k}/">Rozprava v tento deň</a>` : ""}</p>
         </article>`).join("");

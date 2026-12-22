@@ -1,4 +1,5 @@
 ---
+import Tile from "../../components/Tile.astro";
 import Base from "../../layouts/Base.astro";
 import VoteBar from "../../components/VoteBar.astro";
 import Timeline from "../../components/Timeline.astro";
@@ -24,29 +25,29 @@ const byDay = s.days.map((d) => ({ d, items: s.votes.filter((v) => dayKey(v.date
   <h1>{s.n}. schôdza</h1>
   {s.from && <p class="meta-line">{fmtShort(s.from)}{s.days.length > 1 && <> – {fmtShort(s.to)}</>}</p>}
   <dl class="tiles" style="margin-top:1.25rem">
-    <div class="tile"><dt>Rokovacie dni s hlasovaním</dt><dd>{s.days.length}</dd></div>
-    <div class="tile"><dt>Hlasovaní</dt><dd>{s.votes.length}</dd></div>
-    <div class="tile"><dt>Schválené</dt><dd style="color:var(--za)">{s.passed}</dd></div>
-    <div class="tile"><dt>Neschválené</dt><dd style="color:var(--proti)">{s.failed}</dd></div>
-    <div class="tile accent"><dt>Priemerná účasť</dt><dd>{pct(s.attendance)}</dd></div>
-    <div class="tile"><dt>Vystúpení v rozprave</dt><dd>{real.length}</dd></div>
-    <div class="tile"><dt>Čas rozpravy</dt><dd>{fmtDur(real.reduce((a, x) => a + x.dur, 0))}</dd></div>
+    <Tile label="Rokovacie dni s hlasovaním" href={s.days.length > 0 && "#hlasovania"}>{s.days.length}</Tile>
+    <Tile label="Hlasovaní" href={s.votes.length > 0 && `/hlasovania/?session=${n}`}>{s.votes.length}</Tile>
+    <Tile label="Schválené" href={s.passed > 0 && `/hlasovania/?session=${n}&res=1`} color="var(--za)">{s.passed}</Tile>
+    <Tile label="Neschválené" href={s.failed > 0 && `/hlasovania/?session=${n}&res=0`} color="var(--proti)">{s.failed}</Tile>
+    <Tile label="Priemerná účasť" href={s.votes.length > 0 && `/hlasovania/?session=${n}&sort=att`} accent>{pct(s.attendance)}</Tile>
+    <Tile label="Vystúpení v rozprave" href={real.length > 0 && "#rozprava"}>{real.length}</Tile>
+    <Tile label="Čas rozpravy" href={top.length > 0 && "#recnili"}>{fmtDur(real.reduce((a, x) => a + x.dur, 0))}</Tile>
   </dl>
   {top.length > 0 && (
     <>
-      <div class="section-head"><h2>Najviac rečnili</h2></div>
+      <div class="section-head" id="recnili"><h2>Najviac rečnili</h2></div>
       <div class="panel pad talkbars">
         {top.map((t) => { const m = t.mpId ? mpById.get(t.mpId) : undefined; return (
-          <a href={m ? `/poslanci/${m.id}/` : "#rozprava"} style={`--club:${m ? clubColor(m.club) : "var(--line-2)"}`}>
+          <a href={m ? `/poslanci/${m.id}/vystupenia/#s-${n}` : "#rozprava"} style={`--club:${m ? clubColor(m.club) : "var(--line-2)"}`}>
             <b>{t.label}</b><i style={`width:${Math.max(2, (t.sec / maxSec) * 100)}%`}></i><span>{fmtDur(t.sec)}</span>
           </a>); })}
       </div>
     </>
   )}
-  {s.votes.length > 0 && <div class="section-head"><h2>Hlasovania</h2></div>}
+  {s.votes.length > 0 && <div class="section-head" id="hlasovania"><h2>Hlasovania</h2></div>}
   {byDay.map(({ d, items }) => (
     <section>
-      <div class="day-head"><h3>{fmtDay(items[0].datetime)}</h3><span>{items.length} hlasovaní</span></div>
+      <div class="day-head"><h3>{fmtDay(items[0].datetime)}</h3><span><a href={`/hlasovania/?session=${n}&when=${d}`}>{items.length} hlasovaní</a></span></div>
       <Timeline items={items} />
     </section>
   ))}

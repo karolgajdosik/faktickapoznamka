@@ -1,5 +1,5 @@
 // Open data tables, built once per deploy: the same rows feed CSV files and the Excel workbook.
-import { mps, formerMps, votes, laws, speeches, mpStats, talk, mpById, CHAIR, type Mp } from "./data";
+import { mps, formerMps, votes, laws, speeches, mpStats, talk, mpById, isChairing, type Mp } from "./data";
 import { mpExtra, absence, isApproved, lawProcess } from "./extra";
 import { temaOfVote } from "./temy";
 
@@ -52,7 +52,7 @@ export const tables = (): Table[] => {
   const vystupenia: Table = {
     file: "vystupenia", title: "Vystúpenia v rozprave", desc: "Metadáta vystúpení (bez textu prepisu; ten je na stránkach rozpravy).",
     cols: [["id", "ID vystúpenia"], ["zaciatok", "začiatok (ISO 8601)"], ["trvanie_s", "trvanie (s)"], ["schodza", "schôdza"], ["recnik", "rečník"], ["poslanec_id", "ID poslanca"], ["druh", "druh vystúpenia"], ["tlac", "tlač"]],
-    rows: speeches.filter((x) => x.kind !== CHAIR).map((x) => [x.id, x.start, x.dur, x.session, x.speaker, x.mpId ?? null, x.kind, x.tlac]),
+    rows: speeches.filter((x) => !isChairing(x)).map((x) => [x.id, x.start, x.dur, x.session, x.speaker, x.mpId ?? null, x.kind, x.tlac]),
   };
   return [poslanci, hlasovania, ...hlasy, zakony, majetok, vystupenia];
 };

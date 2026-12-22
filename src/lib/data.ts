@@ -10,6 +10,17 @@ export interface Vote {
 }
 export interface Meta { demo: boolean; term: number; updatedAt: string }
 
+const TZ = "Europe/Bratislava";
+// one shared formatter each: toLocale*String builds a new one per call, which is slow over tens of thousands of dates
+const dtf = (loc: string, o: Intl.DateTimeFormatOptions) => { const f = new Intl.DateTimeFormat(loc, { ...o, timeZone: TZ }); return (iso: string) => { const d = new Date(iso); return isNaN(+d) ? "" : f.format(d); }; };
+const fDay = dtf("sv-SE", { year: "numeric", month: "2-digit", day: "2-digit" }), dayCache = new Map<string, string>();
+/** Bratislava calendar day, YYYY-MM-DD. */
+export function dayKey(iso: string) { let d = dayCache.get(iso); if (d === undefined) dayCache.set(iso, (d = fDay(iso))); return d; }
+export const fmtDate = dtf("sk-SK", { day: "numeric", month: "long", year: "numeric" });
+export const fmtShort = dtf("sk-SK", { day: "numeric", month: "numeric", year: "numeric" });
+export const fmtDay = dtf("sk-SK", { weekday: "long", day: "numeric", month: "long" });
+export const fmtTime = dtf("sk-SK", { hour: "2-digit", minute: "2-digit" });
+
 import mpsJson from "../../data/mps.json";
 import metaJson from "../../data/meta.json";
 import liveJson from "../../data/live.json";
@@ -122,7 +133,10 @@ export const clip = (s: string, n: number) => {
   const cut = s.slice(0, n - 1), sp = cut.lastIndexOf(" ");
   return (sp > n * 0.6 ? cut.slice(0, sp) : cut).replace(/[\s,;:–-]+$/, "") + "…";
 };
-export const isFinal = (v: Vote) => /celk|celok/i.test(v.detail ?? "") || (!v.detail && stageOf(v) === "tretie");
+/** The vote on a bill as a whole. Not final: resolutions "ako o celku", and votes on the president's comments, whose
+ *  bill then gets its own vote as a whole. So the passed ones are exactly the laws parliament passed. */
+export const isFinal = (v: Vote) => /celk|celok/i.test(v.detail ?? "") ? !/uznesen/i.test(v.detail!)
+  : !v.detail && stageOf(v) === "tretie" && (!/pripomienk\S* prezident/i.test(v.title) || /celk|celok/i.test(v.title));
 
 /* ---------- debate (speeches) ---------- */
 export interface Speech { id: string; start: string; end: string; dur: number; session: number | null; day: number | null;
@@ -144,6 +158,9 @@ for (const x of speeches) if (x.kind === CHAIR) chairCount.set(x.speaker, (chair
 export const isChairing = (x: Pick<Speech, "kind" | "speaker">) => x.kind === CHAIR || (!x.kind && (chairCount.get(x.speaker) ?? 0) >= 100);
 export const speechesBySession = new Map<number, Speech[]>();
 for (const x of speeches) if (x.session != null) speechesBySession.set(x.session, [...(speechesBySession.get(x.session) ?? []), x]);
+/** "session/day" pairs that have a transcript page: NR SR has published at least some text for that day. */
+export const transcriptDays = new Set<string>();
+for (const x of speeches) if (x.session != null && x.text) transcriptDays.add(`${x.session}/${dayKey(x.start)}`);
 export interface Talk { seconds: number; count: number; factual: number; words: number; rank: number; recent: Speech[] }
 export const talk = new Map<string, Talk>();
 for (const x of speeches) {
@@ -214,12 +231,6 @@ export const sessions: Session[] = (() => {
 })();
 
 /* ---------- formatting ---------- */
-const TZ = "Europe/Bratislava";
-export function dayKey(iso: string) { return new Date(iso).toLocaleDateString("sv-SE", { timeZone: TZ }); }
-export const fmtDate = (iso: string) => new Date(iso).toLocaleDateString("sk-SK", { day: "numeric", month: "long", year: "numeric", timeZone: TZ });
-export const fmtShort = (iso: string) => new Date(iso).toLocaleDateString("sk-SK", { day: "numeric", month: "numeric", year: "numeric", timeZone: TZ });
-export const fmtDay = (iso: string) => new Date(iso).toLocaleDateString("sk-SK", { weekday: "long", day: "numeric", month: "long", timeZone: TZ });
-export const fmtTime = (iso: string) => new Date(iso).toLocaleTimeString("sk-SK", { hour: "2-digit", minute: "2-digit", timeZone: TZ });
 /** Percent; keeps one decimal near the ends so 99.6 % is not shown as 100 %. */
 export const pct = (x: number | null) => {
   if (x === null) return "–";

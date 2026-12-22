@@ -1,4 +1,5 @@
 ---
+import Tile from "../../components/Tile.astro";
 import Base from "../../layouts/Base.astro";
 import Timeline from "../../components/Timeline.astro";
 import SpeechList from "../../components/SpeechList.astro";
@@ -31,16 +32,16 @@ const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=zakony/cpt&ZakZborID=13&C
     </div>
   )}
   <dl class="tiles" style="margin-top:1.25rem">
-    <div class={`tile ${l.status === "schválený" ? "accent" : ""}`}><dt>Stav v NR SR</dt><dd style={l.status === "schválený" ? "color:var(--za)" : l.status === "neschválený" ? "color:var(--proti)" : ""}>{l.status}</dd></div>
-    <div class="tile"><dt>Hlasovaní</dt><dd>{l.votes.length}</dd></div>
-    <div class="tile"><dt>Vystúpení v rozprave</dt><dd>{real.length}</dd></div>
-    <div class="tile"><dt>Čas rozpravy</dt><dd>{fmtDur(real.reduce((a, x) => a + x.dur, 0))}</dd></div>
-    <div class="tile"><dt>Prerokúvané</dt><dd style="font-size:var(--step-0)">{fmtShort(l.first)}{l.first.slice(0, 10) !== l.last.slice(0, 10) && <> – {fmtShort(l.last)}</>}</dd></div>
+    <Tile label="Stav v NR SR" href={l.finalVote ? `/hlasovania/${l.finalVote.id}/` : P ? "#proces" : "#hlasovania"} accent={l.status === "schválený"} color={l.status === "schválený" ? "var(--za)" : l.status === "neschválený" ? "var(--proti)" : undefined}>{l.status}</Tile>
+    <Tile label="Hlasovaní" href="#hlasovania">{l.votes.length}</Tile>
+    <Tile label="Vystúpení v rozprave" href={real.length > 0 && "#rozprava"}>{real.length}</Tile>
+    <Tile label="Čas rozpravy" href={top.length > 0 && "#recnili"}>{fmtDur(real.reduce((a, x) => a + x.dur, 0))}</Tile>
+    <Tile label="Prerokúvané" href={P ? "#proces" : "#hlasovania"}><span style="font-size:var(--step-0)">{fmtShort(l.first)}{l.first.slice(0, 10) !== l.last.slice(0, 10) && <> – {fmtShort(l.last)}</>}</span></Tile>
   </dl>
   {l.finalVote && <p class="meta-line" style="margin-top:1rem">Záverečné hlasovanie {fmtDate(l.finalVote.datetime)}: <a href={`/hlasovania/${l.finalVote.id}/`}>{resultText(l.finalVote).toLowerCase()}, za {l.finalVote.counts.Z}, proti {l.finalVote.counts.P}, zdržalo sa {l.finalVote.counts["?"]}</a>.</p>}
 
   {P && (
-    <section class="panel pad proc">
+    <section class="panel pad proc" id="proces">
       <h2>Legislatívny proces podľa nrsr.sk</h2>
       <dl class="facts">
         <div><dt>Stav</dt><dd>{P.state}{P.stateNote && <span class="muted"> ({P.stateNote})</span>}</dd></div>
@@ -57,8 +58,8 @@ const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=zakony/cpt&ZakZborID=13&C
     </section>
   )}
 
-  {stages.map((s) => (
-    <section>
+  {stages.map((s, i) => (
+    <section id={i === 0 ? "hlasovania" : undefined}>
       <div class="section-head"><h2>{s.label}</h2><span class="muted" style="font-size:var(--step--1)">{s.votes.length} hlasovaní</span></div>
       <Timeline items={s.votes} />
     </section>
@@ -66,7 +67,7 @@ const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=zakony/cpt&ZakZborID=13&C
 
   {top.length > 0 && (
     <>
-      <div class="section-head"><h2>Najviac rečnili</h2></div>
+      <div class="section-head" id="recnili"><h2>Najviac rečnili</h2></div>
       <div class="panel pad talkbars">
         {top.map((t) => { const m = t.mpId ? mpById.get(t.mpId) : undefined; return (
           <a href={m ? `/poslanci/${m.id}/` : "#rozprava"} style={`--club:${m ? clubColor(m.club) : "var(--line-2)"}`}><b>{t.label}</b><i style={`width:${Math.max(2, (t.sec / maxSec) * 100)}%`}></i><span>{fmtDur(t.sec)}</span></a>); })}

@@ -1,5 +1,7 @@
 ---
 // Bills before they reach parliament: the government's interministerial comment procedure on Slov-Lex.
+import Tile from "../../components/Tile.astro";
+import Ukaz from "../../components/Ukaz.astro";
 import Base from "../../layouts/Base.astro";
 import { shortTitle, plural } from "../../lib/data";
 import { drafts, draftsAt, isOpen, daysLeft, fmtDate } from "../../lib/gov";
@@ -24,10 +26,10 @@ const sections = [
 
   {drafts.length === 0 ? <p class="empty">Údaje zo Slov-Lexu sa práve načítavajú.</p> : (<>
   <dl class="tiles" style="margin-top:1.25rem">
-    <div class="tile accent"><dt>Pripomienkovanie beží</dt><dd>{open.length}</dd></div>
-    <div class="tile"><dt>Končí do 7 dní</dt><dd>{open.filter((d) => (daysLeft(d) ?? 99) <= 7).length}</dd></div>
-    <div class="tile"><dt>Hromadné pripomienky</dt><dd>{massTotal}</dd></div>
-    <div class="tile"><dt>Už v parlamente</dt><dd>{inNrsr.length}</dd></div>
+    <Tile label="Pripomienkovanie beží" href="#bezi" accent>{open.length}</Tile>
+    <Tile label="Končí do 7 dní" href={open.some((d) => (daysLeft(d) ?? 99) <= 7) && "?ukaz=7dni"}>{open.filter((d) => (daysLeft(d) ?? 99) <= 7).length}</Tile>
+    <Tile label="Hromadné pripomienky" href={massTotal > 0 && "?ukaz=hromadne"}>{massTotal}</Tile>
+    <Tile label="Už v parlamente" href="#nrsr">{inNrsr.length}</Tile>
   </dl>
 
   <form class="fx" role="search" id="dr-form">
@@ -38,6 +40,7 @@ const sections = [
       <label class="fx-label"><input type="checkbox" id="only-laws" /> len zákony</label></div>
   </form>
 
+  <Ukaz labels={{ "7dni": "Pripomienkovanie končí do 7 dní", hromadne: "Návrhy s hromadnou pripomienkou" }} />
   {sections.map((s) => (
     <section class="dr-sec" id={s.key}>
       <h2>{s.title} <span>{s.items.length}</span></h2>
@@ -45,7 +48,7 @@ const sections = [
       {s.items.length === 0 ? <p class="muted">Momentálne nič.</p> : (
       <ul class="dr-list">
         {s.items.map((d) => (
-          <li data-q={`${d.id} ${d.title} ${d.submitter ?? ""}`.toLowerCase()} data-sub={d.submitter ?? ""} data-law={/zákon/i.test(d.kind ?? d.title) ? "1" : ""}>
+          <li data-ukaz={[s.key === "bezi" && (daysLeft(d) ?? 99) <= 7 && "7dni", d.mass.length > 0 && "hromadne"].filter(Boolean).join(" ")} data-q={`${d.id} ${d.title} ${d.submitter ?? ""}`.toLowerCase()} data-sub={d.submitter ?? ""} data-law={/zákon/i.test(d.kind ?? d.title) ? "1" : ""}>
             <span class="dr-top"><a class="dr-id" href={d.url} rel="noopener">{d.id}</a>{d.kind && <span class="dr-kind">{d.kind}</span>}
               {s.key === "bezi" && <span class:list={["pill", { no: (daysLeft(d) ?? 99) <= 3 }]}>{left(d)}</span>}
               {d.mass.length > 0 && <span class="pill yes">{d.mass.length} {plural(d.mass.length, "hromadná pripomienka", "hromadné pripomienky", "hromadných pripomienok")}</span>}</span>

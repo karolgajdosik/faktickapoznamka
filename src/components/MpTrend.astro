@@ -25,7 +25,7 @@ const ticks = pts.map((p, i) => ({ i, p })).filter(({ p, i }) => p.m.endsWith("-
   }, []);
 ---
 {pts.length >= 3 && (
-  <section class="tr-box">
+  <section class="tr-box" id="vyvoj">
     <div class="section-head"><h2>Vývoj v čase</h2><span class="muted" style="font-size:var(--step--1)">po mesiacoch, v ktorých sa hlasovalo</span></div>
     <div class="panel pad tr-panel">
       <div class="tr-legend"><span><i class="tr-k s1"></i>Účasť na hlasovaniach</span><span><i class="tr-k s2"></i>Súlad s väčšinou klubu</span></div>
@@ -46,7 +46,7 @@ const ticks = pts.map((p, i) => ({ i, p })).filter(({ p, i }) => p.m.endsWith("-
       </div>
       <details class="tr-table"><summary>Zobraziť hodnoty v tabuľke</summary>
         <table><thead><tr><th>Mesiac</th><th>Účasť</th><th>Súlad s klubom</th><th>Hlasovaní</th></tr></thead>
-          <tbody>{pts.slice().reverse().map((p) => <tr><td>{monLong(p.m)}</td><td>{pc(p.att)}</td><td>{pc(p.loy)}</td><td>{p.n}</td></tr>)}</tbody></table>
+          <tbody>{pts.slice().reverse().map((p) => <tr><td>{monLong(p.m)}</td><td>{pc(p.att)}</td><td>{pc(p.loy)}</td><td><a href={`/hlasovania/?mp=${Astro.props.id}&when=${p.m}`}>{p.n}</a></td></tr>)}</tbody></table>
       </details>
       <p class="note" style="margin:.5rem 0 0">Súlad s klubom: podiel hlasov, v ktorých hlasoval rovnako ako väčšina jeho klubu (len keď bol prítomný). Štatistický výpočet, nie hodnotenie.</p>
     </div>

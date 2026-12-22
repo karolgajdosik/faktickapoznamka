@@ -88,6 +88,27 @@ footer.site p { margin: .25rem 0; }
 .tile dd { margin: .15rem 0 0; font-size: var(--step-2); font-weight: 800; letter-spacing: -.02em; }
 .tile dd small { font-size: var(--step--1); color: var(--muted); font-weight: 600; margin-left: .2rem; }
 .tile.accent dd { color: var(--accent); }
+/* a number that opens the list it was counted from: the whole box is the link */
+.go { position: relative; }
+.go dd a { color: inherit; text-decoration: none; }
+.go dd a::before { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.tile.go dt { padding-right: 1rem; }
+.tile.go::after { content: ""; position: absolute; right: .95rem; top: 1.2rem; width: .42rem; height: .42rem; border: solid var(--faint); border-width: 2px 2px 0 0; transform: rotate(45deg); pointer-events: none; }
+.go { transition: border-color .15s; }
+.tile.go:hover, .ab-stats .go:hover { border-color: var(--accent); }
+.tile.go:hover::after { border-color: var(--accent); }
+.tile.go:active { background: var(--panel); }
+.go dd a:focus-visible { outline: none; }
+.go:has(a:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.counts .go:hover dd { color: var(--accent); }
+.ukaz { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: 1.25rem 0 .75rem; padding: .7rem .9rem; border-radius: var(--r-sm); background: var(--panel-2); border: 1px solid var(--accent); font-weight: 700; scroll-margin-top: 6rem; }
+.ukaz[hidden], .ukaz-off, .names section:not(:has(li:not(.ukaz-off))) { display: none !important; }
+.ukaz button { font: inherit; font-size: var(--step--1); color: var(--accent); background: none; border: 0; padding: .2rem 0; cursor: pointer; text-decoration: underline; }
+[id].section-head, section[id], details[id], #zoznam, #tabulka, .st-tabs { scroll-margin-top: 6rem; }
+#priznanie { scroll-margin-top: 6rem; }
+@media (max-width: 44rem) { .ukaz, [id].section-head, section[id], details[id], #zoznam, #tabulka, #priznanie, .st-tabs { scroll-margin-top: 8rem; } }
+.fx-prof { align-self: center; font-size: var(--step--1); font-weight: 700; color: var(--accent); white-space: nowrap; }
+@media (max-width: 44rem) { .fx-bar:has(.fx-prof) .fx-active { order: 3; flex-basis: 100%; } }
 
 /* vote colours */
 .v-Z { --c: var(--za); } .v-P { --c: var(--proti); } .v-Q { --c: var(--zdrzal); } .v-N { --c: var(--nehlasoval); } .v-O { --c: var(--nepritomny); }
@@ -193,8 +214,8 @@ dialog.mp::backdrop { background: rgba(5, 8, 15, .7); backdrop-filter: blur(6px)
 
 /* monthly attendance chart */
 .months { display: flex; align-items: flex-end; gap: 3px; height: 4.5rem; }
-.months span { flex: 1; background: var(--accent); border-radius: 3px 3px 0 0; min-height: 2px; opacity: .85; position: relative; }
-.months span.low { background: var(--zdrzal); }
+.months :is(span, a) { flex: 1; background: var(--accent); border-radius: 3px 3px 0 0; min-height: 2px; opacity: .85; position: relative; }
+.months .low { background: var(--zdrzal); }
 .months-axis { display: flex; justify-content: space-between; font-size: var(--step--2); color: var(--faint); margin-top: .3rem; }
 
 /* ---------- lists ---------- */
@@ -250,6 +271,8 @@ td.n, th.n { text-align: right; }
 
 /* per-club bars */
 .clubbars { display: grid; gap: .65rem; }
+.clubbars a.r { color: inherit; text-decoration: none; }
+.clubbars a.r:hover b { color: var(--accent); }
 .clubbars .r { display: grid; grid-template-columns: 9rem 1fr 7rem; gap: 1rem; align-items: center; font-size: var(--step--1); }
 .clubbars .r b { display: flex; align-items: center; gap: .45rem; font-weight: 650; }
 .clubbars .r b i { width: .6rem; height: .6rem; border-radius: 50%; background: var(--club); }

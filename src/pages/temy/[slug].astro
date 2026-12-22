@@ -1,4 +1,5 @@
 ---
+import Tile from "../../components/Tile.astro";
 import Base from "../../layouts/Base.astro";
 import VoteList from "../../components/VoteList.astro";
 import { TEMY, votesByTema, clubsOnTema, type Tema } from "../../lib/temy";
@@ -14,10 +15,10 @@ const cl = clubsOnTema(t.slug);
   <h1>{t.name}</h1>
   <p class="meta-line">{t.desc}</p>
   <dl class="tiles" style="margin-top:1.25rem">
-    <div class="tile"><dt>Hlasovaní</dt><dd>{vs.length.toLocaleString("sk-SK")}</dd></div>
-    <div class="tile"><dt>Záverečných hlasovaní</dt><dd>{finals.length}</dd></div>
-    <div class="tile accent"><dt>Prijaté zákony</dt><dd>{finals.filter((v) => v.passed).length}</dd></div>
-    <div class="tile"><dt>Neprijaté</dt><dd style="color:var(--proti)">{finals.filter((v) => v.passed === false).length}</dd></div>
+    <Tile label="Hlasovaní" href={`/hlasovania/?topic=${t.slug}`}>{vs.length.toLocaleString("sk-SK")}</Tile>
+    <Tile label="Záverečných hlasovaní" href={finals.length > 0 && `/hlasovania/?topic=${t.slug}&kind=f`}>{finals.length}</Tile>
+    <Tile label="Prijaté zákony" href={finals.some((v) => v.passed) && `/hlasovania/?topic=${t.slug}&kind=f&res=1`} accent>{finals.filter((v) => v.passed).length}</Tile>
+    <Tile label="Neprijaté" href={finals.some((v) => v.passed === false) && `/hlasovania/?topic=${t.slug}&kind=f&res=0`} color="var(--proti)">{finals.filter((v) => v.passed === false).length}</Tile>
   </dl>
 
   {cl.length > 0 && <>

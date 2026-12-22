@@ -1,0 +1,30 @@
+---
+// "?ukaz=<token>": show only the items whose data-ukaz holds the token (used by number tiles and bars that lead to
+// a list on the same page). Hiding uses its own class, so it combines with a page's own search box.
+interface Props { labels: Record<string, string> }
+const { labels } = Astro.props;
+---
+<p class="ukaz" id="ukaz" data-labels={JSON.stringify(labels)} role="status" hidden><span></span><button type="button">Zobraziť všetko</button></p>
+<script>
+  const bar = document.getElementById("ukaz")!;
+  const labels = JSON.parse(bar.dataset.labels!) as Record<string, string>;
+  const items = [...document.querySelectorAll<HTMLElement>("[data-ukaz]")];
+  const apply = () => {
+    const t = new URLSearchParams(location.search).get("ukaz") ?? "", on = t in labels;
+    let n = 0;
+    for (const el of items) { const hit = !on || el.dataset.ukaz!.split(" ").includes(t); el.classList.toggle("ukaz-off", !hit); if (hit) n++; }
+    bar.hidden = !on;
+    if (on) bar.querySelector("span")!.textContent = `${labels[t]}: ${n.toLocaleString("sk-SK")}`;
+    for (const a of document.querySelectorAll<HTMLAnchorElement>('a[href^="?ukaz="]')) a.toggleAttribute("aria-current", on && new URLSearchParams(a.search).get("ukaz") === t);
+    if (on) for (const d of document.querySelectorAll<HTMLDetailsElement>("details")) if (d.querySelector("[data-ukaz]:not(.ukaz-off)")) d.open = true;
+  };
+  document.addEventListener("click", (e) => {
+    const a = (e.target as Element).closest<HTMLAnchorElement>('a[href^="?ukaz="]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault(); history.pushState(null, "", a.href); apply(); bar.scrollIntoView({ block: "start" });
+  });
+  bar.querySelector("button")!.addEventListener("click", () => { history.pushState(null, "", location.pathname); apply(); });
+  addEventListener("popstate", apply);
+  apply();
+  if (!bar.hidden) bar.scrollIntoView({ block: "start" });
+</script>

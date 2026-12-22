@@ -1,0 +1,65 @@
+---
+// Every speech of one MP: the list behind "Vystúpení", "Čas pri rečníckom pulte" and "Slov v prepisoch".
+import Base from "../../../../layouts/Base.astro";
+import Tile from "../../../../components/Tile.astro";
+import { mps, formerMps, speeches, transcriptDays, mpTalk, isChairing, dayKey, fmtShort, fmtTime, fmtClock, fmtDur, plural, lawHref, type Mp, type Speech } from "../../../../lib/data";
+export function getStaticPaths() { return [...mps, ...formerMps].map((m) => ({ params: { id: m.id }, props: { m } })); }
+const { m } = Astro.props as { m: Mp };
+const t = mpTalk(m.id);
+const mine = speeches.filter((x) => x.mpId === m.id && !isChairing(x)).reverse();
+const textHref = (x: Speech) => { const k = `${x.session}/${dayKey(x.start)}`; return x.session != null && transcriptDays.has(k) ? `/rozprava/${k}/#${x.id}` : null; };
+const groups = new Map<string, Speech[]>();
+for (const x of mine) { const k = x.session != null ? String(x.session) : "ostatne"; (groups.get(k) ?? groups.set(k, []).get(k)!).push(x); }
+const sp = (n: number) => `${n.toLocaleString("sk-SK")} ${plural(n, "vystúpenie", "vystúpenia", "vystúpení")}`;
+const tokens = (x: Speech) => (/faktick/i.test(x.kind) ? "fakticke" : "ostatne");
+---
+<Base title={`Vystúpenia: ${m.name}`} description={`${m.name} (${m.club}): ${sp(t.count)} v rozprave NR SR, spolu ${fmtDur(t.seconds)}, s prepisom a videom.`}>
+  <p class="meta-line"><a href={`/poslanci/${m.id}/`}>{m.name}</a>, {m.club}</p>
+  <h1>Vystúpenia v rozprave</h1>
+  <dl class="tiles" style="margin-top:1.25rem">
+    <Tile label="Vystúpení" href={t.count > 0 && "#zoznam"}>{t.count.toLocaleString("sk-SK")}</Tile>
+    <Tile label="Faktických poznámok" href={t.factual > 0 && "?typ=fakticke#zoznam"}>{t.factual.toLocaleString("sk-SK")}</Tile>
+    <Tile label="Čas pri rečníckom pulte" href={t.rank > 0 && "/statistiky/#rebricky-talk"} accent>{fmtDur(t.seconds)}</Tile>
+    <Tile label="Slov v prepisoch">{t.words.toLocaleString("sk-SK")}</Tile>
+  </dl>
+  {mine.length === 0 ? <p class="empty">V tomto volebnom období zatiaľ v rozprave nevystúpil(a).</p> : (
+    <div id="zoznam">
+      <div class="seg vy-seg" role="group" aria-label="Druh vystúpenia">
+        <button type="button" data-typ="" aria-pressed="true">Všetky</button><button type="button" data-typ="ostatne" aria-pressed="false">Prejavy</button><button type="button" data-typ="fakticke" aria-pressed="false">Faktické poznámky</button>
+      </div>
+      {[...groups.entries()].map(([k, items], i) => (
+        <details class="day" open={i < 2} id={`s-${k}`}>
+          <summary><h2>{k === "ostatne" ? "Bez čísla schôdze" : `${k}. schôdza`}</h2><span>{sp(items.length)}, {fmtDur(items.reduce((a, x) => a + x.dur, 0))}</span></summary>
+          <ol class="vy">{items.map((x) => { const h = textHref(x); return (
+            <li data-typ={tokens(x)}><time datetime={x.start}>{fmtShort(x.start)} {fmtTime(x.start)}</time><span>{h ? <a href={h}>{x.kind || "Vystúpenie"}</a> : x.kind || "Vystúpenie"}{x.tlac && <small> k <a href={lawHref(x.tlac)}>tlači {x.tlac}</a></small>}</span><b>{fmtClock(x.dur)}</b>{x.video ? <a href={x.video} rel="noopener" target="_blank">video</a> : <i></i>}</li>); })}</ol>
+        </details>
+      ))}
+    </div>
+  )}
+  <p class="note">Zdroj: záznam rozpravy na nrsr.sk, bez vstupov predsedajúceho. Kliknutím na druh vystúpenia otvoríte prepis; NR SR ho zverejňuje s oneskorením.</p>
+</Base>
+<script>
+  const seg = document.querySelector(".vy-seg");
+  const show = (typ: string) => {
+    for (const b of seg!.querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.typ === typ));
+    for (const d of document.querySelectorAll<HTMLElement>("#zoznam details")) {
+      let n = 0;
+      for (const li of d.querySelectorAll<HTMLElement>("li")) { li.hidden = !!typ && li.dataset.typ !== typ; if (!li.hidden) n++; }
+      d.hidden = !n;
+    }
+  };
+  if (seg) {
+    seg.addEventListener("click", (e) => { const b = (e.target as Element).closest<HTMLElement>("[data-typ]"); if (b) show(b.dataset.typ!); });
+    const typ = new URLSearchParams(location.search).get("typ"); if (typ === "fakticke" || typ === "ostatne") show(typ);
+  }
+</script>
+<style>
+  .vy-seg { margin: 1.5rem 0 .5rem; }
+  .vy { list-style: none; margin: 0; padding: 0; }
+  .vy li { display: grid; grid-template-columns: 9rem minmax(0, 1fr) 3.5rem 3rem; gap: .75rem; align-items: baseline; padding: .55rem 0; border-top: 1px solid var(--line); font-size: var(--step--1); }
+  .vy li[hidden] { display: none; }
+  .vy time, .vy small { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .vy b { text-align: right; font-variant-numeric: tabular-nums; }
+  summary h2 { font-size: var(--step-0); margin: 0; }
+  @media (max-width: 40rem) { .vy li { grid-template-columns: minmax(0, 1fr) 3rem 2.6rem; } .vy time { grid-column: 1 / -1; } .vy li { row-gap: .1rem; } }
+</style>

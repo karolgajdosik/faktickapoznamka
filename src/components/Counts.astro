@@ -5,6 +5,6 @@ const { counts } = Astro.props;
 ---
 <dl class="counts">
   {CODES.map((c) => (
-    <div><dt><span class={`dot v-${cls(c)}`} aria-hidden="true" />{LABEL[c]}</dt><dd>{counts[c]}</dd></div>
+    <div class:list={{ go: counts[c] > 0 }}><dt><span class={`dot v-${cls(c)}`} aria-hidden="true" />{LABEL[c]}</dt><dd>{counts[c] > 0 ? <a href={`#kto-${cls(c)}`}>{counts[c]}</a> : counts[c]}</dd></div>
   ))}
 </dl>

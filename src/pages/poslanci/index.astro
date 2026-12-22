@@ -143,7 +143,11 @@ const data = mps.map((m) => {
     function open(id: string) {
       const m = byId.get(id); if (!m) return;
       const fact = (k: string, v: string | null) => v ? el("div", {}, el("dt", { textContent: k }), el("dd", { textContent: v })) : null;
-      const tile = (k: string, v: string, extra?: string, accent = false) => el("div", { className: accent ? "tile accent" : "tile" }, el("dt", { textContent: k }), el("dd", {}, v, extra ? el("small", { textContent: extra }) : null));
+      const tile = (k: string, v: string, href: string | false, extra?: string, accent = false) => {
+        const val = [v, extra ? el("small", { textContent: extra }) : null];
+        return el("div", { className: `tile${accent ? " accent" : ""}${href ? " go" : ""}` }, el("dt", { textContent: k }), el("dd", {}, ...(href ? [el("a", { href }, ...val)] : val)));
+      };
+      const votesOf = (hl: string) => `/hlasovania/?mp=${m.id}&hl=${hl}`, talks = m.nsp > 0 && `/poslanci/${m.id}/vystupenia/`;
       const body = el("article", {},
         el("header", { className: "card-head" },
           ava(m, true),
@@ -159,9 +163,9 @@ const data = mps.map((m) => {
               fact("Bydlisko", m.city), fact("Kraj", m.region), fact("Kandidoval(a) za", m.party)))),
         el("div", { className: "card-body" },
           el("dl", { className: "tiles" },
-            tile("Účasť na hlasovaniach", pct(m.att), undefined, true), tile("Poradie podľa účasti", String(m.rank || "–"), `z ${all.length}`),
-            tile("Súlad s klubom", pct(m.loy)), tile("Hlasovaní proti klubu", String(m.nreb)),
-            tile("Čas pri rečníckom pulte", dur(m.talk), undefined, true), tile("Vystúpení", String(m.nsp)), tile("Poradie podľa času", String(m.trank || "–"))),
+            tile("Účasť na hlasovaniach", pct(m.att), m.att !== null && m.att < 1 && votesOf("0"), undefined, true), tile("Poradie podľa účasti", String(m.rank || "–"), "/statistiky/#rebricky-att", `z ${all.length}`),
+            tile("Súlad s klubom", pct(m.loy), m.loy !== null && `/poslanci/${m.id}/#vyvoj`), tile("Hlasovaní proti klubu", String(m.nreb), m.nreb > 0 && votesOf("R")),
+            tile("Čas pri rečníckom pulte", dur(m.talk), talks, undefined, true), tile("Vystúpení", String(m.nsp), talks), tile("Poradie podľa času", String(m.trank || "–"), m.trank > 0 && "/statistiky/#rebricky-talk")),
           m.sp.length ? el("section", {}, el("h3", { textContent: "Posledné vystúpenia" }),
             el("ul", { className: "rebels" }, ...m.sp.map((x) => el("li", {}, el("a", { href: x.v ?? `/poslanci/${m.id}/`, target: x.v ? "_blank" : "", rel: "noopener" },
               el("time", { textContent: x.d }), el("span", { textContent: x.t }), el("span", { className: "vs", textContent: x.v ? "▶ video" : x.k })))))) : null,
