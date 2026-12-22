@@ -4,14 +4,14 @@
 import Base from "../layouts/Base.astro";
 import VoteList from "../components/VoteList.astro";
 import SpeechList from "../components/SpeechList.astro";
-import { votes, speeches, live, dayKey, fmtDur, plural, CHAIR, mpById } from "../lib/data";
+import { votes, speeches, live, dayKey, fmtDur, plural, isChairing, mpById } from "../lib/data";
 import { program } from "../lib/extra";
 import { latestWeek, weekLabel } from "../lib/weeks";
 
 const days = [...new Set([...votes.map((v) => dayKey(v.datetime)), ...speeches.map((s) => dayKey(s.start))])].sort();
 const last = days[days.length - 1];
 const dayVotes = votes.filter((v) => dayKey(v.datetime) === last);
-const daySpeeches = speeches.filter((s) => dayKey(s.start) === last && s.kind !== CHAIR).sort((a, b) => b.start.localeCompare(a.start));
+const daySpeeches = speeches.filter((s) => dayKey(s.start) === last && !isChairing(s)).sort((a, b) => b.start.localeCompare(a.start));
 const talk = new Map<string, number>(); for (const s of daySpeeches) if (s.mpId) talk.set(s.mpId, (talk.get(s.mpId) ?? 0) + s.dur);
 const topTalk = [...talk.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5).map(([id, sec]) => ({ m: mpById.get(id)!, sec })).filter((x) => x.m);
 const dayLabel = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("sk-SK", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });

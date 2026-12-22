@@ -1,5 +1,5 @@
 // Parliament week by week: every ISO week with at least one vote gets a summary.
-import { votes, speeches, mpById, dayKey, isFinal, lawTitle, CHAIR, NEZ, type Vote, type Mp } from "./data";
+import { votes, speeches, mpById, dayKey, isFinal, lawTitle, isChairing, NEZ, type Vote, type Mp } from "./data";
 
 export interface Week {
   key: string;              // "2026-W48"
@@ -50,7 +50,7 @@ export const weeks: Week[] = (() => {
   for (const v of votes) { const k = isoWeek(dayKey(v.datetime)).key; (by.get(k) ?? by.set(k, []).get(k)!).push(v); }
   const talkBy = new Map<string, Map<string, { sec: number; n: number }>>();
   for (const s of speeches) {
-    if (s.kind === CHAIR || !s.mpId) continue;
+    if (isChairing(s) || !s.mpId) continue;
     const k = isoWeek(dayKey(s.start)).key;
     const m = talkBy.get(k) ?? talkBy.set(k, new Map()).get(k)!;
     const t = m.get(s.mpId) ?? { sec: 0, n: 0 }; t.sec += s.dur; t.n++; m.set(s.mpId, t);

@@ -1,5 +1,5 @@
 // Term-wide statistics for /statistiky/ (computed once per build).
-import { votes, clubs, mpById, mps, NEZ, talk, speeches, CHAIR, type Vote } from "./data";
+import { votes, clubs, mpById, mps, NEZ, talk, speeches, isChairing, type Vote } from "./data";
 
 const clubOf = (v: Vote, id: string) => v.clubs?.[id] ?? mpById.get(id)?.club ?? "";
 const current = clubs.filter((c) => c.name !== NEZ).map((c) => c.name);
@@ -53,7 +53,7 @@ export const topTalkers = [...talk.entries()].filter(([id]) => mpById.has(id)).s
   .map(([id, t]) => ({ m: mpById.get(id)!, t }));
 export const topFactual = [...talk.entries()].filter(([id]) => mpById.has(id)).sort((a, b) => b[1].factual - a[1].factual).slice(0, 10)
   .map(([id, t]) => ({ m: mpById.get(id)!, t }));
-export const speechTotals = { count: speeches.filter((x) => x.kind !== CHAIR).length, seconds: speeches.filter((x) => x.kind !== CHAIR).reduce((a, x) => a + x.dur, 0) };
+export const speechTotals = { count: speeches.filter((x) => !isChairing(x)).length, seconds: speeches.filter((x) => !isChairing(x)).reduce((a, x) => a + x.dur, 0) };
 export const closeVotes = votes.filter((v) => v.passed !== null && Math.abs(v.counts.Z - (150 - v.counts["0"]) / 2) <= 3).slice(0, 10);
 export const failed = votes.filter((v) => v.passed === false).length;
 export { mps };
