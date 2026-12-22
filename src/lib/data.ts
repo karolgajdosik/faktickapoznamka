@@ -11,6 +11,15 @@ export interface Vote {
 export interface Meta { demo: boolean; term: number; updatedAt: string }
 
 const TZ = "Europe/Bratislava";
+// one shared formatter each: toLocale*String builds a new one per call, which is slow over tens of thousands of dates
+const dtf = (loc: string, o: Intl.DateTimeFormatOptions) => { const f = new Intl.DateTimeFormat(loc, { ...o, timeZone: TZ }); return (iso: string) => { const d = new Date(iso); return isNaN(+d) ? "" : f.format(d); }; };
+const fDay = dtf("sv-SE", { year: "numeric", month: "2-digit", day: "2-digit" }), dayCache = new Map<string, string>();
+/** Bratislava calendar day, YYYY-MM-DD. */
+export function dayKey(iso: string) { let d = dayCache.get(iso); if (d === undefined) dayCache.set(iso, (d = fDay(iso))); return d; }
+export const fmtDate = dtf("sk-SK", { day: "numeric", month: "long", year: "numeric" });
+export const fmtShort = dtf("sk-SK", { day: "numeric", month: "numeric", year: "numeric" });
+export const fmtDay = dtf("sk-SK", { weekday: "long", day: "numeric", month: "long" });
+export const fmtTime = dtf("sk-SK", { hour: "2-digit", minute: "2-digit" });
 
 import mpsJson from "../../data/mps.json";
 import metaJson from "../../data/meta.json";
@@ -144,6 +153,9 @@ export const speeches: Speech[] = Object.values(speechFiles).flatMap((m) => m.de
   .sort((a, b) => a.start.localeCompare(b.start));
 export const speechesBySession = new Map<number, Speech[]>();
 for (const x of speeches) if (x.session != null) speechesBySession.set(x.session, [...(speechesBySession.get(x.session) ?? []), x]);
+/** "session/day" pairs that have a transcript page: NR SR has published at least some text for that day. */
+export const transcriptDays = new Set<string>();
+for (const x of speeches) if (x.session != null && x.text) transcriptDays.add(`${x.session}/${dayKey(x.start)}`);
 export interface Talk { seconds: number; count: number; factual: number; words: number; rank: number; recent: Speech[] }
 export const talk = new Map<string, Talk>();
 for (const x of speeches) {
@@ -214,11 +226,6 @@ export const sessions: Session[] = (() => {
 })();
 
 /* ---------- formatting ---------- */
-export function dayKey(iso: string) { return new Date(iso).toLocaleDateString("sv-SE", { timeZone: TZ }); }
-export const fmtDate = (iso: string) => new Date(iso).toLocaleDateString("sk-SK", { day: "numeric", month: "long", year: "numeric", timeZone: TZ });
-export const fmtShort = (iso: string) => new Date(iso).toLocaleDateString("sk-SK", { day: "numeric", month: "numeric", year: "numeric", timeZone: TZ });
-export const fmtDay = (iso: string) => new Date(iso).toLocaleDateString("sk-SK", { weekday: "long", day: "numeric", month: "long", timeZone: TZ });
-export const fmtTime = (iso: string) => new Date(iso).toLocaleTimeString("sk-SK", { hour: "2-digit", minute: "2-digit", timeZone: TZ });
 /** Percent; keeps one decimal near the ends so 99.6 % is not shown as 100 %. */
 export const pct = (x: number | null) => {
   if (x === null) return "–";

@@ -2,15 +2,12 @@
 // Every speech of one MP: the list behind "Vystúpení", "Čas pri rečníckom pulte" and "Slov v prepisoch".
 import Base from "../../../../layouts/Base.astro";
 import Tile from "../../../../components/Tile.astro";
-import { mps, formerMps, speeches, speechesBySession, mpTalk, CHAIR, dayKey, fmtShort, fmtTime, fmtClock, fmtDur, plural, lawHref, type Mp, type Speech } from "../../../../lib/data";
+import { mps, formerMps, speeches, transcriptDays, mpTalk, CHAIR, dayKey, fmtShort, fmtTime, fmtClock, fmtDur, plural, lawHref, type Mp, type Speech } from "../../../../lib/data";
 export function getStaticPaths() { return [...mps, ...formerMps].map((m) => ({ params: { id: m.id }, props: { m } })); }
 const { m } = Astro.props as { m: Mp };
 const t = mpTalk(m.id);
 const mine = speeches.filter((x) => x.mpId === m.id && x.kind !== CHAIR).reverse();
-// a day has a transcript page only once NR SR has published some text for it
-const textDays = new Set<string>();
-for (const [n, list] of speechesBySession) for (const x of list) if (x.text) textDays.add(`${n}/${dayKey(x.start)}`);
-const textHref = (x: Speech) => { const k = `${x.session}/${dayKey(x.start)}`; return x.session != null && textDays.has(k) ? `/rozprava/${k}/#${x.id}` : null; };
+const textHref = (x: Speech) => { const k = `${x.session}/${dayKey(x.start)}`; return x.session != null && transcriptDays.has(k) ? `/rozprava/${k}/#${x.id}` : null; };
 const groups = new Map<string, Speech[]>();
 for (const x of mine) { const k = x.session != null ? String(x.session) : "ostatne"; (groups.get(k) ?? groups.set(k, []).get(k)!).push(x); }
 const sp = (n: number) => `${n.toLocaleString("sk-SK")} ${plural(n, "vystúpenie", "vystúpenia", "vystúpení")}`;
