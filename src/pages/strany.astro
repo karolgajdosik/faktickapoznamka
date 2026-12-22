@@ -1,5 +1,7 @@
 ---
 // Party finance: annual reports filed with the State Commission for Elections and Control of Party Financing (minv.sk).
+import Tile from "../components/Tile.astro";
+import Ukaz from "../components/Ukaz.astro";
 import Base from "../layouts/Base.astro";
 import { mps, plural } from "../lib/data";
 import { partyReports, partiesAt, fmtDate } from "../lib/gov";
@@ -32,17 +34,18 @@ const missing = years[0] ? inParl.filter((r) => !r.ys.has(years[0])).length : 0;
 
   {rows.length === 0 ? <p class="empty">Zoznam výročných správ sa práve načítava.</p> : (<>
   <dl class="tiles" style="margin-top:1.25rem">
-    <div class="tile accent"><dt>Strany so správou za {years[0]}</dt><dd>{partyReports.filter((r) => r.year === years[0]).length}</dd></div>
-    <div class="tile"><dt>Strany dnešných poslancov</dt><dd>{inParl.length}</dd></div>
-    <div class="tile"><dt>Z nich bez správy za {years[0]}</dt><dd>{missing}</dd></div>
-    <div class="tile"><dt>Roky v prehľade</dt><dd>{years.length}</dd></div>
+    <Tile label={`Strany so správou za ${years[0]}`} href="?ukaz=sprava" accent>{partyReports.filter((r) => r.year === years[0]).length}</Tile>
+    <Tile label="Strany dnešných poslancov" href={inParl.length > 0 && "?ukaz=parlament"}>{inParl.length}</Tile>
+    <Tile label={`Z nich bez správy za ${years[0]}`} href={missing > 0 && "?ukaz=bez"}>{missing}</Tile>
+    <Tile label="Roky v prehľade" href="#tabulka">{years.length}</Tile>
   </dl>
-  <div class="st-wrap">
+  <Ukaz labels={{ sprava: `Strany so správou za ${years[0]}`, parlament: "Strany dnešných poslancov", bez: `Strany dnešných poslancov bez správy za ${years[0]}` }} />
+  <div class="st-wrap" id="tabulka">
     <table class="st">
       <thead><tr><th>Strana</th>{years.map((y) => <th>{y}</th>)}</tr></thead>
       <tbody>
         {rows.map((r, i) => (
-          <tr class:list={{ parl: r.seats > 0 || r.coalition, sep: i === inParl.length && inParl.length > 0 }}>
+          <tr data-ukaz={[r.ys.has(years[0]) && "sprava", (r.seats > 0 || r.coalition) && "parlament", (r.seats > 0 || r.coalition) && !r.ys.has(years[0]) && "bez"].filter(Boolean).join(" ")} class:list={{ parl: r.seats > 0 || r.coalition, sep: i === inParl.length && inParl.length > 0 }}>
             <th>{r.party}{r.seats > 0 && <small>{r.seats} {plural(r.seats, "dnešný poslanec zvolený", "dnešní poslanci zvolení", "dnešných poslancov zvolených")} za stranu</small>}{r.seats === 0 && r.coalition && <small>na kandidátke koalície s dnešnými poslancami</small>}</th>
             {years.map((y) => { const x = r.ys.get(y); return <td>{x ? <a href={x.url} rel="noopener" title={x.note ?? undefined}>PDF{x.size && <small> {x.size}</small>}</a> : <span class="muted">–</span>}</td>; })}
           </tr>

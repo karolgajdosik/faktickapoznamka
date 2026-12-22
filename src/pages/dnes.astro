@@ -1,6 +1,7 @@
 ---
 // Today in parliament: the current agenda item, today's votes and speeches; outside sitting days the last sitting day and the next session.
 // Built every hour with the data; the browser decides whether "the last sitting day" is today.
+import Tile from "../components/Tile.astro";
 import Base from "../layouts/Base.astro";
 import VoteList from "../components/VoteList.astro";
 import SpeechList from "../components/SpeechList.astro";
@@ -39,15 +40,15 @@ const passed = dayVotes.filter((v) => v.passed).length;
     <div class="panel pad dn-next" id="dn-next" hidden><small id="dn-next-k"></small><b id="dn-next-b"></b><span id="dn-next-s"></span></div>
 
     <dl class="tiles" style="margin-top:1.25rem">
-      <div class="tile"><dt>Hlasovaní</dt><dd>{dayVotes.length}</dd></div>
-      <div class="tile"><dt>Schválené</dt><dd style="color:var(--za)">{passed}</dd></div>
-      <div class="tile"><dt>Neschválené</dt><dd style="color:var(--proti)">{dayVotes.filter((v) => v.passed === false).length}</dd></div>
-      <div class="tile"><dt>Vystúpení</dt><dd>{daySpeeches.length}</dd></div>
+      <Tile label="Hlasovaní" href={dayVotes.length > 0 && `/hlasovania/?when=${last}`}>{dayVotes.length}</Tile>
+      <Tile label="Schválené" href={passed > 0 && `/hlasovania/?when=${last}&res=1`} color="var(--za)">{passed}</Tile>
+      <Tile label="Neschválené" href={dayVotes.some((v) => v.passed === false) && `/hlasovania/?when=${last}&res=0`} color="var(--proti)">{dayVotes.filter((v) => v.passed === false).length}</Tile>
+      <Tile label="Vystúpení" href={daySpeeches.length > 0 && "#vystupenia"}>{daySpeeches.length}</Tile>
     </dl>
 
     {topTalk.length > 0 && <>
       <div class="section-head"><h2>Najdlhšie rečnili</h2></div>
-      <p class="dn-talk">{topTalk.map((x, i) => <>{i > 0 && " · "}<a href={`/poslanci/${x.m.id}/`}>{x.m.name}</a> <span class="muted">{fmtDur(x.sec)}</span></>)}</p>
+      <p class="dn-talk">{topTalk.map((x, i) => <>{i > 0 && " · "}<a href={`/poslanci/${x.m.id}/`}>{x.m.name}</a> <a class="muted" href={`/poslanci/${x.m.id}/vystupenia/`}>{fmtDur(x.sec)}</a></>)}</p>
     </>}
 
     {dayVotes.length > 0 && <>
@@ -56,7 +57,7 @@ const passed = dayVotes.filter((v) => v.passed).length;
     </>}
 
     {daySpeeches.length > 0 && <>
-      <div class="section-head"><h2>Vystúpenia v rozprave</h2><span class="muted" style="font-size:var(--step--1)">najnovšie hore</span></div>
+      <div class="section-head" id="vystupenia"><h2>Vystúpenia v rozprave</h2><span class="muted" style="font-size:var(--step--1)">najnovšie hore</span></div>
       <SpeechList items={daySpeeches.slice(0, 60)} />
       {daySpeeches.length > 60 && <p class="muted">Zobrazených 60 z {daySpeeches.length} vystúpení.</p>}
     </>}

@@ -1,5 +1,7 @@
 ---
 // Interpellations: questions MPs put to members of the government (Art. 80 of the Constitution; answer due within 30 days).
+import Tile from "../components/Tile.astro";
+import Ukaz from "../components/Ukaz.astro";
 import Base from "../layouts/Base.astro";
 import Ava from "../components/Ava.astro";
 import { mps, formerMps, clubColor, plural, type Mp } from "../lib/data";
@@ -18,6 +20,9 @@ const askers = tally(all.flatMap((r) => r.askers)).slice(0, 12);
 const byClub = tally(all.flatMap((r) => [...new Set(r.askers.map((m) => m.club))]));
 const states = tally(all.map((r) => r.state || "neuvedený"));
 const maxTo = toWhom[0]?.[1] || 1, maxClub = byClub[0]?.[1] || 1;
+const key = (k: string, s: string) => `${k}-${s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+const labels = Object.fromEntries([...states.map(([s]) => [key("stav", s), s]), ...toWhom.map(([w]) => [key("komu", w), `Interpelácie, adresát ${w}`]), ...byClub.map(([c]) => [key("klub", c), `Interpelácie poslancov klubu ${c}`])]);
+const tokens = (r: Row) => [key("stav", r.state || "neuvedený"), key("komu", name(r.to || "neuvedené")), ...new Set(r.askers.map((m) => key("klub", m.club)))].join(" ");
 const fmt = (d: string | null) => (d ? new Date(d + "T12:00:00Z").toLocaleDateString("sk-SK", { day: "numeric", month: "numeric", year: "numeric", timeZone: "UTC" }) : "");
 ---
 <Base title="Interpelácie" description={`Interpelácie poslancov NR SR: ${all.length} otázok členom vlády, komu ich poslanci adresujú najčastejšie a kto sa pýta najviac.`}>
@@ -25,27 +30,28 @@ const fmt = (d: string | null) => (d ? new Date(d + "T12:00:00Z").toLocaleDateSt
   <p class="meta-line">Interpelácia je otázka poslanca členovi vlády. Podľa čl. 80 Ústavy SR musí odpovedať do 30 dní; o odpovedi môže parlament rokovať.</p>
 
   <dl class="tiles" style="margin-top:1.25rem">
-    <div class="tile"><dt>Interpelácií</dt><dd>{all.length}</dd></div>
-    {states.map(([s, n]) => <div class="tile"><dt>{s}</dt><dd>{n}</dd></div>)}
+    <Tile label="Interpelácií" href="#zoznam">{all.length}</Tile>
+    {states.map(([s, n]) => <Tile label={s} href={`?ukaz=${key("stav", s)}`}>{n}</Tile>)}
   </dl>
 
   <div class="ip-grid">
     <section>
       <div class="section-head"><h2>Komu sú adresované</h2></div>
-      <ul class="ip-bars">{toWhom.slice(0, 15).map(([who, n]) => <li><span>{who}</span><span class="ip-bar"><i style={`width:${(100 * n) / maxTo}%`}></i></span><b>{n}</b></li>)}</ul>
+      <ul class="ip-bars">{toWhom.slice(0, 15).map(([who, n]) => <li><a href={`?ukaz=${key("komu", who)}`}><span>{who}</span><span class="ip-bar"><i style={`width:${(100 * n) / maxTo}%`}></i></span><b>{n}</b></a></li>)}</ul>
     </section>
     <section>
       <div class="section-head"><h2>Podľa klubu poslancov</h2></div>
-      <ul class="ip-bars">{byClub.map(([club, n]) => <li><span>{club}</span><span class="ip-bar"><i style={`width:${(100 * n) / maxClub}%;background:${clubColor(club)}`}></i></span><b>{n}</b></li>)}</ul>
+      <ul class="ip-bars">{byClub.map(([club, n]) => <li><a href={`?ukaz=${key("klub", club)}`}><span>{club}</span><span class="ip-bar"><i style={`width:${(100 * n) / maxClub}%;background:${clubColor(club)}`}></i></span><b>{n}</b></a></li>)}</ul>
       <div class="section-head" style="margin-top:1.5rem"><h2>Najčastejšie sa pýtajú</h2></div>
-      <ul class="wk-people">{askers.map(([m, n]) => <li><a href={`/poslanci/${m.id}/`}><Ava m={m} /><span>{m.name}<small>{m.club}</small></span><b>{n}</b></a></li>)}</ul>
+      <ul class="wk-people">{askers.map(([m, n]) => <li><a href={`/poslanci/${m.id}/#interpelacie`}><Ava m={m} /><span>{m.name}<small>{m.club}</small></span><b>{n}</b></a></li>)}</ul>
     </section>
   </div>
 
-  <div class="section-head"><h2>Všetky interpelácie</h2><span class="muted" style="font-size:var(--step--1)">najnovšie hore</span></div>
+  <div class="section-head" id="zoznam"><h2>Všetky interpelácie</h2><span class="muted" style="font-size:var(--step--1)">najnovšie hore</span></div>
+  <Ukaz labels={labels} />
   <ul class="ip-list">
     {all.map((r) => (
-      <li>
+      <li data-ukaz={tokens(r)}>
         <a href={`https://www.nrsr.sk/web/Default.aspx?sid=schodze/interpelacia&ID=${r.id}`} rel="noopener"><b>{r.title.replace(/^vo veci\s+/i, "").replace(/^./, (c) => c.toUpperCase())}</b></a>
         <small>{fmt(r.date)} · pre {name(r.to)} · {r.askers.map((m, i) => <>{i > 0 && ", "}<a href={`/poslanci/${m.id}/`}>{m.name}</a></>)} · <span class="muted">{r.state}</span></small>
       </li>
@@ -56,7 +62,10 @@ const fmt = (d: string | null) => (d ? new Date(d + "T12:00:00Z").toLocaleDateSt
 <style is:global>
   .ip-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.5rem 2rem; }
   .ip-bars { list-style: none; margin: 0; padding: 0; }
-  .ip-bars li { display: grid; grid-template-columns: minmax(8rem, 11rem) 1fr 2.5rem; gap: .6rem; align-items: center; padding: .3rem 0; font-size: var(--step--1); }
+  .ip-bars a { color: inherit; text-decoration: none; }
+  .ip-bars a:hover span:first-child { color: var(--accent); }
+  .ip-bars a[aria-current] span:first-child { font-weight: 700; }
+  .ip-bars a { display: grid; grid-template-columns: minmax(8rem, 11rem) 1fr 2.5rem; gap: .6rem; align-items: center; padding: .3rem 0; font-size: var(--step--1); }
   .ip-bar { height: .55rem; border-radius: 999px; background: var(--panel-2); overflow: hidden; }
   .ip-bar i { display: block; height: 100%; border-radius: 999px; background: var(--accent); }
   .ip-bars b { text-align: right; font-variant-numeric: tabular-nums; }

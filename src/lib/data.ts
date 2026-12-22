@@ -10,6 +10,8 @@ export interface Vote {
 }
 export interface Meta { demo: boolean; term: number; updatedAt: string }
 
+const TZ = "Europe/Bratislava";
+
 import mpsJson from "../../data/mps.json";
 import metaJson from "../../data/meta.json";
 import liveJson from "../../data/live.json";
@@ -122,7 +124,10 @@ export const clip = (s: string, n: number) => {
   const cut = s.slice(0, n - 1), sp = cut.lastIndexOf(" ");
   return (sp > n * 0.6 ? cut.slice(0, sp) : cut).replace(/[\s,;:–-]+$/, "") + "…";
 };
-export const isFinal = (v: Vote) => /celk|celok/i.test(v.detail ?? "") || (!v.detail && stageOf(v) === "tretie");
+/** The vote on a bill as a whole. Not final: resolutions "ako o celku", and votes on the president's comments, whose
+ *  bill then gets its own vote as a whole. So the passed ones are exactly the laws parliament passed. */
+export const isFinal = (v: Vote) => /celk|celok/i.test(v.detail ?? "") ? !/uznesen/i.test(v.detail!)
+  : !v.detail && stageOf(v) === "tretie" && (!/pripomienk\S* prezident/i.test(v.title) || /celk|celok/i.test(v.title));
 
 /* ---------- debate (speeches) ---------- */
 export interface Speech { id: string; start: string; end: string; dur: number; session: number | null; day: number | null;
@@ -209,7 +214,6 @@ export const sessions: Session[] = (() => {
 })();
 
 /* ---------- formatting ---------- */
-const TZ = "Europe/Bratislava";
 export function dayKey(iso: string) { return new Date(iso).toLocaleDateString("sv-SE", { timeZone: TZ }); }
 export const fmtDate = (iso: string) => new Date(iso).toLocaleDateString("sk-SK", { day: "numeric", month: "long", year: "numeric", timeZone: TZ });
 export const fmtShort = (iso: string) => new Date(iso).toLocaleDateString("sk-SK", { day: "numeric", month: "numeric", year: "numeric", timeZone: TZ });

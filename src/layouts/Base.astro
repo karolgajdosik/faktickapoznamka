@@ -129,6 +129,11 @@ const nav = [["/poslanci/", "Sála"], ["/zakony/", "Zákony"], ["/schodze/", "Sc
     </div>
   </footer>
   <script>
+    // A link to a collapsed section (#navrhy on a profile, #s-44 on a list of speeches) also opens it.
+    const reveal = () => { let id = ""; try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+      const el = id && document.getElementById(id); if (el instanceof HTMLDetailsElement && !el.open) { el.open = true; el.scrollIntoView(); } };
+    reveal(); addEventListener("hashchange", reveal);
+    document.addEventListener("click", (e) => { if ((e.target as Element).closest?.('a[href*="#"]')) setTimeout(reveal); });
     // Filter forms are live; Enter must not reload the page.
     document.addEventListener("submit", (e) => { if ((e.target as Element).matches("form.fx")) e.preventDefault(); });
     // Agenda strip only on session days: weekday, 8–20 h, item seen in the last 12 hours.

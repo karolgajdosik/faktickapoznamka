@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
-import { votes, speeches, mps, laws, meta } from "../lib/data";
+import { speechTotals } from "../lib/stats";
+import { votes, mps, laws, meta } from "../lib/data";
 const updated = new Date(meta.updatedAt).toLocaleString("sk-SK", { timeZone: "Europe/Bratislava", day: "numeric", month: "numeric", year: "numeric", hour: "2-digit", minute: "2-digit" });
 const nf = (n: number) => n.toLocaleString("sk-SK");
 const methods = [
@@ -29,10 +30,10 @@ const faq = [
     <h1>Parlament, ktorému sa dá rozumieť</h1>
     <p class="lead">Faktická poznámka prehľadne ukazuje, ako hlasujú a čo hovoria poslanci Národnej rady SR. Nezávisle, bez reklám, s otvoreným kódom a dátami.</p>
     <dl class="ab-stats">
-      <div><dt>hlasovaní</dt><dd>{nf(votes.length)}</dd></div>
-      <div><dt>vystúpení v rozprave</dt><dd>{nf(speeches.length)}</dd></div>
-      <div><dt>tlačí a zákonov</dt><dd>{nf(laws.length)}</dd></div>
-      <div><dt>poslancov</dt><dd>{mps.length}</dd></div>
+      <div class="go"><dt>hlasovaní</dt><dd><a href="/hlasovania/">{nf(votes.length)}</a></dd></div>
+      <div class="go"><dt>vystúpení v rozprave</dt><dd><a href="/statistiky/#rebricky-spk">{nf(speechTotals.count)}</a></dd></div>
+      <div class="go"><dt>tlačí a zákonov</dt><dd><a href="/zakony/">{nf(laws.length)}</a></dd></div>
+      <div class="go"><dt>poslancov</dt><dd><a href="/poslanci/">{mps.length}</a></dd></div>
     </dl>
     <p class="ab-upd"><span class="dot" aria-hidden="true"></span>Posledná aktualizácia {updated}</p>
   </section>

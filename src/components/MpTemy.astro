@@ -11,7 +11,7 @@ const p = (n: number, t: number) => Math.round((100 * n) / t);
     <div class="panel pad">
       <div class="mt-legend" aria-hidden="true"><span><i class="v-Z"></i>za</span><span><i class="v-P"></i>proti</span><span><i class="v-Q"></i>zdržal sa / nehlasoval</span><span><i class="v-O"></i>neprítomný</span></div>
       {rows.map(({ t, c, total }) => (
-        <a class="mt-row" href={`/temy/${t.slug}/`}>
+        <a class="mt-row" href={`/hlasovania/?mp=${Astro.props.id}&topic=${t.slug}`}>
           <span class="mt-name">{t.name}<small>{total} hlasovaní</small></span>
           <span class="mt-bar" role="img" aria-label={`Za ${p(c.Z, total)} %, proti ${p(c.P, total)} %, zdržal sa alebo nehlasoval ${p(c["?"] + c.N, total)} %, neprítomný ${p(c["0"], total)} %`}>
             <i class="v-Z" style={`flex-grow:${c.Z}`}></i><i class="v-P" style={`flex-grow:${c.P}`}></i><i class="v-Q" style={`flex-grow:${c["?"] + c.N}`}></i><i class="v-O" style={`flex-grow:${c["0"]}`}></i>

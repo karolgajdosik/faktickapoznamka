@@ -1,4 +1,6 @@
 ---
+import Tile from "../components/Tile.astro";
+import Ukaz from "../components/Ukaz.astro";
 import Base from "../layouts/Base.astro";
 import Ava from "../components/Ava.astro";
 import Priznanie from "../components/Priznanie.astro";
@@ -17,12 +19,13 @@ const year = rows.map((r) => r.d.year).filter(Boolean).sort().pop();
   <p class="meta-line">Oznámenia verejných funkcionárov{year && ` za rok ${year}`}, ako ich zverejňuje nrsr.sk. Presné polohy nehnuteľností neuvádzame.</p>
   {rows.length === 0 ? <p class="empty">Údaje sa práve načítavajú.</p> : (<>
   <dl class="tiles" style="margin-top:1.25rem">
-    <div class="tile accent"><dt>Medián príjmu z funkcie</dt><dd>{eur(med(rows.map((r) => r.pub)))}</dd></div>
-    <div class="tile"><dt>Poslanci s inými príjmami</dt><dd>{withOther}<small>z {rows.length}</small></dd></div>
-    <div class="tile"><dt>Medián nehnuteľností</dt><dd>{med(rows.map((r) => r.re))}</dd></div>
-    <div class="tile"><dt>Poslanci so záväzkami</dt><dd>{rows.filter((r) => r.obl > 0).length}</dd></div>
+    <Tile label="Medián príjmu z funkcie" href="?zorad=pub#zoznam" accent>{eur(med(rows.map((r) => r.pub)))}</Tile>
+    <Tile label="Poslanci s inými príjmami" href={withOther > 0 && "?ukaz=ine"}>{withOther}<small>z {rows.length}</small></Tile>
+    <Tile label="Medián nehnuteľností" href="?zorad=re#zoznam">{med(rows.map((r) => r.re))}</Tile>
+    <Tile label="Poslanci so záväzkami" href={rows.some((r) => r.obl > 0) && "?ukaz=zavazky"}>{rows.filter((r) => r.obl > 0).length}</Tile>
   </dl>
-  <div class="ctl">
+  <Ukaz labels={{ ine: "Poslanci s inými príjmami", zavazky: "Poslanci so záväzkami" }} />
+  <div class="ctl" id="zoznam">
     <label>Zoradiť <select id="sort">
       <option value="other">podľa iných príjmov</option><option value="pub">podľa príjmu z funkcie</option>
       <option value="re">podľa počtu nehnuteľností</option><option value="mov">podľa hnuteľných vecí</option>
@@ -32,7 +35,7 @@ const year = rows.map((r) => r.d.year).filter(Boolean).sort().pop();
   <div class="head-row" aria-hidden="true"><span>Poslanec</span><span>Z funkcie</span><span>Iné príjmy</span><span>Nehnut.</span><span>Hnut.</span><span>Záväzky</span></div>
   <ol class="assets" id="assets">
     {rows.map((r) => (
-      <li data-club={r.m.club} data-name={r.m.sortName} data-other={r.other} data-pub={r.pub} data-re={r.re} data-mov={r.mov} data-obl={r.obl}>
+      <li data-ukaz={[r.other > 0 && "ine", r.obl > 0 && "zavazky"].filter(Boolean).join(" ")} data-club={r.m.club} data-name={r.m.sortName} data-other={r.other} data-pub={r.pub} data-re={r.re} data-mov={r.mov} data-obl={r.obl}>
         <details style={`--club:${clubColor(r.m.club)}`}>
         <summary><span class="row">
           <span class="who"><Ava m={r.m} /><span>{r.m.name}<small>{r.m.club}</small></span></span>
@@ -62,6 +65,9 @@ const year = rows.map((r) => r.d.year).filter(Boolean).sort().pop();
     items.sort((a, b) => k === "name" ? a.dataset.name!.localeCompare(b.dataset.name!, "sk") : Number(b.dataset[k]) - Number(a.dataset[k]));
     for (const li of items) { li.hidden = !!club.value && li.dataset.club !== club.value; list.append(li); }
   };
+  // ?zorad=pub: from the tiles above
+  const wanted = new URLSearchParams(location.search).get("zorad");
+  if (sort && wanted && [...sort.options].some((o) => o.value === wanted)) { sort.value = wanted; apply(); }
   sort?.addEventListener("change", apply); club?.addEventListener("change", apply);
 </script>
 <style>

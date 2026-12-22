@@ -1,0 +1,6 @@
+---
+// One number tile. With `href` the whole tile is a link to the list the number was counted from.
+interface Props { label: string; href?: string | null | false; accent?: boolean; color?: string }
+const { label, href, accent = false, color } = Astro.props;
+---
+<div class:list={["tile", { accent, go: !!href }]}><dt>{label}</dt><dd style={color ? `color:${color}` : undefined}>{href ? <a href={href}><slot /></a> : <slot />}</dd></div>

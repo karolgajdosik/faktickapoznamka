@@ -1,4 +1,5 @@
 ---
+import Tile from "../components/Tile.astro";
 import Base from "../layouts/Base.astro";
 import Hall from "../components/Hall.astro";
 import Ava from "../components/Ava.astro";
@@ -53,10 +54,10 @@ const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).se
       <section class="hero">
         <div class="intro">
           <dl class="tiles">
-            <div class="tile"><dt>Hlasovaní</dt><dd>{votes.length.toLocaleString("sk-SK")}</dd></div>
-            <div class="tile"><dt>Schôdzí</dt><dd>{sessions.length}</dd></div>
-            <div class="tile"><dt>Schválených</dt><dd>{pct(passedShare)}</dd></div>
-            <div class="tile accent"><dt>Priemerná účasť</dt><dd>{pct(avgAtt)}</dd></div>
+            <Tile label="Hlasovaní" href="/hlasovania/">{votes.length.toLocaleString("sk-SK")}</Tile>
+            <Tile label="Schôdzí" href="/schodze/">{sessions.length}</Tile>
+            <Tile label="Schválených" href="/hlasovania/?res=1">{pct(passedShare)}</Tile>
+            <Tile label="Priemerná účasť" href="/statistiky/#rebricky-att" accent>{pct(avgAtt)}</Tile>
           </dl>
         </div>
         <article class="panel latest">
@@ -94,13 +95,13 @@ const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).se
         <section class="panel pad">
           <h3 style="font-size:var(--step-0)">Najnižšia účasť na hlasovaniach</h3>
           <ul class="mplist">{lowAtt.map((m) => (
-            <li><a href={`/poslanci/#${m.id}`} style={`--club:${clubColor(m.club)};display:grid;grid-template-columns:auto 1fr auto;gap:.75rem;align-items:center;padding:.45rem 0;text-decoration:none`}>
+            <li><a href={`/hlasovania/?mp=${m.id}&hl=0`} style={`--club:${clubColor(m.club)};display:grid;grid-template-columns:auto 1fr auto;gap:.75rem;align-items:center;padding:.45rem 0;text-decoration:none`}>
               <Ava m={m} /><span><span class="nm">{m.name}</span><span class="cl">{m.club}</span></span><span class="val">{pct(mpStats(m.id).attendance)}</span></a></li>))}</ul>
         </section>
         <section class="panel pad">
           <h3 style="font-size:var(--step-0)">Najčastejšie hlasujú inak ako ich klub</h3>
           <ul class="mplist">{rebels.map((m) => (
-            <li><a href={`/poslanci/#${m.id}`} style={`--club:${clubColor(m.club)};display:grid;grid-template-columns:auto 1fr auto;gap:.75rem;align-items:center;padding:.45rem 0;text-decoration:none`}>
+            <li><a href={`/hlasovania/?mp=${m.id}&hl=R`} style={`--club:${clubColor(m.club)};display:grid;grid-template-columns:auto 1fr auto;gap:.75rem;align-items:center;padding:.45rem 0;text-decoration:none`}>
               <Ava m={m} /><span><span class="nm">{m.name}</span><span class="cl">{m.club}</span></span><span class="val">{mpStats(m.id).rebels.length}<small>hlasovaní</small></span></a></li>))}</ul>
         </section>
       </div>
@@ -110,7 +111,7 @@ const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).se
           <section class="panel pad">
             <h3 style="font-size:var(--step-0)">Najviac času pri rečníckom pulte</h3>
             <ul class="mplist">{talkers.map((m) => (
-              <li><a href={`/poslanci/#${m.id}`} style={`--club:${clubColor(m.club)};display:grid;grid-template-columns:auto 1fr auto;gap:.75rem;align-items:center;padding:.45rem 0;text-decoration:none`}>
+              <li><a href={`/poslanci/${m.id}/vystupenia/`} style={`--club:${clubColor(m.club)};display:grid;grid-template-columns:auto 1fr auto;gap:.75rem;align-items:center;padding:.45rem 0;text-decoration:none`}>
                 <Ava m={m} /><span><span class="nm">{m.name}</span><span class="cl">{m.club}</span></span><span class="val">{fmtDur(mpTalk(m.id).seconds)}<small>{mpTalk(m.id).count} vystúpení</small></span></a></li>))}</ul>
           </section>
         </div>

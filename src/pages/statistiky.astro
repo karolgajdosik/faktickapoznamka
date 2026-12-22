@@ -2,13 +2,15 @@
 import { safeJson } from "../lib/safejson";
 // Interactive statistics: MP leaderboards with switchable metric, clubs compared,
 // the term over time, and close votes. Server builds compact JSON; the browser does the rest.
+import Tile from "../components/Tile.astro";
 import Base from "../layouts/Base.astro";
 import VoteList from "../components/VoteList.astro";
 import { cohesion, agreement, agreementClubs, monthly, speechTotals, closeVotes, failed } from "../lib/stats";
 import { absence, mpExtra, isApproved, hasExtra } from "../lib/extra";
-import { votes, sessions, mps, clubColor, mpStats, talk, speeches, CHAIR, photo, initials, fmtDur, laws, NEZ, dayKey } from "../lib/data";
+import { votes, sessions, mps, clubColor, mpStats, talk, speeches, CHAIR, photo, initials, fmtDur, isFinal, NEZ, dayKey } from "../lib/data";
 
-const passedLaws = laws.filter((l) => l.status === "schválený").length;
+// passed bills only; laws[].status also covers approved reports, elections and resolutions
+const passedLaws = votes.filter((v) => isFinal(v) && v.passed).length;
 const people = mps.map((m) => {
   const s = mpStats(m.id), t = talk.get(m.id), x = mpExtra.get(m.id), a = absence.get(m.id), d = x?.declaration;
   const bills = x?.bills.length ?? null, ok = x ? x.bills.filter(isApproved).length : null;
@@ -41,12 +43,12 @@ const data = { people, clubs: clubData, months, hasExtra, nez: NEZ };
   <h1>Štatistiky</h1>
   <p class="meta-line">IX. volebné obdobie, od 25. 10. 2023. Metodika je na stránke <a href="/o-projekte/#metodika">O projekte</a>.</p>
   <dl class="tiles kpis">
-    <div class="tile"><dt>Hlasovaní</dt><dd>{votes.length.toLocaleString("sk-SK")}</dd></div>
-    <div class="tile"><dt>Neschválených</dt><dd>{failed.toLocaleString("sk-SK")}</dd></div>
-    <div class="tile"><dt>Schválených zákonov</dt><dd>{passedLaws}</dd></div>
-    <div class="tile"><dt>Schôdzí</dt><dd>{sessions.length}</dd></div>
-    <div class="tile"><dt>Vystúpení</dt><dd>{speechTotals.count.toLocaleString("sk-SK")}</dd></div>
-    <div class="tile accent"><dt>Čas rozpravy</dt><dd>{Math.round(speechTotals.seconds / 3600).toLocaleString("sk-SK")}<small>hodín</small></dd></div>
+    <Tile label="Hlasovaní" href="/hlasovania/">{votes.length.toLocaleString("sk-SK")}</Tile>
+    <Tile label="Neschválených" href="/hlasovania/?res=0">{failed.toLocaleString("sk-SK")}</Tile>
+    <Tile label="Schválených zákonov" href="/hlasovania/?kind=f&res=1">{passedLaws}</Tile>
+    <Tile label="Schôdzí" href="/schodze/">{sessions.length}</Tile>
+    <Tile label="Vystúpení" href="#rebricky-spk">{speechTotals.count.toLocaleString("sk-SK")}</Tile>
+    <Tile label="Čas rozpravy" href="#vcase-talk" accent>{Math.round(speechTotals.seconds / 3600).toLocaleString("sk-SK")}<small>hodín</small></Tile>
   </dl>
 
   <div class="st-tabs" role="tablist" aria-label="Pohľad">
@@ -74,6 +76,7 @@ const data = { people, clubs: clubData, months, hasExtra, nez: NEZ };
     <p class="lb-desc" id="c-desc"></p>
     <div class="cbars" id="cbars"></div>
     <h3 class="st-h3">Ako často hlasuje klub rovnako ako ostatné</h3>
+    <p class="lb-desc">Kliknutím otvoríte hlasovania, v ktorých bol vybraný klub za a druhý klub proti.</p>
     <div class="clubchips" id="agrchips" role="group" aria-label="Vybrať klub"></div>
     <div class="cbars" id="agrbars"></div>
     <details class="st-details"><summary>Celá tabuľka zhody klubov</summary>
@@ -81,7 +84,7 @@ const data = { people, clubs: clubData, months, hasExtra, nez: NEZ };
         <thead><tr><th></th>{agreementClubs.map((c) => <th style={`--club:${clubColor(c)}`}><span>{c}</span></th>)}</tr></thead>
         <tbody>{agreementClubs.map((a, i) => (
           <tr><th style={`--club:${clubColor(a)}`}>{a}</th>{agreement[i].map((x, j) => (
-            <td style={i === j ? "" : `--a:${x ?? 0}`} class={i === j ? "self" : ""}>{i === j ? "" : x === null ? "–" : `${Math.round(x * 100)} %`}</td>
+            <td style={i === j ? "" : `--a:${x ?? 0}`} class={i === j ? "self" : ""}>{i === j ? "" : x === null ? "–" : <a href={`/hlasovania/?club=${encodeURIComponent(a)}&pos=Z&club2=${encodeURIComponent(agreementClubs[j])}&pos2=P`}>{Math.round(x * 100)} %</a>}</td>
           ))}</tr>
         ))}</tbody>
       </table></div>
@@ -112,6 +115,15 @@ const data = { people, clubs: clubData, months, hasExtra, nez: NEZ };
   const pc = (x: number | null) => (x == null ? "–" : `${nf(x * 100, x > 0.99 && x < 1 ? 1 : 0)} %`);
   const dur = (s: number) => { const h = Math.floor(s / 3600), m = Math.round((s % 3600) / 60); return h ? `${h} h ${m} min` : `${m} min`; };
   const eur = (x: number) => `${nf(x)} €`;
+  // The list a leaderboard number was counted from; votes and speeches have their own lists, the rest is on the profile.
+  const detail = (k: string, id: string) => {
+    const hl = ({ att: "0", unex: "U", loy: "R", reb: "R" } as Record<string, string>)[k];
+    if (hl) return `/hlasovania/?mp=${id}&hl=${hl}`;
+    if (k === "talk" || k === "spk") return `/poslanci/${id}/vystupenia/`;
+    if (k === "fact") return `/poslanci/${id}/vystupenia/?typ=fakticke`;
+    const at = ({ bills: "navrhy", rate: "navrhy", amend: "pozmenujuce", interp: "interpelacie", trips: "cesty", inc: "majetok", re: "majetok" } as Record<string, string>)[k];
+    return `/poslanci/${id}/${at ? `#${at}` : ""}`;
+  };
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 
   /* ---------- tabs ---------- */
@@ -119,7 +131,7 @@ const data = { people, clubs: clubData, months, hasExtra, nez: NEZ };
   function tab(name: string, push = true) {
     if (!tabs.includes(name)) name = "rebricky";
     for (const t of tabs) { $(`t-${t}`).setAttribute("aria-selected", String(t === name)); $(`p-${t}`).hidden = t !== name; ($(`t-${t}`) as HTMLButtonElement).tabIndex = t === name ? 0 : -1; }
-    if (push) history.replaceState(null, "", `#${name}${name === "rebricky" ? `-${metric}` : ""}`);
+    if (push) history.replaceState(null, "", `#${name}${name === "rebricky" ? `-${metric}` : name === "vcase" ? `-${tm}` : ""}`);
   }
   for (const t of tabs) $(`t-${t}`).addEventListener("click", () => tab(t));
   $("t-rebricky").parentElement!.addEventListener("keydown", (e) => {
@@ -175,7 +187,7 @@ const data = { people, clubs: clubData, months, hasExtra, nez: NEZ };
     const limit = all || q || club ? shown.length : 25;
     $("lb").innerHTML = shown.slice(0, limit).map((p) => {
       const w = hi > lo ? ((p[metric] - lo) / (hi - lo)) * 100 : 0;
-      return `<li><a href="/poslanci/${p.id}/" style="--club:${p.col}">
+      return `<li><a href="${p[metric] && !(metric === "att" && p.att === 1) ? detail(metric, p.id) : `/poslanci/${p.id}/`}" style="--club:${p.col}">
         <span class="rk">${rank.get(p.id)}.</span>
         <span class="ava${p.p ? " img" : ""}" aria-hidden="true">${p.p ? `<img src="${p.p}" alt="" loading="lazy" width="40" height="40">` : esc(p.i)}</span>
         <span class="who"><b>${esc(p.n)}</b><small>${esc(p.c)}</small></span>
@@ -205,19 +217,22 @@ const data = { people, clubs: clubData, months, hasExtra, nez: NEZ };
   let cm = "coh", agrClub = D.clubs.find((c) => c.agr)?.c ?? "";
   $("cmetrics").innerHTML = CM.map((m) => `<button type="button" role="radio" data-k="${m.k}">${m.l}</button>`).join("");
   $("agrchips").innerHTML = D.clubs.filter((c) => c.agr).map((c) => `<button type="button" data-c="${esc(c.c)}" style="--club:${c.col}"><i></i>${esc(c.c)}</button>`).join("");
-  const bars = (rows: { label: string; col: string; v: number | null; txt: string }[], max: number) => rows.map((r) =>
-    `<div class="cb" style="--club:${r.col}"><span class="cl"><i></i>${esc(r.label)}</span><span class="bar"><i style="width:${r.v == null ? 0 : Math.max(1.5, (r.v / max) * 100)}%"></i></span><span class="val">${r.txt}</span></div>`).join("");
+  const bars = (rows: { label: string; col: string; v: number | null; txt: string; to: string }[], max: number) => rows.map((r) =>
+    `<a class="cb" href="${esc(r.to)}" style="--club:${r.col}"><span class="cl"><i></i>${esc(r.label)}</span><span class="bar"><i style="width:${r.v == null ? 0 : Math.max(1.5, (r.v / max) * 100)}%"></i></span><span class="val">${r.txt}</span></a>`).join("");
+  // club numbers open the MP leaderboard of that club; agreement opens the votes where the two clubs disagreed
+  const CLUB_TO: Record<string, string> = { coh: "loy", att: "att", seats: "att", talk: "talk", reb: "reb", bills: "bills", interp: "interp" };
+  const split = (a: string, b: string) => `/hlasovania/?club=${encodeURIComponent(a)}&pos=Z&club2=${encodeURIComponent(b)}&pos2=P`;
   function clubsView() {
     const M = CM.find((m) => m.k === cm)!;
     for (const b of $("cmetrics").querySelectorAll("button")) b.setAttribute("aria-checked", String(b.dataset.k === cm));
     $("c-desc").textContent = M.d;
     const rows = D.clubs.filter((c) => c[cm] != null).sort((a, b) => b[cm] - a[cm]);
-    $("cbars").innerHTML = bars(rows.map((c) => ({ label: c.c, col: c.col, v: c[cm], txt: M.f(c[cm]) })), cm === "coh" || cm === "att" ? 1 : Math.max(...rows.map((c) => c[cm])));
+    $("cbars").innerHTML = bars(rows.map((c) => ({ label: c.c, col: c.col, v: c[cm], txt: M.f(c[cm]), to: `#rebricky-${CLUB_TO[cm]}-${encodeURIComponent(c.c)}` })), cm === "coh" || cm === "att" ? 1 : Math.max(...rows.map((c) => c[cm])));
     for (const b of $("agrchips").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.c === agrClub));
     const me = D.clubs.find((c) => c.c === agrClub);
     if (me?.agr) {
       const r = Object.entries(me.agr as Record<string, number | null>).sort((a, b) => (b[1] ?? 0) - (a[1] ?? 0));
-      $("agrbars").innerHTML = bars(r.map(([c, v]) => ({ label: c, col: D.clubs.find((x) => x.c === c)?.col ?? "var(--line-2)", v, txt: pc(v) })), 1);
+      $("agrbars").innerHTML = bars(r.map(([c, v]) => ({ label: c, col: D.clubs.find((x) => x.c === c)?.col ?? "var(--line-2)", v, txt: pc(v), to: split(agrClub, c) })), 1);
     }
   }
   $("cmetrics").addEventListener("click", (e) => { const b = (e.target as HTMLElement).closest("[data-k]") as HTMLElement | null; if (b) { cm = b.dataset.k!; clubsView(); } });
@@ -246,10 +261,10 @@ const data = { people, clubs: clubData, months, hasExtra, nez: NEZ };
     void ys;
     const x = D.months[tsel];
     if (x) $("tinfo").innerHTML = `<b>${mname(x.m).replace(/^./, (c) => c.toUpperCase())}</b>
-      <span>${nf(x.n)} hlasovaní</span><span>účasť ${pc(x.att)}</span><span>schválených ${pc(x.ok)}</span><span>${nf(x.talk, 0)} h rozpravy</span>
+      <a href="/hlasovania/?when=${x.m}">${nf(x.n)} hlasovaní</a><a href="/hlasovania/?when=${x.m}&sort=att">účasť ${pc(x.att)}</a><a href="/hlasovania/?when=${x.m}&res=1">schválených ${pc(x.ok)}</a><span>${nf(x.talk, 0)} h rozpravy</span>
       <a href="/schodze/#d=${x.d}">Otvoriť v kalendári schôdzí</a>`;
   }
-  $("tmetrics").addEventListener("click", (e) => { const b = (e.target as HTMLElement).closest("[data-k]") as HTMLElement | null; if (b) { tm = b.dataset.k!; timeView(); } });
+  $("tmetrics").addEventListener("click", (e) => { const b = (e.target as HTMLElement).closest("[data-k]") as HTMLElement | null; if (b) { tm = b.dataset.k!; timeView(); tab("vcase"); } });
   $("tchart").addEventListener("click", (e) => { const b = (e.target as HTMLElement).closest("[data-i]") as HTMLElement | null; if (b) { tsel = Number(b.dataset.i); timeView(); } });
   $("tchart").addEventListener("keydown", (e) => {
     const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return;
@@ -257,9 +272,18 @@ const data = { people, clubs: clubData, months, hasExtra, nez: NEZ };
   });
 
   /* ---------- start ---------- */
-  const h = location.hash.slice(1); const [ht, hm] = h.split("-");
-  if (ht === "rebricky" && METRICS.some((m) => m.k === hm)) metric = hm;
-  lb(); clubsView(); timeView(); tab(tabs.includes(ht) ? ht : "rebricky", false);
+  // #rebricky-<metric>[-<club>], #vcase-<metric>, #kluby, #tesne: from links on other pages and from the numbers above
+  function fromHash(scroll: boolean) {
+    const [ht, hm, ...hc] = location.hash.slice(1).split("-"); let c = ""; try { c = decodeURIComponent(hc.join("-")); } catch { /* malformed link */ }
+    if (ht === "rebricky" && METRICS.some((m) => m.k === hm)) { metric = hm; asc = false; all = false; club = clubs.includes(c) ? c : ""; }
+    if (ht === "vcase" && TM.some((m) => m.k === hm)) tm = hm;
+    lb(); clubsView(); timeView(); tab(tabs.includes(ht) ? ht : "rebricky", false);
+    if (scroll && tabs.includes(ht)) document.querySelector(".st-tabs")!.scrollIntoView({ block: "start" });
+  }
+  fromHash(!!location.hash);
+  addEventListener("hashchange", () => fromHash(true));
+  // the same link again (no hashchange) should still take the reader to the panel
+  document.addEventListener("click", (e) => { const l = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]'); if (l && l.hash === location.hash) fromHash(true); });
   // keep the URL shareable for the chosen metric
   $("metrics").addEventListener("click", () => history.replaceState(null, "", `#rebricky-${metric}`));
 </script>
@@ -312,6 +336,8 @@ const data = { people, clubs: clubData, months, hasExtra, nez: NEZ };
   .lb-more { display: block; margin: 1rem auto 0; font: inherit; font-weight: 700; cursor: pointer; padding: .6rem 1.2rem; border-radius: 999px; border: 1px solid var(--line-2); background: var(--bg); color: var(--text); }
   .st-h3 { font-size: var(--step-0); margin: 2rem 0 .75rem; }
   .cbars { display: grid; gap: .5rem; margin-top: .75rem; }
+  .cbars :global(.cb) { color: inherit; text-decoration: none; }
+  .cbars :global(.cb:hover .cl), .cbars :global(.cb:hover .val) { color: var(--accent); }
   .cbars :global(.cb) { display: grid; grid-template-columns: minmax(7rem, 11rem) 1fr 5.5rem; gap: .75rem; align-items: center; font-size: var(--step--1); }
   .cbars :global(.cl) { display: flex; align-items: center; gap: .45rem; font-weight: 650; }
   .cbars :global(.cl i) { width: .7rem; height: .7rem; border-radius: 3px; background: var(--club); flex: none; }

@@ -2,6 +2,7 @@
 // Profile sections from the extra scraper: absences, committees, bills, amendments,
 // interpellations, trips, offices, voting similarity, debate keywords, asset declaration.
 import Ava from "./Ava.astro";
+import Tile from "./Tile.astro";
 import Priznanie from "./Priznanie.astro";
 import { absence, committeesOf, legis, similar, topics, isApproved, amendmentPassed, eur, mpExtra } from "../lib/extra";
 import { fmtShort, pct, shortTitle, clubColor, lawByTlac, type Mp } from "../lib/data";
@@ -17,6 +18,7 @@ const d = L.declaration;
 const firms = firmsOf(m.id);
 const has = mpExtra.has(m.id) || firms.length > 0;
 const nrsr = (sid: string, extra = "") => `https://www.nrsr.sk/web/Default.aspx?sid=${sid}&PoslanecID=${m.id}&CisObdobia=9${extra}`;
+const votesOf = (hl: string) => `/hlasovania/?mp=${m.id}&hl=${hl}`;
 const roleLabel = (r: string) => (r === "predseda" ? "predseda" : r === "podpredseda" ? "podpredseda" : r === "overovateľ" ? "overovateľ" : "člen");
 ---
 {(has || sim.closest.length > 0) && (
@@ -25,9 +27,9 @@ const roleLabel = (r: string) => (r === "predseda" ? "predseda" : r === "podpred
     <section>
       <h2>Neprítomnosť pri hlasovaní</h2>
       <dl class="tiles">
-        <div class="tile"><dt>Neprítomný(á) pri hlasovaní</dt><dd>{ab.absent}</dd></div>
-        <div class="tile"><dt>Z toho ospravedlnene</dt><dd>{ab.excused}<small>{ab.excusedDays} ospravedlnených dní</small></dd></div>
-        <div class={`tile ${ab.unexcused > 0 ? "accent" : ""}`}><dt>Bez ospravedlnenia</dt><dd>{ab.unexcused}</dd></div>
+        <Tile label="Neprítomný(á) pri hlasovaní" href={ab.absent > 0 && votesOf("0")}>{ab.absent}</Tile>
+        <Tile label="Z toho ospravedlnene" href={ab.excused > 0 && votesOf("E")}>{ab.excused}<small>{ab.excusedDays} ospravedlnených dní</small></Tile>
+        <Tile label="Bez ospravedlnenia" href={ab.unexcused > 0 && votesOf("U")} accent={ab.unexcused > 0}>{ab.unexcused}</Tile>
       </dl>
       <p class="note">Ospravedlnenie sa páruje s dňom hlasovania podľa <a href={nrsr("poslanci/ospravedlnenia")} rel="noopener">zoznamu ospravedlnení na nrsr.sk</a>. Neospravedlnená môže byť aj krátka neprítomnosť počas rokovacieho dňa.</p>
     </section>
@@ -74,13 +76,13 @@ const roleLabel = (r: string) => (r === "predseda" ? "predseda" : r === "podpred
     <section>
       <h2>Legislatívna iniciatíva</h2>
       <dl class="tiles">
-        <div class="tile accent"><dt>Predložené návrhy zákonov</dt><dd>{L.bills.length}<small>{L.approved} schválených</small></dd></div>
-        <div class="tile"><dt>Úspešnosť návrhov</dt><dd>{L.bills.length ? pct(L.approved / L.bills.length) : "–"}</dd></div>
-        <div class="tile"><dt>Pozmeňujúce návrhy</dt><dd>{L.amendments.length}{L.amendmentsVoted > 0 && <small>{L.amendmentsPassed} z {L.amendmentsVoted} schválených</small>}</dd></div>
-        <div class="tile"><dt>Interpelácie</dt><dd>{L.interpellations.length}</dd></div>
+        <Tile label="Predložené návrhy zákonov" href={L.bills.length > 0 && "#navrhy"} accent>{L.bills.length}<small>{L.approved} schválených</small></Tile>
+        <Tile label="Úspešnosť návrhov" href={L.bills.length > 0 && "#navrhy"}>{L.bills.length ? pct(L.approved / L.bills.length) : "–"}</Tile>
+        <Tile label="Pozmeňujúce návrhy" href={L.amendments.length > 0 && "#pozmenujuce"}>{L.amendments.length}{L.amendmentsVoted > 0 && <small>{L.amendmentsPassed} z {L.amendmentsVoted} schválených</small>}</Tile>
+        <Tile label="Interpelácie" href={L.interpellations.length > 0 && "#interpelacie"}>{L.interpellations.length}</Tile>
       </dl>
       {L.bills.length > 0 && (
-        <details>
+        <details id="navrhy">
           <summary>Návrhy zákonov ({L.bills.length})</summary>
           <ul class="rows">
             {L.bills.map((b) => (
@@ -95,7 +97,7 @@ const roleLabel = (r: string) => (r === "predseda" ? "predseda" : r === "podpred
         </details>
       )}
       {L.amendments.length > 0 && (
-        <details>
+        <details id="pozmenujuce">
           <summary>Pozmeňujúce a doplňujúce návrhy ({L.amendments.length})</summary>
           <ul class="rows">
             {L.amendments.map((a) => { const p = amendmentPassed(a); return (
@@ -108,7 +110,7 @@ const roleLabel = (r: string) => (r === "predseda" ? "predseda" : r === "podpred
         </details>
       )}
       {L.interpellations.length > 0 && (
-        <details>
+        <details id="interpelacie">
           <summary>Interpelácie ({L.interpellations.length})</summary>
           <ul class="rows">
             {L.interpellations.map((i) => (
@@ -129,7 +131,7 @@ const roleLabel = (r: string) => (r === "predseda" ? "predseda" : r === "podpred
       <h2>Pracovné cesty a kancelária</h2>
       {L.offices.length > 0 && <p><b>Poslanecká kancelária:</b> {L.offices.join("; ")}</p>}
       {L.trips.length > 0 && (
-        <details>
+        <details id="cesty">
           <summary>Zahraničné pracovné cesty ({L.trips.length})</summary>
           <ul class="rows">{L.trips.map((t) => <li><time>{fmtShort(t.from)}{t.to !== t.from && <> – {fmtShort(t.to)}</>}</time><span>{t.desc}</span><span></span></li>)}</ul>
         </details>
@@ -142,12 +144,12 @@ const roleLabel = (r: string) => (r === "predseda" ? "predseda" : r === "podpred
       <h2>Majetkové priznanie</h2>
       <p class="note">Oznámenie verejného funkcionára{d.year && ` za rok ${d.year}`}{d.filed && `, podané ${d.filed}`}. Zverejnená časť podľa ústavného zákona o ochrane verejného záujmu.</p>
       <dl class="tiles">
-        <div class="tile accent"><dt>Príjmy z verejnej funkcie</dt><dd>{eur(d.incomePublic)}</dd></div>
-        <div class="tile"><dt>Iné príjmy</dt><dd>{eur(d.incomeOther)}</dd></div>
-        <div class="tile"><dt>Nehnuteľnosti</dt><dd>{d.realEstateCount}</dd></div>
-        <div class="tile"><dt>Hnuteľné veci</dt><dd>{d.movablesCount}</dd></div>
+        <Tile label="Príjmy z verejnej funkcie" href="#priznanie" accent>{eur(d.incomePublic)}</Tile>
+        <Tile label="Iné príjmy" href="#priznanie">{eur(d.incomeOther)}</Tile>
+        <Tile label="Nehnuteľnosti" href="#priznanie">{d.realEstateCount}</Tile>
+        <Tile label="Hnuteľné veci" href="#priznanie">{d.movablesCount}</Tile>
       </dl>
-      <div class="decl"><Priznanie d={d} /></div>
+      <div class="decl"><div id="priznanie"><Priznanie d={d} /></div></div>
     </section>
   )}
 

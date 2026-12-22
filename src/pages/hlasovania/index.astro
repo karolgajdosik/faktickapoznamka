@@ -33,6 +33,11 @@ const years = [...new Set(votes.map((v) => v.datetime.slice(0, 4)))].sort().reve
       <select class="fx-sel" id="f-club2" aria-label="Porovnať s klubom" hidden><option value="">a iný klub…</option></select>
       <span id="f-pos2" role="group" aria-label="Ako hlasoval druhý klub" style="display:contents"></span>
     </div>
+    <div class="fx-row fx-wrap">
+      <span class="fx-label">Poslanec</span>
+      <select class="fx-sel" id="f-mp" aria-label="Poslanec"><option value="">vyberte poslanca</option></select>
+      <span id="f-hl" role="group" aria-label="Ako hlasoval poslanec" style="display:contents"></span>
+    </div>
   </form>
 
   <div class="fx-bar" aria-live="polite">
@@ -65,9 +70,33 @@ const years = [...new Set(votes.map((v) => v.datetime.slice(0, 4)))].sort().reve
   const WHEN: [string, string][] = [["", "Kedykoľvek"], ["7", "7 dní"], ["30", "30 dní"], ...years.map((y) => [`y${y}`, y] as [string, string])];
   const POS: [string, string][] = [["Z", "za"], ["P", "proti"], ["?", "zdržal sa"]];
 
-  const S = { q: "", kind: "", res: "", when: "", topic: "", session: "", club: "", pos: "", club2: "", pos2: "", sort: "new" };
+  // How the chosen MP voted (from /poslanci/<id>/hlasy.json); E, U and R are there only when they can be computed.
+  const HL: [string, string][] = [["", "všetky"], ["Z", "za"], ["P", "proti"], ["?", "zdržal sa"], ["N", "nehlasoval"], ["0", "neprítomný"], ["E", "ospravedlnený"], ["U", "bez ospravedlnenia"], ["R", "proti svojmu klubu"]];
+
+  const S = { q: "", kind: "", res: "", when: "", topic: "", session: "", club: "", pos: "", club2: "", pos2: "", mp: "", hl: "", sort: "new" };
   const fromUrl = () => { const u = new URLSearchParams(location.search); for (const k of Object.keys(S) as (keyof typeof S)[]) if (u.has(k)) S[k] = u.get(k)!; };
   const toUrl = () => { const u = new URLSearchParams(); for (const [k, v] of Object.entries(S)) if (v && !(k === "sort" && v === "new")) u.set(k, v); history.replaceState(null, "", `${location.pathname}${u.size ? `?${u}` : ""}`); };
+
+  // MP filter: lists of vote ids per answer, loaded once an MP is chosen
+  let mpNames = new Map<string, string>(), mpVotes: { id: string; sets: Record<string, Set<string>>; code: Map<string, string> } | null = null;
+  async function loadMp(id: string) {
+    mpVotes = null; if (!mpNames.has(id)) { S.mp = ""; S.hl = ""; return; }
+    const r = await fetch(`/poslanci/${id}/hlasy.json`); if (!r.ok) throw new Error(String(r.status));
+    const v = ((await r.json()) as { v: Record<string, number[]> }).v;
+    const code = new Map<string, string>(); for (const c of ["Z", "P", "?", "N", "0"]) for (const x of v[c]) code.set(String(x), c);
+    if (S.mp !== id) return;   // another MP was chosen meanwhile
+    mpVotes = { id, code, sets: Object.fromEntries(Object.entries(v).map(([k, xs]) => [k, new Set(xs.map(String))])) };
+    if (S.hl && !mpVotes.sets[S.hl]) S.hl = "";
+  }
+  // Period: a chip ("7", "30", "y2025"), or from a link a day "2026-11-24", a month "2026-11" or a span "2026-11-24..2026-11-27"
+  const DATE = /^\d{4}-\d{2}(-\d{2})?(\.\.\d{4}-\d{2}-\d{2})?$/;
+  const skDay = (d: string) => d.split("-").reverse().map(Number).join(". ");
+  const whenLabel = (w: string) => { const [a, b] = w.split(".."); return b && b !== a ? `${skDay(a)} – ${skDay(b)}` : a.length === 7 ? new Date(`${a}-15T12:00:00Z`).toLocaleDateString("sk-SK", { month: "long", year: "numeric", timeZone: "UTC" }) : skDay(a); };
+  const inWhen = (iso: string) => {
+    if (S.when.startsWith("y")) return iso.startsWith(S.when.slice(1));
+    if (DATE.test(S.when)) { const [a, b = a] = S.when.split(".."), d = iso.slice(0, a.length); return d >= a && d <= b; }
+    return now - Date.parse(iso) <= Number(S.when) * 864e5;
+  };
 
   let rows: Row[] = [], clubs: string[] = [], temy: [string, string][] = [], search: string[] = [], shown = 0, list: Row[] = [];
   const PAGE = 60;
@@ -84,15 +113,16 @@ const years = [...new Set(votes.map((v) => v.datetime.slice(0, 4)))].sort().reve
     }
     if (skip !== "kind" && S.kind) { if (S.kind === "close" ? !(r[6] !== -1 && margin(r) <= 5) : r[12] !== S.kind) return false; }
     if (skip !== "res" && S.res && String(r[6]) !== S.res) return false;
-    if (skip !== "when" && S.when) { if (S.when.startsWith("y") ? !r[1].startsWith(S.when.slice(1)) : now - Date.parse(r[1]) > Number(S.when) * 864e5) return false; }
+    if (skip !== "when" && S.when) { if (!inWhen(r[1])) return false; }
     if (S.topic && !("," + r[14] + ",").includes("," + S.topic + ",")) return false;
     if (S.session && String(r[5]) !== S.session) return false;
     if (S.club && S.pos) { const i1 = clubs.indexOf(S.club); if (i1 < 0 || r[13][i1] !== S.pos) return false; }
     if (S.club2 && S.pos2) { const i2 = clubs.indexOf(S.club2); if (i2 < 0 || r[13][i2] !== S.pos2) return false; }
+    if (S.mp && mpVotes && !(S.hl ? mpVotes.sets[S.hl]?.has(r[0]) : mpVotes.code.has(r[0]))) return false;
     return true;
   }
 
-  function chips(el: HTMLElement, opts: [string, string][], key: "kind" | "res" | "when" | "pos" | "pos2", counts?: Map<string, number>) {
+  function chips(el: HTMLElement, opts: [string, string][], key: "kind" | "res" | "when" | "pos" | "pos2" | "hl", counts?: Map<string, number>) {
     el.innerHTML = opts.map(([v, l]) => {
       const n = counts?.get(v);
       const cls = key === "res" ? (v === "1" ? " yes" : v === "0" ? " no" : "") : "";
@@ -120,7 +150,7 @@ const years = [...new Set(votes.map((v) => v.datetime.slice(0, 4)))].sort().reve
     const time = new Date(dt).toLocaleTimeString("sk-SK", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Bratislava" });
     return `<li><time datetime="${dt}">${time}</time><span class="t"><a href="/hlasovania/${id}/">${esc(head)}</a>${ctx ? `<small class="ctx">${tlac ? `<a href="/zakony/${tlac}/">${esc(ctx)}${/čítanie$/.test(ctx) ? `, tlač ${tlac}` : ""}</a>` : esc(ctx)}</small>` : ""}</span>
       <span class="bar" role="img" aria-label="Za ${Z}, proti ${P}, zdržal sa ${Q}, nehlasoval ${N}, neprítomný ${O}">${seg}</span>
-      <span class="res"><span class="pill ${passed === 1 ? "yes" : passed === 0 ? "no" : ""}">${passed === 1 ? "Schválené" : passed === 0 ? "Neschválené" : "Bez výsledku"}</span>${S.sort === "close" && passed !== -1 ? `<small class="mg">rozdiel ${margin(r) + 1}</small>` : ""}</span></li>`;
+      <span class="res"><span class="pill ${passed === 1 ? "yes" : passed === 0 ? "no" : ""}">${passed === 1 ? "Schválené" : passed === 0 ? "Neschválené" : "Bez výsledku"}</span>${S.sort === "close" && passed !== -1 ? `<small class="mg">rozdiel ${margin(r) + 1}</small>` : ""}${S.mp && mpVotes ? `<small class="mg">poslanec: ${HL.find((h) => h[0] === mpVotes!.code.get(r[0]))?.[1] ?? "–"}</small>` : ""}</span></li>`;
   }
 
   function render(reset = true) {
@@ -163,7 +193,8 @@ const years = [...new Set(votes.map((v) => v.datetime.slice(0, 4)))].sort().reve
     chips($("f-pos"), POS, "pos"); for (const b of $("f-pos").querySelectorAll("button")) (b as HTMLButtonElement).disabled = !S.club;
     ($("f-club2") as HTMLSelectElement).hidden = !(S.club && S.pos);
     chips($("f-pos2"), S.club2 ? POS : [], "pos2");
-    for (const id of ["f-topic", "f-session", "f-club", "f-club2", "sort"]) { const el = $(id) as HTMLSelectElement; const k = ({ "f-topic": "topic", "f-session": "session", "f-club": "club", "f-club2": "club2", sort: "sort" } as const)[id as "sort"]; el.value = S[k]; el.classList.toggle("on", !!S[k] && k !== "sort"); }
+    chips($("f-hl"), S.mp && mpVotes ? HL.filter(([v]) => !v || mpVotes!.sets[v]) : [], "hl", new Map(HL.map(([v]) => [v, v ? mpVotes?.sets[v]?.size ?? 0 : mpVotes?.code.size ?? 0])));
+    for (const id of ["f-topic", "f-session", "f-club", "f-club2", "f-mp", "sort"]) { const el = $(id) as HTMLSelectElement; const k = ({ "f-topic": "topic", "f-session": "session", "f-club": "club", "f-club2": "club2", "f-mp": "mp", sort: "sort" } as const)[id as "sort"]; el.value = S[k]; el.classList.toggle("on", !!S[k] && k !== "sort"); }
     ($("q") as HTMLInputElement).value !== S.q && (($("q") as HTMLInputElement).value = S.q);
     $("q-clear").hidden = !S.q;
     $("count").innerHTML = `${nf(list.length)} <small>${plural(list.length)}</small>`;
@@ -171,21 +202,26 @@ const years = [...new Set(votes.map((v) => v.datetime.slice(0, 4)))].sort().reve
     if (S.q) tags.push(["q", `„${S.q}“`]);
     if (S.kind) tags.push(["kind", KINDS.find((k) => k[0] === S.kind)![1]]);
     if (S.res) tags.push(["res", RES.find((k) => k[0] === S.res)![1]]);
-    if (S.when) tags.push(["when", WHEN.find((k) => k[0] === S.when)?.[1] ?? S.when]);
+    if (S.when) tags.push(["when", WHEN.find((k) => k[0] === S.when)?.[1] ?? whenLabel(S.when)]);
     if (S.topic) tags.push(["topic", temy.find((t) => t[0] === S.topic)?.[1] ?? S.topic]);
     if (S.session) tags.push(["session", `${S.session}. schôdza`]);
     if (S.club && S.pos) tags.push(["club", `${S.club} ${POS.find((p) => p[0] === S.pos)![1]}`]);
     if (S.club2 && S.pos2) tags.push(["club2", `${S.club2} ${POS.find((p) => p[0] === S.pos2)![1]}`]);
-    $("active").innerHTML = tags.map(([k, l]) => `<button type="button" class="fx-tag" data-k="${k}" aria-label="Zrušiť filter ${esc(l)}">${esc(l)}</button>`).join("") + (tags.length > 1 ? `<button type="button" class="fx-reset" id="reset">Zrušiť všetko</button>` : "");
+    if (S.mp) tags.push(["mp", `${mpNames.get(S.mp) ?? ""}${S.hl ? `: ${HL.find((h) => h[0] === S.hl)![1]}` : ""}`]);
+    $("active").innerHTML = tags.map(([k, l]) => `<button type="button" class="fx-tag" data-k="${k}" aria-label="Zrušiť filter ${esc(l)}">${esc(l)}</button>`).join("") + (tags.length > 1 ? `<button type="button" class="fx-reset" id="reset">Zrušiť všetko</button>` : "") + (S.mp ? `<a class="fx-prof" href="/poslanci/${esc(S.mp)}/">Profil poslanca</a>` : "");
     toUrl();
   }
 
-  const set = (k: keyof typeof S, v: string) => { S[k] = v; if (k === "club" && !v) { S.pos = ""; S.club2 = ""; S.pos2 = ""; } if (k === "club2" && !v) S.pos2 = ""; if (k === "pos" && !v) { S.club2 = ""; S.pos2 = ""; } render(); };
-  const onChip = (el: HTMLElement, k: "kind" | "res" | "when" | "pos" | "pos2", toggle = false) => el.addEventListener("click", (e) => {
+  const set = (k: keyof typeof S, v: string) => { S[k] = v; if (k === "club" && !v) { S.pos = ""; S.club2 = ""; S.pos2 = ""; } if (k === "club2" && !v) S.pos2 = ""; if (k === "mp" && !v) { S.hl = ""; mpVotes = null; } if (k === "pos" && !v) { S.club2 = ""; S.pos2 = ""; } render(); };
+  const onChip = (el: HTMLElement, k: "kind" | "res" | "when" | "pos" | "pos2" | "hl", toggle = false) => el.addEventListener("click", (e) => {
     const b = (e.target as HTMLElement).closest("button[data-v]") as HTMLButtonElement | null; if (!b || b.disabled) return;
     set(k, toggle && S[k] === b.dataset.v ? "" : b.dataset.v!);
   });
-  onChip($("f-kind"), "kind"); onChip($("f-res"), "res"); onChip($("f-when"), "when"); onChip($("f-pos"), "pos", true); onChip($("f-pos2"), "pos2", true);
+  onChip($("f-kind"), "kind"); onChip($("f-res"), "res"); onChip($("f-when"), "when"); onChip($("f-pos"), "pos", true); onChip($("f-pos2"), "pos2", true); onChip($("f-hl"), "hl");
+  $("f-mp").addEventListener("change", async (e) => {
+    const v = (e.target as HTMLSelectElement).value; if (!v) return set("mp", "");
+    S.mp = v; try { await loadMp(v); } catch { S.mp = ""; S.hl = ""; } render();
+  });
   $("f-session").addEventListener("change", (e) => set("session", (e.target as HTMLSelectElement).value));
   $("f-topic").addEventListener("change", (e) => set("topic", (e.target as HTMLSelectElement).value));
   $("f-club").addEventListener("change", (e) => { const v = (e.target as HTMLSelectElement).value; S.club = v; if (v && !S.pos) S.pos = "Z"; set("club", v); });
@@ -196,7 +232,7 @@ const years = [...new Set(votes.map((v) => v.datetime.slice(0, 4)))].sort().reve
   $("q-clear").addEventListener("click", () => { set("q", ""); ($("q") as HTMLInputElement).focus(); });
   $("active").addEventListener("click", (e) => {
     const b = e.target as HTMLElement;
-    if (b.id === "reset") { Object.assign(S, { q: "", kind: "", res: "", when: "", topic: "", session: "", club: "", pos: "", club2: "", pos2: "" }); render(); return; }
+    if (b.id === "reset") { Object.assign(S, { q: "", kind: "", res: "", when: "", topic: "", session: "", club: "", pos: "", club2: "", pos2: "", mp: "", hl: "" }); mpVotes = null; render(); return; }
     const k = b.dataset.k as keyof typeof S | undefined; if (k) set(k, "");
   });
   $("more").addEventListener("click", () => render(false));
@@ -208,11 +244,15 @@ const years = [...new Set(votes.map((v) => v.datetime.slice(0, 4)))].sort().reve
   new IntersectionObserver((es) => { if (es[0].isIntersecting && !$("more").hidden && shown > 0 && shown < 600) render(false); }, { rootMargin: "600px" }).observe($("more"));
 
   fromUrl();
-  fetch("/hlasovania/data.json").then((r) => r.json()).then((d: { clubs: string[]; temy: [string, string][]; rows: Row[] }) => {
+  if (S.when && !DATE.test(S.when) && !WHEN.some((w) => w[0] === S.when)) S.when = "";
+  fetch("/hlasovania/data.json").then((r) => r.json()).then(async (d: { clubs: string[]; temy: [string, string][]; mps?: [string, string][]; rows: Row[] }) => {
     rows = d.rows; clubs = d.clubs; temy = d.temy ?? [];
     $("f-topic").insertAdjacentHTML("beforeend", temy.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("")); search = rows.map((r) => words(`${r[2]} ${r[3]} ${r[4] ? `tlac ${r[4]}` : ""}`));
     const opts = clubs.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
     $("f-club").insertAdjacentHTML("beforeend", opts); $("f-club2").insertAdjacentHTML("beforeend", opts);
+    mpNames = new Map(d.mps ?? []);
+    $("f-mp").insertAdjacentHTML("beforeend", (d.mps ?? []).map(([id, n]) => `<option value="${esc(id)}">${esc(n)}</option>`).join(""));
+    if (S.mp) try { await loadMp(S.mp); } catch { S.mp = ""; S.hl = ""; }
     render();
   });
 </script>

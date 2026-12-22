@@ -25,14 +25,14 @@ export function buildFacts(): Fact[] {
 
   add({ k: "Hlasovania", big: num(total), t: `Toľkokrát už poslanci v tomto volebnom období hlasovali.`, href: "/hlasovania/" });
   const passed = votes.filter((v) => v.passed).length;
-  add({ k: "Výsledky", big: pct(passed / total), t: `hlasovaní skončilo schválením. Neschválených bolo ${num(votes.filter((v) => v.passed === false).length)}.`, href: "/hlasovania/" });
+  add({ k: "Výsledky", big: pct(passed / total), t: `hlasovaní skončilo schválením. Neschválených bolo ${num(votes.filter((v) => v.passed === false).length)}.`, href: "/hlasovania/?res=1" });
 
   // attendance
   const att = by(regular, (m) => mpStats(m.id).attendance ?? 0);
   if (att.length) { const m = att[0]; add({ k: "Dochádzka", big: pct1(mpStats(m.id).attendance!), t: `Najvyššiu účasť na hlasovaniach má ${first(m.name)} (${m.club}).`, href: mpHref(m.id), mps: [m.id] });
     const w = att[att.length - 1]; add({ k: "Dochádzka", big: pct(mpStats(w.id).attendance!), t: `Najnižšiu účasť na hlasovaniach má ${w.name} (${w.club}).`, href: mpHref(w.id), mps: [w.id] }); }
   const avgAtt = regular.reduce((s, m) => s + (mpStats(m.id).attendance ?? 0), 0) / (regular.length || 1);
-  add({ k: "Dochádzka", big: pct(avgAtt), t: `je priemerná účasť poslancov na hlasovaniach v tomto volebnom období.`, href: "/statistiky/" });
+  add({ k: "Dochádzka", big: pct(avgAtt), t: `je priemerná účasť poslancov na hlasovaniach v tomto volebnom období.`, href: "/statistiky/#rebricky-att" });
 
   // loyalty to the club
   const loy = by(regular.filter((m) => m.club !== NEZ && mpStats(m.id).loyalty !== null), (m) => -(mpStats(m.id).loyalty ?? 1));
@@ -83,11 +83,11 @@ export function buildFacts(): Fact[] {
 
   // debate
   const talkers = by(mps, (m) => mpTalk(m.id).seconds);
-  if (talkers[0] && mpTalk(talkers[0].id).seconds) add({ k: "Rozprava", big: fmtDur(mpTalk(talkers[0].id).seconds), t: `rečnil${a(talkers[0].name)} v pléne ${talkers[0].name}. Nikto iný nehovoril dlhšie.`, href: mpHref(talkers[0].id), mps: [talkers[0].id] });
+  if (talkers[0] && mpTalk(talkers[0].id).seconds) add({ k: "Rozprava", big: fmtDur(mpTalk(talkers[0].id).seconds), t: `rečnil${a(talkers[0].name)} v pléne ${talkers[0].name}. Nikto iný nehovoril dlhšie.`, href: `${mpHref(talkers[0].id)}vystupenia/`, mps: [talkers[0].id] });
   const fact = by(mps, (m) => mpTalk(m.id).factual)[0];
-  if (fact && mpTalk(fact.id).factual) add({ k: "Faktické poznámky", big: num(mpTalk(fact.id).factual), t: `faktických poznámok ${fem(fact.name) ? "predniesla" : "predniesol"} ${fact.name}, najviac zo všetkých.`, href: mpHref(fact.id), mps: [fact.id] });
+  if (fact && mpTalk(fact.id).factual) add({ k: "Faktické poznámky", big: num(mpTalk(fact.id).factual), t: `faktických poznámok ${fem(fact.name) ? "predniesla" : "predniesol"} ${fact.name}, najviac zo všetkých.`, href: `${mpHref(fact.id)}vystupenia/`, mps: [fact.id] });
   const allSec = mps.reduce((s, m) => s + mpTalk(m.id).seconds, 0);
-  add(allSec > 3600 && { k: "Rozprava", big: `${num(Math.round(allSec / 3600))} h`, t: `trvali v súčte všetky vystúpenia súčasných poslancov v pléne.`, href: "/statistiky/" });
+  add(allSec > 3600 && { k: "Rozprava", big: `${num(Math.round(allSec / 3600))} h`, t: `trvali v súčte všetky vystúpenia súčasných poslancov v pléne.`, href: "/statistiky/#rebricky-talk" });
   const silent = mps.filter((m) => mpStats(m.id).total >= total / 3 && mpTalk(m.id).count === 0);
   add(silent.length > 0 && { k: "Mlčiaci", big: num(silent.length), t: `${plural(silent.length, "poslanec ešte v pléne nevystúpil", "poslanci ešte v pléne nevystúpili", "poslancov ešte v pléne nevystúpilo")} ani raz.`, href: "/poslanci/", mps: silent.map((m) => m.id) });
 

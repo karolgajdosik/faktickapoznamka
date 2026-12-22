@@ -1,12 +1,14 @@
 ---
 // Government meetings (rokovania.gov.sk): programme, materials and resolutions, linked to Slov-Lex and to NR SR prints.
+import Tile from "../components/Tile.astro";
+import Ukaz from "../components/Ukaz.astro";
 import Base from "../layouts/Base.astro";
 import { shortTitle, plural } from "../lib/data";
 import { govMeetings, govAt, fmtDate } from "../lib/gov";
 
 const today = new Date().toISOString().slice(0, 10);
 const upcoming = govMeetings.filter((m) => (m.date ?? "") >= today).reverse();
-const past = govMeetings.filter((m) => (m.date ?? "") < today).slice(0, 40);
+const past = govMeetings.filter((m) => (m.date ?? "") < today);
 const laws = govMeetings.flatMap((m) => m.items.filter((i) => /zákon/i.test(i.title) && !i.informative).map((i) => ({ m, i })));
 const reachedNrsr = laws.filter((x) => x.i.law).length;
 const who = (s: string | null) => (s ? s.replace(/^(\p{Ll})/u, (x) => x.toUpperCase()) : "");
@@ -17,14 +19,15 @@ const who = (s: string | null) => (s ? s.replace(/^(\p{Ll})/u, (x) => x.toUpperC
 
   {govMeetings.length === 0 ? <p class="empty">Údaje z portálu vlády sa práve načítavajú.</p> : (<>
   <dl class="tiles" style="margin-top:1.25rem">
-    <div class="tile accent"><dt>Najbližšia schôdza</dt><dd>{upcoming[0] ? fmtDate(upcoming[0].date) : "–"}</dd></div>
-    <div class="tile"><dt>Schôdze v prehľade</dt><dd>{govMeetings.length}</dd></div>
-    <div class="tile"><dt>Návrhy zákonov</dt><dd>{laws.length}</dd></div>
-    <div class="tile"><dt>Z nich už v NR SR</dt><dd>{reachedNrsr}</dd></div>
+    <Tile label="Najbližšia schôdza" href={upcoming.length > 0 && "#pripravovane"} accent>{upcoming[0] ? fmtDate(upcoming[0].date) : "–"}</Tile>
+    <Tile label="Schôdze v prehľade" href="#posledne">{govMeetings.length}</Tile>
+    <Tile label="Návrhy zákonov" href={laws.length > 0 && "?ukaz=zakony"}>{laws.length}</Tile>
+    <Tile label="Z nich už v NR SR" href={reachedNrsr > 0 && "?ukaz=nrsr"}>{reachedNrsr}</Tile>
   </dl>
 
-  {[{ title: "Pripravované schôdze", list: upcoming }, { title: "Posledné schôdze", list: past }].filter((g) => g.list.length).map((g) => (
-    <section class="gv-sec">
+  <Ukaz labels={{ zakony: "Návrhy zákonov", nrsr: "Návrhy zákonov, ktoré sú už v NR SR" }} />
+  {[{ id: "pripravovane", title: "Pripravované schôdze", list: upcoming }, { id: "posledne", title: "Posledné schôdze", list: past }].filter((g) => g.list.length).map((g) => (
+    <section class="gv-sec" id={g.id}>
       <h2>{g.title}</h2>
       {g.list.map((m) => (
         <details class="gv-meet" open={g.list === upcoming || m === past[0]}>
@@ -32,7 +35,7 @@ const who = (s: string | null) => (s ? s.replace(/^(\p{Ll})/u, (x) => x.toUpperC
             <small>{m.items.length} {plural(m.items.length, "bod", "body", "bodov")}{m.resolutions.length > 0 && `, ${m.resolutions.length} ${plural(m.resolutions.length, "uznesenie", "uznesenia", "uznesení")}`}{m.state && ` · ${m.state}`}</small></summary>
           <ol class="gv-items">
             {m.items.map((i) => (
-              <li class:list={{ info: i.informative, law: /zákon/i.test(i.title) }}>
+              <li data-ukaz={/zákon/i.test(i.title) && !i.informative ? `zakony${i.law ? " nrsr" : ""}` : "bod"} class:list={{ info: i.informative, law: /zákon/i.test(i.title) }}>
                 <span class="gv-n">{i.n}</span>
                 <div>
                   <a href={i.url} rel="noopener">{shortTitle(i.title, 240)}</a>

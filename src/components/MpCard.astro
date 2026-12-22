@@ -1,5 +1,6 @@
 ---
 // Server-rendered MP card (profile page). The Sála modal renders the same structure client-side.
+import Tile from "./Tile.astro";
 import Ava from "./Ava.astro";
 import SpeechList from "./SpeechList.astro";
 import FollowButton from "./FollowButton.astro";
@@ -12,6 +13,7 @@ const a = age(m.born);
 const rebels = s.rebels.slice(-12).reverse().map((id) => voteById.get(id)!).filter(Boolean);
 const months = s.monthly.slice(-24);
 const t = mpTalk(m.id);
+const votesOf = (hl: string) => `/hlasovania/?mp=${m.id}&hl=${hl}`, talks = `/poslanci/${m.id}/vystupenia/`;
 ---
 <article class="panel" style={`--club:${clubColor(m.club)};overflow:hidden`}>
   <header class="card-head">
@@ -33,26 +35,27 @@ const t = mpTalk(m.id);
   </header>
   <div class="card-body">
     <dl class="tiles">
-      <div class="tile accent"><dt>Účasť na hlasovaniach</dt><dd>{pct(s.attendance)}</dd></div>
-      <div class="tile"><dt>Poradie podľa účasti</dt><dd>{s.rankAttendance || "–"}<small>z {mps.length}</small></dd></div>
-      <div class="tile"><dt>Súlad s klubom</dt><dd>{pct(s.loyalty)}</dd></div>
-      <div class="tile"><dt>Hlasovaní proti klubu</dt><dd>{s.rebels.length}</dd></div>
-      <div class="tile accent"><dt>Čas pri rečníckom pulte</dt><dd>{fmtDur(t.seconds)}</dd></div>
-      <div class="tile"><dt>Vystúpení</dt><dd>{t.count}<small>{t.factual} faktických</small></dd></div>
-      <div class="tile"><dt>Slov v prepisoch</dt><dd>{t.words.toLocaleString("sk-SK")}</dd></div>
-      <div class="tile"><dt>Poradie podľa času</dt><dd>{t.rank || "–"}<small>z {talk.size}</small></dd></div>
+      <Tile label="Účasť na hlasovaniach" href={s.total > s.present && votesOf("0")} accent>{pct(s.attendance)}</Tile>
+      <Tile label="Poradie podľa účasti" href={s.rankAttendance > 0 && "/statistiky/#rebricky-att"}>{s.rankAttendance || "–"}<small>z {mps.length}</small></Tile>
+      <Tile label="Súlad s klubom" href={s.loyalty !== null && "#vyvoj"}>{pct(s.loyalty)}</Tile>
+      <Tile label="Hlasovaní proti klubu" href={s.rebels.length > 0 && votesOf("R")}>{s.rebels.length}</Tile>
+      <Tile label="Čas pri rečníckom pulte" href={t.count > 0 && talks} accent>{fmtDur(t.seconds)}</Tile>
+      <Tile label="Vystúpení" href={t.count > 0 && talks}>{t.count}<small>{t.factual} faktických</small></Tile>
+      <Tile label="Slov v prepisoch" href={t.words > 0 && talks}>{t.words.toLocaleString("sk-SK")}</Tile>
+      <Tile label="Poradie podľa času" href={t.rank > 0 && "/statistiky/#rebricky-talk"}>{t.rank || "–"}<small>z {talk.size}</small></Tile>
     </dl>
     {t.recent.length > 0 && (
       <section>
         <h3>Posledné vystúpenia</h3>
         <SpeechList items={t.recent.slice().reverse()} showDate showSpeaker={false} />
+        <p><a class="more" href={talks}>Všetkých {t.count} vystúpení</a></p>
       </section>
     )}
     {months.length > 1 && (
       <section>
         <h3>Účasť podľa mesiacov</h3>
-        <div class="months" role="img" aria-label="Účasť na hlasovaniach podľa mesiacov">
-          {months.map((mo) => { const r = mo.total ? mo.present / mo.total : 0; return <span class:list={{ low: r < .6 }} style={`height:${Math.max(3, r * 100)}%`} title={`${mo.month}: ${Math.round(r * 100)} % (${mo.present}/${mo.total})`} />; })}
+        <div class="months" role="group" aria-label="Účasť na hlasovaniach podľa mesiacov">
+          {months.map((mo) => { const r = mo.total ? mo.present / mo.total : 0; return <a href={`/hlasovania/?mp=${m.id}&when=${mo.month}`} aria-label={`${mo.month}: účasť ${Math.round(r * 100)} %`} class:list={{ low: r < .6 }} style={`height:${Math.max(3, r * 100)}%`} title={`${mo.month}: ${Math.round(r * 100)} % (${mo.present}/${mo.total})`} />; })}
         </div>
         <div class="months-axis"><span>{months[0].month}</span><span>{months[months.length - 1].month}</span></div>
       </section>
@@ -70,6 +73,7 @@ const t = mpTalk(m.id);
           ))}
         </ul>
       ) : <p class="empty">{m.club === "Nezaradení" ? "Nezaradený poslanec, súlad s klubom sa nepočíta." : "Zatiaľ vždy hlasoval(a) s väčšinou svojho klubu."}</p>}
+      {s.rebels.length > rebels.length && <p><a class="more" href={votesOf("R")}>Všetkých {s.rebels.length} hlasovaní</a></p>}
     </section>
   </div>
 </article>
