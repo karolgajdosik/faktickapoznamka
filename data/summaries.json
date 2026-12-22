@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-21": 60
+"2026-12-22": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2452,5 +2452,53 @@
 "20261117101318-jurik-beata": {
 "s": "Rečníčka tvrdí, že koaliční poslanci by mali hlasovať za návrh zákona, ktorý môže pomôcť ľuďom na Slovensku. Navrhuje, aby sa poslanci riadili svojim vedomím a svedomím, a nie straníckymi záujmami, a kritizuje argumenty, ktoré sa používajú proti návrhu zákona, ako napríklad tvrdenie, že by to spôsobovalo výpadok vo verejných financiách. Pýta sa, prečo by sa mali peniaze dať štátu, ktorý ich potom nevráti starým ľuďom, a tvrdí, že je lepšie, aby sa peniaze dali priamo starým rodičom, ktorí ich potrebujú.",
 "at": "2026-12-21"
+},
+"20261117100748-mesterova-zuzana": {
+"s": "Rečníčka tvrdí, že členovia ľavicovej koalície už môžu hlasovať za dobré návrhy opozície, pretože koaličná zmluva už nie je prekážkou. Navrhuje, aby kolegovia hlasovali za návrh, ktorý pomôže dôchodcom a dôchodkyniam, a kritizuje ich, že s takýmto návrhom neprišli sami. Pýta sa, prečo vôbec ešte nevyšli s takýmto návrhom za posledných 16 rokov.",
+"at": "2026-12-22"
+},
+"20261117100448-hanuliakova-jana": {
+"s": "Rečníčka tvrdí, že jeden hlas by stačil na prijatie návrhu, ktorý by pomohol dôchodcom. Navrhuje, aby kolegovia z koalície podporili tento návrh a kritizuje ich za zanedbanie tejto témy počas 20 rokov.",
+"at": "2026-12-22"
+},
+"20261117095712-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že návrh zákona, ktorý rozširuje okruh ľudí, ktorí môžu od ľudí, ktorí pracujú, dostávať 2 % z ich daní, je jednoduchý a by pomohol ľuďom na dôchodku. Navrhuje, aby sa tento návrh podporil, a pýta sa, aké môžu byť dôvody pre jeho nepodporovanie. Kritizuje tiež absenciu reakcií z radov koalície na tento návrh.",
+"at": "2026-12-22"
+},
+"20261117095329-jurik-beata": {
+"s": "Rečníčka tvrdí, že návrh zákona umožňuje vnúčatám pomôcť svojim starým rodičom, ktorí môžu byť v zlej socioekonomickej situácii. Navrhuje, aby sa umožnilo vnúčatám prispievať na pomoc svojim starým rodičom, kritizuje výhovorky, ktoré sa môžu objaviť proti tomuto návrhu.",
+"at": "2026-12-22"
+},
+"20261117094621-luscikova-darina": {
+"s": "Rečníčka tvrdí, že život na Slovensku je čoraz drahší, čo najviac pociťujú seniori, a kritizuje vládu, ktorá zmrazila 13. dôchodky, ale zvýšila odmeny členom vlády. Navrhuje, aby ľudia mohli poukázať 2 % zo svojich daní aj starým rodičom, čo by bola adresná pomoc seniorom. Pýta sa, kde je solidarita vlády s dôchodcami, keď im zmrazila 13. dôchodky, ale sama si zvýšila odmeny.",
+"at": "2026-12-22"
+},
+"20261117094408-jurik-beata": {
+"s": "Rečníčka tvrdí, že nevidí žiadny dôvod na neschválenie návrhu zákona, ktorého cieľom je pomôcť starším ľuďom v ťažšej socioekonomickej situácii. Navrhuje, aby sa umožnilo ľuďom voľne rozhodnúť, komu budú darovať 2 % z dane, či už starým rodičom alebo iným osobám. Kritizuje vymýšľanie argumentov proti návrhu a pýta sa, prečo by sa mal návrh odmietnuť, keď môže pomôcť bez dodatočných nákladov pre štátnu kasu.",
+"at": "2026-12-22"
+},
+"20261117093744-jurik-beata": {
+"s": "Rečníčka tvrdí, že cieľom návrhu zákona je umožniť vnúčatám, ktoré sú pracujúce a odvádzajú dane, aby mohli svoje 2 % z dane venovať starým rodičom. Navrhuje, aby tieto 2 % mohli byť venované alternatívne starým rodičom, ak vnúčatá nemôžu alebo nechcú dať túto sumu svojim rodičom. Kritizuje súčasnú situáciu, keď 2 % z dane prepadajú štátu, ak vnúčatá nemôžu dať túto sumu svojim rodičom, a pýta sa, či by nebolo lepšie, keby mohli túto sumu venovať starým rodičom.",
+"at": "2026-12-22"
+},
+"20261117093141-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že SMER je strana bez rešpektu k ženám a kritizuje jej predstaviteľov za ich verejné prezentácie a kontakty s osobami obviňovanými zo znásilnení a iných trestných činov. Navrhuje, aby sa začalo hovoriť o skutočnom postoji tejto strany k ženám a deťom, ktorý považuje za mizogýnny a dešpektujúci.",
+"at": "2026-12-22"
+},
+"20261117092242-jurik-beata": {
+"s": "Rečníčka kritizuje koalíciu za zrušenie Dňa boja za slobodu a demokraciu ako sviatku pracovného pokoja a pýta sa, kde sú poslanci a poslankyne koalície. Navrhuje, aby sa všetci poslanci, ženy aj muži, venovali téme práv žien a tvrdí, že niektorí poslanci koalície hlasovali za veci, ktoré sú v rozpore s právdami žien.",
+"at": "2026-12-22"
+},
+"20261117091328-stevulova-zuzana": {
+"s": "Rečníčka kritizuje koalíciu, že sa nezaujíma o ochranu žien a detí pred násilím, a to napriek tomu, že tvrdí, že im chce pomáhať. Navrhuje, aby sa poslanci zo strany SMER dištancovali od svojich kolegov, ktorí sú obvinení z obchodovania s ľuďmi. Pýta sa, či strana SMER naozaj chce pomáhať obetiam domáceho násilia, keď jej členovia hlasovali proti uzneseniu o vrátení ukrajinských detí domov.",
+"at": "2026-12-22"
+},
+"20261117091054-procko-jozef": {
+"s": "Rečník tvrdí, že násilie na ženách je pre tie ženy nesloboda a kritizuje europoslancov Smeru, ktorí hlasovali proti návrhu. Navrhuje, aby sa ľudia zúčastnili manifestácií a mítingov na podporu a oslavu dňa, kedy bola získaná sloboda.",
+"at": "2026-12-22"
+},
+"20261117090342-procko-jozef": {
+"s": "Rečník tvrdí, že Slovensko neposkytuje dostatočnú ochranu ženám, ktoré sú v domácnosti týrané. Navrhuje, aby sa zákon, ktorý sa týka pomoci týmto ženám, podporil, pretože je to veľmi dobrý zákon. Kritizuje vládnú koalíciu, že nemá o túto problematiku záujem.",
+"at": "2026-12-22"
 }
 }
