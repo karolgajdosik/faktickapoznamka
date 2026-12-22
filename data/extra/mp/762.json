@@ -363,6 +363,11 @@
  "interpellations": [],
  "trips": [
   {
+   "from": "2026-12-16",
+   "to": "2026-12-18",
+   "desc": "Nikózia - Predseda NR SR Richard Raši a poslanci NR SR Igor Janckulík, Peter Kalivoda, Marián Saloň a Dušan Tittel sa zúčastnia na oficiálnej návšteve predsedu NR SR v Cyperskej republike."
+  },
+  {
    "from": "2026-06-28",
    "to": "2026-06-29",
    "desc": "Istanbul - Predseda NR SR Richard Raši a poslanci NR SR Róbert Puci a Marián Saloň sa zúčastnia Parlamentného summitu NATO v Turecku."
@@ -415,5 +420,5 @@
   ],
   "userId": "SaloMari"
  },
- "at": "2026-12-15T06:55:38+00:00"
+ "at": "2026-12-22T07:35:25+00:00"
 }

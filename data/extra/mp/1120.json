@@ -90,6 +90,14 @@
     "2026-10-16"
    ],
    "reason": "iný dôvod (Pracovné povinnosti v regiónoch)"
+  },
+  {
+   "from": "2026-12-11",
+   "to": "2026-12-11",
+   "days": [
+    "2026-12-11"
+   ],
+   "reason": "iný dôvod (Zdravotné dôvody)"
   }
  ],
  "bills": [
@@ -765,5 +773,5 @@
   "obligations": [],
   "userId": "Michal.Sabo"
  },
- "at": "2026-12-15T06:52:58+00:00"
+ "at": "2026-12-22T07:33:52+00:00"
 }
