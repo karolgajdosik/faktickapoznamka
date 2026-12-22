@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-22": 22
+"2026-12-22": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2499,6 +2499,54 @@
 },
 "20261117090342-procko-jozef": {
 "s": "Rečník tvrdí, že Slovensko neposkytuje dostatočnú ochranu ženám, ktoré sú v domácnosti týrané. Navrhuje, aby sa zákon, ktorý sa týka pomoci týmto ženám, podporil, pretože je to veľmi dobrý zákon. Kritizuje vládnú koalíciu, že nemá o túto problematiku záujem.",
+"at": "2026-12-22"
+},
+"20261111185505-procko-jozef": {
+"s": "Rečník kritizuje poslancov, ktorí nehlasovali za zákon, ktorý by mal chrániť ženy a deti pred násilím. Navrhuje, aby sa poslanci zamysleli nad tým, prečo nehlasovali za tento zákon, a pýta sa, či je to preto, že sa boja svojich kolegov alebo strachu z negatívnych následkov. Tvrdí, že niektorí poslanci sa správanie ako farizeji, keď sa tvária ako čestní ľudia, ale v skutočnosti sa správanie nepriestrele.",
+"at": "2026-12-22"
+},
+"20261111185054-kosova-ingrid": {
+"s": "Rečníčka tvrdí, že v SMER-e je ťažké presadiť agendu násilia páchaného na ženách. Navrhuje, aby sa dievčatá zo Smeru stali progresívnejšími a nebojovali za tradičné hodnoty, ktoré sú kontraproduktívne voči ich vlastným záujmom. Pýta sa, či by ženy dosiahli svoje práva, keby sa stotožnili s tradičným submisívnym postavením.",
+"at": "2026-12-22"
+},
+"20261111184734-procko-jozef": {
+"s": "Rečník kritizuje koalíciu, že hlasuje za veci bez vlastného vedomia a svedomia. Navrhuje, aby sa poslanci zamerali na pomoc ľuďom, ktorí ju skutočne potrebujú, a nie iba na ochranu osobných záujmov. Tvrdí, že v parlamente sa často stretávajú s ľuďmi, ktorí sa pasujú do role ochrancov tradičných hodnôt, ale v skutočnosti kolobežkujú s predstaviteľmi nelegálnych aktivít.",
+"at": "2026-12-22"
+},
+"20261111183811-vanco-branislav": {
+"s": "Rečník tvrdí, že schválenie návrhu zákona je dôležitým krokom pre ochranu žien a obetí sexuálneho násilia. Navrhuje, aby sa všetci poslanci zhodli na tom, že prioritou je dôvera v spoločnosti, najmä medzi mužmi a ženami. Kritizuje tie, ktorí sa stretávajú s bratmi Tejtovcami, obvinenými z násilného týrania a obchodovania s ľuďmi, a pýta sa, čo sa od toho očakávali.",
+"at": "2026-12-22"
+},
+"20261111183334-jurik-beata": {
+"s": "Rečníčka tvrdí, že systém ochrany obetí domáceho násilia nefunguje a kritizuje rozhodnutia súdu, ktoré môžu poškodiť ženy a deti. Navrhuje, aby sa nastaviť systém tak, aby ženy mohli odísť z násilných vzťahov a zachrániť si život.",
+"at": "2026-12-22"
+},
+"20261111183131-kosova-ingrid": {
+"s": "Rečníčka tvrdí, že ženy v násilných vzťahoch sú často zviazané ekonomickým násilím a stratégia prežitia je pre ne veľkým problémom. Navrhuje, aby sa pomáhalo týmto ženám nielen pri budovaní bezpečných domov, ale aj v tom, ako môžu odísť z týchto vzťahov. Kritizuje, že polícia často nevykážu násilníka z domu a bagatelizuje násilie.",
+"at": "2026-12-22"
+},
+"20261111182025-procko-jozef": {
+"s": "Rečník tvrdí, že zákon, ktorý prinášajú jeho kolegovia z opozície, je dobrý, ale presvedčený je, že ho žiadna koaličná poslankyňa nepodporí. Kritizuje intrígy a ohováranie, ktoré sa vyskytujú v politike, a navrhuje, aby sa všetci spravovali rovnako a rešpektovali sa navzájom. Pýta sa, ako štát chráni ženy a ako rieši problém násilia na ženách.",
+"at": "2026-12-22"
+},
+"20261111180417-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že je potrebné upraviť skutkovú podstatu trestného činu, ktorý má postihovať šírenie nepravdivých informácií, ktoré môžu viesť k ohrozeniu života, zdravia alebo bezpečnosti. Navrhuje zrušiť premlčaciu dobu pri trestných činoch, ako je znásilnenie, a kritizuje skrátenie premlčacej doby pri sexuálnych násilných trestných činoch, ktoré bolo schválené v minulosti. Pýta sa, prečo nie je možné presadiť zmenu definície znásilnenia, ktorá by bola širšia a zahŕňala aj mužské obete.",
+"at": "2026-12-22"
+},
+"20261111180200-kosova-ingrid": {
+"s": "Rečníčka tvrdí, že násilie páchané na ženách by malo byť jednoznačne odsúdené a páchateľov by malo byť potrebné potrestať. Navrhuje, aby sa viac investovalo do prevencie a kritizuje fakt, že sa do tejto témy nechce veľmi zapojiť mužská časť spoločnosti.",
+"at": "2026-12-22"
+},
+"20261111175954-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že vláda zvýšila finančné príspevky na bezpečné ženské domovy a intervenčné centrá. Navrhuje, aby sa ľudia upovedomovali o možnostiach pomoci v krízových strediskách, kritizuje tiež prípady sexuálneho zneužívania a násilia.",
+"at": "2026-12-22"
+},
+"20261111175611-gregorova-greta": {
+"s": "Rečníčka tvrdí, že obeť znásilnenia by mala dostať šancu na posúdenie dôkazov, aj keď ubehlo viac rokov. Navrhuje, aby sa premlčanie pri znásilnení nepoužívalo ako dôvod na zastavenie stíhania, pretože nové dôkazy môžu vzniknúť aj po rokoch. Kritizuje skrátenie premlčania pri znásilnení na polovicu, ktoré navrhol Tibor Gašpar.",
+"at": "2026-12-22"
+},
+"20261111173133-kosova-ingrid": {
+"s": "Rečníčka tvrdí, že Progresívne Slovensko predkladá zákon, ktorý má zastaviť tyranie za zatvorenými dverami a na internete. Navrhuje, aby sa zmenila situácia na Slovensku, kde často štát nedokáže pomôcť obeťiam násilia včas. Kritizuje spoločnosť za laxnosť a ľahostajnosť voči fenoménu mizogýnie, ktorý môže viesť k diskriminácii a násiliu. Pýta sa, ako bude vyzerať spoločnosť o 20 či 30 rokov, ak sa nezačne robiť s touto témou.",
 "at": "2026-12-22"
 }
 }
