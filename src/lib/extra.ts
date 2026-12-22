@@ -13,7 +13,7 @@ export interface Declaration {
   employment: string | null; business: string | null; roles: string[]; realEstateCount: number; realEstateKinds: Record<string, number>;
   movablesCount: number; movables: string[]; rights: string[]; obligations: string[]; userId: string;
 }
-export interface MpExtra { id: string; excuses: Excuse[]; bills: Bill[]; amendments: Amendment[]; interpellations: Interpellation[]; trips: Trip[]; offices: string[]; declaration: Declaration | null; at: string }
+export interface MpExtra { id: string; excuses: Excuse[]; bills: Bill[]; amendments: Amendment[]; interpellations: Interpellation[]; trips: Trip[]; offices: string[]; declaration: Declaration | null; at: string; ok?: boolean }
 export interface Committee { id: number; name: string; members: { mpId: string; role: string }[] }
 export interface Change { date: string; mp: string; mpId: string | null; status: string | null; reason: string }
 export interface LawProcess { state: string; stateNote: string | null; delivered: string | null; submitter: string | null; gestor: string | null;
@@ -35,6 +35,8 @@ const harmScraped = file<Harm>("harmonogram", { terms: [] });
 /** Planned plenary terms: scraped from nrsr.sk when it answers, otherwise the hand-typed data/harmonogram.json. */
 export const harmonogram: Harm = harmScraped.terms.length ? harmScraped : harmManual;
 export const topics = file<Record<string, string[]>>("topics", {});
+/** False when nothing has been loaded for the MP yet: then zeros would be wrong, not "no bills". */
+export const hasActivity = (id: string) => { const e = mpExtra.get(id); return !!e && (!!e.ok || [e.excuses, e.bills, e.amendments, e.interpellations, e.trips, e.offices].some((x) => x.length > 0) || !!e.declaration); };
 export const hasExtra = mpExtra.size > 0;
 
 export const committeesOf = (id: string) => committees.flatMap((c) => c.members.filter((x) => x.mpId === id).map((x) => ({ ...c, role: x.role, label: x.label })));
@@ -45,7 +47,7 @@ const day = (iso: string) => new Date(iso).toLocaleDateString("sv-SE", { timeZon
 export interface Absence { absent: number; excused: number; unexcused: number; excusedDays: number }
 export const absence = new Map<string, Absence>();
 for (const m of mps) {
-  const ex = mpExtra.get(m.id); if (!ex) continue;
+  const ex = mpExtra.get(m.id); if (!ex || !hasActivity(m.id)) continue;
   const days = new Set(ex.excuses.flatMap((e) => e.days));
   const a: Absence = { absent: 0, excused: 0, unexcused: 0, excusedDays: days.size };
   for (const v of votes) if (v.votes[m.id] === "0") { a.absent++; if (days.has(day(v.datetime))) a.excused++; else a.unexcused++; }

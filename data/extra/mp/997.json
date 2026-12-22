@@ -604,7 +604,40 @@
  ],
  "interpellations": [],
  "trips": [],
- "offices": [],
- "declaration": null,
- "at": "2026-12-18T11:34:30+00:00"
+ "offices": [
+  "Cirkevný zbor ECAV na Slovensku Liptovský Mikuláš, ulica Jura Janošku č. 5, 031 01 Liptovský Mikuláš"
+ ],
+ "declaration": {
+  "year": 2025,
+  "filed": "k 30. aprílu",
+  "function": "poslanec Národnej rady Slovenskej republiky",
+  "incomePublic": 54900,
+  "incomeOther": 7558,
+  "employment": "nevykonávam",
+  "business": "nevykonávam",
+  "roles": [
+   "POSLANEC (ŽILINSKÝ SAMOSPRÁVNY KRAJ)"
+  ],
+  "realEstateCount": 3,
+  "realEstateKinds": {
+   "Rekreačná chata": 1,
+   "Hospodárska budova": 1,
+   "Zastavané plochy a nádvoria 2x": 1
+  },
+  "movablesCount": 1,
+  "movables": [
+   "Osobný automobil"
+  ],
+  "rights": [
+   "Akcie",
+   "Podielové listy a dlhopisy",
+   "Peniaze na účte a hotovosť",
+   "Pôžička"
+  ],
+  "obligations": [
+   "Pôžička"
+  ],
+  "userId": "Ján.Blcháč"
+ },
+ "at": "2026-12-11T10:58:09+00:00"
 }

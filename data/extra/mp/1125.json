@@ -660,7 +660,18 @@
   }
  ],
  "interpellations": [],
- "trips": [],
+ "trips": [
+  {
+   "from": "2024-03-17",
+   "to": "2024-03-18",
+   "desc": "Brusel - poslanci NR SR Peter Kalivoda, Zdenko Svoboda a Štefan Kišš sa zúčastnia na medziparlamentnej konferencii Circular Economy."
+  },
+  {
+   "from": "2024-02-12",
+   "to": "2024-02-13",
+   "desc": "Brusel - Poslankyňa NR SR Simona Petrík a poslanci NR SR Štefan Kišš a Ján Hargaš sa zúčastnia na medziparlamentnej konferencii Európsky parlamentný týždeň."
+  }
+ ],
  "offices": [],
  "declaration": {
   "year": 2025,
@@ -693,5 +704,5 @@
   ],
   "userId": "Stefan.Kiss"
  },
- "at": "2026-12-21T11:00:13+00:00"
+ "at": "2026-12-14T09:51:57+00:00"
 }

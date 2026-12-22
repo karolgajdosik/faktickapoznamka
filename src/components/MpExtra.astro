@@ -4,7 +4,7 @@
 import Ava from "./Ava.astro";
 import Tile from "./Tile.astro";
 import Priznanie from "./Priznanie.astro";
-import { absence, committeesOf, legis, similar, topics, isApproved, amendmentPassed, eur, mpExtra } from "../lib/extra";
+import { absence, committeesOf, legis, similar, topics, isApproved, amendmentPassed, eur, hasActivity } from "../lib/extra";
 import { fmtShort, pct, shortTitle, clubColor, lawByTlac, type Mp } from "../lib/data";
 import { firmsOf, eur0, fmtDate } from "../lib/gov";
 interface Props { m: Mp }
@@ -16,12 +16,12 @@ const sim = similar(m.id);
 const kw = topics[m.id] ?? [];
 const d = L.declaration;
 const firms = firmsOf(m.id);
-const has = mpExtra.has(m.id) || firms.length > 0;
+const has = hasActivity(m.id);
 const nrsr = (sid: string, extra = "") => `https://www.nrsr.sk/web/Default.aspx?sid=${sid}&PoslanecID=${m.id}&CisObdobia=9${extra}`;
 const votesOf = (hl: string) => `/hlasovania/?mp=${m.id}&hl=${hl}`;
 const roleLabel = (r: string) => (r === "predseda" ? "predseda" : r === "podpredseda" ? "podpredseda" : r === "overovateľ" ? "overovateľ" : "člen");
 ---
-{(has || sim.closest.length > 0) && (
+{(has || firms.length > 0 || sim.closest.length > 0) && (
 <article class="panel extra" style={`--club:${clubColor(m.club)}`}>
   {ab && (
     <section>

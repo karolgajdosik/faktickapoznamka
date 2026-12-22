@@ -30,28 +30,53 @@ def url(sid, **kw): return nrsr.BASE + "?sid=" + sid + "".join(f"&{k}={v}" for k
 
 def older(ts, **delta): return not ts or ts < iso(NOW() - datetime.timedelta(**delta))
 
-def mp_activity(mp, vnf_index):
-    pid = mp["id"]; out = {"id": pid}
-    h = page({"sid": "poslanci/ospravedlnenia", "PoslanecID": pid, "CisObdobia": TERM}); out["excuses"] = P.parse_excuses(h) if h else []
-    out["bills"] = nrsr.paginate(url("zakony/sslp", PredkladatelID=0, PredkladatelPoslanecId=pid, CisObdobia=TERM), P.parse_bills, max_pages=10)
-    out["amendments"] = nrsr.paginate(url("schodze/nrepdn", CisObdobia=TERM, PoslanecMasterID=pid), P.parse_amendments, max_pages=15)
-    out["interpellations"] = nrsr.paginate(url("schodze/interpelacie_result", ZadavatelId=pid, CisObdobia=TERM), P.parse_interpellations, max_pages=10)
-    h = page({"sid": "poslanci/zpc", "PoslanecID": pid, "CisObdobia": TERM}); out["trips"] = P.parse_trips(h) if h else []
-    h = page({"sid": "poslanci/kancelarie", "PoslanecID": pid, "CisObdobia": TERM}); out["offices"] = P.parse_offices(h) if h else []
-    uid = vnf_index.get(ascii_tokens(mp["name"]))
-    out["declaration"] = None
-    if uid:
-        h = page({"sid": "vnf/oznamenie", "UserId": uid})
-        d = P.parse_declaration(h) if h else None
-        if d: out["declaration"] = {**d, "userId": uid}
-    for k in ("bills", "amendments", "interpellations"):   # pages may repeat rows
-        seen, uniq = set(), []
-        for x in out[k]:
-            key = json.dumps(x, sort_keys=True)
-            if key not in seen: seen.add(key); uniq.append(x)
-        out[k] = uniq
-    out["at"] = iso(NOW())
-    return out
+def uniq(rows):  # pages may repeat rows
+    return [json.loads(k) for k in dict.fromkeys(json.dumps(x, sort_keys=True) for x in rows)]
+
+EMPTY = {"excuses": [], "bills": [], "amendments": [], "interpellations": [], "trips": [], "offices": [], "declaration": None}
+
+def merge_activity(pid, old, loaders, now):
+    """Run every loader; a part that fails to load keeps its previous value instead of becoming empty.
+    Then "at" also stays, so the MP is tried again in the next run. Returns (record, failed parts)."""
+    out, failed = {"id": pid}, []
+    for k, load in loaders.items():
+        try: out[k] = load()
+        except nrsr.PageError: out[k] = old.get(k) or EMPTY[k]; failed.append(k)
+    out["at"] = old.get("at", "") if failed else now
+    if not failed: out["ok"] = True   # every page loaded: empty parts are really empty
+    return out, failed
+
+def merge_committees(old, new):
+    """Committees that failed to load today keep yesterday's members."""
+    return [c for _, c in sorted({**{c["id"]: c for c in old}, **{c["id"]: c for c in new}}.items())]
+
+def refresh_key(cur):
+    """Stalest first; records that never loaded completely and are empty go before all others."""
+    known = cur.get("ok") or any(cur.get(k) for k in EMPTY)
+    return cur.get("at", "") if known else ""
+
+def mp_activity(mp, vnf_index, old):
+    pid = mp["id"]; uid = vnf_index.get(ascii_tokens(mp["name"]))
+    def one(params, parse):
+        def load():
+            h = page(params)
+            if not h: raise nrsr.PageError(params["sid"])
+            return parse(h)
+        return load
+    many = lambda u, parse, n: lambda: uniq(nrsr.paginate(u, parse, max_pages=n, strict=True))
+    q = {"PoslanecID": pid, "CisObdobia": TERM}
+    def declaration(h):
+        d = P.parse_declaration(h)
+        return {**d, "userId": uid} if d else None
+    return merge_activity(pid, old, {
+        "excuses": one({"sid": "poslanci/ospravedlnenia", **q}, P.parse_excuses),
+        "bills": many(url("zakony/sslp", PredkladatelID=0, PredkladatelPoslanecId=pid, CisObdobia=TERM), P.parse_bills, 10),
+        "amendments": many(url("schodze/nrepdn", CisObdobia=TERM, PoslanecMasterID=pid), P.parse_amendments, 15),
+        "interpellations": many(url("schodze/interpelacie_result", ZadavatelId=pid, CisObdobia=TERM), P.parse_interpellations, 10),
+        "trips": one({"sid": "poslanci/zpc", **q}, P.parse_trips),
+        "offices": one({"sid": "poslanci/kancelarie", **q}, P.parse_offices),
+        "declaration": one({"sid": "vnf/oznamenie", "UserId": uid}, declaration) if uid else lambda: None,
+    }, iso(NOW()))
 
 def laws_todo(meta):
     tl = set()
@@ -137,7 +162,7 @@ def main():
             from bs4 import BeautifulSoup
             name = (BeautifulSoup(h, "lxml").find("h1") or BeautifulSoup("<h1/>", "lxml").h1).get_text(" ", strip=True)
             if name: comms.append({"id": cid, "name": name, "members": P.parse_committee(h)})
-        if comms: wr(X / "committees.json", comms)
+        if comms: wr(X / "committees.json", merge_committees(rd(X / "committees.json", []), comms))
         ch = nrsr.paginate(url("poslanci/zmeny"), P.parse_changes, max_pages=20)
         if ch:
             uniq = [c for c in {json.dumps(c, sort_keys=True): c for c in ch}.values() if c["date"] >= "2023-10-25"]  # IX. term only
@@ -149,18 +174,25 @@ def main():
     idx_p = X / "vnf_index.json"
     if older(meta.get("vnfAt"), days=7) or not idx_p.exists():
         h = page({"sid": "vnf/zoznam", "ViewType": 1})
-        if h: wr(idx_p, P.parse_declaration_index(h)); meta["vnfAt"] = iso(NOW())
+        idx = P.parse_declaration_index(h) if h else None
+        if idx: wr(idx_p, idx); meta["vnfAt"] = iso(NOW())
     vnf_index = {ascii_tokens(k): v for k, v in rd(idx_p, {}).items()}
 
     # per-MP pages: weekly, stalest first (≈7 pages each)
-    stale = sorted(mps, key=lambda m: rd(X / "mp" / f"{m['id']}.json", {}).get("at", ""))
-    done = 0
-    for m in stale:
+    cur = {m["id"]: rd(X / "mp" / f"{m['id']}.json", {}) for m in mps}
+    done = failed_in_row = 0
+    for m in sorted(mps, key=lambda m: refresh_key(cur[m["id"]])):
         if left() < 120: break
-        if not older(rd(X / "mp" / f"{m['id']}.json", {}).get("at"), days=7): break
-        try: wr(X / "mp" / f"{m['id']}.json", mp_activity(m, vnf_index)); done += 1
+        if not older(refresh_key(cur[m["id"]]), days=7): break
+        try:
+            rec, failed = mp_activity(m, vnf_index, cur[m["id"]])
+            wr(X / "mp" / f"{m['id']}.json", rec)
+            if failed: print(f"mp {m['id']}: not loaded, kept previous: {', '.join(failed)}", flush=True)
+            else: done += 1
+            failed_in_row = failed_in_row + 1 if failed else 0
         except SystemExit: raise
-        except Exception as e: print(f"mp {m['id']}: {e!r}", flush=True)
+        except Exception as e: print(f"mp {m['id']}: {e!r}", flush=True); failed_in_row += 1
+        if failed_in_row >= 5: print("mp activity: nrsr.sk is not answering, trying again next run", flush=True); break
     print(f"mp activity: {done} refreshed", flush=True)
 
     # law process for every tlač we have votes on

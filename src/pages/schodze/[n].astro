@@ -4,7 +4,7 @@ import Base from "../../layouts/Base.astro";
 import VoteBar from "../../components/VoteBar.astro";
 import Timeline from "../../components/Timeline.astro";
 import SpeechList from "../../components/SpeechList.astro";
-import { speechesBySession, mpById, clubColor, CHAIR, fmtDur, speakerLabel, sessions, dayKey, fmtDay, fmtShort, fmtTime, pct, resultText, resultCls, shortTitle, type Session } from "../../lib/data";
+import { speechesBySession, mpById, clubColor, isChairing, fmtDur, speakerLabel, sessions, dayKey, fmtDay, fmtShort, fmtTime, pct, resultText, resultCls, shortTitle, type Session } from "../../lib/data";
 export function getStaticPaths() {
   const ns = new Set([...sessions.map((s) => s.n), ...speechesBySession.keys()]);
   return [...ns].map((n) => ({ params: { n: String(n) }, props: { s: sessions.find((x) => x.n === n) ?? null, n } }));
@@ -12,7 +12,7 @@ export function getStaticPaths() {
 const { s: sess, n } = Astro.props as { s: Session | null; n: number };
 const s: Session = sess ?? { n, votes: [], days: [], from: "", to: "", passed: 0, failed: 0, attendance: 0 };
 const sp = speechesBySession.get(n) ?? [];
-const real = sp.filter((x) => x.kind !== CHAIR);
+const real = sp.filter((x) => !isChairing(x));
 const bySpeaker = new Map<string, { label: string; mpId?: string; sec: number; count: number }>();
 for (const x of real) { const k = x.speaker; const e = bySpeaker.get(k) ?? { label: speakerLabel(x), mpId: x.mpId, sec: 0, count: 0 }; e.sec += x.dur; e.count++; bySpeaker.set(k, e); }
 const top = [...bySpeaker.values()].sort((a, b) => b.sec - a.sec).slice(0, 12);

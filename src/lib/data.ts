@@ -151,6 +151,11 @@ export const CHAIR = "Vstup predsedajúceho";
 export const speeches: Speech[] = Object.values(speechFiles).flatMap((m) => m.default)
   .map((x) => ({ ...x, mpId: mpByKey.get(keyName(x.speaker)), summary: summaries[x.id]?.s ?? null }))
   .sort((a, b) => a.start.localeCompare(b.start));
+// nrsr.sk leaves the type empty at many entries. For those who chair the sittings (the Speaker and deputies,
+// hundreds of entries typed CHAIR) an entry without a type is nearly always chairing, so it is not their speaking time.
+const chairCount = new Map<string, number>();
+for (const x of speeches) if (x.kind === CHAIR) chairCount.set(x.speaker, (chairCount.get(x.speaker) ?? 0) + 1);
+export const isChairing = (x: Pick<Speech, "kind" | "speaker">) => x.kind === CHAIR || (!x.kind && (chairCount.get(x.speaker) ?? 0) >= 100);
 export const speechesBySession = new Map<number, Speech[]>();
 for (const x of speeches) if (x.session != null) speechesBySession.set(x.session, [...(speechesBySession.get(x.session) ?? []), x]);
 /** "session/day" pairs that have a transcript page: NR SR has published at least some text for that day. */
@@ -159,7 +164,7 @@ for (const x of speeches) if (x.session != null && x.text) transcriptDays.add(`$
 export interface Talk { seconds: number; count: number; factual: number; words: number; rank: number; recent: Speech[] }
 export const talk = new Map<string, Talk>();
 for (const x of speeches) {
-  if (!x.mpId || x.kind === CHAIR) continue;
+  if (!x.mpId || isChairing(x)) continue;
   const t = talk.get(x.mpId) ?? { seconds: 0, count: 0, factual: 0, words: 0, rank: 0, recent: [] };
   t.seconds += x.dur; t.count++; if (/faktick/i.test(x.kind)) t.factual++;
   t.words += x.text ? x.text.split(/\s+/).length : 0;

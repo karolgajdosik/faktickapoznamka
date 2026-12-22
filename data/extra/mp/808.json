@@ -2010,6 +2010,24 @@
  "interpellations": [],
  "trips": [],
  "offices": [],
- "declaration": null,
- "at": "2026-12-21T16:42:18+00:00"
+ "declaration": {
+  "year": 2025,
+  "filed": "k 30. aprílu",
+  "function": "poslanec Národnej rady Slovenskej republiky",
+  "incomePublic": 41150,
+  "incomeOther": 0,
+  "employment": "nevykonávam",
+  "business": "nevykonávam",
+  "roles": [
+   "PREDSEDA (SLOVENSKO)"
+  ],
+  "realEstateCount": 0,
+  "realEstateKinds": {},
+  "movablesCount": 0,
+  "movables": [],
+  "rights": [],
+  "obligations": [],
+  "userId": "MatoIgor"
+ },
+ "at": "2026-12-07T14:42:41+00:00"
 }

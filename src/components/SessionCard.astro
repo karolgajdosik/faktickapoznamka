@@ -1,9 +1,9 @@
 ---
-import { fmtShort, pct, cls, plural, speechesBySession, CHAIR, type Session } from "../lib/data";
+import { fmtShort, pct, cls, plural, speechesBySession, isChairing, type Session } from "../lib/data";
 interface Props { s: Session }
 const { s } = Astro.props;
 const step = Math.max(1, Math.ceil(s.votes.length / 60));
-const nsp = (speechesBySession.get(s.n) ?? []).filter((x) => x.kind !== CHAIR).length;
+const nsp = (speechesBySession.get(s.n) ?? []).filter((x) => !isChairing(x)).length;
 const spark = s.votes.filter((_, i) => i % step === 0);
 ---
 <a class="panel scard" href={`/schodze/${s.n}/`}>

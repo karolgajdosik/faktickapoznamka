@@ -7,7 +7,7 @@ import Base from "../layouts/Base.astro";
 import VoteList from "../components/VoteList.astro";
 import { cohesion, agreement, agreementClubs, monthly, speechTotals, closeVotes, failed } from "../lib/stats";
 import { absence, mpExtra, isApproved, hasExtra } from "../lib/extra";
-import { votes, sessions, mps, clubColor, mpStats, talk, speeches, CHAIR, photo, initials, fmtDur, isFinal, NEZ, dayKey } from "../lib/data";
+import { votes, sessions, mps, clubColor, mpStats, talk, speeches, isChairing, photo, initials, fmtDur, isFinal, NEZ, dayKey } from "../lib/data";
 
 // passed bills only; laws[].status also covers approved reports, elections and resolutions
 const passedLaws = votes.filter((v) => isFinal(v) && v.passed).length;
@@ -33,7 +33,7 @@ const clubData = clubNames.map((c) => {
     agr: i < 0 ? null : Object.fromEntries(agreementClubs.map((o, j) => [o, agreement[i][j]]).filter(([o]) => o !== c)) };
 });
 const talkByMonth = new Map<string, number>();
-for (const x of speeches) if (x.kind !== CHAIR) talkByMonth.set(x.start.slice(0, 7), (talkByMonth.get(x.start.slice(0, 7)) ?? 0) + x.dur);
+for (const x of speeches) if (!isChairing(x)) talkByMonth.set(x.start.slice(0, 7), (talkByMonth.get(x.start.slice(0, 7)) ?? 0) + x.dur);
 const firstDay = new Map<string, string>();
 for (const v of votes) { const d = dayKey(v.datetime), k = d.slice(0, 7); if (!firstDay.has(k) || d < firstDay.get(k)!) firstDay.set(k, d); }
 const months = monthly.map((m) => ({ m: m.month, n: m.n, att: m.attendance, ok: m.passed, talk: (talkByMonth.get(m.month) ?? 0) / 3600, d: firstDay.get(m.month) ?? `${m.month}-01` }));

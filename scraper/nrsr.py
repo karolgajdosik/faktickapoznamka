@@ -8,7 +8,6 @@ self-identifying; if the check reappears we pass it again in the browser.
 """
 import time, atexit
 from urllib.parse import urlencode
-from playwright.sync_api import sync_playwright
 
 BASE = "https://www.nrsr.sk/web/Default.aspx"
 HOME = "https://www.nrsr.sk/web/"
@@ -29,6 +28,7 @@ def is_challenge(url: str, text: str) -> bool:
 def _start():
     global _pw, _browser, _ctx
     if _ctx: return
+    from playwright.sync_api import sync_playwright  # only needed to go online, not in tests
     _pw = sync_playwright().start()
     _browser = _pw.chromium.launch()
     ua = _browser.new_page().evaluate("navigator.userAgent").replace("HeadlessChrome", "Chrome")
@@ -99,20 +99,26 @@ def session_numbers(term: int = 9) -> list[int]:
     r = get({"sid": "schodze/hlasovanie/schodze"})
     return sorted({int(x) for x in re.findall(r"CisObdobia=%d&(?:amp;)?CisSchodze=(\d+)" % term, r.text)})
 
-def paginate(url: str, extract, max_pages: int = 1000, deadline: float | None = None) -> list:
+class PageError(Exception):
+    """nrsr.sk did not return the page (rate limit, outage), so nothing can be said about its content."""
+
+def paginate(url: str, extract, max_pages: int = 1000, deadline: float | None = None, strict: bool = False) -> list:
     """Read every page of an ASP.NET GridView. Pages are requested directly with
     __doPostBack(grid, 'Page$N') (works even when the pager shows only "1 2 … 10 …"),
-    and we wait until the content really changes before reading it."""
+    and we wait until the content really changes before reading it.
+    strict: raise PageError when a page fails to load instead of returning an empty or partial list."""
     import re
     _start()
     items: list = []
     page = _ctx.new_page()
     try:
-        _wait(); page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+        _wait(); res = page.goto(url, wait_until="domcontentloaded", timeout=60_000)
         for _ in range(60):
             if "nrsr-challenge" not in page.url: break
             page.wait_for_timeout(1000)
         html = page.content()
+        if strict and ((res and res.status >= 400) or is_challenge(page.url, html)):
+            raise PageError(f"HTTP {res.status if res else 0} {url}")
         items.extend(extract(html))
         m = re.search(r"__doPostBack\('([^']+)','Page\$\d+'\)", html)
         if not m: return items
@@ -131,7 +137,9 @@ def paginate(url: str, extract, max_pages: int = 1000, deadline: float | None = 
             cur = sig(html)
             if cur == prev: break           # past the last page: grid stays the same
             got = extract(html)
-            if not got: break
+            if not got:
+                if strict and grid not in html: raise PageError(f"page {k} did not load: {url}")
+                break
             items.extend(got); prev = cur
             if f"'Page${k + 1}'" not in html and "Page$Last" not in html and "Page$Next" not in html and k % 10 != 0:
                 break                        # no further pages linked

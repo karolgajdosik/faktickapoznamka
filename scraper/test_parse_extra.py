@@ -21,3 +21,15 @@ print(json.dumps({
 for raw, kind in {"RODINNÝ DOM Č.S.24; k. ú. X": "Rodinný dom", "BYT BANSKÁ BYSTRICA": "Byt", "POZEMOK SLATINA": "Pozemok", "Byt v bytovom dome": "Byt v bytovom dome",
                   "Rodinný dom s garážou": "Rodinný dom s garážou", "Byt 2x": "Byt 2x", "Pozemok - lúky a pasienky; LV 5": "Pozemok - lúky a pasienky"}.items():
     assert P.real_estate_kind(raw) == kind, (raw, P.real_estate_kind(raw))
+
+# A page that did not load must never erase known data (nrsr.sk often answers with a rate limit).
+import extra, nrsr
+def fail(): raise nrsr.PageError("429")
+old = {"id": "1", "bills": [{"title": "A"}], "trips": [], "at": "2026-12-01"}
+rec, failed = extra.merge_activity("1", old, {"bills": fail, "trips": lambda: [{"desc": "B"}]}, "2026-12-22")
+assert rec["bills"] == old["bills"] and rec["trips"] and rec["at"] == "2026-12-01" and "ok" not in rec and failed == ["bills"]
+rec, failed = extra.merge_activity("1", old, {"bills": lambda: [], "trips": lambda: []}, "2026-12-22")
+assert rec["bills"] == [] and rec["at"] == "2026-12-22" and rec["ok"] and not failed
+assert extra.refresh_key({"at": "2026-12-22", "bills": []}) == "" and extra.refresh_key(rec) == "2026-12-22"
+assert extra.uniq([{"a": 1}, {"a": 2}, {"a": 1}]) == [{"a": 1}, {"a": 2}]
+assert [(c["id"], c["n"]) for c in extra.merge_committees([{"id": 2, "n": "old"}, {"id": 1, "n": "old"}], [{"id": 2, "n": "new"}])] == [(1, "old"), (2, "new")]
