@@ -17,3 +17,7 @@ print(json.dumps({
  "decl": (lambda d: {k: d[k] for k in ["year","function","incomePublic","incomeOther","employment","business","realEstateCount","realEstateKinds","movablesCount"]})(P.parse_declaration(r("vnf_f0"))),
  "declIndex": len(P.parse_declaration_index(r("vnf"))),
 }, ensure_ascii=False, indent=1))
+
+for raw, kind in {"RODINNÝ DOM Č.S.24; k. ú. X": "Rodinný dom", "BYT BANSKÁ BYSTRICA": "Byt", "POZEMOK SLATINA": "Pozemok", "Byt v bytovom dome": "Byt v bytovom dome",
+                  "Rodinný dom s garážou": "Rodinný dom s garážou", "Byt 2x": "Byt 2x", "Pozemok - lúky a pasienky; LV 5": "Pozemok - lúky a pasienky"}.items():
+    assert P.real_estate_kind(raw) == kind, (raw, P.real_estate_kind(raw))
