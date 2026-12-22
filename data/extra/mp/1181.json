@@ -556,6 +556,33 @@
  "offices": [
   "Slovenská autobusová doprava Zvolen, a.s., Námestie SNP 50, Zvolen"
  ],
- "declaration": null,
- "at": "2026-12-20T05:49:11+00:00"
+ "declaration": {
+  "year": 2025,
+  "filed": "k 30. aprílu",
+  "function": "poslanec Národnej rady Slovenskej republiky",
+  "incomePublic": 50376,
+  "incomeOther": 0,
+  "employment": "nevykonávam",
+  "business": "nevykonávam",
+  "roles": [
+   "ČLEN PREDSEDNÍCTVA (KRESŤANSKODEMOKRATICKÉ HNUTIE)"
+  ],
+  "realEstateCount": 4,
+  "realEstateKinds": {
+   "Rodinný dom": 1,
+   "Pozemky": 2,
+   "Dom": 1
+  },
+  "movablesCount": 0,
+  "movables": [],
+  "rights": [
+   "Finančné prostriedky na účte",
+   "Podiel v obchodnej spoločnosti",
+   "Akcie v spoločnosti",
+   "Finančné investície"
+  ],
+  "obligations": [],
+  "userId": "Jozef.Hajko"
+ },
+ "at": "2026-12-12T21:20:26+00:00"
 }
