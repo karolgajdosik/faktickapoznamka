@@ -6,6 +6,31 @@
  "interpellations": [],
  "trips": [],
  "offices": [],
- "declaration": null,
- "at": "2026-12-15T16:34:53+00:00"
+ "declaration": {
+  "year": 2025,
+  "filed": "k 30. aprílu",
+  "function": "poslanec Národnej rady Slovenskej republiky",
+  "incomePublic": 49470,
+  "incomeOther": 0,
+  "employment": "nevykonávam",
+  "business": "nevykonávam",
+  "roles": [
+   "PODPREDSEDA (KRESŤANSKODEMOKRATICKÉ HNUTIE)"
+  ],
+  "realEstateCount": 1,
+  "realEstateKinds": {
+   "Byt": 1
+  },
+  "movablesCount": 1,
+  "movables": [
+   "Osobný automobil"
+  ],
+  "rights": [
+   "Peňažné prostriedky na bankovom účte",
+   "Životné poistenie"
+  ],
+  "obligations": [],
+  "userId": "Marian.Caucik"
+ },
+ "at": "2026-12-22T17:30:14+00:00"
 }
