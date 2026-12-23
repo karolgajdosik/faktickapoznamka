@@ -1,0 +1,71 @@
+---
+// Contracts of one firm or organisation as a supplier in CRZ: key figures, biggest buyers, years and the list itself.
+// Shared by /prepojenia/ (opens under the MP) and the MP's profile.
+import { contractsOf, countLabel, eur0, fmtDate, type Firm } from "../lib/gov";
+import { shortTitle } from "../lib/data";
+interface Props { f: Firm }
+const { f } = Astro.props;
+const FIRST = 5, MAX = 100;
+const { list, full, buyers, years } = contractsOf(f);
+const shown = list.slice(0, MAX);
+const crz = f.ico && `https://www.crz.gov.sk/2171273-sk/centralny-register-zmluv/?art_ico=${f.ico}`;
+const topYear = Math.max(1, ...years.map((y) => y.sum));
+---
+<div class="zmluvy">
+  <p class="links">{f.ico && <span>IČO {f.ico}</span>}{f.since && <span>konečný užívateľ výhod od {fmtDate(f.since)}</span>}{f.rpvsUrl && <a href={f.rpvsUrl} rel="noopener">Záznam v RPVS</a>}{crz && <a href={crz} rel="noopener">Zmluvy v CRZ</a>}</p>
+  {list.length === 0 ? <p class="none">Bez zmlúv v CRZ ako dodávateľ.</p> : (<>
+    <dl>
+      <div><dt>Zmluvy v CRZ</dt><dd>{f.contracts.capped && "najmenej "}{f.contracts.count}</dd></div>
+      <div><dt>Spolu</dt><dd>{eur0(f.contracts.sum)}</dd></div>
+      <div><dt>Najvyššia zmluva</dt><dd>{eur0(list[0].amount)}</dd></div>
+    </dl>
+    {full && list.length > 1 && (
+      <div class="cols">
+        <section>
+          <h4>Najvyššie sumy podľa zmluvnej strany</h4>
+          <ul class="buyers">{buyers.slice(0, 5).map((b) => <li><span>{b.name}<small>{countLabel(b.count)}</small></span><b>{eur0(b.sum)}</b></li>)}</ul>
+        </section>
+        <section>
+          <h4>Podľa rokov</h4>
+          <ul class="years">{years.map((y) => <li><span>{y.year}</span><i style={`--w:${Math.max(0, y.sum / topYear) * 100}%`}></i><b>{eur0(y.sum)}</b><small>{countLabel(y.count)}</small></li>)}</ul>
+        </section>
+      </div>
+    )}
+    <h4>{list.length > FIRST || !full ? "Najvyššie zmluvy" : "Zmluvy"}</h4>
+    {[shown.slice(0, FIRST), shown.slice(FIRST)].map((part, i) => {
+      if (!part.length) return null;
+      const items = (
+        <ul class="list">
+          {part.map((c) => (
+            <li><a href={c.url} rel="noopener">{shortTitle(c.subject, 160)}</a><b>{c.amount == null ? "suma neuvedená" : eur0(c.amount)}</b><small>{[c.buyer, c.date && fmtDate(c.date)].filter(Boolean).join(" · ")}</small></li>
+          ))}
+        </ul>);
+      return i === 0 ? items : <details><summary>Ďalšie zmluvy ({part.length})</summary>{items}</details>;
+    })}
+    {shown.length < f.contracts.count && <p class="none">Zobrazujeme {shown.length} najvyšších z {f.contracts.count} načítaných zmlúv. {crz && <a href={crz} rel="noopener">Všetky zmluvy v CRZ</a>}</p>}
+  </>)}
+</div>
+<style>
+  .zmluvy { font-size: var(--step--1); }
+  .links { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin: 0 0 .8rem; color: var(--muted); }
+  .none { margin: .6rem 0 0; color: var(--muted); }
+  dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .6rem 1.25rem; margin: 0; }
+  dt { font-size: var(--step--2); color: var(--muted); font-weight: 600; }
+  dd { margin: .1rem 0 0; font-size: var(--step-0); font-weight: 700; font-variant-numeric: tabular-nums; }
+  h4 { margin: 1.2rem 0 .4rem; font-size: var(--step--1); color: var(--muted); font-weight: 600; }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 0 2rem; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  small { color: var(--muted); font-size: var(--step--2); }
+  .buyers li { display: flex; justify-content: space-between; gap: 1rem; padding: .35rem 0; border-bottom: 1px solid var(--line); }
+  .buyers span { min-width: 0; overflow-wrap: anywhere; }
+  .buyers small { display: block; }
+  .years li { display: grid; grid-template-columns: 2.6rem 1fr auto; gap: 0 .7rem; align-items: center; padding: .3rem 0; }
+  .years i { display: block; height: .5rem; width: max(2px, var(--w)); border-radius: 1rem; background: var(--accent); }
+  .years small { grid-column: 2 / -1; }
+  .list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .15rem 1rem; padding: .55rem 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+  .list a { overflow-wrap: anywhere; }
+  .list small { grid-column: 1 / -1; }
+  details { margin-top: .6rem; }
+  summary { cursor: pointer; font-weight: 600; padding: .3rem 0; }
+</style>

@@ -5,7 +5,9 @@ import Base from "../layouts/Base.astro";
 import Ava from "../components/Ava.astro";
 import { mps, mpById, clubColor } from "../lib/data";
 import { mpExtra } from "../lib/extra";
-import { firmMps, firmsAt, eur0, fmtDate } from "../lib/gov";
+import Priznanie from "../components/Priznanie.astro";
+import Zmluvy from "../components/Zmluvy.astro";
+import { firmMps, firmsAt, countLabel, eur0, fmtDate } from "../lib/gov";
 
 const owners = firmMps.map(([id, firms]) => ({ m: mpById.get(id)!, firms, sum: firms.reduce((s, f) => s + f.contracts.sum, 0), count: firms.reduce((s, f) => s + f.contracts.count, 0) }))
   .filter((x) => x.m).sort((a, b) => b.sum - a.sum || b.firms.length - a.firms.length);
@@ -24,12 +26,20 @@ const roles = mps.map((m) => ({ m, r: (mpExtra.get(m.id)?.declaration?.roles ?? 
     <ol class="pj-list">
       {owners.map((o) => (
         <li style={`--club:${clubColor(o.m.club)}`}>
-          <a class="who" href={`/poslanci/${o.m.id}/#firmy`}><Ava m={o.m} /><span>{o.m.name}<small>{o.m.club}</small></span></a>
-          <ul>{o.firms.map((f) => <li><b>{f.name}</b>{f.ico && <small> IČO {f.ico}</small>}<span>{f.contracts.count > 0 ? `${f.contracts.capped ? "najmenej " : ""}${f.contracts.count} zmlúv, ${eur0(f.contracts.sum)}` : "bez zmlúv v CRZ"}</span></li>)}</ul>
+          <details>
+          <summary><span class="row">
+          <span class="who"><Ava m={o.m} /><span>{o.m.name}<small>{o.m.club}</small></span></span>
+          <span class="firms">{o.firms.map((f) => <span><b>{f.name}</b>{f.ico && <small> IČO {f.ico}</small>}<span>{f.contracts.count > 0 ? `${f.contracts.capped ? "najmenej " : ""}${countLabel(f.contracts.count)}, ${eur0(f.contracts.sum)}` : "bez zmlúv v CRZ"}</span></span>)}</span>
+          </span></summary>
+          <div class="detail">
+            {o.firms.map((f) => <section>{o.firms.length > 1 && <h3>{f.name}</h3>}<Zmluvy f={f} /></section>)}
+            <a class="more" href={`/poslanci/${o.m.id}/`}>Profil a hlasovania poslanca</a>
+          </div>
+          </details>
         </li>
       ))}
     </ol>)}
-    <p class="note">Poslanca s firmou spájame podľa mena a dátumu narodenia v RPVS; ak dátum chýba, iba keď ho register označuje ako verejného funkcionára. Pri neziskových organizáciách, obecných firmách a zväzoch býva konečným užívateľom výhod štatutár (napríklad starosta či predseda), nie vlastník. Zmluvy sú tie, kde je organizácia v CRZ dodávateľom; zahŕňajú aj dotácie a granty. Pri viac ako 100 zmluvách uvádzame „najmenej“.</p>
+    <p class="note">Poslanca s firmou spájame podľa mena a dátumu narodenia v RPVS; ak dátum chýba, iba keď ho register označuje ako verejného funkcionára. Pri neziskových organizáciách, obecných firmách a zväzoch býva konečným užívateľom výhod štatutár (napríklad starosta či predseda), nie vlastník. Zmluvy sú tie, kde je organizácia v CRZ dodávateľom; zahŕňajú aj dotácie a granty. Ak sme z CRZ nenačítali všetky zmluvy, uvádzame „najmenej“. Kliknutím na poslanca rozbalíte podrobnosti o zmluvách.</p>
   </section>
 
   <section class="pj-sec">
@@ -38,23 +48,44 @@ const roles = mps.map((m) => ({ m, r: (mpExtra.get(m.id)?.declaration?.roles ?? 
     <ol class="pj-list">
       {roles.map((x) => (
         <li style={`--club:${clubColor(x.m.club)}`}>
-          <a class="who" href={`/poslanci/${x.m.id}/#majetok`}><Ava m={x.m} /><span>{x.m.name}<small>{x.m.club}</small></span></a>
-          <ul>{x.r.map((r) => <li>{r}</li>)}</ul>
+          <details>
+          <summary><span class="row">
+          <span class="who"><Ava m={x.m} /><span>{x.m.name}<small>{x.m.club}</small></span></span>
+          <span class="firms">{x.r.map((r) => <span>{r}</span>)}</span>
+          </span></summary>
+          <div class="detail">
+            <Priznanie d={mpExtra.get(x.m.id)!.declaration!} />
+            <a class="more" href={`/poslanci/${x.m.id}/`}>Profil a hlasovania poslanca</a>
+          </div>
+          </details>
         </li>
       ))}
     </ol>)}
-    <p class="note">Podľa oznámení verejných funkcionárov na nrsr.sk. Uvádzame len funkcie v obchodných spoločnostiach a družstvách.</p>
+    <p class="note">Podľa oznámení verejných funkcionárov na nrsr.sk. Uvádzame len funkcie v obchodných spoločnostiach a družstvách. Kliknutím na poslanca rozbalíte jeho priznanie.</p>
   </section>
 </Base>
 <style>
   .pj-sec { margin-top: 2rem; }
   .pj-sec h2 span { color: var(--accent); }
   .pj-list { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .6rem; }
-  .pj-list > li { display: grid; grid-template-columns: minmax(12rem, 18rem) 1fr; gap: .5rem 1rem; padding: .7rem .9rem; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--club); border-radius: var(--r-sm); }
-  .pj-list .who { display: flex; gap: .6rem; align-items: center; text-decoration: none; color: var(--text); font-weight: 700; }
-  .pj-list .who small { display: block; color: var(--muted); font-weight: 400; font-size: var(--step--2); }
-  .pj-list ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; font-size: var(--step--1); }
-  .pj-list ul small, .pj-list ul span { color: var(--muted); }
-  .pj-list ul span { display: block; font-size: var(--step--2); }
-  @media (max-width: 640px) { .pj-list > li { grid-template-columns: 1fr; } }
+  .pj-list > li { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--club); border-radius: var(--r-sm); }
+  .pj-list summary { display: block; cursor: pointer; padding: .7rem .9rem; border-radius: var(--r-sm); }
+  .pj-list > li > details > summary::-webkit-details-marker { display: none; }
+  .row { position: relative; display: grid; grid-template-columns: minmax(12rem, 18rem) 1fr; gap: .5rem 1rem; padding-right: 1.75rem; }
+  .row::after { content: ""; position: absolute; right: .3rem; top: .9rem; width: .5rem; height: .5rem; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .25s; }
+  details[open] > summary > .row::after { transform: translateY(.25rem) rotate(225deg); }
+  .who { display: flex; gap: .6rem; align-items: center; font-weight: 700; }
+  .who small { display: block; color: var(--muted); font-weight: 400; font-size: var(--step--2); }
+  .firms { display: grid; gap: .3rem; align-content: center; font-size: var(--step--1); min-width: 0; overflow-wrap: anywhere; }
+  .firms small, .firms span span { color: var(--muted); }
+  .firms span span { display: block; font-size: var(--step--2); }
+  .detail { margin: 0 .9rem; padding: .9rem 0 1.1rem; border-top: 1px solid var(--line); }
+  .detail section + section { margin-top: 1.75rem; }
+  .detail h3 { margin: 0 0 .4rem; font-size: var(--step-0); }
+  .detail .more { display: inline-block; margin-top: 1rem; font-size: var(--step--1); }
+  @media (prefers-reduced-motion: no-preference) {
+    details[open] > .detail { animation: rozbal .28s ease-out; }
+    @keyframes rozbal { from { opacity: 0; transform: translateY(-.5rem); } }
+  }
+  @media (max-width: 640px) { .row { grid-template-columns: 1fr; } }
 </style>

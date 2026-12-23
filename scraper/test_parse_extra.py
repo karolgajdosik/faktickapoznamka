@@ -33,3 +33,17 @@ assert rec["bills"] == [] and rec["at"] == "2026-12-22" and rec["ok"] and not fa
 assert extra.refresh_key({"at": "2026-12-22", "bills": []}) == "" and extra.refresh_key(rec) == "2026-12-22"
 assert extra.uniq([{"a": 1}, {"a": 2}, {"a": 1}]) == [{"a": 1}, {"a": 2}]
 assert [(c["id"], c["n"]) for c in extra.merge_committees([{"id": 2, "n": "old"}, {"id": 1, "n": "old"}], [{"id": 2, "n": "new"}])] == [(1, "old"), (2, "new")]
+
+# CRZ: the whole contract list is read across pages; a page that fails must not pass for a complete list.
+import types, gov
+def crz_page(ids, more):
+    rows = "".join(f"<tr><td class='cell1'><span>3.</span><span>október 2023</span></td><td class='cell2'><a href='/zmluva/{i}/'>Zmluva {i}</a></td>"
+                   f"<td class='cell3'>1 {i:03d},50 €</td><td class='cell4'>X</td><td class='cell5'>Mesto</td></tr>" for i in ids)
+    return types.SimpleNamespace(ok=True, text=f"<table><tbody>{rows}</tbody></table>" + ("<a aria-label='Nasledujuca-strana' href='#'>›</a>" if more else ""))
+pages = [crz_page([1, 2], True), crz_page([2, 3], False)]
+gov.http = lambda m, url: pages[int(url.split("&page=")[1]) if "&page=" in url else 0]
+rows, complete = gov.crz_contracts("1")
+assert complete and [c["amount"] for c in rows] == [1001.5, 1002.5, 1003.5] and rows[0]["date"] == "2023-10-03", rows
+assert gov.crz_contracts("1", pages=1)[1] is False
+pages[1] = None
+assert gov.crz_contracts("1") is None
