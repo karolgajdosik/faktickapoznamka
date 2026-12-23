@@ -1,6 +1,31 @@
 {
- "at": "2026-12-23T09:42:33+00:00",
+ "at": "2026-12-23T10:40:06+00:00",
  "items": [
+  {
+   "id": "LP/2026/719",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/719",
+   "mass": [],
+   "comments": null,
+   "kind": "Vyhláška",
+   "title": "Návrh vyhlášky Ministerstva zdravotníctva Slovenskej republiky o minimálnych požiadavkách na materiálno-technické vybavenie vybraných druhov ústavných zdravotníckych zariadení",
+   "stage": "Pripomienkové konanie",
+   "stageCode": "MPK",
+   "commentTo": "2027-01-05",
+   "uuid": "330f87da-8868-4238-9b55-f052cb1ded3c",
+   "submitter": "Ministerstvo zdravotníctva Slovenskej republiky",
+   "submitterShort": "MZSR",
+   "commentFrom": "2026-12-23",
+   "short": true,
+   "shortReason": "Z dôvodu, že návrh už bol predmetom pripomienkového konania  ako aj naliehavosť vydania vyhlášky",
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "S27644-2026-OL",
+   "areas": [
+    "Zdravotníctvo"
+   ],
+   "changed": "2026-12-23",
+   "detailAt": "2026-12-23T10:40:05+00:00"
+  },
   {
    "id": "LP/2026/711",
    "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/711",
