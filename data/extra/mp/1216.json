@@ -430,267 +430,267 @@
  ],
  "bills": [
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
-   "tlac": "1442",
-   "state": "Uzavretá úloha",
+   "approved": null,
+   "category": "Ústavný zákon",
    "delivered": "2026-08-24",
-   "approved": null,
    "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, R. Puci, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, I. Šimko, D. Tittel",
-   "category": "Ústavný zákon"
-  },
-  {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 440/2015 Z. z. o športe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
-   "tlac": "1413",
-   "state": "Redakcia",
-   "delivered": "2026-06-09",
-   "approved": "2026-12-08",
-   "sponsors": "D. Demečko, P. Ľupták, R. Malatinec, I. Ševčík, D. Tittel, E. Vlček",
-   "category": "Novela zákona"
-  },
-  {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení zákon Slovenskej národnej rady č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov a ktorým sa mení zákon Slovenskej národnej rady č. 401/1990 Zb. o meste Košice v znení neskorších predpisov",
-   "tlac": "1238",
    "state": "Uzavretá úloha",
-   "delivered": "2026-03-27",
-   "approved": "2026-06-17",
-   "sponsors": "J. Blcháč, D. Demečko, Z. Mačicová, R. Malatinec, R. Puci, R. Raši",
-   "category": "Novela zákona"
-  },
-  {
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
-   "tlac": "1237",
-   "state": "Uzavretá úloha",
-   "delivered": "2026-03-27",
-   "approved": null,
-   "sponsors": "J. Blcháč, D. Demečko, Z. Mačicová, R. Malatinec, R. Puci, R. Raši",
-   "category": "Ústavný zákon"
+   "tlac": "1442"
   },
   {
-   "title": "Návrh na zmeny v zložení výboru Národnej rady Slovenskej republiky",
-   "tlac": "1195",
-   "state": "Evidencia",
-   "delivered": "2026-02-12",
-   "approved": null,
-   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, P. Kmec, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, R. Puci, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, I. Šimko,",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na voľbu predsedu Výboru Národnej rady Slovenskej republiky pre európske záležitosti",
-   "tlac": "1168",
-   "state": "Evidencia",
-   "delivered": "2026-01-22",
-   "approved": null,
-   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, P. Kmec, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, R. Puci, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, I. Šimko,",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh na voľbu poslancov Národnej rady Slovenskej republiky za členov výborov Národnej rady Slovenskej republiky, voľbu overovateľa Národnej rady Slovenskej republiky a vymenovanie člena stálej delegácie Národnej rady Slovenskej republiky",
-   "tlac": "1126",
-   "state": "Evidencia",
-   "delivered": "2025-11-25",
-   "approved": null,
-   "sponsors": "V. Baláž, M. Bartek, B. Becík, J. Baška, J. Blcháč, J. Cech, M. Čavojová, M. Čellár, D. Demečko, R. Eliáš, V. Faič, J. Ferenčák, D. Galis, T. Gašpar, Š. Gašparovič, R. Glück, P. Goga, I. Hazucha, J. Horváth, J. Hrubý, K. Janas, D. Jarjabek, J. Ježík",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na voľbu predsedu Výboru Národnej rady Slovenskej republiky pre európske záležitosti. (Navrhovatelia vzali listom z 20. januára 2026 svoj návrh späť.)",
-   "tlac": "1120",
-   "state": "Evidencia",
-   "delivered": "2025-11-20",
-   "approved": null,
-   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, P. Kmec, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, R. Puci, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, I. Šimko,",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na odvolanie predsedu Výboru Národnej rady Slovenskej republiky pre európske záležitosti",
-   "tlac": "1119",
-   "state": "Evidencia",
-   "delivered": "2025-11-20",
-   "approved": null,
-   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, P. Kmec, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, R. Puci, I. Šimko,",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Michala BARTEKA, Petra KALlVODU a Dávida DEMEČKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 54/2019 Z. z. o ochrane oznamovateľov protispoločenskej činnosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovatelia vzali listom z 25. novembra 2025 svoj návrh zákona späť.)",
-   "tlac": "1085",
-   "state": "Uzavretá úloha",
-   "delivered": "2025-11-06",
-   "approved": null,
-   "sponsors": "D. Demečko, M. Bartek, P. Kalivoda",
-   "category": "Novela zákona"
-  },
-  {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k obnoveným spoločným rokovaniam vlád Slovenskej republiky a Českej republiky. (Navrhovatelia vzali listom z 20. januára 2026 svoj návrh späť.)",
-   "tlac": "1072",
-   "state": "Evidencia",
-   "delivered": "2025-10-28",
-   "approved": null,
-   "sponsors": "R. Raši, R. Puci, M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, J. Ferenčák, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, P. Puškárová, P. Slyško, Z. Svoboda, A. Szabó",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k negatívnemu vplyvu rozšírenia systému obchodovania s emisnými kvótami pre budovy a cestnú dopravu (ETS2) na sociálnu a hospodársku situáciu domácností v Slovenskej republike",
-   "tlac": "1069",
-   "state": "Evidencia",
-   "delivered": "2025-10-23",
-   "approved": null,
-   "sponsors": "R. Puci, M. Čellár, M. Bartek, P. Náhlik, Z. Svoboda, E. Vlček, A. Szabóová, P. Slyško, A. Nováková, K. Janas, Ľ. Laššáková, R. Eliáš, J. Cech, P. Kalivoda, I. Šimko, Z. Mačicová, D. Demečko, D. Tittel, J. Richter, T. Gašpar, J. Mažgút, Z. Plevíková",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Dávida DEMEČKA a Richarda ELIÁŠA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 180/2014 Z. z. o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
-   "tlac": "1028",
+   "approved": "2026-12-08",
+   "category": "Novela zákona",
+   "delivered": "2026-06-09",
+   "sponsors": "D. Demečko, P. Ľupták, R. Malatinec, I. Ševčík, D. Tittel, E. Vlček",
    "state": "Redakcia",
-   "delivered": "2025-09-25",
-   "approved": "2026-04-16",
-   "sponsors": "D. Demečko, R. Eliáš",
-   "category": "Novela zákona"
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 440/2015 Z. z. o športe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "tlac": "1413"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k vykonaniu auditu a k prijatiu systémových riadiacich a kontrolných opatrení pri čerpaní dotačných a grantových finančných prostriedkov v ústredných orgánoch štátnej správy za obdobie rokov 2020 – 2024",
-   "tlac": "1014",
-   "state": "Evidencia",
-   "delivered": "2025-09-23",
-   "approved": null,
-   "sponsors": "T. Gašpar, J. Habánik, J. Richter, M. Saloň, F. Petro, Z. Plevíková, V. Zahorčák, B. Lešo, D. Karas, D. Jarjabek, I. Válek, D. Muňko, P. Goga, P. Sokol, J. Kačmár, J. Kvorka, A. Sitkár, J. Sedlák, R. Glück, J. Horváth, P. Šuca, J. Mažgút, J. Ježík,",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh na zmeny v zložení výboru Národnej rady Slovenskej republiky a vymenovanie vedúceho stálej delegácie Národnej rady Slovenskej republiky",
-   "tlac": "860",
-   "state": "Evidencia",
-   "delivered": "2025-05-21",
-   "approved": null,
-   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, J. Ferenčák, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, P. Puškárová, R. Raši, P. Slyško, Z. Svoboda, A. Szabóová, I. Š",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh na zmeny v zložení výborov Národnej rady Slovenskej republiky a vymenovanie člena stálej delegácie Národnej rady Slovenskej republiky",
-   "tlac": "778",
-   "state": "Evidencia",
-   "delivered": "2025-03-24",
-   "approved": null,
-   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, J. Ferenčák, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, P. Puškárová, R. Raši, P. Slyško, Z. Svoboda, I. Šimko, R. Puci",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh na voľbu predsedu Národnej rady Slovenskej republiky",
-   "tlac": "776",
-   "state": "Evidencia",
-   "delivered": "2025-03-20",
-   "approved": null,
-   "sponsors": "V. Baláž, M. Bartek, J. Baška, B. Becík, J. Blcháč, J. Cech, M. Čavojová, M. Čellár, A. Danko, D. Demečko, R. Eliáš, V. Faič, K. Farkašovský, J. Ferenčák, D. Galis, M. Garaj, T. Gašpar, Š. Gašparovič, R. Glück, P. Goga, J. Habánik, A. Hambálek, I. H",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Dávida DEMEČKA a Michala BARTEKA na vydanie zákona, ktorým sa mení zákon č. 83/1990 Zb. o združovaní občanov v znení neskorších predpisov a ktorým sa menia niektoré zákony",
-   "tlac": "745",
+   "approved": "2026-06-17",
+   "category": "Novela zákona",
+   "delivered": "2026-03-27",
+   "sponsors": "J. Blcháč, D. Demečko, Z. Mačicová, R. Malatinec, R. Puci, R. Raši",
    "state": "Uzavretá úloha",
-   "delivered": "2025-03-07",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení zákon Slovenskej národnej rady č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov a ktorým sa mení zákon Slovenskej národnej rady č. 401/1990 Zb. o meste Košice v znení neskorších predpisov",
+   "tlac": "1238"
+  },
+  {
+   "approved": null,
+   "category": "Ústavný zákon",
+   "delivered": "2026-03-27",
+   "sponsors": "J. Blcháč, D. Demečko, Z. Mačicová, R. Malatinec, R. Puci, R. Raši",
+   "state": "Uzavretá úloha",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
+   "tlac": "1237"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2026-02-12",
+   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, P. Kmec, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, R. Puci, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, I. Šimko,",
+   "state": "Evidencia",
+   "title": "Návrh na zmeny v zložení výboru Národnej rady Slovenskej republiky",
+   "tlac": "1195"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2026-01-22",
+   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, P. Kmec, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, R. Puci, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, I. Šimko,",
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na voľbu predsedu Výboru Národnej rady Slovenskej republiky pre európske záležitosti",
+   "tlac": "1168"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2025-11-25",
+   "sponsors": "V. Baláž, M. Bartek, B. Becík, J. Baška, J. Blcháč, J. Cech, M. Čavojová, M. Čellár, D. Demečko, R. Eliáš, V. Faič, J. Ferenčák, D. Galis, T. Gašpar, Š. Gašparovič, R. Glück, P. Goga, I. Hazucha, J. Horváth, J. Hrubý, K. Janas, D. Jarjabek, J. Ježík",
+   "state": "Evidencia",
+   "title": "Návrh na voľbu poslancov Národnej rady Slovenskej republiky za členov výborov Národnej rady Slovenskej republiky, voľbu overovateľa Národnej rady Slovenskej republiky a vymenovanie člena stálej delegácie Národnej rady Slovenskej republiky",
+   "tlac": "1126"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2025-11-20",
+   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, P. Kmec, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, R. Puci, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, I. Šimko,",
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na voľbu predsedu Výboru Národnej rady Slovenskej republiky pre európske záležitosti. (Navrhovatelia vzali listom z 20. januára 2026 svoj návrh späť.)",
+   "tlac": "1120"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2025-11-20",
+   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, P. Kmec, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, P. Puškárová, R. Raši, Z. Svoboda, A. Szabóová, R. Puci, I. Šimko,",
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na odvolanie predsedu Výboru Národnej rady Slovenskej republiky pre európske záležitosti",
+   "tlac": "1119"
+  },
+  {
+   "approved": null,
+   "category": "Novela zákona",
+   "delivered": "2025-11-06",
+   "sponsors": "D. Demečko, M. Bartek, P. Kalivoda",
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Michala BARTEKA, Petra KALlVODU a Dávida DEMEČKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 54/2019 Z. z. o ochrane oznamovateľov protispoločenskej činnosti a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovatelia vzali listom z 25. novembra 2025 svoj návrh zákona späť.)",
+   "tlac": "1085"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2025-10-28",
+   "sponsors": "R. Raši, R. Puci, M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, J. Ferenčák, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, P. Puškárová, P. Slyško, Z. Svoboda, A. Szabó",
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k obnoveným spoločným rokovaniam vlád Slovenskej republiky a Českej republiky. (Navrhovatelia vzali listom z 20. januára 2026 svoj návrh späť.)",
+   "tlac": "1072"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2025-10-23",
+   "sponsors": "R. Puci, M. Čellár, M. Bartek, P. Náhlik, Z. Svoboda, E. Vlček, A. Szabóová, P. Slyško, A. Nováková, K. Janas, Ľ. Laššáková, R. Eliáš, J. Cech, P. Kalivoda, I. Šimko, Z. Mačicová, D. Demečko, D. Tittel, J. Richter, T. Gašpar, J. Mažgút, Z. Plevíková",
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k negatívnemu vplyvu rozšírenia systému obchodovania s emisnými kvótami pre budovy a cestnú dopravu (ETS2) na sociálnu a hospodársku situáciu domácností v Slovenskej republike",
+   "tlac": "1069"
+  },
+  {
+   "approved": "2026-04-16",
+   "category": "Novela zákona",
+   "delivered": "2025-09-25",
+   "sponsors": "D. Demečko, R. Eliáš",
+   "state": "Redakcia",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Dávida DEMEČKA a Richarda ELIÁŠA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 180/2014 Z. z. o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "tlac": "1028"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2025-09-23",
+   "sponsors": "T. Gašpar, J. Habánik, J. Richter, M. Saloň, F. Petro, Z. Plevíková, V. Zahorčák, B. Lešo, D. Karas, D. Jarjabek, I. Válek, D. Muňko, P. Goga, P. Sokol, J. Kačmár, J. Kvorka, A. Sitkár, J. Sedlák, R. Glück, J. Horváth, P. Šuca, J. Mažgút, J. Ježík,",
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k vykonaniu auditu a k prijatiu systémových riadiacich a kontrolných opatrení pri čerpaní dotačných a grantových finančných prostriedkov v ústredných orgánoch štátnej správy za obdobie rokov 2020 – 2024",
+   "tlac": "1014"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2025-05-21",
+   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, J. Ferenčák, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, P. Puškárová, R. Raši, P. Slyško, Z. Svoboda, A. Szabóová, I. Š",
+   "state": "Evidencia",
+   "title": "Návrh na zmeny v zložení výboru Národnej rady Slovenskej republiky a vymenovanie vedúceho stálej delegácie Národnej rady Slovenskej republiky",
+   "tlac": "860"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2025-03-24",
+   "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, J. Ferenčák, Š. Gašparovič, J. Hrubý, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, P. Puškárová, R. Raši, P. Slyško, Z. Svoboda, I. Šimko, R. Puci",
+   "state": "Evidencia",
+   "title": "Návrh na zmeny v zložení výborov Národnej rady Slovenskej republiky a vymenovanie člena stálej delegácie Národnej rady Slovenskej republiky",
+   "tlac": "778"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2025-03-20",
+   "sponsors": "V. Baláž, M. Bartek, J. Baška, B. Becík, J. Blcháč, J. Cech, M. Čavojová, M. Čellár, A. Danko, D. Demečko, R. Eliáš, V. Faič, K. Farkašovský, J. Ferenčák, D. Galis, M. Garaj, T. Gašpar, Š. Gašparovič, R. Glück, P. Goga, J. Habánik, A. Hambálek, I. H",
+   "state": "Evidencia",
+   "title": "Návrh na voľbu predsedu Národnej rady Slovenskej republiky",
+   "tlac": "776"
+  },
+  {
    "approved": "2025-05-28",
+   "category": "Novela zákona",
+   "delivered": "2025-03-07",
    "sponsors": "M. Bartek, D. Demečko",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Dávida DEMEČKA a Michala BARTEKA na vydanie zákona, ktorým sa mení zákon č. 83/1990 Zb. o združovaní občanov v znení neskorších predpisov a ktorým sa menia niektoré zákony",
+   "tlac": "745"
   },
   {
-   "title": "Návrh na zmeny v zložení výborov Národnej rady Slovenskej republiky a vymenovanie člena stálej delegácie Národnej rady Slovenskej republiky (Navrhovateľ oznámil listom z 24. marca 2025 späťvzatie návrhu na zmeny v zložení výborov a delegácie.)",
-   "tlac": "708",
-   "state": "Evidencia",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2025-02-07",
-   "approved": null,
    "sponsors": "M. Bartek, J. Blcháč, B. Becík, J. Cech, M. Čellár, D. Demečko, R. Eliáš, J. Ferenčák, Š. Gašparovič, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, P. Náhlik, A. Nováková, P. Puškárová, P. Slyško, Z. Svoboda, A. Szabóová, I. Šimko, D. Tittel, E.",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh na zmeny v zložení výborov Národnej rady Slovenskej republiky a vymenovanie člena stálej delegácie Národnej rady Slovenskej republiky (Navrhovateľ oznámil listom z 24. marca 2025 späťvzatie návrhu na zmeny v zložení výborov a delegácie.)",
+   "tlac": "708"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k obsahu verejných prejavov šírenia nenávisti, politického extrémizmu opozičných politikov, ktoré odzneli dňa 17. novembra 2024 pri príležitosti spomienky na 35. výročie Dňa boja za slobodu a demokraciu (Navrhovatelia oznámili listom z 27. mája 2025, že berú späť svoje podpisy pod návrhom.)",
-   "tlac": "634",
-   "state": "Evidencia",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2024-12-05",
-   "approved": null,
    "sponsors": "J. Richter, M. Saloň, I. Válek, P. Goga, M. Kapuš, Z. Matejičková, M. Čavojová, R. Glück, M. Stuška, Z. Plevíková, T. Gašpar, J. Mažgút, P. Sokol, D. Karas, M. Lukša, J. Kvorka, S. Kubánek, J. Horváth, D. Galis, P. Šuca, Ľ. Vážny, J. Ježík, F. Petro",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k obsahu verejných prejavov šírenia nenávisti, politického extrémizmu opozičných politikov, ktoré odzneli dňa 17. novembra 2024 pri príležitosti spomienky na 35. výročie Dňa boja za slobodu a demokraciu (Navrhovatelia oznámili listom z 27. mája 2025, že berú späť svoje podpisy pod návrhom.)",
+   "tlac": "634"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k právoplatnému rozhodnutiu súdu za spáchanie trestného činu daňového podvodu bývalým prezidentom Slovenskej republiky Andrejom Kiskom",
-   "tlac": "580",
-   "state": "Evidencia",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2024-11-05",
-   "approved": null,
    "sponsors": "J. Richter, M. Saloň, I. Válek, P. Goga, M. Kapuš, Z. Matejičková, R. Glück, M. Čavojová, M. Stuška, T. Gašpar, J. Mažgút, Z. Plevíková, D. Karas, M. Lukša, P. Sokol, J. Horváth, S. Kubánek, J. Kvorka, D. Galis, P. Šuca, Ľ. Vážny, J. Ježík, F. Petro",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k právoplatnému rozhodnutiu súdu za spáchanie trestného činu daňového podvodu bývalým prezidentom Slovenskej republiky Andrejom Kiskom",
+   "tlac": "580"
   },
   {
-   "title": "Návrh na voľbu predsedu Osobitného kontrolného výboru Národnej rady Slovenskej republiky na kontrolu činnosti Slovenskej informačnej služby",
-   "tlac": "472",
-   "state": "Evidencia",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2024-09-10",
-   "approved": null,
    "sponsors": "O. Dostál, B. Gröhling, J. Krúpa, V. Ledecký, M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, J. Ferenčák, Š. Gašparovič, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, R. Malatinec, S. Migaľ, P. Náhlik, A. Nováková, P.",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh na voľbu predsedu Osobitného kontrolného výboru Národnej rady Slovenskej republiky na kontrolu činnosti Slovenskej informačnej služby",
+   "tlac": "472"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na odvolanie poslankyne Národnej rady Slovenskej republiky Marie KOLÍKOVEJ z funkcie predsedníčky Osobitného kontrolného výboru Národnej rady Slovenskej republiky na kontrolu činnosti Slovenskej informačnej služby",
-   "tlac": "299",
-   "state": "Evidencia",
-   "delivered": "2024-05-07",
    "approved": null,
+   "category": "Iný typ",
+   "delivered": "2024-05-07",
    "sponsors": "T. Gašpar, S. Migaľ, R. Glück, M. Saloň, P. Šuca, D. Muňko, D. Demečko, P. Kotlár",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na odvolanie poslankyne Národnej rady Slovenskej republiky Marie KOLÍKOVEJ z funkcie predsedníčky Osobitného kontrolného výboru Národnej rady Slovenskej republiky na kontrolu činnosti Slovenskej informačnej služby",
+   "tlac": "299"
   }
  ],
  "amendments": [
   {
-   "date": "2026-12-01",
    "by": "Tittel, Dušan",
-   "tlac": "1488",
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Aleny NOVÁKOVEJ, Dušana TITTELA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 112/2015 Z. z. o príspevku športovému reprezentantovi a o zmene a doplnení zákona č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov v znení neskorších predpisov",
+   "date": "2026-12-01",
+   "id": "4650",
    "session": 66,
-   "voteId": null,
-   "id": "4650"
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Aleny NOVÁKOVEJ, Dušana TITTELA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 112/2015 Z. z. o príspevku športovému reprezentantovi a o zmene a doplnení zákona č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov v znení neskorších predpisov",
+   "tlac": "1488",
+   "voteId": null
   },
   {
-   "date": "2026-05-26",
    "by": "Raši, Richard",
-   "tlac": "1237",
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
+   "date": "2026-05-26",
+   "id": "4551",
    "session": 52,
-   "voteId": null,
-   "id": "4551"
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov",
+   "tlac": "1237",
+   "voteId": null
   },
   {
+   "by": "Demečko, Dávid",
    "date": "2026-03-17",
-   "by": "Demečko, Dávid",
-   "tlac": "986",
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa dopĺňa zákon č . 300/2005 Z. z. Trestný zákon v znení neskorších predpisov",
+   "id": "4529",
    "session": 46,
-   "voteId": null,
-   "id": "4529"
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa dopĺňa zákon č . 300/2005 Z. z. Trestný zákon v znení neskorších predpisov",
+   "tlac": "986",
+   "voteId": null
   },
   {
-   "date": "2025-09-09",
    "by": "Šimko, Igor",
-   "tlac": "817",
-   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 251/2012 Z. z. o energetike a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "date": "2025-09-09",
+   "id": "4381",
    "session": 39,
-   "voteId": null,
-   "id": "4381"
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 251/2012 Z. z. o energetike a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "tlac": "817",
+   "voteId": null
   },
   {
-   "date": "2025-03-27",
    "by": "Demečko, Dávid",
-   "tlac": "584",
-   "title": "Vládny návrh zákona o ochrane svedka a o zmene a doplnení niektorých zákonov",
+   "date": "2025-03-27",
+   "id": "4325",
    "session": 33,
-   "voteId": null,
-   "id": "4325"
+   "title": "Vládny návrh zákona o ochrane svedka a o zmene a doplnení niektorých zákonov",
+   "tlac": "584",
+   "voteId": null
   },
   {
-   "date": "2024-11-27",
    "by": "Podmanický, Ján",
-   "tlac": "528",
-   "title": "Návrh poslanca Národnej rady Slovenskej republiky Jána FERENČÁKA na vydanie zákona, ktorým sa dopĺňa zákon č. 583/2004 Z. z. o rozpočtových pravidlách územnej samosprávy a o zmene a doplnení niektorých zákonov",
+   "date": "2024-11-27",
+   "id": "4276",
    "session": 23,
-   "voteId": null,
-   "id": "4276"
+   "title": "Návrh poslanca Národnej rady Slovenskej republiky Jána FERENČÁKA na vydanie zákona, ktorým sa dopĺňa zákon č. 583/2004 Z. z. o rozpočtových pravidlách územnej samosprávy a o zmene a doplnení niektorých zákonov",
+   "tlac": "528",
+   "voteId": null
   }
  ],
  "interpellations": [],
@@ -736,5 +736,6 @@
   ],
   "userId": "David.Demecko"
  },
- "at": "2026-12-11T11:00:08+00:00"
+ "at": "2026-12-23T08:40:09+00:00",
+ "ok": true
 }
