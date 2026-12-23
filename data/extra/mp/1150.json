@@ -181,121 +181,121 @@
  ],
  "bills": [
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 440/2015 Z. z. o športe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
-   "tlac": "1413",
-   "state": "II. čítanie",
+   "approved": "2026-12-08",
+   "category": "Novela zákona",
    "delivered": "2026-06-09",
-   "approved": null,
    "sponsors": "D. Demečko, P. Ľupták, R. Malatinec, I. Ševčík, D. Tittel, E. Vlček",
-   "category": "Novela zákona"
+   "state": "Redakcia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 440/2015 Z. z. o športe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "tlac": "1413"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa dopĺňa zákon č . 300/2005 Z. z. Trestný zákon v znení neskorších predpisov",
-   "tlac": "986",
-   "state": "Uzavretá úloha",
-   "delivered": "2025-08-22",
    "approved": "2026-03-17",
-   "sponsors": "M. Bartek, J. Blcháč, R. Eliáš, Š. Gašparovič, K. Janas, D. Kramplová, B. Lešo, A. Lučanský, Z. Mačicová, R. Malatinec, F. Petro, R. Puci, A. Sitkár, A. Szabóová, I. Ševčík, I. Šimko, V. Zahorčák",
-   "category": "Novela zákona"
-  },
-  {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Ivana ŠEVČÍKA, Pavla ĽUPTÁKA a Romana MALATINCA na vydanie zákona, ktorým sa dopĺňa zákon č. 300/2005 Z. z. Trestný zákon v znení neskorších predpisov (Navrhovatelia vzali listom z 9. septembra 2025 svoj návrh zákona späť.)",
-   "tlac": "951",
-   "state": "Uzavretá úloha",
+   "category": "Novela zákona",
    "delivered": "2025-08-22",
+   "sponsors": "M. Bartek, J. Blcháč, R. Eliáš, Š. Gašparovič, K. Janas, D. Kramplová, B. Lešo, A. Lučanský, Z. Mačicová, R. Malatinec, F. Petro, R. Puci, A. Sitkár, A. Szabóová, I. Ševčík, I. Šimko, V. Zahorčák",
+   "state": "Uzavretá úloha",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa dopĺňa zákon č . 300/2005 Z. z. Trestný zákon v znení neskorších predpisov",
+   "tlac": "986"
+  },
+  {
    "approved": null,
+   "category": "Novela zákona",
+   "delivered": "2025-08-22",
    "sponsors": "P. Ľupták, R. Malatinec, I. Ševčík",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Ivana ŠEVČÍKA, Pavla ĽUPTÁKA a Romana MALATINCA na vydanie zákona, ktorým sa dopĺňa zákon č. 300/2005 Z. z. Trestný zákon v znení neskorších predpisov (Navrhovatelia vzali listom z 9. septembra 2025 svoj návrh zákona späť.)",
+   "tlac": "951"
   },
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Pavla ĽUPTÁKA, Romana MALATINCA, Ivana ŠEVČÍKA a Miroslava RADAČOVSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 30/2019 Z. z. o hazardných hrách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov (Navrhovatelia vzali listom z 9. septembra 2025 svoj návrh zákona späť.)",
-   "tlac": "932",
-   "state": "Uzavretá úloha",
+   "approved": null,
+   "category": "Novela zákona",
    "delivered": "2025-08-21",
-   "approved": null,
    "sponsors": "P. Ľupták, R. Malatinec, M. Radačovský, I. Ševčík",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Pavla ĽUPTÁKA, Romana MALATINCA, Ivana ŠEVČÍKA a Miroslava RADAČOVSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 30/2019 Z. z. o hazardných hrách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov (Navrhovatelia vzali listom z 9. septembra 2025 svoj návrh zákona späť.)",
+   "tlac": "932"
   },
   {
-   "title": "Návrh na voľbu predsedu Národnej rady Slovenskej republiky",
-   "tlac": "776",
-   "state": "Evidencia",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2025-03-20",
-   "approved": null,
    "sponsors": "V. Baláž, M. Bartek, J. Baška, B. Becík, J. Blcháč, J. Cech, M. Čavojová, M. Čellár, A. Danko, D. Demečko, R. Eliáš, V. Faič, K. Farkašovský, J. Ferenčák, D. Galis, M. Garaj, T. Gašpar, Š. Gašparovič, R. Glück, P. Goga, J. Habánik, A. Hambálek, I. H",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh na voľbu predsedu Národnej rady Slovenskej republiky",
+   "tlac": "776"
   },
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Ivana ŠEVČÍKA, Pavla ĽUPTÁKA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov (Navrhovateľom tohto návrhu zákona bol aj Rudolf Huliak, ktorý bol 5. marca 2025 vymenovaný za člena vlády, jeho mandát sa neuplatňuje.) (Navrhovatelia vzali listom z 25. marca 2025 svoj návrh zákona späť.)",
-   "tlac": "669",
-   "state": "Uzavretá úloha",
+   "approved": null,
+   "category": "Novela zákona",
    "delivered": "2025-01-16",
-   "approved": null,
    "sponsors": "R. Huliak, P. Ľupták, R. Malatinec, I. Ševčík",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Ivana ŠEVČÍKA, Pavla ĽUPTÁKA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov (Navrhovateľom tohto návrhu zákona bol aj Rudolf Huliak, ktorý bol 5. marca 2025 vymenovaný za člena vlády, jeho mandát sa neuplatňuje.) (Navrhovatelia vzali listom z 25. marca 2025 svoj návrh zákona späť.)",
+   "tlac": "669"
   },
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Pavla ĽUPTÁKA a Ivana ŠEVČÍKA na vydanie zákona, ktorým sa dopĺňa zákon č. 586/2003 Z. z. o advokácii a o zmene a doplnení zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov (Navrhovateľom tohto návrhu zákona bol aj Rudolf Huliak, ktorý bol 5. marca 2025 vymenovaný za člena vlády, jeho mandát sa neuplatňuje.) (Navrhovatelia vzali listom z 25. marca 2025 svoj návrh zákona späť.)",
-   "tlac": "533",
-   "state": "Uzavretá úloha",
+   "approved": null,
+   "category": "Novela zákona",
    "delivered": "2024-10-04",
-   "approved": null,
    "sponsors": "R. Huliak, P. Ľupták, I. Ševčík",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Pavla ĽUPTÁKA a Ivana ŠEVČÍKA na vydanie zákona, ktorým sa dopĺňa zákon č. 586/2003 Z. z. o advokácii a o zmene a doplnení zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov (Navrhovateľom tohto návrhu zákona bol aj Rudolf Huliak, ktorý bol 5. marca 2025 vymenovaný za člena vlády, jeho mandát sa neuplatňuje.) (Navrhovatelia vzali listom z 25. marca 2025 svoj návrh zákona späť.)",
+   "tlac": "533"
   },
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Zuzany Plevíkovej, Miroslava Čellára a Ivana Ševčíka na vydanie zákona, ktorým sa dopĺňa zákon č. 153/2001 Z. z. o prokuratúre v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
-   "tlac": "487",
-   "state": "Uzavretá úloha",
-   "delivered": "2024-09-19",
    "approved": "2024-11-28",
+   "category": "Novela zákona",
+   "delivered": "2024-09-19",
    "sponsors": "M. Čellár, Z. Plevíková, I. Ševčík",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Zuzany PLEVÍKOVEJ, Miroslava ČELLÁRA a Ivana ŠEVČÍKA na vydanie zákona, ktorým sa dopĺňa zákon č. 153/2001 Z. z. o prokuratúre v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "tlac": "487"
   },
   {
-   "title": "Zákon z 21. mája 2024, ktorým sa mení a dopĺňa zákon č. 284/2014 Z. z. o Fonde na podporu umenia a o zmene a doplnení zákona č. 434/2010 Z. z. o poskytovaní dotácií v pôsobnosti Ministerstva kultúry Slovenskej republiky v znení zákona č. 79/2013 Z. z. v znení neskorších predpisov, vrátený prezidentkou Slovenskej republiky na opätovné prerokovanie Národnou radou Slovenskej republiky",
-   "tlac": "349",
-   "state": "Uzavretá úloha",
+   "approved": "2024-06-11",
+   "category": "Zákon vrátený prezidentom",
    "delivered": "2024-05-29",
-   "approved": "2024-06-11",
    "sponsors": "A. Danko, K. Farkašovský, R. Huliak, D. Jarjabek, P. Kotlár, Ľ. Laššáková, P. Ľupták, R. Malatinec, R. Michelko, I. Ševčík",
-   "category": "Zákon vrátený prezidentom"
+   "state": "Uzavretá úloha",
+   "title": "Zákon z 21. mája 2024, ktorým sa mení a dopĺňa zákon č. 284/2014 Z. z. o Fonde na podporu umenia a o zmene a doplnení zákona č. 434/2010 Z. z. o poskytovaní dotácií v pôsobnosti Ministerstva kultúry Slovenskej republiky v znení zákona č. 79/2013 Z. z. v znení neskorších predpisov, vrátený prezidentkou Slovenskej republiky na opätovné prerokovanie Národnou radou Slovenskej republiky",
+   "tlac": "349"
   },
   {
-   "title": "Zákon z 24. apríla 2024. ktorým sa mení a dopĺňa zákon č. 206/2009 Z. z. o múzeách a o galériách a o ochrane predmetov kultúrnej hodnoty a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov v znení neskoršich predpisov. vrátený prezidentkou Slovenskej republiky na opätovné prerokovanie Národnou radou Slovenskej republiky",
-   "tlac": "300",
-   "state": "Uzavretá úloha",
+   "approved": "2024-06-11",
+   "category": "Zákon vrátený prezidentom",
    "delivered": "2024-05-07",
-   "approved": "2024-06-11",
    "sponsors": "K. Farkašovský, M. Garaj, D. Jarjabek, D. Kramplová, Ľ. Laššáková, A. Lučanský, R. Malatinec, R. Michelko, J. Podmanický, I. Ševčík",
-   "category": "Zákon vrátený prezidentom"
+   "state": "Uzavretá úloha",
+   "title": "Zákon z 24. apríla 2024. ktorým sa mení a dopĺňa zákon č. 206/2009 Z. z. o múzeách a o galériách a o ochrane predmetov kultúrnej hodnoty a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov v znení neskorších predpisov, vrátený prezidentkou Slovenskej republiky na opätovné prerokovanie Národnou radou Slovenskej republiky",
+   "tlac": "300"
   },
   {
+   "approved": null,
+   "category": "Novela zákona",
+   "delivered": "2024-01-11",
+   "sponsors": "K. Farkašovský, M. Garaj, D. Jarjabek, D. Kramplová, Ľ. Laššáková, A. Lučanský, R. Malatinec, R. Michelko, J. Podmanický, I. Ševčík",
+   "state": "Uzavretá úloha",
    "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 206/2009 Z. z. o múzeách a o galériách a o ochrane predmetov kultúrnej hodnoty a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov v znení neskorších predpisov",
-   "tlac": "154",
-   "state": "Uzavretá úloha",
-   "delivered": "2024-01-11",
-   "approved": null,
-   "sponsors": "K. Farkašovský, M. Garaj, D. Jarjabek, D. Kramplová, Ľ. Laššáková, A. Lučanský, R. Malatinec, R. Michelko, J. Podmanický, I. Ševčík",
-   "category": "Novela zákona"
+   "tlac": "154"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 49/2002 Z. z. o ochrane pamiatkového fondu v znení neskorších predpisov",
-   "tlac": "153",
-   "state": "Uzavretá úloha",
-   "delivered": "2024-01-11",
    "approved": "2024-09-17",
+   "category": "Novela zákona",
+   "delivered": "2024-01-11",
    "sponsors": "A. Danko, R. Huliak, D. Jarjabek, D. Kramplová, P. Kotlár, Ľ. Laššáková, A. Lučanský, R. Malatinec, R. Michelko, I. Ševčík",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 49/2002 Z. z. o ochrane pamiatkového fondu v znení neskorších predpisov",
+   "tlac": "153"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 284/2014 Z. z. o Fonde na podporu umenia a o zmene a doplnení zákona č. 434/2010 Z. z. o poskytovaní dotácií v pôsobnosti Ministerstva kultúry Slovenskej republiky v znení zákona č. 79/2013 Z. z. v znení neskorších predpisov",
-   "tlac": "151",
-   "state": "Uzavretá úloha",
-   "delivered": "2024-01-11",
    "approved": null,
+   "category": "Novela zákona",
+   "delivered": "2024-01-11",
    "sponsors": "A. Danko, K. Farkašovský, R. Huliak, D. Jarjabek, P. Kotlár, Ľ. Laššáková, P. Ľupták, R. Malatinec, R. Michelko, I. Ševčík",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 284/2014 Z. z. o Fonde na podporu umenia a o zmene a doplnení zákona č. 434/2010 Z. z. o poskytovaní dotácií v pôsobnosti Ministerstva kultúry Slovenskej republiky v znení zákona č. 79/2013 Z. z. v znení neskorších predpisov",
+   "tlac": "151"
   }
  ],
  "amendments": [],

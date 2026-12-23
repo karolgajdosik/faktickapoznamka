@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-22": 60
+"2026-12-23": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2572,5 +2572,53 @@
 "20261111170542-gregorova-greta": {
 "s": "Rečníčka tvrdí, že online násilie môže mať rôzne formy, ako sú ponižujúce správy alebo vyhrážky. Navrhuje, aby sa domáce násilie definovalo ako samostatný trestný čin a aby sa násilie vykonané pred dieťaťom trestalo prísnejšie. Kritizuje vládnú koalíciu, že sa tejto problematike venovala nedostatočne.",
 "at": "2026-12-22"
+},
+"20261111165740-prostrednik-ondrej": {
+"s": "Rečník tvrdí, že domáce násilie má vážne následky na deti, ktoré sa stávajú jeho svedkami. Navrhuje, aby sa zaviedla priťažujúca okolnosť pri spáchaní násilia proti deťom alebo v ich prítomnosti, a kritizuje, že sa deti často stávajú obeťami ďalšieho zneužívania v rozvodových konaniach.",
+"at": "2026-12-23"
+},
+"20261111163510-jurik-beata": {
+"s": "Rečníčka kritizuje neprítomnosť koaličných poslancov pri rozprave o zdraví a boji proti násiliu na ženách. Navrhuje redefiníciu znásilnenia na základe absencie súhlasu a zavedenie sexuálneho obťažovania do Trestného zákona. Pýta sa, čo koaliční poslanci urobili proti násiliu na ženách počas svojho pôsobenia v Národnej rade.",
+"at": "2026-12-23"
+},
+"20261111162954-kosova-ingrid": {
+"s": "Rečníčka tvrdí, že nízka miera zaočkovanosti sa prejavuje najmä vo vylúčených a chudobných lokalitách, kde je zaočkovanosť len na úrovni 60 – 70 %. Kritizuje ľudí, ktorí spochybňujú očkovanie, a navrhuje, aby štát jasne vyslal signál, že vírusy a baktérie sa nepýtajú na politický názor. Pýta sa, či štát by mal ustupovať bludom na internete.",
+"at": "2026-12-23"
+},
+"20261111162410-kolejakova-monika": {
+"s": "Rečníčka tvrdí, že niektorí ľudia spochybňujú očkovanie, a kritizuje ich za to. Navrhuje, aby sa poskytli videá, ako prebiehajú choroby, ktorým sa môžno predísť očkovaním, a pýta sa, či chceme vrátiť k úmrtiam detí na tieto choroby.",
+"at": "2026-12-23"
+},
+"20261111161801-lackovic-marek": {
+"s": "Rečník tvrdí, že očkovanie je dôležitým faktorom v boji proti chorobám, ako napríklad detská obrna, osýpky a ružienka, ktoré boli úspešne eliminované z celých kontinentov. Navrhuje, aby sa ľudia informovali z overených zdrojov, pretože očkovanie dramaticky znížilo výskyt týchto ochorení a ich ťažkých komplikácií, a kritizuje šírenie nepravdivých informácií, ktoré môžu ohroziť zdravie ľudí.",
+"at": "2026-12-23"
+},
+"20261111161603-kleinert-dana": {
+"s": "Rečníčka tvrdí, že históriu epidémie cholery a šírenia klamstiev môžeme použiť ako príklad aktuálnych problémov vo verejnom zdraví. Navrhuje, aby sa pozrela inscenácia Jonáša Záborského, ktorá považuje za mimoriadne aktuálnu, a kritizuje šírenie klamstiev, ktoré môžu spôsobiť problémy vo verejnom zdraví.",
+"at": "2026-12-23"
+},
+"20261111161417-gregorova-greta": {
+"s": "Rečníčka tvrdí, že štát by nemal nečinne sledovať tých, ktorí vedome šíria dezinformácie. Navrhuje, aby sa diskutovalo o skutočných riešeniach pre hoaxy a dezinformácie, a kritizuje prenesenie zodpovednosti iba na najmladšiu generáciu.",
+"at": "2026-12-23"
+},
+"20261111161225-dej-david": {
+"s": "Rečník kritizuje politických predstaviteľov, ktorí podľa neho využívajú verejné zdravie na získanie politických bodov. Navrhuje, aby sa ľudia riadili radami odborníkov, ako sú lekári a vedci, namiesto politických populistov. Tvrdí, že takýto postoj môže mať závažné následky, ako napríklad zníženie ochoty ľudí nechať sa očkovať.",
+"at": "2026-12-23"
+},
+"20261111160629-vanco-branislav": {
+"s": "Rečník tvrdí, že existuje nebezpečný fenomén šírenia dezinformácií o očkovaní na sociálnych sieťach, ktorý je podporovaný systematickou snahou, najmä z Ruska. Navrhuje, aby bol prijatý zákon, ktorý má postihovať ľudí, ktorí šíria takéto dezinformácie a ohrozujú verejné zdravie. Rečník kritizuje ľudí, ktorí sa stavajú proti očkovaniu a pýta sa, ktorých záujmov presadzujú.",
+"at": "2026-12-23"
+},
+"20261111160224-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že je dôležité predkladať zákony, ktoré úzko súvisia s ochranou zdravia, najmä v súvislosti s masovým šírením dezinformácií. Navrhuje, aby sa dbalo na ochranu obyvateľstva pred týmto typom dezinformácií, ktoré sa často šíria prostredníctvom sociálnych sietí a ohrozujú verejné zdravie.",
+"at": "2026-12-23"
+},
+"20261111153617-bihariova-irena": {
+"s": "Rečníčka tvrdí, že navrhovaná skutková podstata sa viaže na už existujúcu skutkovú podstatu šírenia poplašnej správy a navrhuje, aby bola trestná šírenie nepravdivých informácií, ktoré môžu ohroziť verejné zdravie, ústavné zriadenie alebo bezpečnosť štátu. Rečníčka kritizuje názor, že sa pokúša kriminalizovať informáciu len preto, že bola nepravdivá, a pýta sa, či je možné, aby sa táto úprava mala vzťahovať na názor akokoľvek kontroverzný.",
+"at": "2026-12-23"
+},
+"20261111153046-bihariova-irena": {
+"s": "Rečníčka tvrdí, že predkladaný návrh zákona mení a dopĺňa Trestný zákon, konkrétne šírenie poplašnej správy, s cieľom aktualizovať znaky tohto protiprávneho konania. Navrhuje, aby bola upresnená a konkretizovaná skutková podstata tohto trestného činu, ktorý už existuje, a kritizuje diskusiu, ktorá sa snažila o jeho návrhu hovoriť ako o zavádzaní cenzúry.",
+"at": "2026-12-23"
 }
 }
