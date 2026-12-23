@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-23": 22
+"2026-12-23": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2619,6 +2619,54 @@
 },
 "20261111153046-bihariova-irena": {
 "s": "Rečníčka tvrdí, že predkladaný návrh zákona mení a dopĺňa Trestný zákon, konkrétne šírenie poplašnej správy, s cieľom aktualizovať znaky tohto protiprávneho konania. Navrhuje, aby bola upresnená a konkretizovaná skutková podstata tohto trestného činu, ktorý už existuje, a kritizuje diskusiu, ktorá sa snažila o jeho návrhu hovoriť ako o zavádzaní cenzúry.",
+"at": "2026-12-23"
+},
+"20261111152236-gaspar-tibor": {
+"s": "Rečník tvrdí, že programový bod o dani z finančných transakcií prepadá, pretože navrhovateľ nie je prítomný. Navrhuje, aby sa pokračovalo ďalej v programe a pýta sa, či je prítomný niekto zo spravodajcov za gestorský výbor pre sociálne veci.",
+"at": "2026-12-23"
+},
+"20261111151403-gaspar-tibor": {
+"s": "Rečník kritizuje neprítomnosť navrhovateľov a konštatuje, že viaceré programové body prepadajú. Navrhuje, aby sa pokračovalo v rokovaní o ďalších bodoch programu. Pýta sa, či je prítomný navrhovateľ pán Michelko, a neskôr mu dáva slovo, aby predniesol úvodné slovo k návrhu zákona o cestnej premávke.",
+"at": "2026-12-23"
+},
+"20261111150714-plavakova-lucia": {
+"s": "Rečníčka kritizuje postup vlády a pýta sa, či minister Bolnar doniesol noty z Moskvy. Navrhuje, aby sa prerušila rozprava o tomto bode programu a prešlo sa k ďalšiemu bodu.",
+"at": "2026-12-23"
+},
+"20261111150410-susko-boris": {
+"s": "Rečník tvrdí, že opozičné strany v minulosti kritizovali návrhy umožňujúce skrátiť volebné obdobie, no v súčasnom volebnom období ich podporujú. Navrhuje, aby sa umožnilo občanom využiť priamu demokraciu a vymeniť svojich zástupcov skôr, ako uplynú 4 roky. Kritizuje opozičné strany, že ich vyhlásenia môžu byť len farizejstvom.",
+"at": "2026-12-23"
+},
+"20261111145704-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že predstaviteľov SMER-u charakterizuje pokrytectvo, keďže navrhujú ľudové hlasovanie o odvolaní Národnej rady, hoci nemajú ústavnú väčšinu. Kritizuje ich za pokus o zabetónovanie Súdnej rady, keďže chcú do ústavy dostať ustanovenie, podľa ktorého majú byť členovia Súdnej rady odvolaní len z dôvodu zdravotnej neschopnosti.",
+"at": "2026-12-23"
+},
+"20261111144658-dostal-ondrej": {
+"s": "Rečník kritizuje návrh novely ústavy, ktorý predkladá strana Smer, a navrhuje, aby sa zmeny ústavy robili na začiatku volebného obdobia, nie na konci. Rečník pýta sa, prečo Smer prichádza s touto iniciatívou práve teraz, keď je na konci svojho vládnutia, a tvrdí, že ide o populistický ťah, ktorý má za cieľ vrátiť Smer do hry. Rečník tiež kritizuje návrh zmeniť odvolateľnosť členov súdnej rady a navrhuje, aby sa táto zmena robila úprimne, nie ako snaha zabetónovať nominantov vo funkciách.",
+"at": "2026-12-23"
+},
+"20261111144226-susko-boris": {
+"s": "Rečník navrhuje ústavný zákon, ktorý reaguje na spoločenskú diskusiu o možnostiach občanov podieľať sa na predčasnom ukončení volebného obdobia parlamentu. Navrhuje, aby bol slovenský posunkový jazyk uznaný ako samostatný jazyk a aby bola priznaná nezávislosť Súdnej rady Slovenskej republiky. Rečník tiež pýta sa o prerokovanie a podporu predloženého návrhu.",
+"at": "2026-12-23"
+},
+"20261111143911-susko-boris": {
+"s": "Rečník kritizuje spochybňovanie zavedenia nového mechanizmu ochrany pre občana a tvrdí, že ide o ochranu pred zbytočnými prieťahmi v súdnom konaní. Navrhuje, aby sa rešpektoval rokovací poriadok a pýta sa, prečo sa využívala ústavná sťažnosť namiesto sťažnosti podľa § 62.",
+"at": "2026-12-23"
+},
+"20261111143258-dusenka-igor": {
+"s": "Rečník kritizuje návrh zákona o prieťahoch v konaní, ktorý sa snaží odbremeniť Ústavný súd, ale podle neho nie je dostatočne dôsledný. Navrhuje, aby sa zabezpečilo, že sudcovia, ktorí spôsobujú prieťahy, budú stíhaní a aby sa zjednodušil prístup občanov k spravodlivosti. Pýta sa, či je dobré, že sa občan musí obrátiť na advokáta, aby sa mohol obrátiť na Ústavný súd, čo môže predražiť prístup k spravodlivosti.",
+"at": "2026-12-23"
+},
+"20261111142907-dostal-ondrej": {
+"s": "Rečník tvrdí, že návrh posúva veci správnym smerom, ale kritizuje neobsadené miesta na Ústavnom súde. Pýta sa, čo sa stane s týmito miestami a navrhuje, aby sa konalo výberové konanie na Ústavnom súde.",
+"at": "2026-12-23"
+},
+"20261111142023-plavakova-lucia": {
+"s": "Rečníčka kritizuje ministra spravodlivosti za nečinnosť pri obsadzovaní voľných miest na Ústavnom súde, ktoré sú prázdne tri roky. Navrhuje, aby minister predložil plán na riešenie tejto situácie, pretože plné obsadenie Ústavného súdu je dôležité pre jeho fungovanie a ochranu základných práv a slobôd. Pýta sa, prečo minister nerobí nič, aby sa táto situácia riešila, a či to nie je spôsob, ako ovládnuť Ústavný súd.",
+"at": "2026-12-23"
+},
+"20261111141632-susko-boris": {
+"s": "Rečník tvrdí, že systémové riešenie dlhodobého problému Ústavného súdu Slovenskej republiky spočíva vo vysokej miere zaťaženia agendou sťažností. Navrhuje nový právny prostriedok ochrany – sťažnosť na zbytočné prieťahy v konaní, ktorú budú rozhodovať súdy v osobitnom type súdneho konania.",
 "at": "2026-12-23"
 }
 }
