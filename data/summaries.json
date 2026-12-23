@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-23": 44
+"2026-12-23": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2667,6 +2667,30 @@
 },
 "20261111141632-susko-boris": {
 "s": "Rečník tvrdí, že systémové riešenie dlhodobého problému Ústavného súdu Slovenskej republiky spočíva vo vysokej miere zaťaženia agendou sťažností. Navrhuje nový právny prostriedok ochrany – sťažnosť na zbytočné prieťahy v konaní, ktorú budú rozhodovať súdy v osobitnom type súdneho konania.",
+"at": "2026-12-23"
+},
+"20261111140113-vanco-branislav": {
+"s": "Rečník kritizuje návrh zákona týkajúci sa justičných čakateľov, ktorý považuje za krok späť k obdobiu harabinizácie justície. Navrhuje, aby sa zachoval súčasný systém otvorených a transparentných výberových konaní na sudcov, namiesto zavádzania justičných čakateľov, ktorí by mohli byť vyberaní na základe konexií a nie schopností. Pýta sa, aké má minister argumenty pre tento návrh a ako chce vysvetliť vyšším súdnym úradníkom, ktorých demotivuje týmto návrhom, že ich šance na kariérny postup sú mizivé.",
+"at": "2026-12-23"
+},
+"20261111115112-mesterova-zuzana": {
+"s": "Rečníčka kritizuje vládnú koalíciu a ministra spravodlivosti za uzatvorenie systému výberu sudcov, ktorý bol predtým otvorený a transparentný. Navrhuje, aby sa systém výberu sudcov zostal otvorený, pretože to prináša kvalitných ľudí a zvyšuje konkurencieschopnosť. Pýta sa, v čom je zlé, že sa dá priestor viacerým ľuďom s rovnakou kvalifikáciou uchádzať sa o miesta sudcov a sudkýň.",
+"at": "2026-12-23"
+},
+"20261111114656-kolikova-maria": {
+"s": "Rečníčka kritizuje opakované zavádzanie a rušenie určitého inštitútu, čo podľa nej nepomáha justícii. Navrhuje, aby minister, ktorý znovu zavádza tento inštitút, mal to dobre premyslené a pýta sa, čo to znamená pre rozpočet, najmä s ohľadom na konsolidáciu verejných financií.",
+"at": "2026-12-23"
+},
+"20261111114305-dostal-ondrej": {
+"s": "Rečník kritizuje návrh Ministerstva spravodlivosti na obnovenie inštitútu justičných čakateľov, ktorý považuje za nezrozumiteľný, keďže sa nachádza na konci volebného obdobia a je veľmi pravdepodobné, že budúca vláda tento inštitút opäť zruší. Rečník sa pýta, aký má význam prichádzať s týmto návrhom v tejto chvíli, keď účinky môžu byť len krátkodobé.",
+"at": "2026-12-23"
+},
+"20261111113428-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona o justičných čakateľoch, ktorý navrhuje minister spravodlivosti. Navrhuje, aby sa justícia nevrátila do čias nepotizmu a rodinkárstva. Rečníčka pýta sa, či je účelom návrhu zákona ovplyvniť disciplinárne súdenie a meniť systém trestnej spravodlivosti v prospech ľudí napojených na vládnu stranu.",
+"at": "2026-12-23"
+},
+"20261111105927-rasi-richard": {
+"s": "Rečník navrhuje, aby sa v utorok nerokovalo po 16:00 a aby sa nehlasovalo ani v utorok, ani dnes o 17:00. Navrhuje tiež, aby sa v stredu pokračovalo v rokovaní v štandardnom režime.",
 "at": "2026-12-23"
 }
 }
