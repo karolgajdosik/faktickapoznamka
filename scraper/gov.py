@@ -244,6 +244,20 @@ def rpvs_owner(first, last, born=None):
                         "official": bool(k.get("JeVerejnyCinitel")), "since": (k.get("PlatnostOd") or "")[:10] or None, "partnerId": pid})
     return out
 
+TITLE = r"(?:(?:prof|doc|mgr|mudr|mddr|mvdr|judr|phdr|paeddr|rndr|pharmdr|thdr|ing|bc|dr|arch|art)\.\s*)"
+ORG = re.compile(r"\b(mesto|obec|mestsk\w*|obecn\w*|okresn\w*|krajsk\w*|univerzit\w*|fakult\w*|akad[eé]mi\w*|[sš]kol\w*|gymn[aá]zi\w*|nemocnic\w*|poliklinik\w*|"
+                 r"ambulanci\w*|minister\w*|[uú]rad\w*|[uú]stav\w*|in[sš]tit[uú]t\w*|fond\w*|m[uú]ze\w*|gal[eé]ri\w*|divadl\w*|knižnic\w*|dom|centrum|stredisko|"
+                 r"spr[aá]va|slu[zž]by|zv[aä]z\w*|zdru[zž]en\w*|klub\w*|nad[aá]ci\w*|charita|[zž]eleznic\w*|lesy|podnik|v[yý]stavba|regi[oó]n\w*|kraj|slovensk\w*|slovakia|travel|group|agel)\b", re.I)
+def public_party(name):
+    """Contracting party as we may publish it: names of private persons (donors, tenants…) are replaced."""
+    n = " ".join((name or "").split())
+    bare = re.sub(rf"^{TITLE}+", "", n, flags=re.I)
+    if bare != n and not re.search(r"s\.\s?r\.\s?o|a\.\s?s\.|n\.\s?o\.", n): return "fyzická osoba"
+    words = bare.split(",")[0].split()
+    if 2 <= len(words) <= 3 and all(re.fullmatch(r"[^\W\d_]+(?:-[^\W\d_]+)?", w) and w[0].isupper() for w in words) and not ORG.search(bare) \
+            and not re.search(r"\b(s\.|a\.|n\.|o\.|spol)", n): return "fyzická osoba"
+    return n
+
 def crz_contracts(ico, pages=40):
     """Every contract where this IČO is the supplier: (rows, complete). None when a page did not load, so known data stay."""
     rows = {}; more = False
@@ -260,7 +274,7 @@ def crz_contracts(ico, pages=40):
             url = urljoin("https://www.crz.gov.sk", a["href"])
             rows.setdefault(url, {"subject": a.get_text(" ", strip=True), "url": url,
                          "amount": float(m[1].replace(" ", "").replace(",", ".")) if m else None,
-                         "buyer": tr.select_one("td.cell5").get_text(" ", strip=True), "date": crz_date(date)})
+                         "buyer": public_party(tr.select_one("td.cell5").get_text(" ", strip=True)), "date": crz_date(date)})
             got += 1
         more = bool(got and b.find("a", attrs={"aria-label": "Nasledujuca-strana"}))
         if not more or len(rows) == before: break
@@ -287,6 +301,8 @@ def firmy(deadline):
     n = failed = 0
     # Records from before the full contract list go first, whatever their age.
     for i, fs in cur["mps"].items():
+        for x in fs:
+            for c in x["contracts"].get("all") or x["contracts"].get("top") or []: c["buyer"] = public_party(c["buyer"])
         if any("all" not in x["contracts"] for x in fs): checked.pop(i, None)
     for m in sorted(mps, key=lambda m: checked.get(m["id"], "")):
         if time.time() > deadline: break
