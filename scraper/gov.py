@@ -244,24 +244,27 @@ def rpvs_owner(first, last, born=None):
                         "official": bool(k.get("JeVerejnyCinitel")), "since": (k.get("PlatnostOd") or "")[:10] or None, "partnerId": pid})
     return out
 
-def crz_contracts(ico, pages=5):
-    rows = []
+def crz_contracts(ico, pages=40):
+    """Every contract where this IČO is the supplier: (rows, complete). None when a page did not load, so known data stay."""
+    rows = {}; more = False
     for page in range(pages):
         r = http("GET", f"{CRZ}?art_ico={ico}" + (f"&page={page}" if page else ""))
-        if not r or not r.ok: break
-        b = soup(r.text); got = 0
+        if not r or not r.ok: return None
+        b = soup(r.text); got = 0; before = len(rows)
         for tr in b.select("tbody tr"):
             a = tr.select_one("td.cell2 a[href*='/zmluva/']")
             if not a: continue
             amt = tr.select_one("td.cell3").get_text(" ", strip=True).replace("\xa0", " ")
             m = re.search(r"([\d ]+,\d\d)", amt)
             date = " ".join(s.get_text(strip=True) for s in tr.select("td.cell1 span"))
-            rows.append({"subject": a.get_text(" ", strip=True), "url": urljoin("https://www.crz.gov.sk", a["href"]),
+            url = urljoin("https://www.crz.gov.sk", a["href"])
+            rows.setdefault(url, {"subject": a.get_text(" ", strip=True), "url": url,
                          "amount": float(m[1].replace(" ", "").replace(",", ".")) if m else None,
                          "buyer": tr.select_one("td.cell5").get_text(" ", strip=True), "date": crz_date(date)})
             got += 1
-        if got == 0 or not b.find("a", attrs={"aria-label": "Nasledujuca-strana"}): break
-    return rows
+        more = bool(got and b.find("a", attrs={"aria-label": "Nasledujuca-strana"}))
+        if not more or len(rows) == before: break
+    return list(rows.values()), not more
 
 MONTHS = {m: i + 1 for i, m in enumerate("január február marec apríl máj jún júl august september október november december".split())}
 def crz_date(s):
@@ -281,7 +284,10 @@ def firmy(deadline):
     f = G / "firmy.json"; cur = rd(f, {"at": None, "mps": {}, "checked": {}})
     mps = [m for m in rd(DATA / "mps.json", [])]
     checked = cur.setdefault("checked", {})
-    n = 0
+    n = failed = 0
+    # Records from before the full contract list go first, whatever their age.
+    for i, fs in cur["mps"].items():
+        if any("all" not in x["contracts"] for x in fs): checked.pop(i, None)
     for m in sorted(mps, key=lambda m: checked.get(m["id"], "")):
         if time.time() > deadline: break
         if not older(checked.get(m["id"]), days=14): break
@@ -291,11 +297,17 @@ def firmy(deadline):
         if owned is None: break      # source down: try again next run
         firms = []
         for o in owned:
-            cs = crz_contracts(o["ico"]) if o["ico"] else []
+            got = crz_contracts(o["ico"]) if o["ico"] else ([], True)
+            if got is None: break
+            cs, complete = got
             cs.sort(key=lambda c: c["amount"] or 0, reverse=True)
             firms.append({"name": o["name"], "ico": o["ico"], "role": "konečný užívateľ výhod", "since": o["since"], "until": None,
                           "source": "rpvs", "rpvs": True, "rpvsUrl": f"https://rpvs.gov.sk/rpvs/Partner/Partner/Detail/{o['partnerId']}",
-                          "contracts": {"count": len(cs), "sum": round(sum(c["amount"] or 0 for c in cs), 2), "top": cs[:5], "capped": len(cs) >= 100}})
+                          "contracts": {"count": len(cs), "sum": round(sum(c["amount"] or 0 for c in cs), 2), "all": cs, "capped": not complete}})
+        if len(firms) < len(owned):      # CRZ did not answer: keep what we have and try again next run
+            failed += 1
+            if failed >= 3: break        # the source is down; one bad firm must not hold up the others
+            continue
         if firms: cur["mps"][m["id"]] = firms
         else: cur["mps"].pop(m["id"], None)
         checked[m["id"]] = iso(NOW()); n += 1

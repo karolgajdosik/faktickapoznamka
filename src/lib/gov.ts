@@ -25,13 +25,14 @@ export interface GovItem { n: string | null; title: string; material: string; ur
   deptNumber?: string | null; type?: string | null; resolution: string | null; resolutionUrl: string | null }
 export interface GovMeeting { id: string; date: string; number: string | null; name: string; url: string; state: string | null; items: GovItem[];
   resolutions: { number: string; title: string; url: string | null }[] }
-export interface Contract { subject: string; buyer: string; amount: number | null; date: string; url: string }
+export interface Contract { subject: string; buyer: string; amount: number | null; date: string | null; url: string }
 export interface Firm {
   name: string; ico: string | null; role: string; since: string | null; until: string | null;
   source: "oznámenie" | "rpo";  // where the link comes from
   rpvs: boolean;                // registered partner of the public sector
   rpvsUrl?: string;
-  contracts: { count: number; sum: number; top: Contract[]; capped?: boolean };
+  /** `all` is sorted from the highest amount; older records hold only the `top` five. */
+  contracts: { count: number; sum: number; top?: Contract[]; all?: Contract[]; capped?: boolean };
 }
 export interface PartyReport { year: number; party: string; url: string; size: string | null; note: string | null }
 
@@ -68,6 +69,27 @@ export const govAt = govF.at;
 export const firmsOf = (mpId: string) => firmsF.mps[mpId] ?? [];
 export const firmsAt = firmsF.at;
 export const firmMps = Object.entries(firmsF.mps).filter(([, f]) => f.length);
+/** "1 zmluva", "3 zmluvy", "97 zmlúv" */
+export const countLabel = (n: number) => `${n} ${n === 1 ? "zmluva" : n >= 2 && n <= 4 ? "zmluvy" : "zmlúv"}`;
+/** Contracts of a firm from the highest amount. Totals per buyer and year only when the whole list is known. */
+export const contractsOf = (f: Firm) => {
+  const list = f.contracts.all ?? f.contracts.top ?? [];
+  const full = list.length === f.contracts.count && !f.contracts.capped;
+  const sums = (key: (c: Contract) => string) => {
+    const by = new Map<string, { count: number; sum: number }>();
+    for (const c of full ? list : []) {
+      const k = key(c); if (!k) continue;
+      const x = by.get(k) ?? { count: 0, sum: 0 };
+      x.count++; x.sum += c.amount ?? 0; by.set(k, x);
+    }
+    return [...by];
+  };
+  return {
+    list, full,
+    buyers: sums((c) => c.buyer).map(([name, x]) => ({ name, ...x })).sort((a, b) => b.sum - a.sum || b.count - a.count),
+    years: sums((c) => c.date?.slice(0, 4) ?? "").map(([year, x]) => ({ year, ...x })).sort((a, b) => b.year.localeCompare(a.year)),
+  };
+};
 export const partyReports = partiesF.reports;
 export const partiesAt = partiesF.at;
 
