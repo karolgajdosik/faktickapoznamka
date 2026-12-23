@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T11:41:46+00:00",
+ "at": "2026-12-23T12:39:36+00:00",
  "items": [
   {
    "id": "LP/2026/719",
@@ -1428,8 +1428,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh Vyhláška Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky o poskytovaní sociálnej služby vo všeobecnom hospodárskom záujme",
-   "stage": "Spracovanie predkladateľom",
-   "stageCode": "SPRACOVANIE_PREDKLADATEL",
+   "stage": "Proces ukončený",
+   "stageCode": "PROCES_UKONCENY",
    "commentTo": "2026-11-26",
    "uuid": "1689168b-0287-4df0-98ce-1a7965904d73",
    "submitter": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
@@ -2711,7 +2711,7 @@
     "Správne právo"
    ],
    "changed": "2026-12-16",
-   "detailAt": "2026-12-16T12:30:24+00:00"
+   "detailAt": "2026-12-23T12:39:36+00:00"
   },
   {
    "id": "LP/2026/437",

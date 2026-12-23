@@ -21,31 +21,31 @@
  ],
  "bills": [
   {
-   "title": "Návrh na voľbu predsedu skupiny priateľstva v rámci Slovenskej skupiny Medziparlamentnej únie a vymenovanie člena Stálej delegácie Národnej rady Slovenskej republiky",
-   "tlac": "1387",
-   "state": "Evidencia",
-   "delivered": "2026-05-26",
    "approved": null,
+   "category": "Iný typ",
+   "delivered": "2026-05-26",
    "sponsors": "V. Baláž, J. Baška, M. Čavojová, V. Faič, D. Galis, T. Gašpar, R. Glück, P. Goga, J. Habánik, A. Hambálek, I. Hazucha, J. Horváth, D. Jarjabek, J. Ježík, J. Kačmár, M. Kapuš, D. Karas, M. Kéry, S. Kubánek, J. Kvorka, B. Lešo, M. Lukša, V. Macášek, Z",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh na voľbu predsedu skupiny priateľstva v rámci Slovenskej skupiny Medziparlamentnej únie a vymenovanie člena Stálej delegácie Národnej rady Slovenskej republiky",
+   "tlac": "1387"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 180/2014 Z. z. o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
-   "tlac": "1243",
-   "state": "Redakcia",
-   "delivered": "2026-03-27",
    "approved": "2026-11-24",
+   "category": "Novela zákona",
+   "delivered": "2026-03-27",
    "sponsors": "T. Gašpar, J. Habánik, P. Goga, V. Faič, M. Čavojová, J. Baška, V. Baláž, R. Glück, J. Horváth, A. Hambálek, D. Galis, D. Jarjabek, D. Karas, J. Kačmár, M. Kéry, S. Kubánek, J. Kvorka, J. Ježík, M. Kapuš, I. Hazucha, M. Lukša, J. Mego, Z. Matejičkov",
-   "category": "Novela zákona"
+   "state": "Redakcia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 180/2014 Z. z. o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "tlac": "1243"
   }
  ],
  "amendments": [],
  "interpellations": [
   {
-   "id": "3919",
-   "title": "vo veci mikroodvodu",
-   "state": "Uzavretá odpoveď na interpeláciu",
    "date": "2026-02-04",
+   "id": "3919",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "title": "vo veci mikroodvodu",
    "to": "Tomáš, Erik"
   }
  ],
@@ -82,5 +82,6 @@
   "obligations": [],
   "userId": "MacaVlad"
  },
- "at": "2026-12-14T14:46:26+00:00"
+ "at": "2026-12-23T12:35:18+00:00",
+ "ok": true
 }
