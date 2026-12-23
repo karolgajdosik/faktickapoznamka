@@ -26,13 +26,13 @@
  ],
  "bills": [
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Matúšovi ŠUTAJ EŠTOKOVI, poverenému riadením Ministerstva vnútra Slovenskej republiky",
-   "tlac": "76",
-   "state": "Evidencia",
-   "delivered": "2023-11-22",
    "approved": null,
+   "category": "Iný typ",
+   "delivered": "2023-11-22",
    "sponsors": "",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Matúšovi ŠUTAJ EŠTOKOVI, poverenému riadením Ministerstva vnútra Slovenskej republiky",
+   "tlac": "76"
   }
  ],
  "amendments": [],
@@ -64,5 +64,6 @@
   ],
   "userId": "Martin.Pekar"
  },
- "at": "2026-12-14T19:54:41+00:00"
+ "at": "2026-12-23T13:35:23+00:00",
+ "ok": true
 }

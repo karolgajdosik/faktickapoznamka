@@ -154,100 +154,108 @@
     "2026-12-04"
    ],
    "reason": "iný dôvod (Rokovania so zástupcami samospráv v regióne)"
+  },
+  {
+   "from": "2026-12-11",
+   "to": "2026-12-11",
+   "days": [
+    "2026-12-11"
+   ],
+   "reason": "iný dôvod (Práca v regióne)"
   }
  ],
  "bills": [
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Ingrid KOSOVEJ, Tiny GAŽOVIČOVEJ, Jána HORECKÉHO a Gabriela PAĽU na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu práva na vzdelanie detí z obce Malý Slivník a k vykonaniu poslaneckého prieskumu",
-   "tlac": "1598",
-   "state": "Rozhodnutie predsedu NR SR",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2026-12-02",
-   "approved": null,
    "sponsors": "T. Gažovičová, J. Horecký, I. Kosová, G. Paľa",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k postoju slovenských poslancov Európskeho parlamentu k návratu násilne deportovaných ukrajinských detí",
-   "tlac": "1590",
    "state": "Rozhodnutie predsedu NR SR",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Ingrid KOSOVEJ, Tiny GAŽOVIČOVEJ, Jána HORECKÉHO a Gabriela PAĽU na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu práva na vzdelanie detí z obce Malý Slivník a k vykonaniu poslaneckého prieskumu",
+   "tlac": "1598"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2026-11-18",
-   "approved": null,
    "sponsors": "M. Čaučík, J. Horecký, I. Janckulík, M. Kolejáková, R. Krátky, M. Majerský, F. Mikloško, G. Paľa, P. Stachura, B. Škripek",
-   "category": "Iný typ"
+   "state": "Rozhodnutie predsedu NR SR",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k postoju slovenských poslancov Európskeho parlamentu k návratu násilne deportovaných ukrajinských detí",
+   "tlac": "1590"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Jurajovi BLANÁROVI, poverenému riadením Ministerstva zahraničných vecí a európskych záležitostí Slovenskej republiky",
-   "tlac": "1589",
-   "state": "Rokovanie NR SR",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2026-11-17",
-   "approved": null,
    "sponsors": "M. Šipoš, V. Remišová, R. Mikulec, G. Grendel, I. Dušenka, J. Jakab, L. Bužo, M. Krajčí, P. Pollák, A. Škopová, I. Matovič, Z. Mesterová, M. Šimečka, M. Dubéci, B. Jurík, L. Plaváková, V. Šrobová, G. Gregorová, D. Kleinert, N. Nash, O. Prostredník,",
-   "category": "Iný typ"
+   "state": "Rokovanie NR SR",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Jurajovi BLANÁROVI, poverenému riadením Ministerstva zahraničných vecí a európskych záležitostí Slovenskej republiky",
+   "tlac": "1589"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Ladislavovi KAMENICKÉMU, poverenému riadením Ministerstva financií Slovenskej republiky",
-   "tlac": "1416",
-   "state": "Rokovanie NR SR",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2026-06-10",
-   "approved": null,
    "sponsors": "L. Bužo, Ľ. Galko, G. Grendel, I. Matovič, P. Pollák, J. Pročko, V. Remišová, M. Bajo Holečková, K. Galek, B. Gröhling, M. Krajčí, A. Hlina, T. Szalay, M. Viskupič, V. Marcinková, M. Čaučík, J. Horecký, I. Janckulík, G. Paľa, P. Stachura, B. Škripek",
-   "category": "Iný typ"
+   "state": "Rokovanie NR SR",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Ladislavovi KAMENICKÉMU, poverenému riadením Ministerstva financií Slovenskej republiky",
+   "tlac": "1416"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Tomášovi DRUCKEROVI, poverenému riadením Ministerstva školstva, výskumu, vývoja a mládeže Slovenskej republiky",
-   "tlac": "1409",
-   "state": "Rokovanie NR SR",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2026-06-04",
-   "approved": null,
    "sponsors": "J. Horecký, F. Majerský, M. Majerský, G. Paľa, R. Krátky, M. Kolejáková, B. Škripek, A. Turčanová, M. Čaučík, F. Mikloško, I. Janckulík, M. Šipoš, R. Vašečka, G. Grendel, V. Remišová, I. Matovič, R. Mikulec, I. Dušenka, J. Pročko, T. Gažovičová, I.",
-   "category": "Iný typ"
+   "state": "Rokovanie NR SR",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Tomášovi DRUCKEROVI, poverenému riadením Ministerstva školstva, výskumu, vývoja a mládeže Slovenskej republiky",
+   "tlac": "1409"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery podpredsedovi vlády Slovenskej republiky Robertovi KALIŇÁKOVI, poverenému riadením Ministerstva obrany Slovenskej republiky",
-   "tlac": "1403",
-   "state": "Rokovanie NR SR",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2026-06-01",
-   "approved": null,
    "sponsors": "F. Majerský, P. Stachura, I. Janckulík, M. Majerský, M. Kolejáková, B. Škripek, A. Turčanová, G. Paľa, M. Šipoš, F. Mikloško, M. Čaučík, I. Dušenka, B. Jurík, Ľ. Galko, O. Prostredník, V. Šrobová, V. Tankó, D. Luščíková, M. Lackovič, G. Gregorová, J",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery podpredsedovi vlády Slovenskej republiky Tomášovi TARABOVI, poverenému riadením Ministerstva životného prostredia Slovenskej republiky",
-   "tlac": "1400",
    "state": "Rokovanie NR SR",
-   "delivered": "2026-05-27",
-   "approved": null,
-   "sponsors": "T. Stohlová, M. Sabo, Z. Mesterová, B. Jurík, G. Gregorová, O. Dvořák, M. Lackovič, L. Plaváková, V. Veslárová, Z. Števulová, O. Prostredník, S. Petrík, Ľ. Galko, J. Hargaš, I. Bihariová, V. Tankó, I. Kosová, D. Kleinert, B. Vančo, D. Dej, N. Nash,",
-   "category": "Iný typ"
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery podpredsedovi vlády Slovenskej republiky Robertovi KALIŇÁKOVI, poverenému riadením Ministerstva obrany Slovenskej republiky",
+   "tlac": "1403"
   },
   {
-   "title": "Návrh na zmeny v zložení výborov Národnej rady Slovenskej republiky a vymenovanie člena a náhradného člena stálych delegácií Národnej rady Slovenskej republiky",
-   "tlac": "1293",
-   "state": "Evidencia",
-   "delivered": "2026-04-21",
    "approved": null,
+   "category": "Iný typ",
+   "delivered": "2026-05-27",
+   "sponsors": "T. Stohlová, M. Sabo, Z. Mesterová, B. Jurík, G. Gregorová, O. Dvořák, M. Lackovič, L. Plaváková, V. Veslárová, Z. Števulová, O. Prostredník, S. Petrík, Ľ. Galko, J. Hargaš, I. Bihariová, V. Tankó, I. Kosová, D. Kleinert, B. Vančo, D. Dej, N. Nash,",
+   "state": "Rokovanie NR SR",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery podpredsedovi vlády Slovenskej republiky Tomášovi TARABOVI, poverenému riadením Ministerstva životného prostredia Slovenskej republiky",
+   "tlac": "1400"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2026-04-21",
    "sponsors": "M. Čaučík, J. Horecký, I. Janckulík, M. Kolejáková, R. Krátky, F. Majerský, M. Majerský, F. Mikloško, G. Paľa, P. Stachura, B. Škripek, A. Turčanová, L. Bužo, I. Dušenka, G. Grendel, J. Jakab, M. Krajčí, I. Matovič, R. Mikulec, P. Pollák, J. Pročko",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh na zmeny v zložení výborov Národnej rady Slovenskej republiky a vymenovanie člena a náhradného člena stálych delegácií Národnej rady Slovenskej republiky",
+   "tlac": "1293"
   }
  ],
  "amendments": [
   {
-   "date": "2026-12-02",
    "by": "Horecký, Ján",
-   "tlac": "1449",
-   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "date": "2026-12-02",
+   "id": "4657",
    "session": 66,
-   "voteId": null,
-   "id": "4657"
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "tlac": "1449",
+   "voteId": null
   },
   {
-   "date": "2026-11-24",
    "by": "Horecký, Ján",
-   "tlac": "1448",
-   "title": "Vládny návrh zákona o integrovanom systéme ochrany pred radikalizáciou a mobilizáciou k násiliu a o zmene a doplnení niektorých zákonov",
+   "date": "2026-11-24",
+   "id": "4621",
    "session": 66,
-   "voteId": null,
-   "id": "4621"
+   "title": "Vládny návrh zákona o integrovanom systéme ochrany pred radikalizáciou a mobilizáciou k násiliu a o zmene a doplnení niektorých zákonov",
+   "tlac": "1448",
+   "voteId": null
   }
  ],
  "interpellations": [],
@@ -287,5 +295,6 @@
   ],
   "userId": "Gabriel.Pala"
  },
- "at": "2026-12-14T19:52:51+00:00"
+ "at": "2026-12-23T13:32:59+00:00",
+ "ok": true
 }
