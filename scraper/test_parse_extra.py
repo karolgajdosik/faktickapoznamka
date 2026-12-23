@@ -47,3 +47,10 @@ assert complete and [c["amount"] for c in rows] == [1001.5, 1002.5, 1003.5] and 
 assert gov.crz_contracts("1", pages=1)[1] is False
 pages[1] = None
 assert gov.crz_contracts("1") is None
+
+# Private persons as the other party are not named; institutions and firms are.
+for n in ["Ján Vzorový", "MUDr. Eva Vzorová", "MUDr. EVA VZOROVÁ", "Mgr. Eva Vzorová - klinická psychológia", "Eva Vzorová-Malá", "Ján Vzorový, Kežmarok"]:
+    assert gov.public_party(n) == "fyzická osoba", n
+for n in ["Mesto Trenčín", "Obec Krásna Ves", "Univerzita Karlova", "SLOVAKIA TRAVEL", "VODOHOSPODÁRSKA VÝSTAVBA, ŠTÁTNY PODNIK", "Trenčín región", "Danone s.r.o.", "MBB a.s.", "NŠC", "Slovenská televízia a rozhlas",
+          "Creative Industry Košice, n. o.", "MGP, spol. s r.o.", "Fond na podporu umenia", "Mesto Dolný Kubín"]:
+    assert gov.public_party(n) == n, n

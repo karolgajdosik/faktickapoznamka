@@ -918,7 +918,7 @@
        "subject": "Zmluva o poskytnutí účelových finančných prostriedkov 2025",
        "url": "https://www.crz.gov.sk/zmluva/10317112/",
        "amount": 30000.0,
-       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03  Liptovský Ján",
+       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03 Liptovský Ján",
        "date": "2025-01-21"
       },
       {
@@ -960,7 +960,7 @@
        "subject": "Zmluva o poskytnutí účelových finančných prostriedkov",
        "url": "https://www.crz.gov.sk/zmluva/8857977/",
        "amount": 24000.0,
-       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03  Liptovský Ján",
+       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03 Liptovský Ján",
        "date": "2024-01-24"
       },
       {
@@ -1128,7 +1128,7 @@
        "subject": "Nájomná zmluva",
        "url": "https://www.crz.gov.sk/zmluva/8857974/",
        "amount": 6000.0,
-       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03  Liptovský Ján",
+       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03 Liptovský Ján",
        "date": "2024-01-24"
       },
       {
@@ -1184,7 +1184,7 @@
        "subject": "Dodatok č. 2 k nájomnej zmluve",
        "url": "https://www.crz.gov.sk/zmluva/10425067/",
        "amount": 2308.0,
-       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03  Liptovský Ján",
+       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03 Liptovský Ján",
        "date": "2025-02-13"
       },
       {
@@ -1261,7 +1261,7 @@
        "subject": "Zmluva o spolupráci",
        "url": "https://www.crz.gov.sk/zmluva/12833228/",
        "amount": 0.0,
-       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03  Liptovský Ján",
+       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03 Liptovský Ján",
        "date": "2026-09-22"
       },
       {
@@ -1408,7 +1408,7 @@
        "subject": "Dodatok č. 1 k nájomnej zmluve",
        "url": "https://www.crz.gov.sk/zmluva/9280937/",
        "amount": 0.0,
-       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03  Liptovský Ján",
+       "buyer": "Kultúrne centrum Liptovský Ján, Jána Kalinčiaka 39, 032 03 Liptovský Ján",
        "date": "2024-05-17"
       },
       {
@@ -1880,7 +1880,7 @@
        "subject": "Kúpna zmluva",
        "url": "https://www.crz.gov.sk/zmluva/12244591/",
        "amount": 2000.0,
-       "buyer": "František Gbur",
+       "buyer": "fyzická osoba",
        "date": "2026-04-20"
       },
       {
@@ -1908,7 +1908,7 @@
        "subject": "Kúpna zmluva",
        "url": "https://www.crz.gov.sk/zmluva/9059323/",
        "amount": 800.0,
-       "buyer": "Ľudovít Katreniak",
+       "buyer": "fyzická osoba",
        "date": "2024-03-19"
       },
       {
@@ -1978,14 +1978,14 @@
        "subject": "Kúpna zmluva",
        "url": "https://www.crz.gov.sk/zmluva/5473467/",
        "amount": 400.0,
-       "buyer": "Jakub Vida",
+       "buyer": "fyzická osoba",
        "date": "2021-02-02"
       },
       {
        "subject": "Kúpna zmluva",
        "url": "https://www.crz.gov.sk/zmluva/5473471/",
        "amount": 400.0,
-       "buyer": "Ján Šefc",
+       "buyer": "fyzická osoba",
        "date": "2021-02-02"
       },
       {
@@ -2013,7 +2013,7 @@
        "subject": "Kúpna zmluva",
        "url": "https://www.crz.gov.sk/zmluva/5592154/",
        "amount": 300.0,
-       "buyer": "Viktor Pajer",
+       "buyer": "fyzická osoba",
        "date": "2021-03-16"
       },
       {
@@ -2027,7 +2027,7 @@
        "subject": "Kúpna zmluva",
        "url": "https://www.crz.gov.sk/zmluva/5525603/",
        "amount": 200.0,
-       "buyer": "Michal Lacko",
+       "buyer": "fyzická osoba",
        "date": "2021-02-22"
       },
       {
@@ -2055,28 +2055,28 @@
        "subject": "Darovacia zmluva",
        "url": "https://www.crz.gov.sk/zmluva/7560980/",
        "amount": 100.0,
-       "buyer": "Jana Petrasová",
+       "buyer": "fyzická osoba",
        "date": "2023-02-28"
       },
       {
        "subject": "Kúpna zmluva",
        "url": "https://www.crz.gov.sk/zmluva/6840734/",
        "amount": 100.0,
-       "buyer": "Slávka Brixiová",
+       "buyer": "fyzická osoba",
        "date": "2022-09-06"
       },
       {
        "subject": "Kúpna zmluva",
        "url": "https://www.crz.gov.sk/zmluva/5592176/",
        "amount": 100.0,
-       "buyer": "Ľudovít Katreniak",
+       "buyer": "fyzická osoba",
        "date": "2021-03-16"
       },
       {
        "subject": "Zmluva o výkone odbornej zdravotníckej praxe - školiacej aktivity",
        "url": "https://www.crz.gov.sk/zmluva/8514444/",
        "amount": 70.0,
-       "buyer": "MUDr. Kseniia Ostrovska",
+       "buyer": "fyzická osoba",
        "date": "2023-10-31"
       },
       {
@@ -2398,7 +2398,7 @@
        "subject": "Nájomná zmluva",
        "url": "https://www.crz.gov.sk/zmluva/12159809/",
        "amount": 0.0,
-       "buyer": "Terézia Polhošová",
+       "buyer": "fyzická osoba",
        "date": "2026-03-26"
       },
       {
@@ -2426,14 +2426,14 @@
        "subject": "Nájomná zmluva",
        "url": "https://www.crz.gov.sk/zmluva/12017140/",
        "amount": 0.0,
-       "buyer": "Jozef Brejčák",
+       "buyer": "fyzická osoba",
        "date": "2026-02-20"
       },
       {
        "subject": "Dohoda o ukončení Nájomnej zmluvy",
        "url": "https://www.crz.gov.sk/zmluva/12017172/",
        "amount": 0.0,
-       "buyer": "Jozef Brejčák",
+       "buyer": "fyzická osoba",
        "date": "2026-02-20"
       },
       {
@@ -2720,7 +2720,7 @@
        "subject": "Nájomná zmluva",
        "url": "https://www.crz.gov.sk/zmluva/10467158/",
        "amount": 0.0,
-       "buyer": "Vilma Mišalková",
+       "buyer": "fyzická osoba",
        "date": "2025-02-24"
       },
       {
@@ -2853,7 +2853,7 @@
        "subject": "Zmluva o zabezpečení odbornej praxe",
        "url": "https://www.crz.gov.sk/zmluva/9571043/",
        "amount": 0.0,
-       "buyer": "Lívia Marková",
+       "buyer": "fyzická osoba",
        "date": "2024-08-01"
       },
       {
@@ -2867,14 +2867,14 @@
        "subject": "Nájomná zmluva",
        "url": "https://www.crz.gov.sk/zmluva/9518901/",
        "amount": 0.0,
-       "buyer": "Oľga Jetelová",
+       "buyer": "fyzická osoba",
        "date": "2024-07-17"
       },
       {
        "subject": "Zmluva o zabezpečení odbornej praxe študenta",
        "url": "https://www.crz.gov.sk/zmluva/9517148/",
        "amount": 0.0,
-       "buyer": "Petra Majerčáková",
+       "buyer": "fyzická osoba",
        "date": "2024-07-17"
       },
       {
@@ -2979,7 +2979,7 @@
        "subject": "Nájomná zmluva",
        "url": "https://www.crz.gov.sk/zmluva/9030775/",
        "amount": 0.0,
-       "buyer": "Mgr. Kamila Haddenová",
+       "buyer": "fyzická osoba",
        "date": "2024-03-12"
       },
       {
@@ -3070,7 +3070,7 @@
        "subject": "Nájomná zmluva",
        "url": "https://www.crz.gov.sk/zmluva/8749632/",
        "amount": 0.0,
-       "buyer": "Anna Stoklasová",
+       "buyer": "fyzická osoba",
        "date": "2023-12-21"
       },
       {
@@ -3161,7 +3161,7 @@
        "subject": "Zmluva o zabezpečení odbornej praxe študenta",
        "url": "https://www.crz.gov.sk/zmluva/8087832/",
        "amount": 0.0,
-       "buyer": "Lívia Marková",
+       "buyer": "fyzická osoba",
        "date": "2023-07-12"
       },
       {
@@ -3350,1176 +3350,1176 @@
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7625689/",
        "amount": 0.0,
-       "buyer": "Alena Vnenčáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-15"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620723/",
        "amount": 0.0,
-       "buyer": "Monika Čižiková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620792/",
        "amount": 0.0,
-       "buyer": "Veronika Rušinová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7619708/",
        "amount": 0.0,
-       "buyer": "Jana Libiaková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620676/",
        "amount": 0.0,
-       "buyer": "Mária Zavacká",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620320/",
        "amount": 0.0,
-       "buyer": "Katarína Duľová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620046/",
        "amount": 0.0,
-       "buyer": "Anna Krempaská",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621475/",
        "amount": 0.0,
-       "buyer": "Jana Kováčová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621651/",
        "amount": 0.0,
-       "buyer": "Janka Šturmanová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621709/",
        "amount": 0.0,
-       "buyer": "Lucia Hovancová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620654/",
        "amount": 0.0,
-       "buyer": "Mária Slivinská",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621094/",
        "amount": 0.0,
-       "buyer": "Adriana Sekeráková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621127/",
        "amount": 0.0,
-       "buyer": "Amália Bretzová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620391/",
        "amount": 0.0,
-       "buyer": "Ľubomíra Šoltésová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620487/",
        "amount": 0.0,
-       "buyer": "Mária Kurčáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7619982/",
        "amount": 0.0,
-       "buyer": "Alžbeta Špinerová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620121/",
        "amount": 0.0,
-       "buyer": "Dagmar Leštachová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618866/",
        "amount": 0.0,
-       "buyer": "Antónia Gelatová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618311/",
        "amount": 0.0,
-       "buyer": "Mária Budzáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618340/",
        "amount": 0.0,
-       "buyer": "Martina Brondošová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618356/",
        "amount": 0.0,
-       "buyer": "Monika Vaľková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7617926/",
        "amount": 0.0,
-       "buyer": "Eva Brejková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618148/",
        "amount": 0.0,
-       "buyer": "Júlia Pitoňáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618237/",
        "amount": 0.0,
-       "buyer": "Katarína Mačáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618247/",
        "amount": 0.0,
-       "buyer": "Katarína Semivanová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618284/",
        "amount": 0.0,
-       "buyer": "Katarína Tomasová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7617897/",
        "amount": 0.0,
-       "buyer": "Erika Ruberová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621353/",
        "amount": 0.0,
-       "buyer": "Ivana Pompová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621760/",
        "amount": 0.0,
-       "buyer": "Martina Skybjaková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621745/",
        "amount": 0.0,
-       "buyer": "Mariana Halčínová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620766/",
        "amount": 0.0,
-       "buyer": "Monika Glovňová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621158/",
        "amount": 0.0,
-       "buyer": "Anna Neupauerová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621863/",
        "amount": 0.0,
-       "buyer": "Viera Mazurková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621769/",
        "amount": 0.0,
-       "buyer": "Michal Fuks",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621786/",
        "amount": 0.0,
-       "buyer": "Simona Pavlíková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618299/",
        "amount": 0.0,
-       "buyer": "Ľudovít Nagy",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618370/",
        "amount": 0.0,
-       "buyer": "Slávka Galliková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618009/",
        "amount": 0.0,
-       "buyer": "Jana Kurucová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7617851/",
        "amount": 0.0,
-       "buyer": "Diana Gurová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7617880/",
        "amount": 0.0,
-       "buyer": "Diana Zajoncová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7619631/",
        "amount": 0.0,
-       "buyer": "Denisa Schurdáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618102/",
        "amount": 0.0,
-       "buyer": "Jozef Nebus",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618204/",
        "amount": 0.0,
-       "buyer": "Katarína Bafiová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620507/",
        "amount": 0.0,
-       "buyer": "Mária Majerčáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7619747/",
        "amount": 0.0,
-       "buyer": "Mária Gildeinová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7619800/",
        "amount": 0.0,
-       "buyer": "Soňa Tarnóczyová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621282/",
        "amount": 0.0,
-       "buyer": "Dagmar Kovalčíková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621209/",
        "amount": 0.0,
-       "buyer": "Anna Šestáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618551/",
        "amount": 0.0,
-       "buyer": "Alžbeta Pokrivčáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618419/",
        "amount": 0.0,
-       "buyer": "Viktória Funketová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7617987/",
        "amount": 0.0,
-       "buyer": "Iveta Bretzová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620398/",
        "amount": 0.0,
-       "buyer": "Lucia Klocoková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620143/",
        "amount": 0.0,
-       "buyer": "Jana Hukelová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621678/",
        "amount": 0.0,
-       "buyer": "Lucia Alfoldiová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621733/",
        "amount": 0.0,
-       "buyer": "Lýdia Jurková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621575/",
        "amount": 0.0,
-       "buyer": "Jana Zummerová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621627/",
        "amount": 0.0,
-       "buyer": "Janka Klimková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621817/",
        "amount": 0.0,
-       "buyer": "Simona Slebodníková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621848/",
        "amount": 0.0,
-       "buyer": "Viera Kočšáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7619699/",
        "amount": 0.0,
-       "buyer": "Gabriela Reľovská",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7619886/",
        "amount": 0.0,
-       "buyer": "Alena Čekovská",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7619805/",
        "amount": 0.0,
-       "buyer": "Zuzana Janičková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7619874/",
        "amount": 0.0,
-       "buyer": "Adriana Božoňová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621242/",
        "amount": 0.0,
-       "buyer": "Beáta Biedová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621694/",
        "amount": 0.0,
-       "buyer": "Lucia Cehulová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621722/",
        "amount": 0.0,
-       "buyer": "Lucia Talárová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7621328/",
        "amount": 0.0,
-       "buyer": "Ivana Kačmarčíková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7620194/",
        "amount": 0.0,
-       "buyer": "Jana Tyrpáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7617974/",
        "amount": 0.0,
-       "buyer": "Eva Krebsová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7617629/",
        "amount": 0.0,
-       "buyer": "Adriána Mizdošová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7617644/",
        "amount": 0.0,
-       "buyer": "Adriana Polčáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7617807/",
        "amount": 0.0,
-       "buyer": "Anna Koščáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618063/",
        "amount": 0.0,
-       "buyer": "Janette Skokanová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618438/",
        "amount": 0.0,
-       "buyer": "Viktória Kovalčíková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618502/",
        "amount": 0.0,
-       "buyer": "Adela Piknová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618529/",
        "amount": 0.0,
-       "buyer": "Alena Vilčeková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7618319/",
        "amount": 0.0,
-       "buyer": "Mária Nezvalová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-14"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615681/",
        "amount": 0.0,
-       "buyer": "Katarína Franeková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615713/",
        "amount": 0.0,
-       "buyer": "Katarína Urbanská",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615717/",
        "amount": 0.0,
-       "buyer": "Marcela Sedláková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615842/",
        "amount": 0.0,
-       "buyer": "Miriama Valenčíková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615654/",
        "amount": 0.0,
-       "buyer": "Antónia Obušeková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615658/",
        "amount": 0.0,
-       "buyer": "Darina Holujová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616302/",
        "amount": 0.0,
-       "buyer": "Anna Kubusová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616311/",
        "amount": 0.0,
-       "buyer": "Jarmila Vojaššáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616088/",
        "amount": 0.0,
-       "buyer": "Alexandra Kraus Hosťovecká",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616162/",
        "amount": 0.0,
-       "buyer": "Mária Tiritová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616028/",
        "amount": 0.0,
-       "buyer": "Mária Kolodzejová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616031/",
        "amount": 0.0,
-       "buyer": "Marta Haydenová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616017/",
        "amount": 0.0,
-       "buyer": "Lenka Harabinová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616022/",
        "amount": 0.0,
-       "buyer": "Lýdia Černáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615930/",
        "amount": 0.0,
-       "buyer": "Daniela Krišandová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615939/",
        "amount": 0.0,
-       "buyer": "Dominika Blažinská",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615953/",
        "amount": 0.0,
-       "buyer": "Dominika Kuzmíková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615802/",
        "amount": 0.0,
-       "buyer": "Mária Štefaniaková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615897/",
        "amount": 0.0,
-       "buyer": "Zuzana Štefaniaková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615828/",
        "amount": 0.0,
-       "buyer": "Marta Fudalyová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615834/",
        "amount": 0.0,
-       "buyer": "Miriam Kubašeková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616324/",
        "amount": 0.0,
-       "buyer": "Tatiana Cehulová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616247/",
        "amount": 0.0,
-       "buyer": "Tatiana Mečárová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616253/",
        "amount": 0.0,
-       "buyer": "Eva Vanousová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616232/",
        "amount": 0.0,
-       "buyer": "Blanka Halčinová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616238/",
        "amount": 0.0,
-       "buyer": "Marcela Adamjaková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615979/",
        "amount": 0.0,
-       "buyer": "Jana Nebusová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616134/",
        "amount": 0.0,
-       "buyer": "Katarína Andrášová Fiamčiková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616085/",
        "amount": 0.0,
-       "buyer": "Alena Kačurová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616104/",
        "amount": 0.0,
-       "buyer": "Božena Gurgoľová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616197/",
        "amount": 0.0,
-       "buyer": "Veronika Halčinová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615662/",
        "amount": 0.0,
-       "buyer": "Eva Budošová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615667/",
        "amount": 0.0,
-       "buyer": "Jana Dziaková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615633/",
        "amount": 0.0,
-       "buyer": "Anna Neupauerová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615957/",
        "amount": 0.0,
-       "buyer": "Františka Randusová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615962/",
        "amount": 0.0,
-       "buyer": "Gabriela Garabášová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615973/",
        "amount": 0.0,
-       "buyer": "Jana Hrušovská",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615915/",
        "amount": 0.0,
-       "buyer": "Adriena Theiszová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615857/",
        "amount": 0.0,
-       "buyer": "Slavomíra Koščáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616219/",
        "amount": 0.0,
-       "buyer": "Zuzana Benková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616224/",
        "amount": 0.0,
-       "buyer": "Zuzana Lihoňová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616320/",
        "amount": 0.0,
-       "buyer": "Martina Polláková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616144/",
        "amount": 0.0,
-       "buyer": "Lenka Kučerová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616149/",
        "amount": 0.0,
-       "buyer": "Lucia Pacanovská",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615991/",
        "amount": 0.0,
-       "buyer": "Janka Marhefková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616116/",
        "amount": 0.0,
-       "buyer": "Gabriela Matvejová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616139/",
        "amount": 0.0,
-       "buyer": "Katarína Živčáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616042/",
        "amount": 0.0,
-       "buyer": "Monika Janečková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616108/",
        "amount": 0.0,
-       "buyer": "Gabriela Horvátová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616045/",
        "amount": 0.0,
-       "buyer": "Radka Suranovská",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615984/",
        "amount": 0.0,
-       "buyer": "Jana Strišovská",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615868/",
        "amount": 0.0,
-       "buyer": "Veronika Šlosárová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615871/",
        "amount": 0.0,
-       "buyer": "Viktória Krišáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615921/",
        "amount": 0.0,
-       "buyer": "Alena Bednárová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615969/",
        "amount": 0.0,
-       "buyer": "Helena Kočšáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616036/",
        "amount": 0.0,
-       "buyer": "Miriam Vošková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616039/",
        "amount": 0.0,
-       "buyer": "Miroslava Pindrochová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615934/",
        "amount": 0.0,
-       "buyer": "Denisa Dunková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615948/",
        "amount": 0.0,
-       "buyer": "Dominika Bučinová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615849/",
        "amount": 0.0,
-       "buyer": "Patrícia Háberová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615854/",
        "amount": 0.0,
-       "buyer": "Sabína Jadamiecová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616258/",
        "amount": 0.0,
-       "buyer": "Marcela Džurňáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616291/",
        "amount": 0.0,
-       "buyer": "Marta Bieľaková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616183/",
        "amount": 0.0,
-       "buyer": "Natália Kovalčíková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616192/",
        "amount": 0.0,
-       "buyer": "Simona Strellová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616307/",
        "amount": 0.0,
-       "buyer": "Erika Galliková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616154/",
        "amount": 0.0,
-       "buyer": "Mária Kučerová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616094/",
        "amount": 0.0,
-       "buyer": "Anna Bieliková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616098/",
        "amount": 0.0,
-       "buyer": "Anna Majerčáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616101/",
        "amount": 0.0,
-       "buyer": "Michaela Ružbaská",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616125/",
        "amount": 0.0,
-       "buyer": "Jana Gancarčíková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616329/",
        "amount": 0.0,
-       "buyer": "Wieslawa Helena Mlynarčíková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616285/",
        "amount": 0.0,
-       "buyer": "Lucia Závatzká",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616214/",
        "amount": 0.0,
-       "buyer": "Veronika Majerčáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616296/",
        "amount": 0.0,
-       "buyer": "Zina Birková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616315/",
        "amount": 0.0,
-       "buyer": "Marián Ksiažek",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616265/",
        "amount": 0.0,
-       "buyer": "Veronika Nadžadyová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616175/",
        "amount": 0.0,
-       "buyer": "Miriam Rusňáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616180/",
        "amount": 0.0,
-       "buyer": "Monika Grichová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616167/",
        "amount": 0.0,
-       "buyer": "Milada Oprendeková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615927/",
        "amount": 0.0,
-       "buyer": "Anna Fudalyová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616012/",
        "amount": 0.0,
-       "buyer": "Katarína Halčinová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616091/",
        "amount": 0.0,
-       "buyer": "Alexandra Ksiažeková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616048/",
        "amount": 0.0,
-       "buyer": "Silvia Grichová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616053/",
        "amount": 0.0,
-       "buyer": "Sylvia Nagyová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7616025/",
        "amount": 0.0,
-       "buyer": "Marcela Štecová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615763/",
        "amount": 0.0,
-       "buyer": "Mária Nebusová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615626/",
        "amount": 0.0,
-       "buyer": "Alexandra Bolcarovičová",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615648/",
        "amount": 0.0,
-       "buyer": "Anna Stupáková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615823/",
        "amount": 0.0,
-       "buyer": "Mária Závacká",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
        "subject": "Dohoda o poskytnutí stabilizačného príspevku",
        "url": "https://www.crz.gov.sk/zmluva/7615723/",
        "amount": 0.0,
-       "buyer": "Mária Hudačeková",
+       "buyer": "fyzická osoba",
        "date": "2023-03-13"
       },
       {
@@ -4771,7 +4771,7 @@
        "subject": "Zmluva o zabezpečení odbornej praxe študenta",
        "url": "https://www.crz.gov.sk/zmluva/6557792/",
        "amount": 0.0,
-       "buyer": "Anna Majerčáková",
+       "buyer": "fyzická osoba",
        "date": "2022-06-09"
       },
       {
@@ -4911,7 +4911,7 @@
        "subject": "Dohoda o ukončení Zmluvy o dielo",
        "url": "https://www.crz.gov.sk/zmluva/6159637/",
        "amount": 0.0,
-       "buyer": "MUDr. Eva Hritzová, chirurgia",
+       "buyer": "fyzická osoba",
        "date": "2022-01-20"
       },
       {
@@ -5135,7 +5135,7 @@
        "subject": "Kúpna zmluva",
        "url": "https://www.crz.gov.sk/zmluva/5741706/",
        "amount": 0.0,
-       "buyer": "Ing. Viktor Halíř",
+       "buyer": "fyzická osoba",
        "date": "2021-05-13"
       },
       {
@@ -5184,7 +5184,7 @@
        "subject": "Zmluva o zabezpečení odbornej praxe študenta",
        "url": "https://www.crz.gov.sk/zmluva/5493720/",
        "amount": 0.0,
-       "buyer": "Mária Koščáková",
+       "buyer": "fyzická osoba",
        "date": "2021-02-09"
       },
       {
@@ -5285,7 +5285,7 @@
        "subject": "Dodatok č. 1/2025 k zmluve o výkone správy pre polyfunkčný dom Hlavné námestie 114/11",
        "url": "https://www.crz.gov.sk/zmluva/10912428/",
        "amount": 0.0,
-       "buyer": "Pavol Mikulášik",
+       "buyer": "fyzická osoba",
        "date": "2025-06-12"
       },
       {
@@ -5481,21 +5481,21 @@
        "subject": "Dohoda o skončení nájmu",
        "url": "https://www.crz.gov.sk/zmluva/6930214/",
        "amount": 0.0,
-       "buyer": "Mária Kolodzejová",
+       "buyer": "fyzická osoba",
        "date": "2022-09-29"
       },
       {
        "subject": "Dohoda o skonční nájmu",
        "url": "https://www.crz.gov.sk/zmluva/6859875/",
        "amount": 0.0,
-       "buyer": "Mgr. Gabriela Schwartzová - klinická psychológia",
+       "buyer": "fyzická osoba",
        "date": "2022-09-09"
       },
       {
        "subject": "Neuvedené",
        "url": "https://www.crz.gov.sk/zmluva/6360668/",
        "amount": 0.0,
-       "buyer": "MUDr. ANNA UHROVÁ",
+       "buyer": "fyzická osoba",
        "date": "2022-04-22"
       },
       {
