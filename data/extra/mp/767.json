@@ -32,29 +32,30 @@
  ],
  "bills": [
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k ruským útokom severokórejskými balistickými strelami na Ukrajine",
-   "tlac": "145",
-   "state": "Evidencia",
-   "delivered": "2024-01-10",
    "approved": null,
+   "category": "Iný typ",
+   "delivered": "2024-01-10",
    "sponsors": "V. Marcinková, V. Ledecký, A. Hlina, M. Viskupič, B. Gröhling, O. Dostál, J. Bittó Cigániková, M. Kolíková, J. Krúpa, R. Sulík, T. Szalay",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k ruským útokom severokórejskými balistickými strelami na Ukrajine",
+   "tlac": "145"
   }
  ],
  "amendments": [
   {
-   "date": "2023-12-13",
    "by": "Viskupič, Marián",
-   "tlac": "97",
-   "title": "Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti so zlepšením stavu verejných financií",
+   "date": "2023-12-13",
+   "id": "4020",
    "session": 6,
-   "voteId": null,
-   "id": "4020"
+   "title": "Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti so zlepšením stavu verejných financií",
+   "tlac": "97",
+   "voteId": null
   }
  ],
  "interpellations": [],
  "trips": [],
  "offices": [],
  "declaration": null,
- "at": "2026-12-15T09:44:37+00:00"
+ "at": "2026-12-23T14:36:44+00:00",
+ "ok": true
 }
