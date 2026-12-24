@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T15:05:42+00:00",
+ "at": "2026-12-24T15:30:19+00:00",
  "items": [
   {
    "id": "LP/2026/719",
@@ -3353,13 +3353,13 @@
    "short": false,
    "shortReason": null,
    "finished": false,
-   "resultNrsr": null,
+   "resultNrsr": "Materiál schválený",
    "deptNumber": "12512/2026-2062-06044",
    "areas": [
     "Hospodárske právo"
    ],
-   "changed": "2026-12-17",
-   "detailAt": "2026-12-17T15:07:03+00:00"
+   "changed": "2026-12-23",
+   "detailAt": "2026-12-24T15:30:19+00:00"
   },
   {
    "id": "LP/2026/224",
