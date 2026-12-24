@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-24": 22
+"2026-12-24": 44
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2739,6 +2739,54 @@
 },
 "20261111090152-kolikova-maria": {
 "s": "Rečníčka kritizuje návrh zákona o justičných čakateľoch, ktorý podľa nej vytvára priestor pre rodinárstvo, nepotizmus a nezdravé vzťahy v rámci justície. Navrhuje, aby sa vzali do úvahy aj analytické dáta a vízia ministra spravodlivosti, ktorý by mal byť zodpovedný za chod justície. Pýta sa, prečo minister nepredstavil žiadne vyhodnotenie súdnej reformy a či je možné, aby Súdna rada, ktorú si z polovice vyskladala vládna koalícia, bola nezávislá.",
+"at": "2026-12-24"
+},
+"20261110184200-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý sa týka justičných čakateľov, a tvrdí, že ide o návrat k minulej nefunkčnej praxi. Navrhuje, aby sa systém justície otvoril viac odborníkom z rôznych oblastí, ako sú advokáti, prokurátori a akademici, a aby sa umožnil kariérny rast vyšším súdnym úradníkom a asistentom. Pýta sa, prečo sa chce uzatvoriť systém justície a obmedziť prístup k justičným skúškam, a tvrdí, že to môže viesť k nezaujímavosti týchto pozícií a odchodu kvalitných odborníkov z justície.",
+"at": "2026-12-24"
+},
+"20261110183543-susko-boris": {
+"s": "Rečník tvrdí, že návrh na znovuzavedenie inštitútu justičného čakateľa bol pripravovaný dvojročnou diskusiou s pracovnou skupinou zloženou zo sudcov. Navrhuje, aby justičný čakateľ prechádzal rôznymi súdnymi oddeleniami a pripravoval sa na výkon funkcie sudcu pod vedením gestora. Kritizuje argument, že justičný čakateľ by bol vo svojvôli, a pýta sa, ako môžu byť vyšší súdny úradníci vo väčšej svojvôli.",
+"at": "2026-12-24"
+},
+"20261110182623-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh vlády na zavedenie justičných čakateľov a zrušenie súčasného systému výberu sudcov. Navrhuje, aby sa systém výberu sudcov nezmieňal, pretože neexistujú žiadne presvedčivé dôvody pre jeho zmenu. Pýta sa, či minister má štatistiky, ktoré by dokázali, že súčasný systém výberu sudcov zlyhal. Tvrdí, že zavedenie justičných čakateľov by mohlo oslabiť transparentnosť súdnictva a znemožniť ľuďom z iných právnických profesií stať sa sudcami.",
+"at": "2026-12-24"
+},
+"20261110182326-susko-boris": {
+"s": "Rečník tvrdí, že príprava justičných čakateľov na výkon povolania sudcu bude kvalitatívne úplne inej úrovne. Navrhuje, aby justičný čakateľ prechádzal okrem priebežného vzdelávania aj priebežným hodnotením každý rok, a kritizuje súčasný stav, kde vyšší súdny úradník pôsobí niekoľko rokov na súde, než ide priamo na justičnú skúšku.",
+"at": "2026-12-24"
+},
+"20261110181624-susko-boris": {
+"s": "Rečník navrhuje vládny návrh zákona o justičných čakateľoch a o zmene a doplnení niektorých zákonov, ktorý má za cieľ obnoviť inštitút justičného čakateľa a upraviť s tým súvisiace otázky týkajúce sa obsadzovania voľných miest sudcov. Navrhuje, aby justiční čakatelia prechádzali systematickou odbornou prípravou, ktorá im umožní získať potrebné praktické skúsenosti pre výkon funkcie sudcu.",
+"at": "2026-12-24"
+},
+"20261110181111-susko-boris": {
+"s": "Rečník tvrdí, že stanovisko Benátskej komisie je jednoznačné a že návrh zákona rešpektuje jej odporúčania. Navrhuje, aby sa zaoberali tým, či návrh rešpektuje tieto odporúčania v plnom rozsahu. Kritizuje debatu o zložení súdnej rady, pýta sa, kto iný by mal v nej sedieť, keď nemôžu byť sudcovia.",
+"at": "2026-12-24"
+},
+"20261110180851-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh na širokú imunitu pre sudcov a tvrdí, že Súdna rada nie je vhodný orgán na posudzovanie takejto imunity. Navrhuje, aby sa túto záležitosť posudzovala iným spôsobom, a pýta sa, či nie je práve táto zmena ústavy, ktorú prijala vláda, ktorá odňala Ústavnému súdu rozhodovanie o trestnom stíhaní.",
+"at": "2026-12-24"
+},
+"20261110175913-kolikova-maria": {
+"s": "Rečníčka kritizuje novú právnu úpravu, ktorá sa týka imunity sudcov pred trestným stíhaním, a tvrdí, že je zavádzajúca. Navrhuje, aby sa zmenila ústava a vypustil sa predpoklad, že len Ústavný súd bude rozhodovať o tom, či sudca pôjde do väzby a či bude trestne stíhaný. Pýta sa, prečo by malo byť zavedené takéto ustanovenie, ktoré by mohlo vytvárať nezdravú imunitu pre sudcov.",
+"at": "2026-12-24"
+},
+"20261110175328-dostal-ondrej": {
+"s": "Rečník kritizuje použitie mediácie v prípadoch domáceho násilia a trestných činov sexuálneho charakteru. Navrhuje, aby sa zákonodarcovia zamysleli nad tým, či mediácia je vhodným nástrojom v takýchto prípadoch, a pýta sa, či by sa nemali poradiť s odborníkmi a organizáciami, ktoré sa tejto téme venujú.",
+"at": "2026-12-24"
+},
+"20261110174952-kolikova-maria": {
+"s": "Rečníčka tvrdí, že Súdna rada ponúkla dve alternatívy, vrátane vypustenia trestného činu ohýbania práva. Navrhuje, aby minister spravodlivosti ukázal presnú časť stanoviska Benátskej komisie, ktorú on prečítal, pretože ona sama tam nič také nenašla. Kritizuje záver, ktorý bol daný do návrhu zákona, a pýta sa, či je možné ho oprieť o nejaký vážny problém.",
+"at": "2026-12-24"
+},
+"20261110173616-plavakova-lucia": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý sa týka trestného činu ohýbania práva a navrhuje, aby sa zmenil. Pýta sa, či je možné, aby súdna rada vydávala súhlasy s trestným stíhaním sudcov v prípadoch, ktoré nesúvisia s ich súdnou činnosťou. Navrhuje, aby sa stanovisko Benátskej komisie vzalo do úvahy a aby sa zabezpečilo, že sudcovia budú zodpovední za svoje rozhodnutia. Rečníčka tiež upozorňuje na nejasnosti v návrhu zákona a žiada vysvetlenie, ako sa bude postupovať v prípadoch, kedy sa sudca dopustil trestného činu svojou rozhodovacou činnosťou.",
+"at": "2026-12-24"
+},
+"20261110173356-jurik-beata": {
+"s": "Rečníčka tvrdí, že problém násilnosti nie je dôsledkom činnosti alebo nečinnosti ministra spravodlivosti alebo premiéra. Navrhuje, aby sa zaoberali dlhodobým zanedbaním tohto problému a kritizuje ministra za čiastočnú úpravu trestného kódexu, ktorá teraz zahŕňa aj obete násilných trestných činov. Pýta sa, či minister pracuje na zlepšení praxe a vzdelávania v tomto smere.",
 "at": "2026-12-24"
 }
 }
