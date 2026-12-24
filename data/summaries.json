@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-23": 60
+"2026-12-24": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2692,5 +2692,53 @@
 "20261111105927-rasi-richard": {
 "s": "Rečník navrhuje, aby sa v utorok nerokovalo po 16:00 a aby sa nehlasovalo ani v utorok, ani dnes o 17:00. Navrhuje tiež, aby sa v stredu pokračovalo v rokovaní v štandardnom režime.",
 "at": "2026-12-23"
+},
+"20261111103919-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý navrhuje návrat k inštitútu justičných čakateľov, a tvrdí, že tento systém bol už niekoľkokrát neúspešný na Slovensku. Navrhuje, aby sa zachoval súčasný systém otvorených výberových konaní, ktorý umožňuje voľnú súťaž právnických profesií o miesta sudcov. Pýta sa, prečo by sa mal zrušiť transparentný systém výberu sudcov a prečo by sa mal zaviesť systém, ktorý môže viesť k nepotizmu a uzatvoreniu súdnictva.",
+"at": "2026-12-24"
+},
+"20261111103256-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona týkajúci sa inštitútu justičného čakateľa a pýta sa, aký zmysel má jeho obnovenie, keď bol niekoľkokrát zrušený. Navrhuje, aby sa pozrel na dopad tohto návrhu na rozpočet, najmä v súvislosti so zrušením funkcie vyššieho súdneho úradníka, ktorý bude nahradený novým inštitútom prípravy na prácu sudcu.",
+"at": "2026-12-24"
+},
+"20261111103101-plavakova-lucia": {
+"s": "Rečníčka kritizuje návrh zákona ministra spravodlivosti, ktorý umožňuje prechod sudcov z Najvyššieho súdu na Najvyšší správny súd bez výberových konaní a posúdenia sudcovskej spôsobilosti. Rečníčka pýta sa, ako takýto zákon môže pomáhať kvalite súdnictva a či nie je diskriminačnou praktikou. Navrhuje, aby sa legislatívny proces riadil ústavnými principmi a kritizuje využitie skrátených legislatívnych konaní vládou.",
+"at": "2026-12-24"
+},
+"20261111101258-dusenka-igor": {
+"s": "Rečník kritizuje návrh zákona o justičných čakateľoch, ktorý podľa neho uprednostňuje staré štruktúry v justícii. Navrhuje, aby sa justiční čakatelia museli podrobiť skúškam sudcovskej spôsobilosti, aby sa preverili ich väzby na ľudí z prostredia organizovaného zločinu. Pýta sa, prečo sa ministerstvo staví negatívne k ľuďom, ktorí majú skúsenosti z advokácie alebo notárskeho povolania, a kritizuje fakt, že justiční čakatelia, ktorí absolvovali notársku skúšku, nebudú musieť vykonávať justičnú skúšku.",
+"at": "2026-12-24"
+},
+"20261111101045-susko-boris": {
+"s": "Rečník kritizuje názor, že je lepšie, keď niekto príde zvonku, a tvrdí, že to nie je lepšie. Navrhuje, aby sa hovorilo o osobných názoroch, namiesto toho, aby sa tvrdilo, čo je pravda. Rečník tiež poukazuje na to, že v súčasnosti sa robia výberové konania, kde sa hlásia vyšší súdni úradníci a ľudia zvonku, a tí, ktorí prejdú týmto konaním, čakajú v databáze na obsadenie voľných miest na súdoch.",
+"at": "2026-12-24"
+},
+"20261111100839-procko-jozef": {
+"s": "Rečník kritizuje ministra spravodlivosti a tvrdí, že jeho filozofia je založená na osobitných výsadách pre vybraných ľudí. Navrhuje, aby minister konal čestne a spravodlivo voči všetkým, nie len voči koalícii. Pýta sa, či minister nemá hanbu za svoje konanie, najmä v súvislosti s legislatívnymi konaniami a rozhodovaním mandátového a imunitného výboru.",
+"at": "2026-12-24"
+},
+"20261111100428-kolikova-maria": {
+"s": "Rečníčka tvrdí, že existujú dva svety, jeden reprezentovaný justičnými čakateľmi a druhý, ktorý sa usiluje o otvorenú justíciu. Navrhuje, aby sa umožnilo otvorené výberové konanie na sudcov, aby sa vybrali najlepší uchádzači, a kritizuje systém justičných čakateľov, ktorý považuje za symbol éry Štefana Harabina. Pýta sa, aký je dôvod, aby sa advokát nemohol prihlásiť do otvoreného výberového konania na sudcu.",
+"at": "2026-12-24"
+},
+"20261111095840-stevulova-zuzana": {
+"s": "Rečníčka kritizuje ministerstvo spravodlivosti za presadzovanie súdnictva, ktoré by bolo závislé od ministerstva a súdnej rady. Navrhuje, aby sa zachoval súčasný systém otvorených výberových konaní, ktorý umožňuje transparentnosť a nezávislosť súdnictva. Pýta sa, kde sú analytické dáta, ktoré by potvrdzovali nutnosť zavedenia systému justičných čakateľov.",
+"at": "2026-12-24"
+},
+"20261111094445-susko-boris": {
+"s": "Rečník kritizuje tvrdenie, že návrh zákona o justičných čakateľoch bol vymyslený Súdnou radou a tvrdí, že táto myšlienka bola už v programovom vyhlásení vlády z roku 2023. Navrhuje, aby sa justiční čakatelia stali kariérnymi sudcami, ktorí budú vychovávaní od začiatku a budú postupovať spôsobom okresný súd, krajský súd, najvyšší súd. Pýta sa, aký je rozdiel medzi vyšším súdnym úradníkom a justičným čakateľom z hľadiska nepopísaného listu a tvrdí, že návrh zákona bol pripravený kvalitne a odráža všetky názory z pracovnej skupiny.",
+"at": "2026-12-24"
+},
+"20261111094205-kolikova-maria": {
+"s": "Rečníčka kritizuje ministra spravodlivosti za jeho návrhy, ktoré považuje za prokorupčný balíček pre justíciu. Navrhuje, aby sa znemožnilo trestné stíhanie sudcov v súvislosti s ich rozhodovacou činnosťou, čo považuje za návrat do minulosti. Rečníčka tiež pýta sa, prečo sa minister snaží znemožniť vstup kvalitných právnikov do justície, ktorých označuje za \"ľudí z ulice\", a tvrdí, že týmto spôsobom sa uzatvára celý ústny systém.",
+"at": "2026-12-24"
+},
+"20261111093814-stevulova-zuzana": {
+"s": "Rečníčka kritizuje ministra spravodlivosti, že presadzuje návrhy, ktoré môžu viesť k tomu, aby sa do justície dostali len poslušní ľudia. Navrhuje, aby sa zmenil návrh zákona, ktorý podľa nej obsahuje škodlivé ustanovenia, ako napríklad zákaz stať sa justičným čakateľom pre tých, ktorí neuspeli na advokátskej alebo prokurátorskej skúške. Pýta sa, aký je účel tejto sankcie a kto ju vymyslel.",
+"at": "2026-12-24"
+},
+"20261111090152-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona o justičných čakateľoch, ktorý podľa nej vytvára priestor pre rodinárstvo, nepotizmus a nezdravé vzťahy v rámci justície. Navrhuje, aby sa vzali do úvahy aj analytické dáta a vízia ministra spravodlivosti, ktorý by mal byť zodpovedný za chod justície. Pýta sa, prečo minister nepredstavil žiadne vyhodnotenie súdnej reformy a či je možné, aby Súdna rada, ktorú si z polovice vyskladala vládna koalícia, bola nezávislá.",
+"at": "2026-12-24"
 }
 }
