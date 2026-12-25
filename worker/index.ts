@@ -8,7 +8,7 @@
 //   GET  /api/odber/zrusit?t=token                       → deletes the subscription
 // KV keys: e:<email> = Sub, t:<token> = <email>. Nothing else is stored; no IP addresses.
 interface Env { ASSETS: Fetcher; ODBER?: KVNamespace; BREVO_API_KEY?: string; MAIL_FROM?: string; GH_DISPATCH_TOKEN?: string }
-interface Sub { s: "pending" | "ok"; t: string; f: string[]; pf?: string[]; c: string; ok?: string }
+interface Sub { s: "pending" | "ok"; t: string; f: string[]; pf?: string[]; c: string; ok?: string; m?: string[] } // m = times of the confirmation e-mails sent in the last 24 h
 
 const SITE = "https://faktickapoznamka.sk";
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
@@ -52,12 +52,16 @@ async function subscribe(req: Request, env: Env) {
   if (await limited(req)) return json({ ok: false, error: "Príliš veľa pokusov, skúste to o pár minút." }, 429);
   const follows = (Array.isArray(b.follows) ? b.follows : []).map(String).filter((x) => /^\d{1,6}$/.test(x)).slice(0, 50);
   const old = await kv.get<Sub>(`e:${email}`, "json");
+  // at most 3 confirmation e-mails a day to one address, whatever IP the requests come from
+  const sent = (old?.m ?? []).filter((x) => Date.now() - Date.parse(x) < 864e5);
+  if (sent.length >= 3 && !(old?.s === "ok" && follows.join() === old.f.join())) return json({ ok: false, error: "Príliš veľa pokusov, skúste to zajtra." }, 429);
+  const m = [...sent, new Date().toISOString()];
   const token = old?.t ?? crypto.randomUUID().replace(/-/g, "");
   let sub: Sub;
   if (old?.s === "ok") {
     if (follows.join() === old.f.join()) return json({ ok: true, already: true });
-    sub = { ...old, pf: follows };                    // change of followed MPs waits for confirmation from the inbox
-  } else sub = { s: "pending", t: token, f: follows, c: new Date().toISOString() };
+    sub = { ...old, pf: follows, m };                 // change of followed MPs waits for confirmation from the inbox
+  } else sub = { s: "pending", t: token, f: follows, c: new Date().toISOString(), m };
   // pending entries expire after 7 days unless confirmed
   const ttl = sub.s === "pending" ? { expirationTtl: 7 * 86400 } : {};
   await kv.put(`e:${email}`, JSON.stringify(sub), ttl);
@@ -73,6 +77,7 @@ async function confirm(url: URL, env: Env) {
   const email = await kv.get(`t:${t}`); if (!email) return back("neplatny");
   const sub = await kv.get<Sub>(`e:${email}`, "json"); if (!sub) return back("neplatny");
   if (sub.pf) { sub.f = sub.pf; delete sub.pf; }
+  delete sub.m;
   sub.s = "ok"; sub.ok ??= new Date().toISOString();
   await kv.put(`e:${email}`, JSON.stringify(sub));      // confirmed: no expiry
   await kv.put(`t:${t}`, email);
@@ -121,12 +126,15 @@ async function pushKey(env: Env) {
   return k ? json({ key: k }) : json({ error: "Upozornenia zatiaľ nie sú zapnuté." }, 503);
 }
 const sha = async (s: string) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))].map((b) => b.toString(16).padStart(2, "0")).join("");
+// only the push services of browsers, so nobody can make the notifier call an arbitrary address
+const PUSH_HOSTS = /^(fcm\.googleapis\.com|jmt17\.google\.com|updates\.push\.services\.mozilla\.com|web\.push\.apple\.com|[a-z0-9.-]+\.push\.apple\.com|[a-z0-9.-]+\.notify\.windows\.com)$/;
+const pushHost = (ep: string) => { try { const u = new URL(ep); return u.protocol === "https:" && !u.port && !u.username && PUSH_HOSTS.test(u.hostname); } catch { return false; } };
 async function pushSave(req: Request, env: Env) {
   const kv = env.ODBER; if (!kv) return json({ ok: false }, 503);
   let b: { sub?: { endpoint?: string; keys?: { p256dh?: string; auth?: string } }; follows?: unknown };
   try { b = await req.json(); } catch { return json({ ok: false }, 400); }
   const ep = b.sub?.endpoint ?? "";
-  if (!/^https:\/\/[^\s]{10,600}$/.test(ep) || !b.sub?.keys?.p256dh || !b.sub?.keys?.auth) return json({ ok: false, error: "Neplatné prihlásenie." }, 400);
+  if (ep.length > 1000 || !pushHost(ep) || !b.sub?.keys?.p256dh || !b.sub?.keys?.auth) return json({ ok: false, error: "Neplatné prihlásenie." }, 400);
   if (await limited(req)) return json({ ok: false, error: "Príliš veľa pokusov." }, 429);
   const follows = (Array.isArray(b.follows) ? b.follows : []).map(String).filter((x) => /^\d{1,6}$/.test(x)).slice(0, 50);
   const key = `p:${await sha(ep)}`;
