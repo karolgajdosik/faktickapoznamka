@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-25": 56
+"2026-12-25": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2955,6 +2955,22 @@
 },
 "20261106151705-hlina-alojz": {
 "s": "Rečník kritizuje súčasný stav práva v Slovenskej republike a tvrdí, že štát uznal, že mal niečo nespravodlivé v zákone. Navrhuje, aby sa zabezpečila spravodlivosť a pýta sa, či štát môže byť spravodlivý, ak má päť právnických teórií.",
+"at": "2026-12-25"
+},
+"20261106151508-kolikova-maria": {
+"s": "Rečníčka kritizuje právnu úpravu, ktorá môže narúšať ústavné princípy práva obhajoby. Navrhuje, aby sa zohľadnil možný dopad tejto úpravy na odsúdené osoby, ktoré môžu špekulovať o možnosti zvrátiť svoje rozhodnutia. Pýta sa, či táto úprava môže byť využitá na zneužitie právnych procesov.",
+"at": "2026-12-25"
+},
+"20261106151302-susko-boris": {
+"s": "Rečník tvrdí, že návrh sa nemôže vzťahovať na existujúce prípady, ktoré už sú právoplatne skončené. Navrhuje, aby sa zaviedli poistky, ktoré by zabezpečili, že sa podobné prípady nemohli stať v budúcnosti, a pýta sa, či chceme nastaviť systém tak, aby sa mohly zničiť životy ľudí len na základe tvrdení zločincov.",
+"at": "2026-12-25"
+},
+"20261106150006-hlina-alojz": {
+"s": "Rečník kritizuje systém spravodlivosti a tvrdí, že niektorí ľudia sú odsúdení na základe výpovede kajúcnikov, ktorí môžu byť motivovaní osobnými záujmami. Navrhuje, aby sa prehodnotil inštitút kajúcnikov a pýta sa, čo by mal štát navrhnúť ľuďom, ktorí sú už odsúdení na základe tohto inštitútu. Rečník tiež poukazuje na to, že systém môže byť zneužitý a že niekedy sú ľudia odsúdení neprávom.",
+"at": "2026-12-25"
+},
+"20261106145737-kolikova-maria": {
+"s": "Rečníčka tvrdí, že ak je podozrenie z korupcie, treba ho vyšetriť a kritizuje vyčítanie medializácie kauzy Búrka. Navrhuje, aby sa zaoberali otázkou, či majú dosť nástrojov na odhaľovanie korupcie a či bolo dosť dôkazov na ďalší postup.",
 "at": "2026-12-25"
 }
 }
