@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-25": 44
+"2026-12-25": 56
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2907,6 +2907,54 @@
 },
 "20261110100532-krupa-juraj": {
 "s": "Rečník kritizuje návrh, ktorý podľa neho deformuje právny štát Slovenskej republiky a vytvára priestor pre organizovaný zločin. Navrhuje, aby sa poslanci zhodli aspoň na určitých základných princípoch a hodnotách, ako je demokracia a právny štát. Pýta sa, či sa vôbec môžeme baviť o rule of law, keď sa spochybňuje samotný základ právneho štátu.",
+"at": "2026-12-25"
+},
+"20261110095804-procko-jozef": {
+"s": "Rečník kritizuje postup kolegov a tvrdí, že sa za každým hlasom skrývajú veľké sumy peňazí. Navrhuje, aby sa riešili skutočné problémy Slovenska, ako je drahý plyn a energie, namiesto toho, aby sa zachraňoval Tibor Gašpar. Pýta sa, ako je možné, aby politik zobral úplatky a zostal nepotrestaný.",
+"at": "2026-12-25"
+},
+"20261110095500-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že novela je protiústavná a kritizuje ministra Borisa Suska, ktorý túto právnu úpravu napísal tak, že sa bude vzťahovať na otvorené veci. Navrhuje, aby sa poslanci uvedomili dôsledky tohto hlasovania, a pýta sa, či sú uzrozumení s tým, že táto právna úprava môže mať nepredvídané dôsledky na vyšetrovania starých mafiánskych vrážd.",
+"at": "2026-12-25"
+},
+"20261110092847-galko-lubomir": {
+"s": "Rečník tvrdí, že diskusia o technickej úprave zákona sa v skutočnosti týka účinných nástrojov na odhaľovanie a vyšetrovanie najzávažnejšej trestnej činnosti. Navrhuje, aby sa zmeny v zákonе neprijímali bez premýšľania o ich dopade na obete trestných činov a na schopnosť štátu bojovať proti organizovanému zločinu. Kritizuje vládnú koalíciu, že sa opakovane vracia k pravidlám, ktoré sa týkajú spolupracujúcich obvinených, a pýta sa, komu také zmeny pomáhajú.",
+"at": "2026-12-25"
+},
+"20261110091236-caucik-marian": {
+"s": "Rečník tvrdí, že Kresťanskodemokratické hnutie odmieta novelu Trestného poriadku a Trestného zákona, kritizuje vládu za opakované zásahy do trestných kódexov a navrhuje, aby sa nové pravidlá hodnotenia dôkazov nepoužívali v už rozbehnutých konaniach. Rečník sa pýta na konkrétne dôsledky novely, najmä v kauze Očistec, a požaduje jasné odpovede na otázky, či parlament prijíma zákony vo verejnom záujme alebo pravidlá, ktoré môžu priniesť výhodu konkrétnym obžalovaným.",
+"at": "2026-12-25"
+},
+"20261110090257-dubeci-martin": {
+"s": "Rečník kritizuje vládnú koalíciu, že sa zaoberá riešením osobných problémov jej členov, najmä obžalovaného podpredsedu Národnej rady, namiesto toho, aby sa venovala problémom krajiny. Rečník tvrdí, že táto snaha je proti záujmom občanov a že vládna koalícia týmto spôsobom porušuje deľbu moci a princípy právneho štátu. Navrhuje, aby sa vládna koalícia sústredila na riešenie reálnych problémov krajiny, ako je napríklad ekonomika a infraštruktúra. Rečník sa tiež pýta, ako je možné, že vládna koalícia toleruje takýto stav a či to nie je v rozpore so zákonmi a etickým kódexom.",
+"at": "2026-12-25"
+},
+"20261106155201-sipos-michal": {
+"s": "Rečník kritizuje koaličných poslancov, že pomocou legislatívnych zmien pomáhajú gaunerom a mafiánom. Navrhuje, aby sa zmeny zákona využili na pomoc ľuďom, napríklad znížením dane na naftu, namiesto toho, aby sa pomáhali osobám, ktoré páchali trestné činy. Pýta sa, čo má Tibor Gašpar na predstaviteľov koaličných strán, že môže presadiť svoje záujmy.",
+"at": "2026-12-25"
+},
+"20261106154738-kolikova-maria": {
+"s": "Rečníčka kritizuje utnutie rozpravy a tvrdí, že je dôležité informovať verejnosť o trestnom stíhaní vysokopostavených osôb. Navrhuje, aby sa opýtal minister o postup v prípade obvinenia sudcu a pýta sa, či je v poriadku, aby taká osoba súdila ďalej.",
+"at": "2026-12-25"
+},
+"20261106154154-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona a tvrdí, že neřeší problémy, ktoré sa týkajú inštitútu kajúcnikov. Navrhuje, aby sa problém riešil iným spôsobom, pretože táto novela nerobí nič s väzbou, s rozhodovaním súdov o väzbe a s procesnými postupmi počas väzby. Pýta sa, či je potrebné kriviť inštitút kajúcnikov, keď súdy aj teraz sa vedia vysporiadať s klamstvom alebo nedostatkom svedectva.",
+"at": "2026-12-25"
+},
+"20261106153857-plevikova-zuzana": {
+"s": "Rečníčka kritizuje využitie času na vyjadrenia k novele a tvrdí, že mnohé pripomienky boli už zapracované. Navrhuje, aby sa zamedzilo neodôvodnenému držaniu ľudí vo väzbe, a pýta sa, ako je možné, že sa to dialo bez odôvodnenia.",
+"at": "2026-12-25"
+},
+"20261106153248-plevikova-zuzana": {
+"s": "Rečníčka kritizuje predchádzajúce vystúpenia poslancov Mikulca a Števulovej. Navrhuje, aby sa posunula účinnosť novely zákona o kajúcnikoch na 1. január 2027 a aby sa upraviť prechodné ustanovenia. Pýta sa, prečo sa niektorí poslanci snažia naznačiť, že táto novela je protiústavná, keď bola už podrobne diskutovaná a zapracované boli aj pripomienky Generálnej prokuratúry.",
+"at": "2026-12-25"
+},
+"20261106151954-vanco-branislav": {
+"s": "Rečník kritizuje návrh na zrušenie inštitútu kajúcnikov a tvrdí, že jeho hlavnou motiváciou je snaha ovlivniť trestné konania politikmi. Navrhuje, aby sa zmenil trestný poriadok a kompetencie orgánov činných v trestnom konaní, namiesto obmedzovania inštitútu kajúcnikov. Pýta sa, prečo minister spravodlivosti chce zničiť tento inštitút, keď môže lepšie riešiť katastrofálny stav trestného poriadku.",
+"at": "2026-12-25"
+},
+"20261106151705-hlina-alojz": {
+"s": "Rečník kritizuje súčasný stav práva v Slovenskej republike a tvrdí, že štát uznal, že mal niečo nespravodlivé v zákone. Navrhuje, aby sa zabezpečila spravodlivosť a pýta sa, či štát môže byť spravodlivý, ak má päť právnických teórií.",
 "at": "2026-12-25"
 }
 }
