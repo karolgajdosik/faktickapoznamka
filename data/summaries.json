@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-24": 60
+"2026-12-25": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2812,5 +2812,53 @@
 "20261110162811-dostal-ondrej": {
 "s": "Rečník tvrdí, že návrh novely Trestného poriadku a ďalších zákonov obsahuje dôležité veci, ktoré sa týkajú boja proti domácemu násiliu. Navrhuje, aby sa zlepšila informovanosť obetí trestných činov domáceho násilia o hrozbe, ktorá im hrozí v súvislosti s tým, že sa páchateľ dostane na slobodu. Kritizuje súčasnú úpravu, ktorá nie je úplná a nepokrýva všetky situácie, keď môže dôjsť k ohrozeniu obete. Pýta sa, či by sa nemalo rozšíriť informovanie obetí aj o situácie, keď sa podozrivý alebo obvinený ocitne na slobode ešte pred rozhodnutím súdu o väzbe.",
 "at": "2026-12-24"
+},
+"20261110162549-plavakova-lucia": {
+"s": "Rečníčka kritizuje pokus o skrátenie premlčacej doby pri trestných činoch a pýta sa, či minister podporí návrh na jej zrušenie. Navrhuje tiež, aby minister reagoval na otázku, či Benátska komisia súhlasila s aktuálnym znením návrhu zákona.",
+"at": "2026-12-25"
+},
+"20261110160445-stevulova-zuzana": {
+"s": "Rečníčka kritizuje vládu za to, že nezavedla dostatočné právne úpravy na ochranu obetí sexuálnych trestných činov, najmä detí. Navrhuje, aby sa zrušili premlčacie lehoty pri týchto trestných činoch, aby obete mohli dostávať spravodlivú náhradu. Pýta sa, prečo vláda nepodporila ich návrhy v tejto súvislosti. Rečníčka tiež vyjadruje výhrady k návrhu na vypustenie trestného činu ohýbania práva a kritizuje spôsob, akým sa má rozhodovať o súhlase s trestným stíhaním sudcov.",
+"at": "2026-12-25"
+},
+"20261110155250-stevulova-zuzana": {
+"s": "Rečníčka kritizuje ministra spravodlivosti, že sa zaoberá len záujmami obžalovaných a ich obhajcov, a nie zlepšením práv obetí trestných činov. Navrhuje, aby sa systematicky venoval právam obetí a zlepšoval ich ochranu, najmä v prípadoch domáceho násilia a sexuálneho zneužívania. Pýta sa, čo minister urobí, aby sa zlepšila rozhodovacia prax súdov v týchto veciach a ako sa vyvíja ochrana obetí.",
+"at": "2026-12-25"
+},
+"20261110155018-kolikova-maria": {
+"s": "Rečníčka tvrdí, že Súdna rada je deformovaná vysokým počtom advokátov, čo môže ovplyvniť jej rozhodnutia. Navrhuje, aby ministerstvo kritizovalo svoje vlastné rozhodnutia, najmä tú, ktorou sa zmenila trestná politika, a pýta sa, prečo neboli vyčlenené dostatčné prostriedky na zabezpečenie funkčnosti justície.",
+"at": "2026-12-25"
+},
+"20261110154636-plevikova-zuzana": {
+"s": "Rečníčka tvrdí, že si stojí za svojimi predchádzajúcimi vyjadreniami a kritizuje spôsob, akým sa vyšetrovali určité prípady. Navrhuje, aby sa zabezpečilo, že súdne pojednávania nebudú trvať niekoľko rokov a pýta sa, či niektoré prípady sa politicky predlžujú.",
+"at": "2026-12-25"
+},
+"20261110154434-jurik-beata": {
+"s": "Rečníčka tvrdí, že si stojí za svojím predchádzajúcim výrokom, ktorý sa týkal rozhodnutia v prípade pána Lintnera. Navrhuje, aby sa zohľadnil kontext, v ktorom bola jej výpoveď vytrhnutá, a kritizuje vytrhnutie jej vyjadrení z pôvodného kontextu.",
+"at": "2026-12-25"
+},
+"20261110154300-stevulova-zuzana": {
+"s": "Rečníčka kritizuje navrhnutú novelu, ktorá mení mechanizmus Súdnej rady pri trestnom stíhaní sudcov. Navrhuje, aby minister vysvetlil, prečo Súdna rada nebude môcť preskúmať novú žiadosť v danej veci, ak už raz nevysloví súhlas s trestným stíhaním. Rečníčka pýta sa, čo to znamená pre možné budúce trestné stíhanie sudcov, ak sa ukážu nové dôkazy.",
+"at": "2026-12-25"
+},
+"20261110150417-kolikova-maria": {
+"s": "Rečníčka kritizuje ministra spravodlivosti za to, že doniesol novelu trestného kódexu bez konzultácií s ostatnými. Navrhuje, aby sa zabezpečilo navýšenie počtu probačných a mediačných úradníkov, ktorí sú nevyhnutní pre fungovanie restoratívnej justície. Pýta sa, ako minister spravodlivosti očakáva, že novela funguje, keď je málo ľudí, ktorí by ju mohli realizovať. Navrhuje dve cesty, ako zabezpečiť navýšenie počtu týchto úradníkov, a to buď zrušením niektorých štátnych tajomníkov, alebo hľadaním prostriedkov na Ministerstve životného prostredia.",
+"at": "2026-12-25"
+},
+"20261110145810-jurik-beata": {
+"s": "Rečníčka kritizuje predložený návrh a tvrdí, že je nedostatočný, najmä v oblasti ochrany obetí domáceho násilia. Navrhuje, aby sa zavedol trestný čin domáceho násilia do trestných kódexov a úprava premlčacích dôb pri trestných činoch proti dôstojnosti. Pýta sa, kde je úprava femicídy a kritizuje, že novela bola pripravovaná skôr v záujme páchateľov než obetí.",
+"at": "2026-12-25"
+},
+"20261110145605-susko-boris": {
+"s": "Rečník tvrdí, že priťažujúce okolnosti v prípade ohrozenia detí sú už zavedené v Trestnom poriadku. Navrhuje, aby sa pri hodnotení dôkaznej situácie bral do úvahy chránený záujem dieťaťa. Kritizuje tiež možnosť pozmeňovacích návrhov, ktoré by mohli narušiť vyvažovanie chráneného záujmu dieťaťa a oprávnených záujmov rodičov.",
+"at": "2026-12-25"
+},
+"20261110145359-kolikova-maria": {
+"s": "Rečníčka kritizuje novelu, že nedostatočne reflektuje potrebnú právnu úpravu pre obete trestných činov, osobitne tie, ktoré sú obeťami trestných činov proti ľudskej dôstojnosti. Navrhuje, aby sa urobilo viac pre zlepšenie právnej úpravy, ale vyzdvihuje snahu ministra o zlepšenie právnej úpravy pre prokurátora, ktorá umožňuje rozhodovať o obmedzujúcich opatreniach.",
+"at": "2026-12-25"
+},
+"20261110142623-plavakova-lucia": {
+"s": "Rečníčka kritizuje návrh zákona a tvrdí, že nie je dostatočne efektívny v boji proti násiliu na ženách. Navrhuje, aby sa zrušila premlčacia doba pri násilných sexuálnych trestných činoch a pýta sa, či minister vidí priestor na zmenu tohto opatrenia. Rečníčka tiež upozorňuje na problém ochrany detí v násilných domácnostiach a tvrdí, že systém na Slovensku nedokáže ženy a deti dostatočne chrániť.",
+"at": "2026-12-25"
 }
 }
