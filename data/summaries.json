@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-25": 60
+"2026-12-26": 12
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -2972,5 +2972,53 @@
 "20261106145737-kolikova-maria": {
 "s": "Rečníčka tvrdí, že ak je podozrenie z korupcie, treba ho vyšetriť a kritizuje vyčítanie medializácie kauzy Búrka. Navrhuje, aby sa zaoberali otázkou, či majú dosť nástrojov na odhaľovanie korupcie a či bolo dosť dôkazov na ďalší postup.",
 "at": "2026-12-25"
+},
+"20261106141920-spisiak-jaroslav": {
+"s": "Rečník kritizuje návrh ministra vnútra týkajúci sa spolupracujúcich obvinených a tvrdí, že nie je ničím potvrdené, že kajúcnici vymysleli informácie alebo obvinili nevinných ľudí. Navrhuje, aby sa prezumpcia neviny uplatňovala aj na kajúcnikov a pýta sa, či je možné použiť trestno-procesné aktivity voči osobám, voči ktorým svedčí kajúcnik, už počas overovania jeho hodnovernosti alebo až po jej potvrdení.",
+"at": "2026-12-26"
+},
+"20261106141249-stevulova-zuzana": {
+"s": "Rečníčka kritizuje predkladanie legislatívy a pýta sa, či je vôbec vo verejnom záujme. Navrhuje, aby sa problémom zneužitia informácií riešilo cez interné postupy a disciplinárne konanie. Tvrdí, že súdy na Slovensku vedia vysporiadať sa s nezákonným stíhaním aj bez tejto legislatívy.",
+"at": "2026-12-26"
+},
+"20261106141032-jakab-julius": {
+"s": "Rečník kritizuje predchádzajúce vlády a tvrdí, že im nevadilo, ako sa za ich vlády vykonávali tresty a ako sa zaťažovali ľudia. Navrhuje, aby sa pozrelo na prípady, ktoré sa vyskytli počas ich vlády, a pýta sa, prečo sa teraz riešia kajúcnici a trestné sadzby, keď tomu predtým nevenovali pozornosť.",
+"at": "2026-12-26"
+},
+"20261106140501-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona a tvrdí, že vidí zúženie priestoru pre súd pri vyškrtnutí výpovede bez toho, aby sa dala možnosť sa tým zaoberať súdu. Navrhuje, aby sa pozrelo na konkrétne paragrafy, ako napríklad § 33a ods. 4 a § 119 ods. 3, ktoré považuje za problematické. Pýta sa, prečo sa súdu berie možnosť posúdiť výpoveď, ak sa rozhodol nakoniec nevypovedať.",
+"at": "2026-12-26"
+},
+"20261106134246-susko-boris": {
+"s": "Rečník kritizuje vystúpenie poslanca Vanča a jeho tvrdenia ohľadom návrhu zákona. Navrhuje, aby sa nastavili jasné pravidlá pre využitie inštitútu kajúcnikov, aby sa zabránilo jeho zneužívaniu. Tvrdí, že opozícia obhajuje systém, ktorý umožňuje zneužívať trestný systém a kritizuje ich za to, že sa nebránia zneužívaniu trestného práva. Pýta sa, čo opozícia chce urobiť, aby sa zabránilo takýmto zneužívaniu v budúcnosti.",
+"at": "2026-12-26"
+},
+"20261106133756-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že bola zdesená správami od Kočnera už roky predtým, keďže Sulík, vtedajší predseda parlamentu, sa stretával s ním a dohadovali voľbu generálneho prokurátora. Rečníčka kritizuje, že nemôžu byť obvinení z dohôd, keďže Sulík sám potvrdzoval dohovory s Kočnerom a existujú dôkazy o ich komunikácii.",
+"at": "2026-12-26"
+},
+"20261106130934-kolikova-maria": {
+"s": "Rečníčka kritizuje navrhnutú právnu úpravu inštitútu spolupráce obvineného a tvrdí, že je protiústavná. Navrhuje, aby sa pozornosť venovala rozhodnutiu Ústavného súdu, ktoré sa týka tejto otázky, a pýta sa, čo môžeme očakávať od Ústavného súdu, ak bude preskúmavať túto právnu úpravu.",
+"at": "2026-12-26"
+},
+"20261106130502-cavojova-marcela": {
+"s": "Rečníčka kritizuje postup vyšetrovateľov v kauze Čurilovcov a pripomína tragické úmrtia, vrátane vraždy ženy Dariny Juhásovej. Navrhuje, aby sa pozornosť venovala aj týmto udalostiam a tvrdí, že za smrť jej partnera nesú vinu Čurilovci a OČTK.",
+"at": "2026-12-26"
+},
+"20261106130115-kolikova-maria": {
+"s": "Rečníčka kritizuje navrhnutú právnu úpravu, tvrdí, že môže byť v rozporu s ústavou. Navrhuje, aby sa osobitne venovala otázke, či táto úprava zanecháva dostatočný priestor súdu na posúdenie dôveryhodnosti výpovedí. Pýta sa, či zákonodarca nezúžil tento priestor až príliš, čo by mohlo mať negatívne dôsledky.",
+"at": "2026-12-26"
+},
+"20261106125909-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že súhlasí s kolegyňou, keď hovorí o zdravom vývine detí, týraní a vraždách. Kritizuje, že sa niektorí ľudia nevenujú problémom, ako napríklad osudom rodiny pána Kaliňáka, Lindnera, Pčolinského, Kováčika a Rybára, a pýta sa, prečo sa tendenčne otáčajú na jednu stranu.",
+"at": "2026-12-26"
+},
+"20261106122633-stevulova-zuzana": {
+"s": "Rečníčka kritizuje navrhnutú novelu zákona o spolupracujúcej osobe, ktorá podľa nej nie je v súlade s nálezom Ústavného súdu z 21. októbra. Navrhuje, aby sa legislatívny proces pozastavil a preskúmal vplyv tohto nálezu na navrhnutú novelu. Pýta sa, komu by táto novela vyhovovala, a tvrdí, že môže zťažiť vyšetrovanie trestných činov, najmä v oblasti organizovaného zločinu.",
+"at": "2026-12-26"
+},
+"20261106121341-jakab-julius": {
+"s": "Rečník kritizuje vládu a tvrdí, že väčšina odsúdených osôb je spojená s vládou. Navrhuje, aby sa pozreli na mená odsúdených osôb, ako sú Brhel, Široký, Počiatek, Žiga, Bödör, Pellegrini, Kažimír, Fico, Makó, Imrecze, Kováčik, Výboh, Gašpar, Krajmer, Hraško, Kuruc, Kaliňák, a pýta sa, či tieto mená sú spojené s opozíciou alebo s vládou.",
+"at": "2026-12-26"
 }
 }
