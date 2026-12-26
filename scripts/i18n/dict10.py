@@ -2,6 +2,7 @@
 from dict1 import E
 
 for sk, en, de, hu, pl in [
+    ("Sledujte nás", "Follow us", "Folgen Sie uns", "Kövessen minket", "Obserwuj nas"),
     ("Zákony v procese", "Bills in progress", "Gesetze im Verfahren", "Folyamatban lévő törvények", "Ustawy w toku"),
     ("Zákony v procese – faktická poznámka", "Bills in progress – faktická poznámka", "Gesetze im Verfahren – faktická poznámka", "Folyamatban lévő törvények – faktická poznámka", "Ustawy w toku – faktická poznámka"),
     ("Prvé čítanie", "First reading", "Erste Lesung", "Első olvasat", "Pierwsze czytanie"),
