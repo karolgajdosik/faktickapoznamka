@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-26": 12
+"2026-12-26": 24
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3019,6 +3019,54 @@
 },
 "20261106121341-jakab-julius": {
 "s": "Rečník kritizuje vládu a tvrdí, že väčšina odsúdených osôb je spojená s vládou. Navrhuje, aby sa pozreli na mená odsúdených osôb, ako sú Brhel, Široký, Počiatek, Žiga, Bödör, Pellegrini, Kažimír, Fico, Makó, Imrecze, Kováčik, Výboh, Gašpar, Krajmer, Hraško, Kuruc, Kaliňák, a pýta sa, či tieto mená sú spojené s opozíciou alebo s vládou.",
+"at": "2026-12-26"
+},
+"20261106121134-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že jej oponenti nemôžu brať vážne, keďže ich hnutie zaznamenalo veľký prepad hlasov. Navrhuje, aby sa oponenti pozreli na seba a na svoje minulé činy, kritizuje ich za moralizovanie a farizejské vystúpenia. Pýta sa, kto nesie zodpovednosť za ich činy, a poukazuje na konkrétné prípady, ako je prípad Roberta Kaliňáka alebo Igora Matoviča.",
+"at": "2026-12-26"
+},
+"20261106120929-hanuliakova-jana": {
+"s": "Rečníčka tvrdí, že počas vlád Roberta Fica sa mnohé kauzy nezametali pod koberec. Navrhuje, aby sa pripomenuli konkrétné prípady, ako napríklad kauza financovania Smeru, Bašternák, Gorila, Marián Kočner a Váhostav. Kritizuje, že tieto kauzy neboli vyšetrené počas vlád Roberta Fica a pýta sa, prečo sa teraz kolegovia vyvinujú z tejto zodpovednosti.",
+"at": "2026-12-26"
+},
+"20261106115550-jakab-julius": {
+"s": "Rečník kritizuje súčasnú vládu a jej predstaviteľov, že sa snažia vytvoriť dojem, že ich zmeny v trestnom zákone sú určené na naprávanie spravodlivosti, ale v skutočnosti ich cieľom je zahladiť stopy svojich vlastných trestných činov. Rečník tvrdí, že vláda mení trestné zákony 25-krát počas volebného obdobia, aby sa vyholi trestu za svoje činy, a pýta sa, komu inému to pomáha.",
+"at": "2026-12-26"
+},
+"20261106114152-hargas-jan": {
+"s": "Rečník tvrdí, že novela je v prospech Tibora Gašpara a jeho kauzy Očistec, a kritizuje jeho tvrdenie, že to nie je pravda. Navrhuje, aby sa pozrelo na skúsenosti z minulosti, keď podobná novela trestných zákonov pomohla ľuďom blízko SMER-u, a pýta sa, či ľudia veria, že teraz je všetko inak.",
+"at": "2026-12-26"
+},
+"20261106111749-dusenka-igor": {
+"s": "Rečník kritizuje novelu trestných kódexov, ktorá podľa neho nepomáha obetiam trestných činov, ale naopak ochraňuje obvinených a obžalovaných. Navrhuje, aby sa súd sústredil na hlavného podozrivého, namiesto toho, aby sa venoval spolupracujúcim obvineným. Pýta sa, ako môže spolupracujúci obvinený vedieť, čo už polícia vie a čo nie, a tvrdí, že táto novela demotivuje ľudí, aby sa stali spolupracujúcimi obvinenými.",
+"at": "2026-12-26"
+},
+"20261106111325-krupa-juraj": {
+"s": "Rečník tvrdí, že väčšina schôdzí Národnej rady bola venovaná novelám Trestného zákona a kauze Tibora Gašpara. Navrhuje, aby sa parlament venoval riešeniu ekonomických problémov, ako sú drahé potraviny a nulový rast. Kritizuje, že sa nediskutuje o závažných externálnych faktoroch, ktoré ovplyvňujú štát.",
+"at": "2026-12-26"
+},
+"20261106111121-matejickova-zuzana": {
+"s": "Rečníčka kritizuje vyšetrovania a tvrdí, že ak bolo všetko v poriadku, prečo sa uskutočnilo stretnutie na pôde Slovenskej informačnej služby. Pýta sa, či sa nepracovalo s účelovými výpoveďami kajúcnikov a či sa vyšetrovania neovplyvňovali. Navrhuje, aby sa zabezpečila zákonnosť vyšetrovania a spravodlivosť rozhodnutiami súdov.",
+"at": "2026-12-26"
+},
+"20261106110919-jakab-julius": {
+"s": "Rečník tvrdí, že vláda a poslanci vládnej koalície celé volebné obdobie robia zmeny v trestných zákonoč, čo môže prospievať určitým osobám. Navrhuje, aby sa položila otázka, prečo sa tieto zmeny robia a komu prospievajú, a kritizuje vládu za ohýbanie spravodlivosti a rozdávanie peňazí na kšefty. Pýta sa, prečo sa obmedzujú voľby zo zahraničia a prečo sa menia trestné kódexy.",
+"at": "2026-12-26"
+},
+"20261106110513-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že vláda stratila pojem konfliktu záujmov, kritizuje postup podpredsedu Gašpara a navrhuje, aby sa zdržal komentovania vecí, ktoré sa ho osobne týkajú. Rečníčka pýta sa, ako môže vláda používať alibistickú logiku, keď sa snaží zvaliť vinu za problémy na opozíciu.",
+"at": "2026-12-26"
+},
+"20261106110307-kratky-rastislav": {
+"s": "Rečník kritizuje postup vlády a tvrdí, že novela Trestného zákona pomáha vláde zametať kauzy pod koberec. Navrhuje, aby predseda rokovania bol nestranný, a pýta sa, či by nemal odstúpiť z funkcie.",
+"at": "2026-12-26"
+},
+"20261106105945-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že návrh by sa nemal ďalej rokovať, pretože inštitút kajúcnikov je kľúčový pre stíhanie organizovaných zločinov. Navrhuje, aby sa pozrelo na legislatívnu činnosť ministra spravodlivosti a kritizuje, že sa o tomto probléme začalo hovoriť až keď sa ho dotklo ľudí blízko strany Smer. Pýta sa, prečo im to predtým nevadilo a tvrdí, že celý návrh je nastavený tak, aby odradil ľudí od spolupráce.",
+"at": "2026-12-26"
+},
+"20261106102028-dostal-ondrej": {
+"s": "Rečník kritizuje návrh novely Trestného poriadku, ktorý sa týka spolupracujúcich obvinených, a tvrdí, že vláda sa snaží oslabiť nástroje na stíhanie trestnej činnosti. Navrhuje, aby sa zabezpečilo, aby sa páchatelia závažných trestných činov dostali pred spravodlivosť, a pýta sa, prečo sa vláda venuje oslabovaniu nástrojov na stíhanie trestnej činnosti.",
 "at": "2026-12-26"
 }
 }
