@@ -38,6 +38,8 @@ const nav = [["/poslanci/", "Sála"], ["/zakony/", "Zákony"], ["/schodze/", "Sc
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="faktická poznámka" />
   <meta name="app-version" content={versionInfo.v} />
+  {/* Cloudflare Web Analytics počíta aj zmenu adresy bez načítania stránky (filter, karta, #odkaz) ako nové zobrazenie. Beží pred ich skriptom a udalosť mu zastaví; prechody medzi stránkami sa počítajú ďalej. */}
+  <script is:inline>try{window.navigation&&navigation.addEventListener('navigate',function(e){if(e.destination.sameDocument)e.stopImmediatePropagation();});}catch(e){}</script>
   <script is:inline>try { const d = document.documentElement, t = localStorage.getItem("theme"), f = localStorage.getItem("fp-size"), c = localStorage.getItem("fp-contrast"), l = localStorage.getItem("fp-lang");
     if (t) d.dataset.theme = t; if (f) d.style.fontSize = f + "%"; if (c) d.dataset.contrast = c;
     if (l && /^(en|de|hu|pl)$/.test(l)) { d.dataset.lang = l; d.lang = l; d.classList.add("i18n-wait"); window.__fpDict = fetch("/i18n/" + l + ".json").then((r) => r.json());
