@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-27": 0
+"2026-12-27": 12
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3068,5 +3068,53 @@
 "20261106102028-dostal-ondrej": {
 "s": "Rečník kritizuje návrh novely Trestného poriadku, ktorý sa týka spolupracujúcich obvinených, a tvrdí, že vláda sa snaží oslabiť nástroje na stíhanie trestnej činnosti. Navrhuje, aby sa zabezpečilo, aby sa páchatelia závažných trestných činov dostali pred spravodlivosť, a pýta sa, prečo sa vláda venuje oslabovaniu nástrojov na stíhanie trestnej činnosti.",
 "at": "2026-12-26"
+},
+"20261106101757-remisova-veronika": {
+"s": "Rečníčka kritizuje pani poslankyne Plevíkovej, že je mimo reality a spochybňuje odsudky 46 ľudí. Navrhuje, aby sa pani poslankyňa zamyslela nad prípadom funkcionárky Roškovej, ktorá bola právoplatne odsúdená za branie dotácií na betónové plochy. Rečníčka tvrdí, že podobné prípady sú dôkazom toho, že niektorí ľudia ožobračovali štát a parazitovali na ňom.",
+"at": "2026-12-27"
+},
+"20261106101554-plavakova-lucia": {
+"s": "Rečníčka kritizuje skrátenie premlčacích dôb pri znásilnení a iných sexuálnych násilných trestných činoch a tvrdí, že táto koalícia pomáhala páchateľom. Navrhuje zrušiť prechodnú dobu, aby obete mohli mať neobmedzený čas na to, aby sa dočkali spravodlivosti. Pýta sa tiež koaličných poslancov, či naozaj chcú hlasovať za túto novelu.",
+"at": "2026-12-27"
+},
+"20261106101353-hanuliakova-jana": {
+"s": "Rečníčka kritizuje vládu za ochranu \"gaunerov\" namiesto bežných ľudí a za neřešenie skutočných problémov, ako je dostupná zdravotná starostlivosť. Navrhuje, aby sa vláda zaoberala reálnymi problémami krajiny, a pýta sa, kto sa má lepšie po troch rokoch vlády.",
+"at": "2026-12-27"
+},
+"20261106101152-plevikova-zuzana": {
+"s": "Rečníčka tvrdí, že jej predchádzajúca rečníčka bola súčasťou vlády, ktorá sa dopustila honu na čarodejnice a nezákonného držania ľudí vo väzbe. Navrhuje, aby sa táto rečníčka hanbila za svoje konanie a kritizuje jej podporu takejto politiky. Pýta sa, či je možné, že táto rečníčka by radi zrušila súdy a obhajoby, ak by bola na jej mieste.",
+"at": "2026-12-27"
+},
+"20261106100949-dusenka-igor": {
+"s": "Rečník tvrdí, že 25. novela Trestného kódexu neumožňuje efektívnejšie odstíhanie a odsúdenie páchateľov. Navrhuje, aby sa súdy venovali nielen hlavným páchateľom, ale aj kajúcnikom, ktorí sa snaží objasniť zločineckú skupinu. Kritizuje tiež zmeny, ktoré môžu spôsobiť neodsúditeľnosť organizovaného zločinu a pýta sa, čo sa stane, ak hlavného páchateľa neodsúdia.",
+"at": "2026-12-27"
+},
+"20261106100737-jakab-julius": {
+"s": "Rečník kritizuje poslancov Smeru, Hlasu a SNS, že podporujú zákony, ktoré chránia korupčníkov a kriminálnikov. Navrhuje, aby sa zamerali na pomoc ľuďom, napríklad na zlacnenie potravín alebo energií, namiesto toho, aby pomáhali súdnym procesom svojim kamošom a kriminálnikom. Pýta sa, dokedy chcú podporovať takéto zákony, ktoré môžu ohroziť bezpečnosť na Slovensku.",
+"at": "2026-12-27"
+},
+"20261106100535-mikulec-roman": {
+"s": "Rečník kritizuje novelu trestných zákonov, ktorá podľa neho nepomáha vyšetrovateľom a policajtom odhaľovať trestnú činnosť. Navrhuje, aby poslanci nezahlasovali za túto novelu, pretože je veľmi škodlivá.",
+"at": "2026-12-27"
+},
+"20261106094212-remisova-veronika": {
+"s": "Rečníčka kritizuje vládnú koalíciu za zmeny trestných kódexov, ktoré podľa nej oslabujú boj proti korupcii a kriminalite. Navrhuje, aby sa pozreli na výsledky predchádzajúcich zmien, ktoré táto vláda presadila, a pýta sa, komu má táto novela vlastne pomôcť. Tvrdí, že novela oslabuje inštitút spolupracujúceho obvineného, ktorý je kľúčový pre objasnenie závažnej kriminality.",
+"at": "2026-12-27"
+},
+"20261106093554-jakab-julius": {
+"s": "Rečník kritizuje novelizáciu trestných zákonov, tvrdí, že obsahuje chyby a nepozornosti. Navrhuje, aby sa na tomto zákone dalo záležať a pýta sa, či sa vláda snaží využiť kajúcnikov, ktorí súčasťou zla často boli.",
+"at": "2026-12-27"
+},
+"20261106090132-caucik-marian": {
+"s": "Rečník kritizuje návrh zákona o kajúcnikoch a tvrdí, že vláda sa odvoláva na zahraničné krajiny, ako Česko a Taliansko, ale neprevzala všetky ich poistky. Navrhuje, aby sa do zákona zaradili poistky, ktoré sú používané v zahraničí, ako napríklad povinnosť súdu rozhodnúť o odmene a zákaz beztrestnosti pre tých, ktorí spáchali závažné zločiny. Pýta sa, prečo vláda neprevzala tieto poistky a navrhuje, aby sa návrh zákona prepracoval.",
+"at": "2026-12-27"
+},
+"20261105183937-caucik-marian": {
+"s": "Rečník tvrdí, že návrh novely Trestného poriadku a Trestného zákona sa týka citlivého nástroja trestného práva, a to spolupracujúcich obvinených, ktorých verejnosť pozná ako kajúcnikov. Navrhuje, aby štát používal kajúcnikov, ale nesmel im slepo veriť, a kritizuje návrh za to, že môže zkomplikovať použitie tohto inštitútu v praxi. Pýta sa, či návrh naozaj dosahuje cieľ zamedziť pochybným výpovediam a pochybným rozhodnutiam, a za akú cenu.",
+"at": "2026-12-27"
+},
+"20261105183509-sipos-michal": {
+"s": "Rečník tvrdí, že vládna koalícia chce obmedziť inštitút kajúcnika, ktorý bol prijatý do Trestného poriadku na odhaľovanie organizovaného zločinu. Navrhuje, aby sa zamedzilo obmedzovaniu tohto inštitútu, pretože môže pomôcť odsúdiť veľké organizované skupiny. Kritizuje vládnú koalíciu, že pomocou tejto zmeny pomáhajú organizovanému zločinu a pýta sa, prečo to robia.",
+"at": "2026-12-27"
 }
 }
