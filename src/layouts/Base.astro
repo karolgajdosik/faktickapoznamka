@@ -356,11 +356,5 @@ const nav = [["/poslanci/", "Sála"], ["/zakony/", "Zákony"], ["/schodze/", "Sc
       location.reload();
     });
   </script>
-  {/* Cloudflare Web Analytics vkladá meranie sám, ale návštevníkom z EÚ ho pri tomto webe vynecháva. Bez neho v stránke ho doplníme (rovnaký súhrnný počet bez cookies ako na ostatných weboch, viď /ochrana-sukromia/). */}
-  <script is:inline>addEventListener("load", () => {
-    if (!/^(www\.)?faktickapoznamka\.sk$/.test(location.hostname) || document.querySelector("script[data-cf-beacon]")) return;
-    const s = document.createElement("script"); s.defer = true; s.src = "https://static.cloudflareinsights.com/beacon.min.js";
-    s.dataset.cfBeacon = '{"token":"76f53fb3ef5248ddacc62ab36a255251"}'; document.head.append(s);
-  });</script>
 </body>
 </html>
