@@ -592,140 +592,140 @@
  ],
  "amendments": [
   {
-   "date": "2025-09-11",
    "by": "Stohlová, Tamara",
-   "tlac": "989",
-   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "date": "2025-09-11",
+   "id": "4389",
    "session": 39,
-   "voteId": null,
-   "id": "4389"
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "tlac": "989",
+   "voteId": null
   },
   {
-   "date": "2025-06-10",
    "by": "Dostál, Ondrej",
-   "tlac": "800",
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k odsúdeniu raketových útokov Ruskej federácie na civilné ciele v ukrajinských mestách Kryvyj Rih a Sumy",
-   "session": 35,
-   "voteId": null,
-   "id": "4364"
-  },
-  {
    "date": "2025-06-10",
-   "by": "Dostál, Ondrej",
-   "tlac": "800",
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k odsúdeniu raketových útokov Ruskej federácie na civilné ciele v ukrajinských mestách Kryvyj Rih a Sumy",
+   "id": "4364",
    "session": 35,
-   "voteId": null,
-   "id": "4365"
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k odsúdeniu raketových útokov Ruskej federácie na civilné ciele v ukrajinských mestách Kryvyj Rih a Sumy",
+   "tlac": "800",
+   "voteId": null
   },
   {
-   "date": "2024-01-31",
+   "by": "Dostál, Ondrej",
+   "date": "2025-06-10",
+   "id": "4365",
+   "session": 35,
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k odsúdeniu raketových útokov Ruskej federácie na civilné ciele v ukrajinských mestách Kryvyj Rih a Sumy",
+   "tlac": "800",
+   "voteId": null
+  },
+  {
    "by": "Galko, Ľubomír",
-   "tlac": "106",
-   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 300/2005 Z. z. Trestný zákon v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
-   "session": 9,
-   "voteId": null,
-   "id": "4088"
-  },
-  {
    "date": "2024-01-31",
-   "by": "Galko, Ľubomír",
-   "tlac": "106",
-   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 300/2005 Z. z. Trestný zákon v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "id": "4088",
    "session": 9,
-   "voteId": null,
-   "id": "4101"
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 300/2005 Z. z. Trestný zákon v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "tlac": "106",
+   "voteId": null
   },
   {
+   "by": "Galko, Ľubomír",
+   "date": "2024-01-31",
+   "id": "4101",
+   "session": 9,
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 300/2005 Z. z. Trestný zákon v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "tlac": "106",
+   "voteId": null
+  },
+  {
+   "by": "Galko, Ľubomír",
    "date": "2023-12-20",
-   "by": "Galko, Ľubomír",
-   "tlac": "100",
+   "id": "4047",
+   "session": 6,
    "title": "Vládny návrh zákona o štátnom rozpočte na rok 2024 (Vládny návrh rozpočtu verejnej správy na roky 2024 až 2026)",
-   "session": 6,
-   "voteId": null,
-   "id": "4047"
+   "tlac": "100",
+   "voteId": null
   },
   {
+   "by": "Galko, Ľubomír",
    "date": "2023-12-19",
-   "by": "Galko, Ľubomír",
-   "tlac": "90",
-   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "id": "4033",
    "session": 6,
-   "voteId": null,
-   "id": "4033"
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "tlac": "90",
+   "voteId": null
   },
   {
-   "date": "2023-12-14",
    "by": "Galko, Ľubomír",
-   "tlac": "97",
-   "title": "Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti so zlepšením stavu verejných financií",
+   "date": "2023-12-14",
+   "id": "4027",
    "session": 6,
-   "voteId": null,
-   "id": "4027"
+   "title": "Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti so zlepšením stavu verejných financií",
+   "tlac": "97",
+   "voteId": null
   }
  ],
  "interpellations": [
   {
-   "id": "3992",
-   "title": "vo veci využívania hydromeliorácií v období sucha",
-   "state": "Uzavretá odpoveď na interpeláciu",
    "date": "2026-06-09",
+   "id": "3992",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "title": "vo veci využívania hydromeliorácií v období sucha",
    "to": "Takáč, Richard"
   },
   {
-   "id": "3901",
-   "title": "vo veci prechodu rezortu práce, sociálnych vecí a rodiny na nový Centrálny ekonomický systém (CES)",
-   "state": "Uzavretá odpoveď na interpeláciu",
    "date": "2025-10-14",
+   "id": "3901",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "title": "vo veci prechodu rezortu práce, sociálnych vecí a rodiny na nový Centrálny ekonomický systém (CES)",
    "to": "Tomáš, Erik"
   },
   {
+   "date": "2025-08-25",
    "id": "2887",
+   "state": "Uzavretá odpoveď na interpeláciu",
    "title": "vo veci cieľov a priorít podpornej činnosti Fondu na podporu umenia",
-   "state": "Uzavretá odpoveď na interpeláciu",
-   "date": "2025-08-25",
    "to": "Šimkovičová, Martina"
   },
   {
+   "date": "2025-08-25",
    "id": "2888",
-   "title": "vo veci napĺňania Programového vyhlásenia vlády Slovenskej republiky v oblasti kultúrnej politiky",
    "state": "Uzavretá odpoveď na interpeláciu",
-   "date": "2025-08-25",
+   "title": "vo veci napĺňania Programového vyhlásenia vlády Slovenskej republiky v oblasti kultúrnej politiky",
    "to": "Šimkovičová, Martina"
   },
   {
-   "id": "2851",
-   "title": "vo veci realizácie investičného projektu „Prečerpávacia vodná elektráreň Málinec“",
-   "state": "Uzavretá odpoveď na interpeláciu",
    "date": "2025-04-11",
+   "id": "2851",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "title": "vo veci realizácie investičného projektu „Prečerpávacia vodná elektráreň Málinec“",
    "to": "Taraba, Tomáš"
   },
   {
-   "id": "2768",
-   "title": "vo veci reorganizácie NAKA",
-   "state": "Uzavretá odpoveď na interpeláciu",
    "date": "2024-09-25",
+   "id": "2768",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "title": "vo veci reorganizácie NAKA",
    "to": "Šutaj Eštok, Matúš"
   },
   {
-   "id": "2769",
-   "title": "vo veci rokovaní o usporiadaní pomerov medzi SR a Maďarskom nadväzuje na rozsudok Medzinárodného súdneho dvora v spore o Sústavu vodných diel Gabčíkovo - Nagymaros",
-   "state": "Uzavretá odpoveď na interpeláciu",
    "date": "2024-09-25",
+   "id": "2769",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "title": "vo veci rokovaní o usporiadaní pomerov medzi SR a Maďarskom nadväzuje na rozsudok Medzinárodného súdneho dvora v spore o Sústavu vodných diel Gabčíkovo - Nagymaros",
    "to": "Taraba, Tomáš"
   },
   {
-   "id": "2770",
-   "title": "vo veci rokovaní o usporiadaní pomerov medzi SR a Maďarskom nadväzuje na rozsudok Medzinárodného súdneho dvora v spore o Sústavu vodných diel Gabčíkovo - Nagymaros",
-   "state": "Uzavretá odpoveď na interpeláciu",
    "date": "2024-09-25",
+   "id": "2770",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "title": "vo veci rokovaní o usporiadaní pomerov medzi SR a Maďarskom nadväzuje na rozsudok Medzinárodného súdneho dvora v spore o Sústavu vodných diel Gabčíkovo - Nagymaros",
    "to": "Fico, Robert"
   },
   {
-   "id": "2731",
-   "title": "Vo veci pomoci Ukrajine",
-   "state": "Uzavretá odpoveď na interpeláciu",
    "date": "2024-04-25",
+   "id": "2731",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "title": "Vo veci pomoci Ukrajine",
    "to": "Dolinková, Zuzana"
   }
  ],
@@ -769,5 +769,6 @@
   ],
   "userId": "GalkLubo"
  },
- "at": "2026-12-19T05:33:37+00:00"
+ "at": "2026-12-27T05:30:54+00:00",
+ "ok": true
 }
