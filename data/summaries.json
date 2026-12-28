@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-28": 48
+"2026-12-28": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3307,6 +3307,54 @@
 },
 "20261105090757-mikulec-roman": {
 "s": "Rečník tvrdí, že navrhovaná novela Trestného zákona nepomáha ľuďom na Slovensku, ale len konkrétnym osobám. Navrhuje, aby koaliční poslanci premýšľali nad tým, za čo budú hlasovať, a kritizuje ich snahu zhodiť kauzu Očistec pomocou úprav trestných kódexov.",
+"at": "2026-12-28"
+},
+"20261104183811-mikulec-roman": {
+"s": "Rečník kritizuje predkladanej novelu Trestného zákona a Trestného poriadku, tvrdí, že nezlepší život občanom Slovenskej republiky. Navrhuje, aby sa poslanci z vládnej koalície zamysleli nad tým, či ich skúsenosti s tým, že im nejaká zločinecká skupina ublížila, ovplyvňujú ich názor na túto novelu. Pýta sa, prečo vládna koalícia nepočúva odborné inštitúcie, ktoré kritizujú túto novelu, a navrhuje, aby sa zohľadnili ich výhrady.",
+"at": "2026-12-28"
+},
+"20261104183237-stevulova-zuzana": {
+"s": "Rečníčka kritizuje ministra Boris Suska, že jeho argumentácia je v rozpore s bodom 174 Ústavného súdu. Navrhuje, aby stiahli návrh zákona a prehodnotili ho, pretože môže spochybniť samotnú podstatu existencie súdov.",
+"at": "2026-12-28"
+},
+"20261104183032-dusenka-igor": {
+"s": "Rečník tvrdí, že novela obsahuje body, ktoré predlžia trestné konanie. Navrhuje, aby sa pozrelo na body, ako napríklad použitie zápisníc z iných konaní alebo dvojitá kontrola zákonnosti a primeranosti benefitov. Kritizuje tvrdenie, že kajúcnik bude mať výhody, a pýta sa, ako môže byť kajúcnik v lepšom postavení, keď sa musí ku všetkému priznať a zároveň má istotu, že bude obžalovaný.",
+"at": "2026-12-28"
+},
+"20261104182323-susko-boris": {
+"s": "Rečník tvrdí, že výpovede spolupracujúcich obvinených musia byť podporené ďalšími dôkazmi, aby mohol súd rozhodnúť o vine alebo nevine. Navrhuje, aby sa bral ohľad na motiváciu kajúcnikov klamať, pretože získavajú výhody, a kritizuje použitie samotných výpovedí kajúcnikov ako dôkazov. Pýta sa, kto má rozhodnúť, kto má pravdu v prípade, že je to tvrdenie proti tvrdeniu.",
+"at": "2026-12-28"
+},
+"20261104182129-plavakova-lucia": {
+"s": "Rečníčka pýta sa, či minister má ústavnoprávnu analýzu nálezu Ústavného súdu v kontexte novely zákona. Navrhuje, aby minister predložil túto analýzu, aby sa zabezpečilo, že návrh zákona je v súlade s ústavou. Kritizuje skutočnosť, že Ústavný súd už raz rozhodol, že podobná úprava nie je v súlade s ústavou.",
+"at": "2026-12-28"
+},
+"20261104175233-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh novele zákona, ktorý podľa nej môže pomôcť obžalovaným v korupčných kauzách, ako je bývalý policajný prezident Tibor Gašpar. Navrhuje, aby sa pozornosť sústredila aj na osobu Marka Paru, advokáta, ktorý obhajuje Gašpara a iných obvinených v vážnych zločinoch a ktorý spochybňuje výpovede kajúcnikov. Pýta sa, či Para sa podieľal na príprave tejto novely a či minister spravodlivosti môže vylúčiť jeho podiel na nej.",
+"at": "2026-12-28"
+},
+"20261104174844-matejickova-zuzana": {
+"s": "Rečníčka kritizuje predchádzajúce vystúpenie a pýta sa, či je v poriadku tendenčne sa dívať na ľudí. Navrhuje, aby sa pozrelo na celé problémy a nie len na vybrané časti. Tvrdí, že Ústavný súd označil za protiústavnú konkrétnu časť zákona o zhromažďovacom práve, ktorá sa týkala oprávnenia obce zakázať verejné zhromaždenie.",
+"at": "2026-12-28"
+},
+"20261104174349-gregorova-greta": {
+"s": "Rečníčka kritizuje vládnú koalíciu za nedostatočnú pozornosť venovanú ochrane žien, detí a žiakov pred násilím a online šikanou. Pýta sa, koľko návrhov na ochranu týchto skupín má vládna koalícia pripravených a navrhuje, aby sa venovala väčšia pozornosť tejto problematike.",
+"at": "2026-12-28"
+},
+"20261104174147-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že Ústavný súd v siedmom rozhodnutí za posledné tri roky konštatoval, že koalícia konala protiústavne. Navrhuje, aby sa koaliční poslanci zamysleli nad tým, že už šesťkrát odhlasovali návrhy, ktoré Ústavný súd vyhlásil za protiústavné. Kritizuje ministra spravodlivosti, že namiesto obrany ústavnosti robí pravý opak. Pýta sa, či koaliční poslanci nevadí, že konajú v rozpore s ústavou.",
+"at": "2026-12-28"
+},
+"20261104172430-mesterova-zuzana": {
+"s": "Rečníčka kritizuje vládnú koalíciu za to, že sa sústreďuje na zmeny v inštitúte spolupracujúcich obvinených, ktoré by mohli paralizovať vyšetrovanie organizovaného zločinu. Navrhuje, aby sa vláda venovala systémovým zmenám, ktoré by pomohli všetkým občanom, namiesto toho, aby sa sústreďovala na pomoc konkrétnym osobám. Pýta sa, prečo vláda presadzuje zmeny, ktoré sú protiústavné a ktoré by mohli spôsobiť návrat organizovaného zločinu do 90. rokov.",
+"at": "2026-12-28"
+},
+"20261104171842-jakab-julius": {
+"s": "Rečník kritizuje opakovanie istých prípadov a tvrdí, že niektorí ľudia boli obvinení a zbierané dôkazy proti nim počas vlády predchádzajúcej koalície. Navrhuje, aby sa pozreli na chronológiu udalostí a zistili, kto bol vo funkcii v čase obvinení a zbierania dôkazov. Pýta sa, prečo sa sťažujú, keď dôkazy boli zbierané počas ich vlády.",
+"at": "2026-12-28"
+},
+"20261104171639-spisiak-jaroslav": {
+"s": "Rečník tvrdí, že rokujú o dôležitej veci, a to problematike kajúcnikov v boji proti organizovanej kriminalite. Navrhuje, aby mu bolo umožnené vysvetliť celý prípad od začiatku do konca, aby sa ukázal, kto pracuje pre mafiu a kto proti nej. Kritizuje návrh, ktorý považuje za nepoužiteľný a demotivujúci pre ďalšie vyšetrovanie.",
 "at": "2026-12-28"
 }
 }

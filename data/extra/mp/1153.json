@@ -20,51 +20,51 @@
  ],
  "bills": [
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Jána MAŽGÚTA a Erika KALlŇÁKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 135/1961 Zb. o pozemných komunikáciách (cestný zákon) v znení neskorších predpisov (Navrhovatelia vzali listom z 15. februára 2024 svoj návrh zákona späť.)",
-   "tlac": "57",
-   "state": "Uzavretá úloha",
-   "delivered": "2023-11-16",
    "approved": null,
+   "category": "Novela zákona",
+   "delivered": "2023-11-16",
    "sponsors": "E. Kaliňák, J. Mažgút",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Jána MAŽGÚTA a Erika KALlŇÁKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 135/1961 Zb. o pozemných komunikáciách (cestný zákon) v znení neskorších predpisov (Navrhovatelia vzali listom z 15. februára 2024 svoj návrh zákona späť.)",
+   "tlac": "57"
   }
  ],
  "amendments": [
   {
-   "date": "2023-12-05",
    "by": "Kaliňák, Erik",
-   "tlac": "92",
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Správe (NKÚ) o výsledku kontroly 2023 s názvom: Hospodárenie s verejnými prostriedkami vynaloženými na EXPO Dubaj",
+   "date": "2023-12-05",
+   "id": "3994",
    "session": 5,
-   "voteId": null,
-   "id": "3994"
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Správe (NKÚ) o výsledku kontroly 2023 s názvom: Hospodárenie s verejnými prostriedkami vynaloženými na EXPO Dubaj",
+   "tlac": "92",
+   "voteId": null
   },
   {
-   "date": "2023-12-05",
    "by": "Kaliňák, Erik",
-   "tlac": "92",
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Správe (NKÚ) o výsledku kontroly 2023 s názvom: Hospodárenie s verejnými prostriedkami vynaloženými na EXPO Dubaj",
+   "date": "2023-12-05",
+   "id": "3997",
    "session": 5,
-   "voteId": null,
-   "id": "3997"
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Správe (NKÚ) o výsledku kontroly 2023 s názvom: Hospodárenie s verejnými prostriedkami vynaloženými na EXPO Dubaj",
+   "tlac": "92",
+   "voteId": null
   },
   {
-   "date": "2023-12-05",
    "by": "Kaliňák, Erik",
-   "tlac": "92",
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Správe (NKÚ) o výsledku kontroly 2023 s názvom: Hospodárenie s verejnými prostriedkami vynaloženými na EXPO Dubaj",
+   "date": "2023-12-05",
+   "id": "3998",
    "session": 5,
-   "voteId": null,
-   "id": "3998"
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Správe (NKÚ) o výsledku kontroly 2023 s názvom: Hospodárenie s verejnými prostriedkami vynaloženými na EXPO Dubaj",
+   "tlac": "92",
+   "voteId": null
   },
   {
-   "date": "2023-12-05",
    "by": "Kaliňák, Erik",
-   "tlac": "92",
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Správe (NKÚ) o výsledku kontroly 2023 s názvom: Hospodárenie s verejnými prostriedkami vynaloženými na EXPO Dubaj",
+   "date": "2023-12-05",
+   "id": "3999",
    "session": 5,
-   "voteId": null,
-   "id": "3999"
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Správe (NKÚ) o výsledku kontroly 2023 s názvom: Hospodárenie s verejnými prostriedkami vynaloženými na EXPO Dubaj",
+   "tlac": "92",
+   "voteId": null
   }
  ],
  "interpellations": [],
@@ -74,5 +74,6 @@
   "Agentúra SMER, s.r.o., Bayerova ulica s.č. 11753, Prešov"
  ],
  "declaration": null,
- "at": "2026-12-21T09:41:57+00:00"
+ "at": "2026-12-28T09:48:58+00:00",
+ "ok": true
 }
