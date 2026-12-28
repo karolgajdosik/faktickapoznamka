@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-27": 12
+"2026-12-28": 12
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3116,5 +3116,53 @@
 "20261105183509-sipos-michal": {
 "s": "Rečník tvrdí, že vládna koalícia chce obmedziť inštitút kajúcnika, ktorý bol prijatý do Trestného poriadku na odhaľovanie organizovaného zločinu. Navrhuje, aby sa zamedzilo obmedzovaniu tohto inštitútu, pretože môže pomôcť odsúdiť veľké organizované skupiny. Kritizuje vládnú koalíciu, že pomocou tejto zmeny pomáhajú organizovanému zločinu a pýta sa, prečo to robia.",
 "at": "2026-12-27"
+},
+"20261105183121-jakab-julius": {
+"s": "Rečník kritizuje pokusy o zmenu systému, ktoré by mohli využiť mafia. Navrhuje, aby sa zachovali kajúcnici v súdnych procesoch, pretože ich odstránenie by mohlo ohroziť bezpečnosť obyvateľov Slovenskej republiky. Tvrdí, že takýto krok by bol obrovským problémom pre bezpečnosť republiky.",
+"at": "2026-12-28"
+},
+"20261105182944-cavojova-marcela": {
+"s": "Rečníčka kritizuje použitie výpovedí kajúcnikov v trestných kauzách a pýta sa, ako boli preverované ich výpovede a aké výhody dostali. Navrhuje, aby platilo pravidlo, že kajúcnik, ktorý vedome klamal alebo manipuloval svoju výpoveď, nemôže za túto spoluprácu získavať výhody.",
+"at": "2026-12-28"
+},
+"20261105182738-matejickova-zuzana": {
+"s": "Rečníčka kritizuje, že poslanci z Progresívneho Slovenska opustili sálu počas vystúpenia kolegu. Navrhuje, aby sa jej kolegovia z vlastnej strany viac vypočúvali, pretože ich odborné vystúpenie je zmysluplné. Pýta sa, či si mohli vypočuť aj o kajúcnikoch z čias Matovičovej vlády.",
+"at": "2026-12-28"
+},
+"20261105182526-dostal-ondrej": {
+"s": "Rečník kritizuje vystúpenie pána poslanca Spišiaka a tvrdí, že jeho obvinenia boli krivé a vykonštruované. Navrhuje, aby sa zodpovedajúci podpredseda Národnej rady Gašpar vysvetlil svoje vystúpenie, ktoré mohlo viesť k pochybnostiam o charaktere pána poslanca Spišiaka. Rečník pýta sa, prečo pán Gašpar otvoril tento prípad, hoci bol zjavný jeho neopodstatnený charakter.",
+"at": "2026-12-28"
+},
+"20261105182320-miklosko-frantisek": {
+"s": "Rečník tvrdí, že bol dvakrát zmeravený vystúpeniami v parlamente, prvýkrát po voľbách v roku 1998 a druhýkrát po súčasnom vystúpení. Navrhuje, aby pán minister Susko zobral zodpovednosť za rozglejovanie kauz z minulosti, a pýta sa, či pán minister berie túto zodpovednosť. Kritizuje tie najvyššie špičky štátu, ktoré brzdili vyšetrovanie kauz.",
+"at": "2026-12-28"
+},
+"20261105165733-spisiak-jaroslav": {
+"s": "Rečník tvrdí, že navrhovaná novela Trestného poriadku by bola kontraproduktívna a kritizuje ju ako neefektívnu v boji proti korupcii. Navrhuje, aby sa skúmali konkrétne prípady, ako napríklad kauza Búrka a Víchrica, a pýta sa, čo by sa stalo, keby táto novela bola už v platnosti. Rečník tiež kritizuje argumenty ministra spravodlivosti Suska a poslanca Gašpara, že táto novela je nevyhnutná preto, aby princíp kajúcnikov bol pod kontrolou súdov.",
+"at": "2026-12-28"
+},
+"20261105165511-kolikova-maria": {
+"s": "Rečníčka kritizuje postup vlády v kauzách vražd Daniela Tupého a Jána Kuciaka. Navrhuje, aby sa zameriavala na efektívne vyšetrovanie podozrení z korupcie a zjednodušenie trestného konania. Pýta sa, či chcú rýchlejšie a efektívnejšie trestné konanie, ale tvrdí, že táto právna úprava o tom nie je.",
+"at": "2026-12-28"
+},
+"20261105165306-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že vláda sa zaoberá uvoľňovaním trestnej politiky, čo sa dotýka živých káuz vrcholových predstaviteľov vládných strán. Navrhuje, aby sa priznal konflikt záujmov a zákony sa prijímali tak, aby boli funkčné pre všetkých. Kritizuje štýl predkladania zákonov ministerom Suskom, ktoré sú šité na konkrétne prípady. Pýta sa, či vláda bude meniť zákon vždy, keď sa to nebude páčiť jej predstaviteľom.",
+"at": "2026-12-28"
+},
+"20261105165110-matejickova-zuzana": {
+"s": "Rečníčka kritizuje pôsobenie ministerky spravodlivosti a pýta sa, či boli chránené práva osôb vo väzbe a inštitúty ako prezumpcia neviny. Navrhuje, aby sa verejnosť dozvedela pravdu o kauze Búrka a pýta sa, prečo nie sú odvolávaní z funkcie tí, ktorí sa v tomto procese zúčastňovali.",
+"at": "2026-12-28"
+},
+"20261105164909-kleinert-dana": {
+"s": "Rečníčka kritizuje vládu za neúspešné vyšetrenie vraždy Daniela Tupého, ktorá zostáva otvorenou ranou na Slovensku. Navrhuje, aby sa vláda zamerala na vyšetrenie tejto brutálnej vraždy, a pýta sa, ako je možné, že sa ospravedlňuje v mene Slovenskej republiky, ale nie rodičom alebo blízkym obeťi.",
+"at": "2026-12-28"
+},
+"20261105164607-hazucha-ivan": {
+"s": "Rečník kritizuje vládu za zneužívanie inštitútu spolupracujúcich svedkov, ktorí boli ochotní byť kajúcnikmi. Navrhuje, aby sa tento inštitút opravil, aby sa zabránilo jeho zneužívaniu na elimináciu politických oponentov, a to zvýšením zodpovednosti kajúcnikov za krivé svedectvá a znížením ich motivácií uchýliť sa k takémuto konaniu.",
+"at": "2026-12-28"
+},
+"20261105164403-krupa-juraj": {
+"s": "Rečník kritizuje vládu za opakované riešenie trestného zákona a jeho novely, ktoré podľa neho porušujú právny štát. Navrhuje, aby sa zmenil postup pri využívani kajúcnikov, najmä v prípade korupčných škandálov, a pýta sa, prečo sa teraz stali problémom, keď sa využívajú aj v takýchto prípadoch.",
+"at": "2026-12-28"
 }
 }
