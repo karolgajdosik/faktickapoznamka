@@ -3,6 +3,7 @@ import Tile from "../components/Tile.astro";
 import Base from "../layouts/Base.astro";
 import Hall from "../components/Hall.astro";
 import Ava from "../components/Ava.astro";
+import Videa from "../components/Videa.astro";
 import FollowedList from "../components/FollowedList.astro";
 import VoteBar from "../components/VoteBar.astro";
 import Timeline from "../components/Timeline.astro";
@@ -72,6 +73,8 @@ const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).se
       </section>
 
       <FollowedList />
+
+      <Videa />
 
       <div class="section-head"><h2>{fmtDay(latest.datetime)}</h2><a href={`/schodze/${latest.session}/`}>Celá {latest.session}. schôdza</a></div>
       <Timeline items={lastDay.slice(0, 12)} />
