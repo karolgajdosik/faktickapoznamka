@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-28": 12
+"2026-12-28": 24
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3163,6 +3163,54 @@
 },
 "20261105164403-krupa-juraj": {
 "s": "Rečník kritizuje vládu za opakované riešenie trestného zákona a jeho novely, ktoré podľa neho porušujú právny štát. Navrhuje, aby sa zmenil postup pri využívani kajúcnikov, najmä v prípade korupčných škandálov, a pýta sa, prečo sa teraz stali problémom, keď sa využívajú aj v takýchto prípadoch.",
+"at": "2026-12-28"
+},
+"20261105164202-hanuliakova-jana": {
+"s": "Rečníčka kritizuje šírenie klamstiev cez sociálne siete a vyzýva ministra Suska, aby vysvetlil, prečo šíri takéto klamstvá. Navrhuje, aby minister vystúpil a vyjadril sa, aby sa dalo na neho reagovať, a pýta sa, prečo sa korupcia nevyšetruje.",
+"at": "2026-12-28"
+},
+"20261105155727-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona týkajúceho sa spolupracujúcich obvinených a tvrdí, že pomáha Tiborovi Gašparovi. Navrhuje, aby sa rozprávali vecne a hovorili si pravdu o kauzách, ktorým čelí Slovensko. Pýta sa, prečo sa minister spravodlivosti vyjadruje nepravdivo a šíri klamstvá, a kritizuje jeho statusy na sociálnych sieťach.",
+"at": "2026-12-28"
+},
+"20261105155358-plavakova-lucia": {
+"s": "Rečníčka kritizuje ministra spravodlivosti, že prináša návrhy zákonov, ktoré by mohli pomôcť jeho priateľovi, obžalovanému Tiborovi Gašparovi. Navrhuje, aby sa minister zaoberal reálnymi problémami ľudí na Slovensku, ako je násilie na ženách a deťoch, namiesto toho, aby pomáhal svojmu priateľovi. Pýta sa, či poslanec Macháček bude reagovať na jej otázku a či sa rozhodne proti kriveniu právneho štátu v prospech Tibora Gašpara.",
+"at": "2026-12-28"
+},
+"20261105154731-bihariova-irena": {
+"s": "Rečníčka kritizuje špecifickú úpravu v návrhu zákona, ktorá sa jej zdá príliš komplikovaná a špecifická. Navrhuje, aby sa zjednodušila a bola aplikovateľná na bežné situácie, a pýta sa, prečo sa v návrhu zákona nachádzajú konkrétne dátumy, ako je január 2027, a aká je logika za ich nastavením.",
+"at": "2026-12-28"
+},
+"20261105154525-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že v návrhu novely sú tri problematické veci týkajúce sa spolupracujúceho obvineného. Navrhuje, aby sa zmenil príkaz, ktorý zakazuje podporenú výpoveď spolupracujúceho obvineného inou výpoveďou spolupracujúceho obvineného, a kritizuje aj možnosť donášať akékoľvek výpovede z trestných konaní len na preverenie dôveryhodnosti výpovede spolupracujúceho obvineného. Pýta sa, ako môže byť možné, že sa tieto opatrenia budú vzťahovať aj na prebiehajúce konania.",
+"at": "2026-12-28"
+},
+"20261105154129-kolikova-maria": {
+"s": "Rečníčka kritizuje ministra spravodlivosti Sustka a tvrdí, že Ústavný súd má jej dôveru. Navrhuje, aby sa rešpektovali rozhodnutia Ústavného súdu a pýta sa, či minister spravodlivosti bude budúcim sudcom Ústavného súdu.",
+"at": "2026-12-28"
+},
+"20261105151240-plavakova-lucia": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý podľa nej znefunkčňuje inštitút kajúcnikov a pomáha korupčníkom. Navrhuje, aby sa čakalo na rozhodnutie Ústavného súdu, ktorý už rozhodol, že obdobná právna úprava nie je v súlade s ústavou. Pýta sa, či minister má ústavnoprávnu analýzu tohto návrhu zákona a či môže vysvetliť, ako je možné, že aplikačná prax ukázala potrebu tejto zmeny až teraz.",
+"at": "2026-12-28"
+},
+"20261105150210-susko-boris": {
+"s": "Rečník tvrdí, že nehnuteľnosti nadobudnuté v rámci majetkovo-právneho usporiadania budú vo vlastníctve Slovenskej republiky a v správe Vojenských lesov a majetkov Slovenskej republiky, štátny podnik. Navrhuje, aby ich využívanie nebolo automaticky obmedzené výlučne na účely vojenského výcviku, ale zabezpečovalo sa komplexne vrátane ochrany územia a poľnohospodárskej výroby.",
+"at": "2026-12-28"
+},
+"20261105145948-susko-boris": {
+"s": "Rečník tvrdí, že Vojenské lesy a majetky Slovenskej republiky začali realizovať prípravné kroky na majetkoprávnemu poriadaniu nehnuteľností v území bývalého vojenského obvodu Javorina. Navrhuje, aby vlastníci nehnuteľností prejavili záujem o ich dobrovoľný odpredaj do vlastníctva Slovenskej republiky prostredníctvom elektronického formulára alebo písomnou formou. Kritizuje nie, ale informuje o procese, ktorý sa týka nehnuteľností nachádzajúcich sa v katastrálnych územiach zasahujúcich do územia bývalého vojenského obvodu Javorina.",
+"at": "2026-12-28"
+},
+"20261105145629-susko-boris": {
+"s": "Rečník tvrdí, že stanovená výška výživného nie je možné zmeniť všeobecne záväzným právnym aktom, pretože je určená individuálnym právny aktom. Navrhuje, aby sa pri zmenách podmienok prehodnotilo súdne rozhodnutie a súd znova rozhodol o výške výživného. Kritizuje návrh na plošné riešenie, pretože ide o individuálne rozhodnutie súdu.",
+"at": "2026-12-28"
+},
+"20261105145432-srobova-veronika": {
+"s": "Rečníčka kritizuje, že vláda nezabezpečila automatické zabezpečenie minimálneho výživného pre deti. Navrhuje, aby bola zavedená automatická výška výživného, aby sa rodičom ušetrilo žiadať o ňu na súde. Pýta sa, prečo nebola táto otázka riešená automaticky, aby každé dieťa malo nárok na minimálne 140 € mesačne.",
+"at": "2026-12-28"
+},
+"20261105145217-susko-boris": {
+"s": "Rečník tvrdí, že konanie o veciach starostlivosti o súdu umožňuje začať konanie o veciach výživného aj na návrh alebo bez návrhu. Navrhuje, aby oprávnené osoby, ako rodičia alebo úrad sociálnoprávnej ochrany detí, mohly podať návrh na prehodnotenie výživného. Kritizuje návrh zákona, ktorý zvýšil povinné výživné, a pýta sa, či to nezmenilo princíp, že konanie sa začína primárne na návrh oprávnených osôb.",
 "at": "2026-12-28"
 }
 }
