@@ -388,44 +388,44 @@
  ],
  "amendments": [
   {
-   "date": "2024-06-11",
    "by": "Kleinert, Dana",
-   "tlac": "217",
-   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 135/1961 Zb. o pozemných komunikáciách (cestný zákon) v znení neskorších predpisov",
+   "date": "2024-06-11",
+   "id": "4167",
    "session": 15,
-   "voteId": null,
-   "id": "4167"
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 135/1961 Zb. o pozemných komunikáciách (cestný zákon) v znení neskorších predpisov",
+   "tlac": "217",
+   "voteId": null
   },
   {
-   "date": "2023-12-19",
    "by": "Jaurová, Zora",
-   "tlac": "90",
-   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "date": "2023-12-19",
+   "id": "4035",
    "session": 6,
-   "voteId": null,
-   "id": "4035"
+   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústrednej štátnej správy v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "tlac": "90",
+   "voteId": null
   }
  ],
  "interpellations": [
   {
-   "id": "4030",
-   "title": "vo veci nakladania s nehnuteľným majetkom štátu v kultúrnej oblasti",
-   "state": "Rokovanie o interpelácii",
    "date": "2026-09-25",
+   "id": "4030",
+   "state": "Rokovanie o interpelácii",
+   "title": "vo veci nakladania s nehnuteľným majetkom štátu v kultúrnej oblasti",
    "to": "Šimkovičová, Martina"
   },
   {
-   "id": "2784",
-   "title": "kaštieľa Budmerice",
-   "state": "Uzavretá odpoveď na interpeláciu",
    "date": "2024-10-22",
+   "id": "2784",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "title": "kaštieľa Budmerice",
    "to": "Šimkovičová, Martina"
   },
   {
-   "id": "2684",
-   "title": "Vo veci zrušenia vyhlásených a vyhodnotených grantových výziev z Dotačného systému MK SR, podprogramy 5.1 a 5.2. (mediálna výchova, boj proti dezinformáciám) a v tej súvislosti s presunom prostriedkov na výzvu určených",
-   "state": "Uzavretá odpoveď na interpeláciu",
    "date": "2023-12-15",
+   "id": "2684",
+   "state": "Uzavretá odpoveď na interpeláciu",
+   "title": "Vo veci zrušenia vyhlásených a vyhodnotených grantových výziev z Dotačného systému MK SR, podprogramy 5.1 a 5.2. (mediálna výchova, boj proti dezinformáciám) a v tej súvislosti s presunom prostriedkov na výzvu určených",
    "to": "Šimkovičová, Martina"
   }
  ],
