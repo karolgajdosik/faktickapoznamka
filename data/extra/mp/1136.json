@@ -50,40 +50,40 @@
  ],
  "bills": [
   {
-   "title": "Návrh poslankýň Národnej rady Slovenskej republiky Lucie PLAVÁKOVEJ a Zuzany ŠTEVULOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 404/2011 Z. z. o pobyte cudzincov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovateľom tohto návrhu bol aj poslanec Tomáš Hellebrandt, ktorý sa vzdal mandátu poslanca NR SR.) (Navrhovateľky požiadali listom zo 14. apríla 2026 o preloženie rokovania o tomto návrhu zákona na program schôdze Národnej rady Slovenskej republiky so začiatkom 15. septembra 2026.)",
-   "tlac": "160",
-   "state": "I. čítanie",
+   "approved": null,
+   "category": "Novela zákona",
    "delivered": "2024-01-12",
-   "approved": null,
    "sponsors": "T. Hellebrandt, L. Plaváková, Z. Števulová",
-   "category": "Novela zákona"
+   "state": "I. čítanie",
+   "title": "Návrh poslankýň Národnej rady Slovenskej republiky Lucie PLAVÁKOVEJ a Zuzany ŠTEVULOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 404/2011 Z. z. o pobyte cudzincov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (Navrhovateľom tohto návrhu bol aj poslanec Tomáš Hellebrandt, ktorý sa vzdal mandátu poslanca NR SR.) (Navrhovateľky požiadali listom zo 14. apríla 2026 o preloženie rokovania o tomto návrhu zákona na program schôdze Národnej rady Slovenskej republiky so začiatkom 15. septembra 2026.)",
+   "tlac": "160"
   },
   {
-   "title": "Návrh na voľbu poslankyne Národnej rady Slovenskej republiky za členku výboru Národnej rady Slovenskej republiky",
-   "tlac": "101",
-   "state": "Evidencia",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2023-12-06",
-   "approved": null,
    "sponsors": "M. Dubéci, S. Petrík, I. Bihariová, D. Dej, O. Dvořák, T. Gažovičová, J. Hanuliaková, J. Hargaš, T. Hellebrandt, Z. Jaurová, B. Jurík, V. Kalmárová, Š. Kišš, D. Kleinert, I. Kosová, M. Lackovič, D. Luščíková, Z. Mesterová, N. Nash, L. Plaváková, O.",
-   "category": "Iný typ"
-  },
-  {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Matúšovi ŠUTAJ EŠTOKOVI, poverenému riadením Ministerstva vnútra Slovenskej republiky",
-   "tlac": "76",
    "state": "Evidencia",
-   "delivered": "2023-11-22",
-   "approved": null,
-   "sponsors": "",
-   "category": "Iný typ"
+   "title": "Návrh na voľbu poslankyne Národnej rady Slovenskej republiky za členku výboru Národnej rady Slovenskej republiky",
+   "tlac": "101"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na odvolanie Ľuboša BLAHU z funkcie podpredsedu Národnej rady Slovenskej republiky",
-   "tlac": "26",
-   "state": "Uzavretá úloha",
-   "delivered": "2023-11-07",
    "approved": null,
+   "category": "Iný typ",
+   "delivered": "2023-11-22",
    "sponsors": "",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vyslovenie nedôvery členovi vlády Slovenskej republiky Matúšovi ŠUTAJ EŠTOKOVI, poverenému riadením Ministerstva vnútra Slovenskej republiky",
+   "tlac": "76"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2023-11-07",
+   "sponsors": "",
+   "state": "Uzavretá úloha",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na odvolanie Ľuboša BLAHU z funkcie podpredsedu Národnej rady Slovenskej republiky",
+   "tlac": "26"
   }
  ],
  "amendments": [],
@@ -91,5 +91,6 @@
  "trips": [],
  "offices": [],
  "declaration": null,
- "at": "2026-12-21T06:46:19+00:00"
+ "at": "2026-12-28T07:31:11+00:00",
+ "ok": true
 }

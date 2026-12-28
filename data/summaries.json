@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-28": 24
+"2026-12-28": 36
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3211,6 +3211,54 @@
 },
 "20261105145217-susko-boris": {
 "s": "Rečník tvrdí, že konanie o veciach starostlivosti o súdu umožňuje začať konanie o veciach výživného aj na návrh alebo bez návrhu. Navrhuje, aby oprávnené osoby, ako rodičia alebo úrad sociálnoprávnej ochrany detí, mohly podať návrh na prehodnotenie výživného. Kritizuje návrh zákona, ktorý zvýšil povinné výživné, a pýta sa, či to nezmenilo princíp, že konanie sa začína primárne na návrh oprávnených osôb.",
+"at": "2026-12-28"
+},
+"20261105144625-sutaj-estok-matus": {
+"s": "Rečník tvrdí, že kritika opozičných kolegov voči ministerke hospodárstva Denise Sakovej je neopodstatnená, pretože tá prišla do úradu s prázdnomu a musela začať pracovať na komplexnom systéme energopomoci od začiatku. Navrhuje, aby sa kritici pridali k hľadaniu riešení a pomohli vybudovať systém, ktorý by bol efektívny a pomocný ľuďom. Kritizuje tiež bývalých štátnych tajomníkov, ktorí na Ministerstve hospodárstva boli tri roky a nič neurobili v oblasti pripravenosti energopomoci. Pýta sa, ako by kritici nastavili systém energopomoci bez prístupu k dátam a registrom spotreby energií.",
+"at": "2026-12-28"
+},
+"20261105144449-janckulik-igor": {
+"s": "Rečník kritizuje nedostatočnú odpoveď ministra a pýta sa, či domácnosti, ktoré kúria drevom, uhlím alebo peletami, dostanú nejakú energopomoc. Navrhuje, aby ministerka poskytla jasnú odpoveď, či tieto domácnosti môžu počítať s pomocou od budúceho roku.",
+"at": "2026-12-28"
+},
+"20261105144018-sutaj-estok-matus": {
+"s": "Rečník tvrdí, že pomoc domácnostiam s cenami energií patrí medzi záväzky vlády a že na tomto záväzku trvá. Navrhuje, aby štát pomáhal ľuďom, pre ktorých predstavujú náklady na energiu významnú záťaž, a aby táto pomoc bola spravodlivá, adresná a dlhodobo udržateľná. Kritizuje predchádzajúce vlády, že nepripravili komplexný systém adresnej energopomoci, a pýta sa, prečo sa to teraz očakáva od súčasného vedenia rezortu Ministerstva hospodárstva.",
+"at": "2026-12-28"
+},
+"20261105143751-sutaj-estok-matus": {
+"s": "Rečník tvrdí, že ministerstvo bude schopné poskytnúť informácie o navrhovaných opatreniach do zajtra. Navrhuje, aby sa zohľadnila náročnosť administratívnych krokov a právna istota. Kritizuje neustále vyžadovanie znižovania počtu zamestnancov okresných úradov, pričom sa im zvyšuje agenda.",
+"at": "2026-12-28"
+},
+"20261105143347-sutaj-estok-matus": {
+"s": "Rečník tvrdí, že reštitučných konaní a vlastníctva pozemkov v bývalom vojenskom obvode Javorina sa zaoberá Ministerstvo pôdohospodárstva a rozvoja vidieka. Navrhuje, aby sa zabezpečilo efektívne a plynulé konanie reštitučných procesov, a kritizuje súčasný stav, ktorý presahuje rámec pôsobnosti Ministerstva vnútra. Pýta sa, ako riešiť urgentnú potrebu riešenia otázky dokončenia reštitučných konaní vedených na Okresnom úrade Kežmarok.",
+"at": "2026-12-28"
+},
+"20261105143035-kosova-ingrid": {
+"s": "Rečníčka pýta sa, či by mohla dostať písomnú odpoveď na stanovisko ministerstva školstva. Navrhuje, aby minister niečo povedal pri príležitosti Medzinárodného dňa rómskeho jazyka. Kritizuje situáciu v Malom Slivníku, kde 20 prvákov nebolo umiestnených do školy, a pýta sa, ako bolo vyriešené podobné obdobie minulý rok, keď bolo umiestnených 40 detí do Prešova. Pýta sa tiež, kto zabezpečil dopravu týchto detí a či bola hradená z rozpočtu ministerstva školstva alebo zo štátneho finančného rozpočtu.",
+"at": "2026-12-28"
+},
+"20261105142552-sutaj-estok-matus": {
+"s": "Rečník tvrdí, že Regionálny úrad školskej správy robí právne kroky proti riaditeľom škôl, ktorí porušili povinnosti podľa zákona. Navrhuje, aby zriaďovateľ odvolať riaditeľa školy v prípade závažného porušenia právnych predpisov. Kritizuje obce, ktoré nerešpektovali opatrenia a pokyny Regionálneho úradu školskej správy.",
+"at": "2026-12-28"
+},
+"20261105142034-susko-boris": {
+"s": "Rečník tvrdí, že pri plánovaní využitia územia bývalého vojenského obvodu Korina je potrebné poznať rozsah a polohu pozemkov, ktoré bude mať štát k dispozícii. Navrhuje, aby sa najprv vyjasnilo, aké územie môže mať štát k dispozícii, a následne sa prispôsobily konkrétne plány jeho využitia, vrátane prípadného vojenského výcviku.",
+"at": "2026-12-28"
+},
+"20261105141716-takac-richard": {
+"s": "Rečník tvrdí, že vláda ani predseda vlády nerezignovali a kritizuje opozíciu za jej postoj. Navrhuje, aby opozícia bola objektívnejšia a uznala výsledky vlády za tri roky, ako sú napríklad investície do výstavby nemocníc a infraštruktúry.",
+"at": "2026-12-28"
+},
+"20261105141149-takac-richard": {
+"s": "Rečník tvrdí, že ministerstvo pôdohospodárstva a rozvoja vidieka SR rieši problém nehumánneho množenia psov v osadách. Navrhuje, aby sa pokračovalo v pilotnom projekte, ktorý zahŕňa odchyt, kontrolu, kastráciu a osvetu obyvateľov. Kritizuje nehumánne podmienky, v ktorých sa psy nachádzajú, a pýta sa, ako sa môžu ľudia takto správať k zvieratám.",
+"at": "2026-12-28"
+},
+"20261105140449-takac-richard": {
+"s": "Rečník tvrdí, že novelizácia zákona o veterinárnej starostlivosti je krokom k ukončeniu nehumánneho množenia a biznisu s psami na Slovensku. Navrhuje, aby sa ďalej riešila táto problematika a kritizuje opozíciu, ktorá nezahlasovala za túto novelizáciu. Pýta sa, prečo opozícia nezahlasovala za zákon, ktorý rieši nehumánne podmienky chovu psov.",
+"at": "2026-12-28"
+},
+"20261105140232-takac-richard": {
+"s": "Rečník pýta sa o ospravedlnenie neprítomných členov vlády a oznámil ministrov poverených zastupovaním. Navrhuje, aby minister vnútra Matúš Šutaj Eštok zastupoval niekoľko ministrov, vrátane ministra školstva, ministra dopravy a ministra zdravotníctva.",
 "at": "2026-12-28"
 }
 }
