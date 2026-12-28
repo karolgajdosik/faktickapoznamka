@@ -60,87 +60,87 @@
  ],
  "bills": [
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Romana MALATINCA, Samuela MIGAĽA, Radomíra ŠALlTROŠA a Jána FERENČÁKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 284/2014 Z. z. o Fonde na podporu umenia a o zmene a doplnení zákona č. 434/2010 Z. z. o poskytovaní dotácií v pôsobnosti Ministerstva kultúry Slovenskej republiky v znení zákona č. 79/2013 Z. z. v znení neskorších predpisov (Navrhovatelia vzali listom z 20. marca 2025 svoj návrh zákona späť.)",
-   "tlac": "682",
-   "state": "Uzavretá úloha",
+   "approved": null,
+   "category": "Novela zákona",
    "delivered": "2025-01-17",
-   "approved": null,
    "sponsors": "J. Ferenčák, R. Malatinec, S. Migaľ, R. Šalitroš",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Romana MALATINCA, Samuela MIGAĽA, Radomíra ŠALlTROŠA a Jána FERENČÁKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 284/2014 Z. z. o Fonde na podporu umenia a o zmene a doplnení zákona č. 434/2010 Z. z. o poskytovaní dotácií v pôsobnosti Ministerstva kultúry Slovenskej republiky v znení zákona č. 79/2013 Z. z. v znení neskorších predpisov (Navrhovatelia vzali listom z 20. marca 2025 svoj návrh zákona späť.)",
+   "tlac": "682"
   },
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Jána FERENČÁKA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 328/2002 Z. z. o sociálnom zabezpečení policajtov a vojakov a o zmene a doplnení niektorých zákonov (Navrhovateľom tohto návrhu zákona bol aj Samuel Migaľ, ktorý bol 19. marca 2025 vymenovaný za člena vlády a Radomír Šalitroš, ktorý bol dňom 22. marca 2025 vymenovaný za štátneho tajomníka, ich mandát sa neuplatňuje.)",
-   "tlac": "599",
-   "state": "Uzavretá úloha",
-   "delivered": "2024-11-07",
    "approved": "2025-04-03",
+   "category": "Novela zákona",
+   "delivered": "2024-11-07",
    "sponsors": "J. Ferenčák, R. Malatinec, S. Migaľ, R. Šalitroš",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Jána FERENČÁKA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 328/2002 Z. z. o sociálnom zabezpečení policajtov a vojakov a o zmene a doplnení niektorých zákonov (Navrhovateľom tohto návrhu zákona bol aj Samuel Migaľ, ktorý bol 19. marca 2025 vymenovaný za člena vlády a Radomír Šalitroš, ktorý bol dňom 22. marca 2025 vymenovaný za štátneho tajomníka, ich mandát sa neuplatňuje.)",
+   "tlac": "599"
   },
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Samuela MIGAĽA, Radomíra ŠALlTROŠA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov a ktorým sa dopĺňa zákon č. 305/2005 Z. z. o sociálnoprávnej ochrane detí a o sociálnej kuratele a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
-   "tlac": "534",
-   "state": "Uzavretá úloha",
-   "delivered": "2024-10-04",
    "approved": "2024-11-28",
+   "category": "Novela zákona",
+   "delivered": "2024-10-04",
    "sponsors": "R. Malatinec, S. Migaľ, R. Šalitroš",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Samuela MIGAĽA, Radomíra ŠALlTROŠA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov a ktorým sa dopĺňa zákon č. 305/2005 Z. z. o sociálnoprávnej ochrane detí a o sociálnej kuratele a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "tlac": "534"
   },
   {
-   "title": "Návrh na voľbu predsedu Osobitného kontrolného výboru Národnej rady Slovenskej republiky na kontrolu činnosti Slovenskej informačnej služby",
-   "tlac": "472",
-   "state": "Evidencia",
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2024-09-10",
-   "approved": null,
    "sponsors": "O. Dostál, B. Gröhling, J. Krúpa, V. Ledecký, M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, D. Demečko, R. Eliáš, J. Ferenčák, Š. Gašparovič, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, R. Malatinec, S. Migaľ, P. Náhlik, A. Nováková, P.",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh na voľbu predsedu Osobitného kontrolného výboru Národnej rady Slovenskej republiky na kontrolu činnosti Slovenskej informačnej služby",
+   "tlac": "472"
   },
   {
-   "title": "Návrh poslanca Národnej rady Slovenskej republiky Samuela MIGAĽA na vydanie zákona, ktorým sa dopĺňa zákon č. 315/2001 Z. z. o Hasičskom a záchrannom zbore v znení neskorších predpisov",
-   "tlac": "320",
-   "state": "Uzavretá úloha",
-   "delivered": "2024-05-22",
    "approved": "2024-09-25",
-   "sponsors": "S. Migaľ",
-   "category": "Novela zákona"
-  },
-  {
-   "title": "Návrh poslanca Národnej rady Slovenskej republiky Samuela MIGAĽA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 544/2002 Z. z. o Horskej záchrannej službe v znení neskorších predpisov (Navrhovateľ vzal listom zo 14. augusta 2024 svoj návrh zákona späť.)",
-   "tlac": "319",
-   "state": "Uzavretá úloha",
+   "category": "Novela zákona",
    "delivered": "2024-05-22",
-   "approved": null,
    "sponsors": "S. Migaľ",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslanca Národnej rady Slovenskej republiky Samuela MIGAĽA na vydanie zákona, ktorým sa dopĺňa zákon č. 315/2001 Z. z. o Hasičskom a záchrannom zbore v znení neskorších predpisov",
+   "tlac": "320"
   },
   {
-   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na odvolanie poslankyne Národnej rady Slovenskej republiky Marie KOLÍKOVEJ z funkcie predsedníčky Osobitného kontrolného výboru Národnej rady Slovenskej republiky na kontrolu činnosti Slovenskej informačnej služby",
-   "tlac": "299",
-   "state": "Evidencia",
+   "approved": null,
+   "category": "Novela zákona",
+   "delivered": "2024-05-22",
+   "sponsors": "S. Migaľ",
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslanca Národnej rady Slovenskej republiky Samuela MIGAĽA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 544/2002 Z. z. o Horskej záchrannej službe v znení neskorších predpisov (Navrhovateľ vzal listom zo 14. augusta 2024 svoj návrh zákona späť.)",
+   "tlac": "319"
+  },
+  {
+   "approved": null,
+   "category": "Iný typ",
    "delivered": "2024-05-07",
-   "approved": null,
    "sponsors": "T. Gašpar, S. Migaľ, R. Glück, M. Saloň, P. Šuca, D. Muňko, D. Demečko, P. Kotlár",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na odvolanie poslankyne Národnej rady Slovenskej republiky Marie KOLÍKOVEJ z funkcie predsedníčky Osobitného kontrolného výboru Národnej rady Slovenskej republiky na kontrolu činnosti Slovenskej informačnej služby",
+   "tlac": "299"
   },
   {
-   "title": "Návrh na voľbu predsedníčky Výboru Národnej rady Slovenskej republiky pre vzdelávanie, vedu, mládež a šport",
-   "tlac": "91",
-   "state": "Evidencia",
-   "delivered": "2023-11-29",
    "approved": null,
+   "category": "Iný typ",
+   "delivered": "2023-11-29",
    "sponsors": "M. Bartek, B. Becík, J. Blcháč, J. Cech, M. Čellár, R. Eliáš, J. Ferenčák, Š. Gašparovič, K. Janas, P. Kalivoda, Ľ. Laššáková, Z. Mačicová, R. Malatinec, M. Moško, P. Náhlik, A. Nováková, S. Petrík, P. Puškárová, P. Slyško, Z. Svoboda, R. Šalitroš,",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh na voľbu predsedníčky Výboru Národnej rady Slovenskej republiky pre vzdelávanie, vedu, mládež a šport",
+   "tlac": "91"
   }
  ],
  "amendments": [
   {
-   "date": "2024-11-26",
    "by": "Migaľ, Samuel",
-   "tlac": "534",
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Samuela MIGAĽA, Radomíra ŠALlTROŠA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov a ktorým sa dopĺňa zákon č. 305/2005 Z. z. o sociálnoprávnej ochrane detí a o sociálnej kuratele a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "date": "2024-11-26",
+   "id": "4273",
    "session": 23,
-   "voteId": null,
-   "id": "4273"
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Samuela MIGAĽA, Radomíra ŠALlTROŠA a Romana MALATINCA na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov a ktorým sa dopĺňa zákon č. 305/2005 Z. z. o sociálnoprávnej ochrane detí a o sociálnej kuratele a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "tlac": "534",
+   "voteId": null
   }
  ],
  "interpellations": [],
@@ -196,5 +196,6 @@
   ],
   "userId": "Samuel.Migaľ"
  },
- "at": "2026-12-21T18:30:16+00:00"
+ "at": "2026-12-28T19:25:14+00:00",
+ "ok": true
 }
