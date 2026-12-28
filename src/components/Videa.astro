@@ -1,0 +1,76 @@
+---
+// Krátke videá na úvode. Zoznam a súbory v public/videa/ dopĺňa mestovcislach/socialne/kreslene/na_web.py,
+// video sa ukáže samo v čase `od`, keď už vyšlo na sieťach.
+import videa from "../videa.json";
+---
+{videa.length > 0 && (
+  <section id="videa" hidden>
+    <div class="section-head"><h2>Parlament za pol minúty</h2></div>
+    <div class="videa-pas">
+      {videa.map((v) => (
+        <button type="button" hidden data-od={v.od} data-video={`/videa/${v.id}.mp4`} data-nazov={v.nazov} aria-label={`Prehrať video: ${v.nazov}`}>
+          <span class="obal">
+            <img alt="" width="540" height="960" data-src={`/videa/${v.id}.jpg`} />
+            <span class="hraj"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 4.5v15l12-7.5z"/></svg></span>
+            <span class="cas">{Math.floor(v.dlzka / 60)}:{String(v.dlzka % 60).padStart(2, "0")}</span>
+          </span>
+          <b>{v.nazov}</b>
+        </button>
+      ))}
+    </div>
+    <dialog class="video-okno" id="video-okno">
+      <button type="button" aria-label="Zavrieť video"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <p role="status"></p>
+      <video controls playsinline preload="none"><track kind="captions" srclang="sk" label="Slovenčina" /></video>
+    </dialog>
+  </section>
+)}
+<script is:inline>
+(() => {
+  const s = document.getElementById('videa'), d = document.getElementById('video-okno');
+  if (!s || !d || !d.showModal) return;
+  // video sa ukáže až po zverejnení na sieťach, najviac osem najnovších
+  const k = [...s.querySelectorAll('[data-od]')].filter((b) => Date.parse(b.dataset.od) <= Date.now());
+  k.slice(0, 8).forEach((b) => { b.hidden = false; const i = b.querySelector('img'); i.src = i.dataset.src; });
+  if (!k.length) return;
+  s.hidden = false;
+  const v = d.querySelector('video'), st = d.querySelector('[role=status]');
+  let adresa = '', cislo = 0;
+  // Safari odmietne video zo servera, ktorý neposiela časti súboru; vtedy ho stiahneme celé
+  const cele = async (u, n) => {
+    st.textContent = 'Video sa načítava…';
+    try {
+      const o = await fetch(u);
+      if (!o.ok) throw 0;
+      const b = await o.blob();
+      if (n !== cislo) return;
+      v.src = adresa = URL.createObjectURL(b);
+      st.textContent = '';
+      v.play().catch(() => {});
+    } catch { if (n === cislo) st.textContent = 'Video sa nepodarilo načítať. Skúste to znova.'; }
+  };
+  s.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-od]');
+    if (!b) return;
+    const u = b.dataset.video, n = ++cislo;
+    d.setAttribute('aria-label', b.dataset.nazov);
+    st.textContent = '';
+    v.poster = b.querySelector('img').src;
+    v.querySelector('track').src = u.replace('.mp4', '.vtt');
+    v.onerror = () => { v.onerror = null; cele(u, n); };
+    v.src = u;
+    d.showModal();
+    v.play().catch(() => {});
+  });
+  d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('button')) d.close(); });
+  d.addEventListener('close', () => {
+    cislo++;
+    v.onerror = null;
+    v.pause();
+    v.removeAttribute('src');
+    v.load();
+    if (adresa) URL.revokeObjectURL(adresa);
+    adresa = '';
+  });
+})();
+</script>
