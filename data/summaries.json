@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-28": 36
+"2026-12-28": 48
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3259,6 +3259,54 @@
 },
 "20261105140232-takac-richard": {
 "s": "Rečník pýta sa o ospravedlnenie neprítomných členov vlády a oznámil ministrov poverených zastupovaním. Navrhuje, aby minister vnútra Matúš Šutaj Eštok zastupoval niekoľko ministrov, vrátane ministra školstva, ministra dopravy a ministra zdravotníctva.",
+"at": "2026-12-28"
+},
+"20261105113309-bihariova-irena": {
+"s": "Rečníčka tvrdí, že návrh zákona týkajúci sa spolupracujúcich osôb v trestnom konaní môže byť využitý v prospech obžalovaných, kritizuje navrhovateľa, že sa nezaoberá skutočnými problémami trestného práva. Navrhuje, aby sa zmenil systém trestného práva, aby sa zjednodušil a zefektívnil, a pýta sa, či je úmyslom navrhovateľa pomôcť trestnému procesu, alebo či ide o iné záujmy.",
+"at": "2026-12-28"
+},
+"20261105112108-krajci-marek": {
+"s": "Rečník kritizuje vládnú koalíciu za neustále novelizovanie trestných kódexov, čo podľa neho oslabuje pozíciu spolupracujúcich obvinených a chráni ľudí blízkych vláde. Rečník pýta sa, čo je za týmto konaním a navrhuje, aby vláda zabezpečila, aby tieto zmeny neplatili na ľudí, ktorých chce chrániť. Rečník tiež upozorňuje na problémy v zdravotníctve, kde sa navyšujú poplatky v ambulanciách a dostupnosť zdravotnej starostlivosti sa stáva problémom pre ľudí s zdravotnými ťažkosťami. Rečník žiada ministra zdravotníctva, aby riešil tieto naliehavé problémy a navrhuje, aby sa z",
+"at": "2026-12-28"
+},
+"20261105103927-matejickova-zuzana": {
+"s": "Rečníčka kritizuje, že sa nehovorí o škvrnách na tvárach politikov a spomína prípad generála Lučanského, ktorý zomrel vo väzbe. Navrhuje, aby sa hovorilo o pravde a pýta sa, prečo sa nemôžeme vysporiadať so smrťou ľudí, ako bol generál Lučanský.",
+"at": "2026-12-28"
+},
+"20261105103727-sipos-michal": {
+"s": "Rečník tvrdí, že minister Boris Susko je nervózny, pretože mu ostatní hovorí pravdu. Navrhuje, aby sa pomoc svojmu kamarátovi Tiborovi Gašparovi prestala, kritizuje ich snahy o pomoc obžalovanému. Pýta sa, prečo Andrej Danko necháva túto situáciu bez zásahu.",
+"at": "2026-12-28"
+},
+"20261105103528-miklosko-frantisek": {
+"s": "Rečník kritizuje vládnú koalíciu za prijatie zákona, ktorý umožňuje amnestiu pre zločincov. Navrhuje, aby sa zákon prijal v inom čase, keď nebudú prebiehať súdne procesy s poslancami. Pýta sa, akú logiku má prijatie tohto zákona v tejto dobe a tvrdí, že vládna koalícia útočí ideologicky na Progresívne Slovensko.",
+"at": "2026-12-28"
+},
+"20261105103321-jakab-julius": {
+"s": "Rečník kritizuje postup vlády a jej predstaviteľov, tvrdí, že sa snažia ohýbať právo v svoj prospech. Navrhuje, aby sa ospravedlnili za svoje konanie, pýta sa, kde je ospravedlnenie pre Romanom Mikulca, ktorý musel súdiť so Slovenskou republikou osem rokov.",
+"at": "2026-12-28"
+},
+"20261105102713-dubovicky-richard": {
+"s": "Rečník kritizuje ministra a vládnú koalíciu, tvrdí, že robia všetko preto, aby ľudia nedôverovali štátu. Navrhuje, aby sa zmenil zákon, ktorý podľa neho mení podpredseda parlamentu, aby sa očistil. Rečník tiež pýta sa, či koaliční poslanci vôľne krúti hlavou a tvária sa, že ich to netýka, alebo či vedia, že konajú zle.",
+"at": "2026-12-28"
+},
+"20261105101619-mesterova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý podľa nej pomáha obžalovaným a organizovanému zločinu, a navrhuje, aby poslanci zohľadnili jeho dopad na bezpečnosť štátu a spoločnosti. Tvrdí, že tento návrh zákona je pokusom o návrat do 90. rokov a ohrozenie bezpečnosti občanov, a pýta sa, prečo sa niektorí poslanci snažia ovplyvňovať inštitúty, ktoré súvisia s korupčnými kauzami.",
+"at": "2026-12-28"
+},
+"20261105101404-dusenka-igor": {
+"s": "Rečník tvrdí, že novela trestného kódexu má za cieľ znechutiť spolupracujúcich obvinených od objasňovania závažnejšej trestnej činnosti. Navrhuje, aby sa zamedzilo predlžovaniu trestného konania, ktoré môže spôsobiť ťažkosti pri získavaní svedčích výpovedí a overovaní dôkazov. Kritizuje, že táto aj predchádzajúce novely nepomáhajú polícii, prokurátorom, súdom ani obetiam, ale len podozrivým a odsúdeným. Pýta sa, či je adekvátny pomer benefitov sľúbených vzhľadom na trestnú činnosť.",
+"at": "2026-12-28"
+},
+"20261105094835-dusenka-igor": {
+"s": "Rečník kritizuje vládu za to, že sa zaoberá ochranou svojich ľudí, najmä Tibora Gašpara, a navrhuje, aby bola zmenená legislatíva týkajúca sa kajúcnikov. Rečník tvrdí, že nová novela Trestného poriadku bude kajúcnikov umlčať a znechúť, aby sa nestali spolupracujúcimi obvinenými. Navrhuje, aby boli zavedené prísne podmienky pre kajúcnikov, ako napríklad psychické a zdravotné testy, a aby boli povinní vypovedať o všetkej trestnej činnosti, ktorú spáchali alebo o ktorej vedia. Rečník pýta sa, čo kajúcnik získa za túto spoluprácu, a tvrdí, že nebude môcť mu",
+"at": "2026-12-28"
+},
+"20261105091022-vanco-branislav": {
+"s": "Rečník kritizuje návrh zákona z dielne ministra spravodlivosti, ktorý podľa neho poškodzuje inštitút kajúcnikov a pomáha mafiánom. Navrhuje, aby sa zasadzovalo o zvýšenie úrovne spravodlivosti na Slovensku, a pýta sa, prečo minister spravodlivosti nechodí na mimoriadne výbory a ignoruje ústavnoprávny výbor. Rečník tiež tvrdí, že minister spravodlivosti robí zákony, ktoré pomáhať zločincom, a navrhuje, aby sa zasadzovalo o zákony, ktoré sú vo verejnom záujme.",
+"at": "2026-12-28"
+},
+"20261105090757-mikulec-roman": {
+"s": "Rečník tvrdí, že navrhovaná novela Trestného zákona nepomáha ľuďom na Slovensku, ale len konkrétnym osobám. Navrhuje, aby koaliční poslanci premýšľali nad tým, za čo budú hlasovať, a kritizuje ich snahu zhodiť kauzu Očistec pomocou úprav trestných kódexov.",
 "at": "2026-12-28"
 }
 }
