@@ -77,31 +77,31 @@
  ],
  "bills": [
   {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2026-12-11",
+   "sponsors": "T. Taraba, P. Slyško, R. Malatinec",
+   "state": "Rokovanie NR SR",
    "title": "Návrh poslancov Národnej rady Slovenskej republiky Tomáša TARABU, Petra SLYŠKA a Romana MALATINCA na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu transparentnosti využívania platobných kariet a nakladania s verejnými finančnými prostriedkami",
-   "tlac": "1609",
-   "state": "Rokovanie NR SR",
-   "delivered": "2026-12-11",
-   "approved": null,
-   "sponsors": "T. Taraba, P. Slyško, R. Malatinec",
-   "category": "Iný typ"
+   "tlac": "1609"
   },
   {
+   "approved": null,
+   "category": "Iný typ",
+   "delivered": "2026-12-11",
+   "sponsors": "T. Taraba, P. Slyško, R. Malatinec",
+   "state": "Rokovanie NR SR",
    "title": "Návrh poslancov Národnej rady Slovenskej republiky Tomáša TARABU, Petra SLYŠKA a Romana MALATINCA na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu hospodárnosti a primeraného odmeňovania členov predstavenstva spoločnosti Slovenská pošta, a.s.",
-   "tlac": "1608",
-   "state": "Rokovanie NR SR",
-   "delivered": "2026-12-11",
-   "approved": null,
-   "sponsors": "T. Taraba, P. Slyško, R. Malatinec",
-   "category": "Iný typ"
+   "tlac": "1608"
   },
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Tomáša TARABU, Petra SLYŠKA a Romana MALATINCA na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu hospodárnosti, transparentnosti a primeraného odmeňovania vrcholového manažmentu štátnych spoločnosti, podnikov, organizácií a verejnoprávnych inštitúcií",
-   "tlac": "1607",
-   "state": "Rokovanie NR SR",
-   "delivered": "2026-12-11",
    "approved": null,
+   "category": "Iný typ",
+   "delivered": "2026-12-11",
    "sponsors": "T. Taraba, P. Slyško, R. Malatinec",
-   "category": "Iný typ"
+   "state": "Rokovanie NR SR",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Tomáša TARABU, Petra SLYŠKA a Romana MALATINCA na prijatie uznesenia Národnej rady Slovenskej republiky k zabezpečeniu hospodárnosti, transparentnosti a primeraného odmeňovania vrcholového manažmentu štátnych spoločnosti, podnikov, organizácií a verejnoprávnych inštitúcií",
+   "tlac": "1607"
   }
  ],
  "amendments": [],
@@ -164,5 +164,6 @@
   ],
   "userId": "Tomáš.Taraba"
  },
- "at": "2026-12-22T12:33:19+00:00"
+ "at": "2026-12-29T13:31:29+00:00",
+ "ok": true
 }
