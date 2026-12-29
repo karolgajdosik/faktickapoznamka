@@ -70,9 +70,9 @@ const sections = [
 
     <section id="aplikacia">
       <h2>Mobilná aplikácia</h2>
-      <p>Aplikácia Faktická poznámka pre iPhone a Android nepoužíva reklamu, sledovanie ani analytické nástroje a nevyžaduje účet. Sťahuje tie isté verejné údaje ako stránka (hlasovania, poslanci, ich aktivita) zo servera faktickapoznamka.sk; Cloudflare pritom technicky spracúva IP adresu (pozri vyššie).</p>
-      <p>Sledovaných poslancov, zvolenú obec a nastavenie upozornení si aplikácia pamätá len v telefóne. Upozornenia na nové hlasovania a aktivitu sledovaných poslancov vytvára priamo telefón: systém občas spustí kontrolu verejných údajov na stránke a pri novinke zobrazí miestne upozornenie. Na server neposielame zoznam sledovaných poslancov ani žiadny identifikátor zariadenia. Upozornenia vypnete v aplikácii alebo v nastaveniach telefónu, všetky údaje vymažete odinštalovaním aplikácie.</p>
-      <p>Niektoré časti (napríklad mená poslancov pri hlasovaní alebo celý profil) aplikácia zobrazuje priamo zo stránky faktickapoznamka.sk; platia pre ne rovnaké pravidlá ako pre web. Aktualizácie obsahu aplikácie sa sťahujú zo služby Expo (650 Industries, Inc., USA), ktorá pritom technicky spracúva IP adresu a typ zariadenia.</p>
+      <p>Aplikácia Faktická poznámka pre iPhone a Android nepoužíva reklamu ani sledovanie a nevyžaduje účet. Sťahuje tie isté verejné údaje ako stránka (hlasovania, poslanci, ich aktivita) zo servera faktickapoznamka.sk; Cloudflare pritom technicky spracúva IP adresu (pozri vyššie).</p>
+      <p>Sledovaných poslancov, zvolenú obec a nastavenie upozornení si aplikácia pamätá len v telefóne. Upozornenia na nové hlasovania a aktivitu sledovaných poslancov vytvára priamo telefón: systém občas spustí kontrolu verejných údajov na stránke a pri novinke zobrazí miestne upozornenie. Zoznam sledovaných poslancov pri tom na server neposielame; uložíme ho, len ak si sami zapnete týždenný prehľad e-mailom (pozri <a href="#odber">Odber e-mailov</a>). Upozornenia vypnete v aplikácii alebo v nastaveniach telefónu, údaje uložené v telefóne vymažete odinštalovaním aplikácie.</p>
+      <p>Niektoré časti (napríklad mená poslancov pri hlasovaní alebo celý profil) aplikácia zobrazuje priamo zo stránky faktickapoznamka.sk; platia pre ne rovnaké pravidlá ako pre web, vrátane súhrnného merania návštevnosti a rýchlosti načítania službou Cloudflare Web Analytics bez cookies. Aktualizácie obsahu aplikácie sa sťahujú zo služby Expo (650 Industries, Inc., USA). Tá pritom spracúva IP adresu, typ zariadenia, náhodné číslo inštalácie aplikácie, ktoré vás neidentifikuje, a údaj o prípadnej neúspešnej aktualizácii; slúžia na doručenie aktualizácií, počítanie inštalácií a opravu chýb.</p>
     </section>
 
     <section id="spracovatelia">
@@ -82,8 +82,9 @@ const sections = [
         <li><strong>GitHub, Inc.</strong> – úložisko kódu a dát, automatické sťahovanie dát z nrsr.sk.</li>
         <li><strong>Sendinblue SAS (Brevo, Francúzsko)</strong> – odosielanie e-mailov: týždenný prehľad pre prihlásených odberateľov a prehľad návštevnosti pre prevádzkovateľa.</li>
         <li><strong>Push služba vášho prehliadača</strong> (Google, Mozilla, Apple alebo Microsoft) – iba ak zapnete upozornenia; doručuje šifrované upozornenia do vášho zariadenia.</li>
+        <li><strong>650 Industries, Inc. (Expo)</strong> – doručovanie aktualizácií mobilnej aplikácie.</li>
       </ul>
-      <p>Obe spoločnosti sídlia v USA a údaje prenášajú na základe rámca ochrany údajov EÚ – USA (Data Privacy Framework) a štandardných zmluvných doložiek.</p>
+      <p>Cloudflare a GitHub sídlia v USA a údaje prenášajú na základe rámca ochrany údajov EÚ – USA (Data Privacy Framework) a štandardných zmluvných doložiek.</p>
     </section>
 
     <section id="prava">
@@ -108,7 +109,7 @@ const sections = [
       <p>Stránka je statická, bez prihlasovania a databázy, a doručuje sa výhradne cez HTTPS s bezpečnostnými hlavičkami. Ak nájdete zraniteľnosť, napíšte prosím na <a href={`mailto:${OPERATOR.email}`}>{OPERATOR.email}</a> (pozri aj <a href="/.well-known/security.txt">security.txt</a>) a dajte nám primeraný čas na opravu pred zverejnením.</p>
     </section>
 
-    <p class="muted pv-upd">Posledná zmena: 5. decembra 2026 (upozornenia v prehliadači)</p>
+    <p class="muted pv-upd">Posledná zmena: 29. decembra 2026 (mobilná aplikácia)</p>
   </article>
 </Base>
 
