@@ -1,5 +1,17 @@
 [
   {
+    "id": "ked-zakon-odporuje-ustave",
+    "nazov": "Keď zákon odporuje ústave",
+    "od": "2027-01-22T15:30:00+01:00",
+    "dlzka": 29
+  },
+  {
+    "id": "peticia-sto-tisic",
+    "nazov": "Petícia so 100 000 podpismi",
+    "od": "2027-01-20T15:30:00+01:00",
+    "dlzka": 23
+  },
+  {
     "id": "novy-obciansky-zakonnik",
     "nazov": "Nový Občiansky zákonník",
     "od": "2027-01-18T15:30:00+01:00",
