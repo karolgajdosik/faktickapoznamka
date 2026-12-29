@@ -1,5 +1,11 @@
 [
   {
+    "id": "novy-obciansky-zakonnik",
+    "nazov": "Nový Občiansky zákonník",
+    "od": "2027-01-18T15:30:00+01:00",
+    "dlzka": 31
+  },
+  {
     "id": "tri-prekazky-referenda",
     "nazov": "Kedy platí referendum",
     "od": "2027-01-08T15:30:00+01:00",
