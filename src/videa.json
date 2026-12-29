@@ -6,6 +6,24 @@
     "dlzka": 31
   },
   {
+    "id": "pripomienka-k-zakonu",
+    "nazov": "K zákonu sa môžeš vyjadriť aj ty",
+    "od": "2027-01-15T15:30:00+01:00",
+    "dlzka": 24
+  },
+  {
+    "id": "z-hlasov-kresla",
+    "nazov": "Ako sa z hlasov stanú kreslá",
+    "od": "2027-01-13T15:30:00+01:00",
+    "dlzka": 23
+  },
+  {
+    "id": "co-znamena-zdrzal-sa",
+    "nazov": "Čo znamená zdržal sa",
+    "od": "2027-01-11T15:30:00+01:00",
+    "dlzka": 27
+  },
+  {
     "id": "tri-prekazky-referenda",
     "nazov": "Kedy platí referendum",
     "od": "2027-01-08T15:30:00+01:00",
