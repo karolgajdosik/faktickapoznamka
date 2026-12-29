@@ -4,7 +4,7 @@ import Base from "../../layouts/Base.astro";
 import VoteBar from "../../components/VoteBar.astro";
 import Timeline from "../../components/Timeline.astro";
 import SpeechList from "../../components/SpeechList.astro";
-import { speechesBySession, mpById, clubColor, isChairing, fmtDur, speakerLabel, sessions, dayKey, fmtDay, fmtShort, fmtTime, pct, resultText, resultCls, shortTitle, type Session } from "../../lib/data";
+import { plural, speechesBySession, mpById, clubColor, isChairing, fmtDur, speakerLabel, sessions, dayKey, fmtDay, fmtShort, fmtTime, pct, resultText, resultCls, shortTitle, type Session } from "../../lib/data";
 export function getStaticPaths() {
   const ns = new Set([...sessions.map((s) => s.n), ...speechesBySession.keys()]);
   return [...ns].map((n) => ({ params: { n: String(n) }, props: { s: sessions.find((x) => x.n === n) ?? null, n } }));
@@ -18,9 +18,10 @@ for (const x of real) { const k = x.speaker; const e = bySpeaker.get(k) ?? { lab
 const top = [...bySpeaker.values()].sort((a, b) => b.sec - a.sec).slice(0, 12);
 const maxSec = top[0]?.sec || 1;
 const spDays = [...new Set(sp.map((x) => dayKey(x.start)))];
+const start = s.from || sp[0]?.start || "", when = start ? new Date(start).toLocaleDateString("sk-SK", { timeZone: "Europe/Bratislava", month: "long", year: "numeric" }) : "";
 const byDay = s.days.map((d) => ({ d, items: s.votes.filter((v) => dayKey(v.datetime) === d) }));
 ---
-<Base index title={`${s.n}. schôdza`} description={`${s.n}. schôdza NR SR: ${s.votes.length} hlasovaní, ${real.length} vystúpení v rozprave.`}>
+<Base index title={`${s.n}. schôdza NR SR${when ? ` (${when})` : ""}: hlasovania a rozprava`} crumbs={[["Schôdze", "/schodze/"]]} description={`${s.n}. schôdza Národnej rady SR${when ? `, ${when}` : ""}: ${s.votes.length ? `${s.votes.length} ${plural(s.votes.length, "hlasovanie", "hlasovania", "hlasovaní")}, z toho ${s.passed} schválených, ` : ""}${real.length} ${plural(real.length, "vystúpenie", "vystúpenia", "vystúpení")} v rozprave.`}>
   <p class="meta-line"><a href="/schodze/">Schôdze</a></p>
   <h1>{s.n}. schôdza</h1>
   {s.from && <p class="meta-line">{fmtShort(s.from)}{s.days.length > 1 && <> – {fmtShort(s.to)}</>}</p>}

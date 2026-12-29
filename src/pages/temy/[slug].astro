@@ -10,7 +10,7 @@ const vs = votesByTema.get(t.slug)!;
 const finals = vs.filter(isFinal);
 const cl = clubsOnTema(t.slug);
 ---
-<Base index title={`${t.name}: hlasovania`} description={`${t.name} v NR SR: ${vs.length} hlasovaní, ${finals.filter((v) => v.passed).length} prijatých zákonov a ako hlasovali kluby.`}>
+<Base index title={`${t.name}: ako hlasuje parlament`} crumbs={[["Témy", "/temy/"]]} description={`${t.name} v NR SR: ${vs.length} hlasovaní, ${finals.filter((v) => v.passed).length} prijatých zákonov a ako hlasovali kluby.`}>
   <p class="meta-line"><a href="/temy/">Témy</a></p>
   <h1>{t.name}</h1>
   <p class="meta-line">{t.desc}</p>

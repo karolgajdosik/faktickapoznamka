@@ -3,7 +3,7 @@ import Base from "../../layouts/Base.astro";
 import { changes } from "../../lib/extra";
 import { mpById, fmtShort } from "../../lib/data";
 ---
-<Base title="Zmeny v zložení parlamentu" description="Náhradníci, zánik a uplatnenie mandátov poslancov NR SR v IX. volebnom období.">
+<Base title="Zmeny v zložení parlamentu: náhradníci a mandáty" crumbs={[["Poslanci", "/poslanci/"]]} description="Náhradníci, zánik a uplatnenie mandátov poslancov NR SR v IX. volebnom období.">
   <p class="meta-line"><a href="/poslanci/">Sála</a></p>
   <h1>Zmeny v zložení parlamentu</h1>
   <p class="meta-line">Kto nastúpil ako náhradník, komu mandát zanikol alebo sa neuplatňuje (napríklad pri vstupe do vlády). Zdroj: nrsr.sk.</p>

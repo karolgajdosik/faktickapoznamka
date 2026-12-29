@@ -5,7 +5,7 @@ import { isFinal, plural } from "../../lib/data";
 const rows = TEMY.map((t) => { const vs = votesByTema.get(t.slug)!; const fin = vs.filter(isFinal); return { t, n: vs.length, laws: fin.filter((v) => v.passed).length, last: vs[0]?.datetime }; }).sort((a, b) => b.n - a.n);
 const max = rows[0]?.n || 1;
 ---
-<Base title="Hlasovania podľa tém" description="Ako hlasuje Národná rada SR v jednotlivých oblastiach: zdravotníctvo, dane, školstvo, justícia, bezpečnosť a ďalšie.">
+<Base title="Hlasovania NR SR podľa tém" description="Ako hlasuje Národná rada SR v jednotlivých oblastiach: zdravotníctvo, dane, školstvo, justícia, bezpečnosť a ďalšie.">
   <h1>Hlasovania podľa tém</h1>
   <p class="meta-line">Tému určujeme podľa názvu návrhu, nie umelou inteligenciou. Jedno hlasovanie môže patriť do viacerých tém; procedurálne hlasovania nemajú žiadnu.</p>
   <ul class="tm-grid">

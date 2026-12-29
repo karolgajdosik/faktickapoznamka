@@ -5,13 +5,17 @@ import VoteList from "../../components/VoteList.astro";
 import MpExtra from "../../components/MpExtra.astro";
 import MpTemy from "../../components/MpTemy.astro";
 import MpTrend from "../../components/MpTrend.astro";
-import { mps, formerMps, votes, mpStats, pct, type Mp } from "../../lib/data";
+import { NEZ, mps, formerMps, votes, mpStats, mpTalk, currentIds, photo, plural, pct, type Mp } from "../../lib/data";
+import { mpLd } from "../../lib/seo";
+import { mpExtra } from "../../lib/extra";
 export function getStaticPaths() { return [...mps, ...formerMps].map((m) => ({ params: { id: m.id }, props: { m } })); }
 const { m } = Astro.props as { m: Mp };
 const s = mpStats(m.id);
+const current = currentIds.has(m.id), nv = mpTalk(m.id).count, decl = !!mpExtra.get(m.id)?.declaration;
+const desc = `${m.name}${m.club && m.club !== NEZ ? `, ${m.club}` : ""}${current ? "" : " (mandát v NR SR teraz nevykonáva)"}: hlasovania v NR SR, účasť ${pct(s.attendance)}${s.loyalty !== null ? `, súlad s klubom ${pct(s.loyalty)}` : ""}, ${nv.toLocaleString("sk-SK")} ${plural(nv, "vystúpenie", "vystúpenia", "vystúpení")} v rozprave${decl ? ", návrhy zákonov a majetkové priznanie" : " a návrhy zákonov"}.`;
 const history = votes.filter((v) => v.votes[m.id]).slice(0, 30);
 ---
-<Base index ogImage={`/og/poslanec/${m.id}.png`} title={m.name} description={`${m.name} (${m.club}): účasť na hlasovaniach ${pct(s.attendance)}, súlad s klubom ${pct(s.loyalty)}.`}>
+<Base index ogImage={`/og/poslanec/${m.id}.png`} title={`${m.name}: hlasovania a účasť v NR SR`} description={desc} crumbs={[["Poslanci", "/poslanci/"]]} ld={[mpLd(m, current, photo(m.id))]}>
   <MpCard m={m} />
   <MpExtra m={m} />
   <MpTrend id={m.id} />

@@ -14,7 +14,7 @@ const span = `${w.from}..${w.to}`;   // date filter of /hlasovania/
 const passedFinals = w.finals.filter((v) => v.passed);
 const desc = `Parlament v týždni ${label}: ${w.votes.length} ${plural(w.votes.length, "hlasovanie", "hlasovania", "hlasovaní")}, ${w.passed} schválených, ${passedFinals.length} ${plural(passedFinals.length, "prijatý zákon", "prijaté zákony", "prijatých zákonov")}, účasť ${pct(w.attendance)}.`;
 ---
-<Base index title={`Týždeň v parlamente: ${label}`} description={desc} ogImage={`/og/tyzden/${w.key}.png`}>
+<Base index title={`Týždeň v parlamente: ${label}`} crumbs={[["Týždeň v parlamente", "/tyzden/"]]} description={desc} ogImage={`/og/tyzden/${w.key}.png`}>
   <p class="meta-line"><a href="/tyzden/">Týždeň v parlamente</a></p>
   <h1>{label}</h1>
   <p class="meta-line">{w.week}. týždeň {w.year} · {w.sessions.map((n, i) => <>{i > 0 && ", "}<a href={`/schodze/${n}/`}>{n}. schôdza</a></>)}</p>

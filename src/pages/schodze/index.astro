@@ -20,7 +20,7 @@ const isPlenary = (l: string) => !l || /schôdz|NR SR|národn|plén|rokovan/i.te
 const planned = harmonogram.terms.filter((t) => t.to >= today && isPlenary(t.label)).slice(0, 6);
 const daysTo = (iso: string) => Math.round((Date.parse(iso) - Date.parse(today)) / 864e5);
 ---
-<Base title="Schôdze" description="Schôdze Národnej rady SR v IX. volebnom období: rokovacie dni, hlasovania a účasť.">
+<Base title="Schôdze NR SR: termíny a hlasovania" description="Schôdze Národnej rady SR v IX. volebnom období: rokovacie dni, hlasovania a účasť.">
   <h1>Schôdze</h1>
   <p class="meta-line">IX. volebné obdobie: {sessions.length} schôdzí, {votes.length} hlasovaní. Stĺpčeky ukazujú jednotlivé hlasovania: výška je účasť, farba výsledok.</p>
   {(upcoming.length > 0 || planned.length > 0) && (
