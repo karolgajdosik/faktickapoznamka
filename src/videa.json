@@ -1,5 +1,23 @@
 [
   {
+    "id": "hlasovaci-preukaz",
+    "nazov": "Hlasovací preukaz",
+    "od": "2027-01-29T15:30:00+01:00",
+    "dlzka": 31
+  },
+  {
+    "id": "rozpustenie-parlamentu",
+    "nazov": "Kedy môže prezident rozpustiť parlament",
+    "od": "2027-01-27T15:30:00+01:00",
+    "dlzka": 32
+  },
+  {
+    "id": "schodza-je-verejna",
+    "nazov": "Schôdze parlamentu sú verejné",
+    "od": "2027-01-25T15:30:00+01:00",
+    "dlzka": 27
+  },
+  {
     "id": "ked-zakon-odporuje-ustave",
     "nazov": "Keď zákon odporuje ústave",
     "od": "2027-01-22T15:30:00+01:00",
