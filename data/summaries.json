@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-29": 48
+"2026-12-29": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3547,6 +3547,54 @@
 },
 "20261104101351-dusenka-igor": {
 "s": "Rečník kritizuje ministerstvo a ministra Suska za ich spôsob obsadzovania súdov. Navrhuje, aby sa zasadil o dovolenie sudcov na Ústavný súd, kde chýbajú sudcovia, namiesto toho, aby sa vmiešal do obsadzovania iných súdov. Pýta sa, prečo sa ministerstvo takýmto spôsobom montuje do obsadzovania súdov, kde nie je žiadané.",
+"at": "2026-12-29"
+},
+"20261104092235-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona týkajúci sa spolupracujúcich obvinených a považuje ho za pokus znefunkčniť inštitút spolupracujúceho obvineného. Navrhuje, aby sa zaoberali napríklad trestnými činmi sexuálneho zneužívania a premlčacími lehôtami. Pýta sa, či ministerstvo spravodlivosti naozaj chápe justíciu a či vie čítať dáta.",
+"at": "2026-12-29"
+},
+"20261104091138-dusenka-igor": {
+"s": "Rečník kritizuje návrh zákona, ktorý je podľa neho šitý pre pár jednotlivcov, konkrétne sudcov Najvyššieho súdu, ktorí pred piatimi rokmi odmietli podstúpiť skúšky sudcovskej spôsobilosti. Navrhuje, aby tieto skúšky boli povinné pre všetkých sudcov, aby sa zabezpečila ich nezávislosť a nestrannosť. Tvrdí, že ak sa tento návrh zákona schválí, môže to ohroziť práva občanov, ktorí sa budú súdiť s úradmi, pretože sudcovia s prepojeniami na organizovaný zločin môžu byť podplatiteľní a vydierateľní.",
+"at": "2026-12-29"
+},
+"20261104090903-plavakova-lucia": {
+"s": "Rečníčka kritizuje návrh zákona a tvrdí, že má len jednorazovú účinnosť a slúži len zopár ľuďom. Navrhuje, aby zákony boli všeobecné a nie cielené na konkrétnych ľudí. Rečníčka sa tiež pýta, čo si myslí minister o situácii na Žilinskom súde, kde predsedníčka chcela presunúť sudkyňu na inú agendu ako nástroj šikany.",
+"at": "2026-12-29"
+},
+"20261104090650-kolikova-maria": {
+"s": "Rečníčka tvrdí, že zákon predložený ministerom spravodlivosti je jednoduchý, ale kritizuje jeho obsah, ktorý považuje za proti princípom, na ktorých stál aj SMER. Navrhuje, aby sa zákon podrobne preskúmal, pretože podľa nej šíri minister bludy a neberie do úvahy informácie od Najvyššieho správneho súdu.",
+"at": "2026-12-29"
+},
+"20261104090410-mesterova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý považuje za krátkozraký, jednorazový a zbytočný. Navrhuje, aby sa vládna koalícia sústredila na dlhodobé riešenia, namiesto krátkodobých opatrení, a pýta sa, ktorí sudcovia sa budú ochotní prihlásiť k využitiu tohto návrhu zákona.",
+"at": "2026-12-29"
+},
+"20261103185847-stevulova-zuzana": {
+"s": "Rečníčka kritizuje adresnú pomoc poskytovanú vládnou stranou a tvrdí, že táto pomoc je určená len úzkej skupine ľudí. Navrhuje, aby sa táto pomoc poskytla všetkým, a nie len vyvoleným. Pýta sa, ako bude vyzerať predvolebná kampaň vlády, keď sa bude chváliť touto adresnou pomocou.",
+"at": "2026-12-29"
+},
+"20261103185641-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že koncept adresnej pomoci je veľmi dobrý, ale jej strana má na to iný pohľad. Navrhuje, aby sa adresná pomoc poskytla všetkým ľuďom, ktorí ju potrebujú, a nie len špeciálnej skupine ľudí. Kritizuje súčasný systém, ktorý podľa nej cieli len na konkrétnych ľudí a umožňuje kriminalite sa rozmáhať. Pýta sa, či sa do tejto skupiny dá prihlásiť a či by mali byť menovaní konkrétni ľudia, ktorým sa poskytne adresná pomoc.",
+"at": "2026-12-29"
+},
+"20261103184538-mesterova-zuzana": {
+"s": "Rečníčka kritizuje ministra spravodlivosti za jeho prístup k spravodlivosti a navrhuje, aby sa zaoberal systémovými zmenami a zlepšením technického a materiálneho zabezpečenia súdov. Tvrdí, že minister sa sústreďuje na pomoc vybraným ľuďom a navrhuje zákony, ktoré sú šité na mieru ich potrebám, čo považuje za devastáciu rezortu spravodlivosti. Pýta sa, ako je možné, že minister vnútra neváži rozhodnutia súdov a ako je možné, že sa minister spravodlivosti vyhráža pomocou zákonov vybraným ľuďom.",
+"at": "2026-12-29"
+},
+"20261103184321-stevulova-zuzana": {
+"s": "Rečníčka kritizuje ministerstvo spravodlivosti a úradu vlády za brožúru \"Únos spravodlivosti\", ktorú považuje za plán zničiť právny štát a trestnoprávnu justíciu na Slovensku. Navrhuje, aby sa pozornosť venovala tomu, ako vláda plánuje zaútočiť na určitých ľudí a inštitúcie, a pýta sa, čo sa stane s disciplinárnym súdnictvom, ktoré bolo neskôr pridané do plánu.",
+"at": "2026-12-29"
+},
+"20261103182954-plavakova-lucia": {
+"s": "Rečníčka kritizuje návrh zákona predložený ministerom spravodlivosti a pýta sa, prečo sa nepredkladajú transparentné výberové konania pre sudcov Najvyššieho správneho súdu. Navrhuje, aby sa zabezpečila informačná kampaň o rekodifikácii Občianskeho zákonníka a tvrdí, že návrh zákona je v prospech konkrétnych ľudí, nie v prospech spravodlivosti a právneho štátu.",
+"at": "2026-12-29"
+},
+"20261103182025-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že zasahovanie do integrity sudcu je niečo iné ako fungovanie systému trestnoprávnej justície. Navrhuje, aby sa preskúmali zákonnými prostriedkami obvinenia a trestné stíhanie, a kritizuje vládnú koalíciu, že sa zaoberá len úzkou skupinou ľudí. Pýta sa, či fungovanie justičného systému na Slovensku je dôkazom zasahovania do integrity súdov.",
+"at": "2026-12-29"
+},
+"20261103181820-gluck-richard": {
+"s": "Rečník kritizuje zasahovanie vládnej moci do integrity sudcov a tvrdí, že vláda chce rozložiť právny štát. Navrhuje, aby sa vzala ohľad na rozhodnutie Najvyššieho súdu v kauze Davida Lintnera, ktorý bol nezákonne stíhaný a väznený. Pýta sa, prečo vláda nevyužila podobné rozhodnutia v minulosti, keď sa vyskytol podobný problém.",
 "at": "2026-12-29"
 }
 }
