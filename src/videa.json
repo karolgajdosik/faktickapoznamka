@@ -2,56 +2,32 @@
   {
     "id": "hlasovaci-preukaz",
     "nazov": "Hlasovací preukaz",
-    "od": "2027-01-29T15:30:00+01:00",
-    "dlzka": 31
-  },
-  {
-    "id": "rozpustenie-parlamentu",
-    "nazov": "Kedy môže prezident rozpustiť parlament",
-    "od": "2027-01-27T15:30:00+01:00",
-    "dlzka": 32
-  },
-  {
-    "id": "schodza-je-verejna",
-    "nazov": "Schôdze parlamentu sú verejné",
-    "od": "2027-01-25T15:30:00+01:00",
-    "dlzka": 27
-  },
-  {
-    "id": "ked-zakon-odporuje-ustave",
-    "nazov": "Keď zákon odporuje ústave",
-    "od": "2027-01-22T15:30:00+01:00",
-    "dlzka": 29
-  },
-  {
-    "id": "peticia-sto-tisic",
-    "nazov": "Petícia so 100 000 podpismi",
-    "od": "2027-01-20T15:30:00+01:00",
-    "dlzka": 23
-  },
-  {
-    "id": "novy-obciansky-zakonnik",
-    "nazov": "Nový Občiansky zákonník",
-    "od": "2027-01-18T15:30:00+01:00",
+    "od": "2027-01-13T15:30:00+01:00",
     "dlzka": 31
   },
   {
     "id": "pripomienka-k-zakonu",
     "nazov": "K zákonu sa môžeš vyjadriť aj ty",
-    "od": "2027-01-15T15:30:00+01:00",
+    "od": "2027-01-12T15:30:00+01:00",
     "dlzka": 24
+  },
+  {
+    "id": "rozpustenie-parlamentu",
+    "nazov": "Kedy môže prezident rozpustiť parlament",
+    "od": "2027-01-11T15:30:00+01:00",
+    "dlzka": 32
+  },
+  {
+    "id": "schodza-je-verejna",
+    "nazov": "Schôdze parlamentu sú verejné",
+    "od": "2027-01-10T15:30:00+01:00",
+    "dlzka": 27
   },
   {
     "id": "z-hlasov-kresla",
     "nazov": "Ako sa z hlasov stanú kreslá",
-    "od": "2027-01-13T15:30:00+01:00",
+    "od": "2027-01-09T15:30:00+01:00",
     "dlzka": 23
-  },
-  {
-    "id": "co-znamena-zdrzal-sa",
-    "nazov": "Čo znamená zdržal sa",
-    "od": "2027-01-11T15:30:00+01:00",
-    "dlzka": 27
   },
   {
     "id": "tri-prekazky-referenda",
@@ -60,15 +36,39 @@
     "dlzka": 25
   },
   {
-    "id": "kolko-hlasov-staci",
-    "nazov": "Koľko hlasov treba na zákon",
+    "id": "ked-zakon-odporuje-ustave",
+    "nazov": "Keď zákon odporuje ústave",
+    "od": "2027-01-07T15:30:00+01:00",
+    "dlzka": 29
+  },
+  {
+    "id": "co-znamena-zdrzal-sa",
+    "nazov": "Čo znamená zdržal sa",
     "od": "2027-01-06T15:30:00+01:00",
-    "dlzka": 25
+    "dlzka": 27
+  },
+  {
+    "id": "peticia-sto-tisic",
+    "nazov": "Petícia so 100 000 podpismi",
+    "od": "2027-01-05T15:30:00+01:00",
+    "dlzka": 23
   },
   {
     "id": "cesta-zakona",
     "nazov": "Ako vzniká zákon",
     "od": "2027-01-04T15:30:00+01:00",
     "dlzka": 29
+  },
+  {
+    "id": "kolko-hlasov-staci",
+    "nazov": "Koľko hlasov treba na zákon",
+    "od": "2027-01-03T15:30:00+01:00",
+    "dlzka": 25
+  },
+  {
+    "id": "novy-obciansky-zakonnik",
+    "nazov": "Nový Občiansky zákonník",
+    "od": "2027-01-02T15:30:00+01:00",
+    "dlzka": 31
   }
 ]
