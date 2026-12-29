@@ -12,13 +12,13 @@
  ],
  "bills": [
   {
-   "title": "Návrh na vol'bu predsedu Štátnej komisie pre vol'by a kontrolu financovania politických strán",
-   "tlac": "99",
-   "state": "Evidencia",
-   "delivered": "2023-12-05",
    "approved": null,
+   "category": "Iný typ",
+   "delivered": "2023-12-05",
    "sponsors": "P. Pellegrini",
-   "category": "Iný typ"
+   "state": "Evidencia",
+   "title": "Návrh na vol'bu predsedu Štátnej komisie pre vol'by a kontrolu financovania politických strán",
+   "tlac": "99"
   }
  ],
  "amendments": [],
@@ -98,5 +98,6 @@
   ],
   "userId": "PelePete"
  },
- "at": "2026-12-22T20:44:01+00:00"
+ "at": "2026-12-29T21:38:40+00:00",
+ "ok": true
 }
