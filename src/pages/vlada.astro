@@ -13,7 +13,7 @@ const laws = govMeetings.flatMap((m) => m.items.filter((i) => /zákon/i.test(i.t
 const reachedNrsr = laws.filter((x) => x.i.law).length;
 const who = (s: string | null) => (s ? s.replace(/^(\p{Ll})/u, (x) => x.toUpperCase()) : "");
 ---
-<Base title="Rokovania vlády" description="Program, materiály a uznesenia schôdzí vlády SR, prepojené so zákonmi v príprave na Slov-Lexe a s tlačami v NR SR.">
+<Base title="Rokovania vlády SR: program a uznesenia" description="Program, materiály a uznesenia schôdzí vlády SR, prepojené so zákonmi v príprave na Slov-Lexe a s tlačami v NR SR.">
   <h1>Rokovania vlády</h1>
   <p class="meta-line">Čo vláda schvaľuje predtým, ako to príde do parlamentu. Program a uznesenia podľa <a href="https://rokovania.gov.sk/RVL/Negotiation" rel="noopener">rokovania.gov.sk</a>.{govAt && ` Aktualizované ${fmtDate(govAt)}.`}</p>
 

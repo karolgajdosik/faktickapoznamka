@@ -19,7 +19,7 @@ const sections = [
   { key: "nrsr", title: "Už v parlamente", desc: "Návrhy zo Slov-Lexu, ktoré vláda schválila a parlament ich už prerokúva alebo prijal.", items: inNrsr },
 ];
 ---
-<Base title="Zákony v príprave" description={`Čo pripravuje vláda: ${open.length} návrhov v pripomienkovom konaní na Slov-Lexe, termíny na pripomienky a hromadné pripomienky verejnosti.`}>
+<Base title="Zákony v príprave a pripomienkovanie" crumbs={[["Zákony", "/zakony/"]]} description={`Čo pripravuje vláda: ${open.length} návrhov v pripomienkovom konaní na Slov-Lexe, termíny na pripomienky a hromadné pripomienky verejnosti.`}>
   <p class="meta-line"><a href="/zakony/">Zákony a návrhy</a></p>
   <h1>Zákony v príprave</h1>
   <p class="meta-line">Zákony, nariadenia a vyhlášky ešte predtým, ako prídu do parlamentu: medzirezortné pripomienkové konanie podľa <a href="https://www.slov-lex.sk/elegislativa/legislativne-procesy" rel="noopener">Slov-Lexu</a>.{draftsAt && ` Aktualizované ${fmtDate(draftsAt)}.`}</p>

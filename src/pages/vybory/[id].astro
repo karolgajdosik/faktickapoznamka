@@ -12,7 +12,7 @@ const members = c.members.map((x) => ({ ...x, m: mpById.get(x.mpId) })).filter((
 const byClub = new Map<string, number>(); for (const x of members) byClub.set(x.m.club, (byClub.get(x.m.club) ?? 0) + 1);
 const gestor = laws.filter((l) => lawProcess.get(l.tlac)?.gestor === c.name).sort((a, b) => b.last.localeCompare(a.last)).slice(0, 40);
 ---
-<Base title={c.name} description={`${c.name}: ${members.length} členov, zloženie podľa klubov a návrhy zákonov, pri ktorých je gestorským výborom.`} index>
+<Base title={c.name} crumbs={[["Výbory", "/vybory/"]]} description={`${c.name}: ${members.length} členov, zloženie podľa klubov a návrhy zákonov, pri ktorých je gestorským výborom.`} index>
   <p class="meta-line"><a href="/vybory/">Výbory</a></p>
   <h1 style="font-size:var(--step-2)">{c.name}</h1>
   <p class="clubs">{[...byClub.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => <span class="club" style={`--club:${clubColor(k)}`}><i aria-hidden="true"></i>{k} {n}</span>)}</p>

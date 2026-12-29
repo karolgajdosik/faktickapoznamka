@@ -39,7 +39,7 @@ for (const v of votes) { const d = dayKey(v.datetime), k = d.slice(0, 7); if (!f
 const months = monthly.map((m) => ({ m: m.month, n: m.n, att: m.attendance, ok: m.passed, talk: (talkByMonth.get(m.month) ?? 0) / 3600, d: firstDay.get(m.month) ?? `${m.month}-01` }));
 const data = { people, clubs: clubData, months, hasExtra, nez: NEZ };
 ---
-<Base title="Štatistiky" description="Interaktívne štatistiky NR SR: rebríčky poslancov podľa účasti, rozpravy, návrhov zákonov a príjmov, porovnanie klubov a vývoj v čase.">
+<Base title="Štatistiky poslancov: účasť, rozprava, návrhy" description="Interaktívne štatistiky NR SR: rebríčky poslancov podľa účasti, rozpravy, návrhov zákonov a príjmov, porovnanie klubov a vývoj v čase.">
   <h1>Štatistiky</h1>
   <p class="meta-line">IX. volebné obdobie, od 25. 10. 2023. Metodika je na stránke <a href="/o-projekte/#metodika">O projekte</a>.</p>
   <dl class="tiles kpis">

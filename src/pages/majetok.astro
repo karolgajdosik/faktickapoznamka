@@ -14,7 +14,7 @@ const withOther = rows.filter((r) => r.other > 0).length;
 const clubList = [...new Set(rows.map((r) => r.m.club))].sort((a, b) => a.localeCompare(b, "sk"));
 const year = rows.map((r) => r.d.year).filter(Boolean).sort().pop();
 ---
-<Base title="Majetkové priznania poslancov" description="Príjmy, nehnuteľnosti, hnuteľné veci a záväzky poslancov NR SR podľa oznámení verejných funkcionárov.">
+<Base title="Majetkové priznania poslancov NR SR" description="Príjmy, nehnuteľnosti, hnuteľné veci a záväzky poslancov NR SR podľa oznámení verejných funkcionárov.">
   <h1>Majetkové priznania</h1>
   <p class="meta-line">Oznámenia verejných funkcionárov{year && ` za rok ${year}`}, ako ich zverejňuje nrsr.sk. Presné polohy nehnuteľností neuvádzame.</p>
   {rows.length === 0 ? <p class="empty">Údaje sa práve načítavajú.</p> : (<>

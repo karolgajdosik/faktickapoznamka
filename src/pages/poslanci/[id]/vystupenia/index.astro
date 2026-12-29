@@ -13,7 +13,7 @@ for (const x of mine) { const k = x.session != null ? String(x.session) : "ostat
 const sp = (n: number) => `${n.toLocaleString("sk-SK")} ${plural(n, "vystúpenie", "vystúpenia", "vystúpení")}`;
 const tokens = (x: Speech) => (/faktick/i.test(x.kind) ? "fakticke" : "ostatne");
 ---
-<Base title={`Vystúpenia: ${m.name}`} description={`${m.name} (${m.club}): ${sp(t.count)} v rozprave NR SR, spolu ${fmtDur(t.seconds)}, s prepisom a videom.`}>
+<Base title={`${m.name}: vystúpenia v rozprave NR SR`} crumbs={[["Poslanci", "/poslanci/"], [m.name, `/poslanci/${m.id}/`]]} description={`${m.name} (${m.club}): ${sp(t.count)} v rozprave NR SR, spolu ${fmtDur(t.seconds)}, s prepisom a videom.`}>
   <p class="meta-line"><a href={`/poslanci/${m.id}/`}>{m.name}</a>, {m.club}</p>
   <h1>Vystúpenia v rozprave</h1>
   <dl class="tiles" style="margin-top:1.25rem">

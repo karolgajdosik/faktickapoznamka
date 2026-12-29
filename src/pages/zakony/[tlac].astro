@@ -5,7 +5,9 @@ import Timeline from "../../components/Timeline.astro";
 import SpeechList from "../../components/SpeechList.astro";
 import { lawProcess, committees } from "../../lib/extra";
 import lawSummaries from "../../../data/lawsummaries.json";
-import { laws, stageOf, fmtShort, fmtDate, fmtDur, mpById, clubColor, speakerLabel, isChairing, resultText, type Law } from "../../lib/data";
+import { laws, stageOf, fmtShort, fmtDate, fmtDur, mpById, clubColor, speakerLabel, isChairing, resultText, clip, plural, type Law } from "../../lib/data";
+import { lawShort } from "../../lib/seo";
+import { TEMY, temaOfVote } from "../../lib/temy";
 export function getStaticPaths() { return laws.map((l) => ({ params: { tlac: l.tlac }, props: { l } })); }
 const { l } = Astro.props as { l: Law };
 const stages = [
@@ -19,11 +21,14 @@ const maxSec = top[0]?.sec || 1;
 const P = lawProcess.get(l.tlac);
 const AI = (lawSummaries as Record<string, { s: string | null; src?: string }>)[l.tlac];
 const gestorId = P?.gestor ? committees.find((c) => c.name === P.gestor)?.id : undefined;
+const n = l.votes.length, fv = l.finalVote;
+const desc = `${clip(lawShort(l.title), 150)}, ${l.kind.toLowerCase()}, tlač ${l.tlac}. Stav v NR SR: ${l.status}${fv ? `, za ${fv.counts.Z}, proti ${fv.counts.P}, zdržalo sa ${fv.counts["?"]}` : ""}. ${n} ${plural(n, "hlasovanie", "hlasovania", "hlasovaní")}, priebeh čítaní, rozprava a ako hlasovali poslanci.`;
+const temy = TEMY.filter((t) => l.votes.some((v) => temaOfVote.get(v.id)?.includes(t.slug))).slice(0, 3);
 const nrsrZakon = `https://www.nrsr.sk/web/Default.aspx?sid=zakony/zakon&ZakZborID=13&CisObdobia=9&CPT=${l.tlac}`;
 const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=zakony/cpt&ZakZborID=13&CisObdobia=9&ID=${l.tlac}`;
 ---
-<Base title={`${l.title.slice(0, 110)} (tlač ${l.tlac})`} description={`Tlač ${l.tlac}: ${l.title.slice(0, 160)}. Stav: ${l.status}. ${l.votes.length} hlasovaní, ${real.length} vystúpení v rozprave.`} ogImage={`/og/zakon/${l.tlac}.png`} index>
-  <p class="meta-line"><a href="/zakony/">Zákony a návrhy</a>, tlač {l.tlac}, {l.kind}</p>
+<Base title={`${clip(lawShort(l.title), 90)} (tlač ${l.tlac})`} description={desc} crumbs={[["Zákony", "/zakony/"]]} ogImage={`/og/zakon/${l.tlac}.png`} index>
+  <p class="meta-line"><a href="/zakony/">Zákony a návrhy</a>, tlač {l.tlac}, {l.kind}{temy.map((t, i) => <>{i ? ", " : ". Téma: "}<a href={`/temy/${t.slug}/`}>{t.name}</a></>)}</p>
   <h1 style="font-size:var(--step-2);max-width:62ch">{l.title}</h1>
   {AI?.s && (
     <div class="panel pad law-ai">

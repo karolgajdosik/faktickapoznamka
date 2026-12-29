@@ -2,7 +2,7 @@
 // Full transcript of one session day: the page Pagefind indexes for full-text search.
 import Base from "../../../layouts/Base.astro";
 import Ava from "../../../components/Ava.astro";
-import { speechesBySession, dayKey, fmtDay, fmtTime, fmtClock, fmtDur, mpById, speakerLabel, type Speech, lawHref } from "../../../lib/data";
+import { speechesBySession, dayKey, fmtDate, fmtDay, fmtTime, fmtClock, fmtDur, mpById, speakerLabel, type Speech, lawHref } from "../../../lib/data";
 export function getStaticPaths() {
   const out = [];
   for (const [n, list] of speechesBySession) {
@@ -15,7 +15,7 @@ export function getStaticPaths() {
 const { n, items } = Astro.props as { n: number; items: Speech[] };
 const total = items.reduce((a, x) => a + x.dur, 0);
 ---
-<Base title={`Rozprava ${fmtDay(items[0].start)}, ${n}. schôdza`} description={`Prepis rozpravy NR SR, ${n}. schôdza, ${fmtDay(items[0].start)}: ${items.length} vystúpení.`} index>
+<Base title={`Rozprava v NR SR ${fmtDate(items[0].start)}, ${n}. schôdza`} description={`Prepis rozpravy v Národnej rade SR, ${fmtDate(items[0].start)}, ${n}. schôdza: ${items.length} vystúpení, kto hovoril a k čomu, s odkazom na video.`} crumbs={[["Schôdze", "/schodze/"], [`${n}. schôdza`, `/schodze/${n}/`]]} index>
   <p class="meta-line"><a href={`/schodze/${n}/`}>{n}. schôdza</a></p>
   <h1 data-pagefind-meta="title">Rozprava, {fmtDay(items[0].start)}</h1>
   <p class="meta-line" data-pagefind-ignore>{items.length} vystúpení, {fmtDur(total)}. Prepisy zverejňuje NR SR; neautorizované časti môžu obsahovať chyby.</p>

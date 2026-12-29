@@ -25,7 +25,7 @@ const labels = Object.fromEntries([...states.map(([s]) => [key("stav", s), s]), 
 const tokens = (r: Row) => [key("stav", r.state || "neuvedený"), key("komu", name(r.to || "neuvedené")), ...new Set(r.askers.map((m) => key("klub", m.club)))].join(" ");
 const fmt = (d: string | null) => (d ? new Date(d + "T12:00:00Z").toLocaleDateString("sk-SK", { day: "numeric", month: "numeric", year: "numeric", timeZone: "UTC" }) : "");
 ---
-<Base title="Interpelácie" description={`Interpelácie poslancov NR SR: ${all.length} otázok členom vlády, komu ich poslanci adresujú najčastejšie a kto sa pýta najviac.`}>
+<Base title="Interpelácie poslancov NR SR" description={`Interpelácie poslancov NR SR: ${all.length} otázok členom vlády, komu ich poslanci adresujú najčastejšie a kto sa pýta najviac.`}>
   <h1>Interpelácie</h1>
   <p class="meta-line">Interpelácia je otázka poslanca členovi vlády. Podľa čl. 80 Ústavy SR musí odpovedať do 30 dní; o odpovedi môže parlament rokovať.</p>
 

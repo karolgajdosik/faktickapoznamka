@@ -8,9 +8,14 @@ const consistent = votes.every((v) => { const t: Record<string, number> = {}; fo
 const checked = chk ? Object.entries(chk.sessions) : [];
 const complete = checked.filter(([s, e]) => (bySession.get(s) ?? 0) >= e.nrsr - (e.skipped?.length ?? 0)).length;
 const ts = tables();
+const lic = "https://creativecommons.org/licenses/by/4.0/";
+const datasets = [{ "@type": "Dataset", name: "Hlasovania poslancov Národnej rady SR, IX. volebné obdobie", description: "Poslanci, hlasovania, hlas každého poslanca, zákony, majetkové priznania a vystúpenia v rozprave NR SR od októbra 2023. Zdroj: nrsr.sk, spracovanie faktickapoznamka.sk.", url: "https://faktickapoznamka.sk/data/", inLanguage: "sk", license: lic, isAccessibleForFree: true,
+  creator: { "@type": "Organization", name: "faktická poznámka", url: "https://faktickapoznamka.sk/" }, dateModified: meta.updatedAt, temporalCoverage: `${votes[votes.length - 1]?.datetime.slice(0, 10)}/${votes[0]?.datetime.slice(0, 10)}`, spatialCoverage: "Slovensko", keywords: ["parlament", "Národná rada SR", "poslanci", "hlasovania", "zákony", "otvorené dáta"],
+  distribution: [{ "@type": "DataDownload", name: "Všetky tabuľky v Exceli", encodingFormat: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", contentUrl: "https://faktickapoznamka.sk/data/faktickapoznamka.xlsx" },
+    ...ts.map((t) => ({ "@type": "DataDownload", name: t.title, encodingFormat: "text/csv", contentUrl: `https://faktickapoznamka.sk/data/${t.file}.csv` }))] }];
 const nf = (n: number) => n.toLocaleString("sk-SK");
 ---
-<Base title="Otvorené dáta" description="Stiahnite si dáta o NR SR: poslanci, hlasovania, hlasy každého poslanca, zákony, majetkové priznania a vystúpenia v rozprave vo formáte CSV a Excel.">
+<Base title="Otvorené dáta o NR SR (CSV, Excel)" ld={datasets} description="Stiahnite si dáta o NR SR: poslanci, hlasovania, hlasy každého poslanca, zákony, majetkové priznania a vystúpenia v rozprave vo formáte CSV a Excel.">
   <h1>Otvorené dáta</h1>
   <p class="lead od-lead">Všetko, čo vidíte na stránke, si môžete stiahnuť a spracovať po svojom. Dáta sa obnovujú spolu so stránkou, naposledy {new Date(meta.updatedAt).toLocaleString("sk-SK", { timeZone: "Europe/Bratislava", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}.</p>
 

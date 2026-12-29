@@ -20,7 +20,7 @@ const lowAtt = ranked((id) => 1 - (mpStats(id).attendance ?? 1));
 const rebels = ranked((id) => mpStats(id).rebels.length);
 const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).seconds > 0);
 ---
-<Base>
+<Base description={`Pozrite si, ako hlasoval každý poslanec Národnej rady SR: ${votes.length.toLocaleString("sk-SK")} hlasovaní v tomto volebnom období, účasť, zákony, rozprava a majetkové priznania. Nezávisle, s odkazom na zdroj.`}>
   {latest ? (
     <>
       <section class="kh" data-kh aria-labelledby="kh-h">

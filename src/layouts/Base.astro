@@ -3,11 +3,13 @@ import "@fontsource-variable/public-sans";
 import "../styles/global.css";
 import { meta, live } from "../lib/data";
 import { versionInfo } from "../lib/build";
+import { siteLd, crumbsLd } from "../lib/seo";
 import Siete from "../components/Siete.astro";
-interface Props { title?: string; description?: string; wide?: boolean; ogImage?: string; index?: boolean }
-const { title, description = "Ako hlasujú poslanci Národnej rady SR. Nezávislá, neoficiálna stránka s otvorenými dátami.", wide = false, ogImage = "/og/default.png", index = false } = Astro.props;
-const full = title ? `${title} – faktická poznámka` : "faktická poznámka – ako hlasuje parlament";
+interface Props { title?: string; description?: string; wide?: boolean; ogImage?: string; index?: boolean; /** Trail for search results without "Úvod": [name, path]; the last step is this page. */ crumbs?: [string, string][]; ld?: Record<string, unknown>[] }
+const { title, description = "Ako hlasujú poslanci Národnej rady SR. Nezávislá, neoficiálna stránka s otvorenými dátami.", wide = false, ogImage = "/og/default.png", index = false, crumbs, ld = [] } = Astro.props;
+const full = title ? `${title} – faktická poznámka` : "Ako hlasujú poslanci NR SR – faktická poznámka";
 const path = Astro.url.pathname;
+const graph = path === "/" ? [...siteLd(), ...ld] : title && !path.startsWith("/navrh/") && !path.startsWith("/404") ? [crumbsLd([...(crumbs ?? []), [title, path]]), ...ld] : ld;
 const chips = [["/schodze/", "Schôdze"], ["/statistiky/", "Štatistiky"], ["/vybory/", "Výbory"], ["/kraje/", "Kraje"], ["/porovnanie/", "Porovnanie"]];
 const nav = [["/poslanci/", "Sála"], ["/zakony/", "Zákony"], ["/schodze/", "Schôdze"], ["/vybory/", "Výbory"], ["/hlasovania/", "Hlasovania"], ["/majetok/", "Majetok"], ["/statistiky/", "Štatistiky"], ["/o-projekte/", "O projekte"]];
 ---
@@ -31,6 +33,7 @@ const nav = [["/poslanci/", "Sála"], ["/zakony/", "Zákony"], ["/schodze/", "Sc
   <link rel="alternate" type="application/rss+xml" title="faktická poznámka – hlasovania" href="/rss.xml" />
   <meta name="theme-color" content="#0c111d" />
   <link rel="canonical" href={new URL(path, "https://faktickapoznamka.sk")} />
+  {graph.length > 0 && <script is:inline type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")} />}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.webmanifest" />

@@ -32,7 +32,7 @@ const total = cols.reduce((s, c) => s + c.items.length, 0);
 const who = (s: string | null) => !s ? "" : /^vláda/.test(s) ? s.replace(/^vláda \((.*)\)$/, "vláda · $1") : /^poslanci/.test(s) ? "poslanci" : s;
 const fmtD = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("sk-SK", { day: "numeric", month: "numeric", year: "numeric", timeZone: "UTC" });
 ---
-<Base title="Zákony v procese" description={`Čo sa práve pripravuje v NR SR: ${total} návrhov zákonov podľa fázy legislatívneho procesu, s výbormi a lehotami.`}>
+<Base title="Zákony v procese: čo prerokúva NR SR" crumbs={[["Zákony", "/zakony/"]]} description={`Čo sa práve pripravuje v NR SR: ${total} návrhov zákonov podľa fázy legislatívneho procesu, s výbormi a lehotami.`}>
   <p class="meta-line"><a href="/zakony/">Zákony a návrhy</a></p>
   <h1>Zákony v procese</h1>
   <p class="meta-line">{total} {plural(total, "návrh", "návrhy", "návrhov")}, o ktorých parlament už rokoval a ešte nie sú hotové. Stav podľa nrsr.sk, obnovuje sa denne.</p>
