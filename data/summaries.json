@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-29": 24
+"2026-12-29": 36
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3451,6 +3451,54 @@
 },
 "20261104144127-plavakova-lucia": {
 "s": "Rečníčka kritizuje ministra spravodlivosti, že sa ponáhľal s predložením novej verzie zákona, ktorý by mohol pomôcť podpredsedovi Tiborovi Gašparovi. Navrhuje, aby minister zanalyzoval rozhodnutie Ústavného súdu a skonfrontoval ho s predloženým zákonom. Pýta sa, prečo minister nepočkal na rozhodnutie Ústavného súdu a či ide skutočne o spravodlivosť, alebo len o pomoc Tiborovi Gašparovi.",
+"at": "2026-12-29"
+},
+"20261104143922-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že minister spravodlivosti Boris Susko neuvedol pravdu a že vláda sa snaží pomoc Tiborovi Gašparovi a Bödörovi v ich trestných konaniach. Navrhuje, aby sa návrh stiahol a skontroloval, či je v súlade s rozhodnutím Ústavného súdu. Kritizuje vládu, že chce ovplyvniť existujúce súdne konania a pýta sa, prečo sa to nepíše jednoznačne v prechodných a záverečných ustanoveniach.",
+"at": "2026-12-29"
+},
+"20261104143054-susko-boris": {
+"s": "Rečník tvrdí, že v minulom volebnom období bol obrovský boom s kajúcnikmi, ktorí boli obviňovaní zo závažnej kriminality a mali obrovskú motiváciu vypovedať na kohokoľvek. Navrhuje komplexnú zmenu nastavenia inštitútu kajúcnika, ktorá by mala zvýšiť dôveryhodnosť ich výpovedí a integritu celého trestného konania. Kritizuje súčasný stav, v ktorom kajúcnici môžu klamať a získavať benefity bez toho, aby boli účinne kontrolovaní.",
+"at": "2026-12-29"
+},
+"20261104142601-susko-boris": {
+"s": "Rečník navrhuje novelizáciu Trestného poriadku a Trestného zákona, ktorá má za cieľ upraviť úpravu spolupracujúcich obvinených a ich benefitov. Navrhuje komplexnejšiu úpravu problematiky spolupráce osôb iným spôsobom, pričom sa inšpiruje zahraničnou právnou úpravou a judikatúrou Európskeho súdu pre ľudské práva.",
+"at": "2026-12-29"
+},
+"20261104141512-susko-boris": {
+"s": "Rečník kritizuje opozíciu za jej vyjadrenia k návrhu zákona, ktorý umožňuje sudcom s dlhoročnými skúsenosťami v konkrétnej agende pokračovať v nej. Rečník tvrdí, že opozícia si sama odporuje v kritike tohto návrhu a navrhuje, aby sa ujednotila v tejto kritike. Rečník tiež pýta sa, či je služba korupcii umožniť sudcom s dlhoročnými skúsenosťami v konkrétnej agende pokračovať v nej.",
+"at": "2026-12-29"
+},
+"20261104141121-kolikova-maria": {
+"s": "Rečníčka kritizuje ministra spravodlivosti za jeho postup pri riešení personálnych problémov Najvyššieho správneho súdu a Ústavného súdu. Navrhuje, aby sa diskutovalo o zmenách v zákonoch, ktoré by umožnili efektívnejší riešenie týchto problémov, a pýta sa, prečo minister nevyvíja úsilie na pomoc Ústavnému súdu, ktorý o pomoc žiada.",
+"at": "2026-12-29"
+},
+"20261104140702-stevulova-zuzana": {
+"s": "Rečníčka kritizuje vládnú koalíciu za navrhnutú reformu súdnictva, ktorá by mohla vrátiť súdnictvo do \"harabinovských čias\". Navrhuje, aby sudcovia, ktorí využijú navrhnutú schému, boli diskvalifikovaní z možnosti súdenia v disciplinárnych senátoch. Pýta sa, či predseda ústavnoprávneho výboru alebo členovia koalície vyjadria svoj názor na túto záležitosť.",
+"at": "2026-12-29"
+},
+"20261104140251-dusenka-igor": {
+"s": "Rečník tvrdí, že minister spravodlivosti Marián Susko má problémy s ústavnosťou, keďže päť rozhodnutí Ústavného súdu zrušilo jeho návrhy alebo časti zákonov. Navrhuje, aby sa vládna koalícia zaoberala dodržiavaním ústavnosti, namiesto čoho sa zaoberá novelizáciami Trestného poriadku a Trestného zákona, ktoré profitujú len zločincov. Kritizuje návrh zákona o sudcoch a prísediacich, ktorý by mohol umožniť vstup sudcov s majetkovými alebo finančnými prepojeniami na ľudí z organizovaného zločinu do súdnictva.",
+"at": "2026-12-29"
+},
+"20261104114532-dusenka-igor": {
+"s": "Rečník kritizuje návrh zákona o sudcoch, ktorý navrhuje minister Susko, a tvrdí, že ide o pokus o zmenu systému výberu sudcov Najvyššieho správneho súdu, aby sa mohli naňho dostať sudcovia, ktorí nemajú potrebnú odbornosť a skúsenosti. Rečník pýta sa, akú logiku to dáva, keď sa od všetkých sudcov vyžaduje preverenie sudcovskej spôsobilosti, ale od úzkej skupiny sudcov Najvyššieho súdu sa to vyžadovať nebude. Navrhuje, aby sa Najvyšší správny súd mohol sám postarať o výber nových sudcov, bez zásahu ministra.",
+"at": "2026-12-29"
+},
+"20261104114312-kolikova-maria": {
+"s": "Rečníčka upozorňuje na závery z konferencie správneho súdnictva, ktoré považuje za zaujímavé. Kritizuje ministra spravodlivosti, že presadzuje zásadnú zmenu nastavenia disciplinárneho súdnictva, hoci dáta ukazujú presný opak. Navrhuje, aby sa minister spravodlivosti zaoberal otázkou obsadenia miest v Ústavném súde.",
+"at": "2026-12-29"
+},
+"20261104114105-plavakova-lucia": {
+"s": "Rečníčka tvrdí, že navrhovaný zákon nemá logiku a nepripíše sa k lepšiemu fungovaniu Najvyššieho správneho súdu. Navrhuje, aby minister odôvodnil, ako zmeny prispejú k lepšiemu stavu právneho štátu, a pýta sa, čomu má zmena zákona slúžiť.",
+"at": "2026-12-29"
+},
+"20261104112355-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh ministra spravodlivosti, ktorý navrhuje automatický prechod sudcov z Najvyššieho súdu na Najvyšší správny súd. Rečníčka tvrdí, že tento návrh je v rozpore s cieľmi boja proti korupcii a že sudcovia by mali prechádzať previerkou, ako to bolo zavedené v minulosti. Rečníčka pýta sa, prečo minister nechce, aby Súdna rada, s ktorou hodnotovo súznite, preverila podozrenia z korupcie ohľadom sudcov Najvyššieho súdu, ktorí chcú prejsť na Najvyšší správny súd. Rečníčka tiež spochybňuje argumenty ministra, že sudcovia z Najvyššieho súdu sú potrební pre kvalitnú rozhodovaciu",
+"at": "2026-12-29"
+},
+"20261104111617-plavakova-lucia": {
+"s": "Rečníčka kritizuje neexistenciu informačnej kampane k rekodifikácii Občianskeho zákonníka a pýta sa, prečo minister nemá čas sa tejto veci venovať. Navrhuje, aby sa venoval informovaniu ľudí, pretože to ovplyvňuje dennodenné fungovanie právnych vzťahov na Slovensku. Rečníčka tiež kritizuje ministra za jeho útoky na iných a tvrdí, že on nerozumie rozdielu medzi kritikou konkrétnych krokov a podnecovaním nenávisti.",
 "at": "2026-12-29"
 }
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T05:42:15+00:00",
+ "at": "2026-12-29T06:49:22+00:00",
  "items": [
   {
    "id": "LP/2026/719",
@@ -743,7 +743,7 @@
     "Zdravotníctvo"
    ],
    "changed": "2026-12-15",
-   "detailAt": "2026-12-22T05:45:34+00:00"
+   "detailAt": "2026-12-29T06:49:21+00:00"
   },
   {
    "id": "LP/2026/641",
@@ -1437,14 +1437,14 @@
    "commentFrom": "2026-11-06",
    "short": false,
    "shortReason": null,
-   "finished": false,
+   "finished": true,
    "resultNrsr": null,
    "deptNumber": "29880/2026-M_OSS",
    "areas": [
     "Sociálna pomoc"
    ],
-   "changed": "2026-12-15",
-   "detailAt": "2026-12-22T05:45:35+00:00"
+   "changed": "2026-12-23",
+   "detailAt": "2026-12-29T06:49:22+00:00"
   },
   {
    "id": "LP/2026/601",
