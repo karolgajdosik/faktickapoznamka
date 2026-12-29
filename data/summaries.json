@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-28": 60
+"2026-12-29": 12
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3356,5 +3356,53 @@
 "20261104171639-spisiak-jaroslav": {
 "s": "Rečník tvrdí, že rokujú o dôležitej veci, a to problematike kajúcnikov v boji proti organizovanej kriminalite. Navrhuje, aby mu bolo umožnené vysvetliť celý prípad od začiatku do konca, aby sa ukázal, kto pracuje pre mafiu a kto proti nej. Kritizuje návrh, ktorý považuje za nepoužiteľný a demotivujúci pre ďalšie vyšetrovanie.",
 "at": "2026-12-28"
+},
+"20261104171301-luscikova-darina": {
+"s": "Rečníčka kritizuje predchádzajúce vystúpenie, v ktorom boli vyhlásené polopravdy a obvinenia. Pýta sa, prečo sa Tibor Gašpar nechce dočkať rozhodnutia nezávislých súdov v jeho veci, keďže ich oslobodzujúce rozhodnutia chváli v iných prípadoch. Navrhuje, aby sa parlament nezaoberal osobnými problémami Tibora Gašpara a nechali rozhodnutie súdu.",
+"at": "2026-12-29"
+},
+"20261104171056-kratky-rastislav": {
+"s": "Rečník kritizuje postup vlády a tvrdí, že ich činy sú v rozpore s ich slovami o spravodlivosti. Navrhuje, aby sa zameliorovali procesy v Úrade špeciálnej prokuratúry a NAKA, namiesto ich rušenia. Pýta sa, prečo sa vláda sústreďuje na novelizáciu trestného zákona, keď ekonomika krajiny sa zhoršuje.",
+"at": "2026-12-29"
+},
+"20261104170656-pollak-peter": {
+"s": "Rečník kritizuje Tibora Gašpara za zahltenie parlamentu vyviňovaním a obhajovaním sa. Navrhuje, aby sa Gašpar venoval riešeniu akútnejších problémov Slovenska, ako je zdražovanie cien. Pýta sa, prečo Gašpar nesplnil svoje sľuby, ako napríklad zachovanie NAKA a ÚŠP, a žiada ospravedlnenie Romanovi Mikulcovi.",
+"at": "2026-12-29"
+},
+"20261104170315-matejickova-zuzana": {
+"s": "Rečníčka kritizuje postup opozície a médií voči ľuďom, ktorí boli nespravodlivo obvinení a väznení. Navrhuje, aby sa preverili všetky výpovede a udalosti počas minulej vlády, aby sa zabezpečilo nezávislé dokazovanie a aby sa nestalo, že sa nahrádza nezávislé dokazovanie inštitútom spolupracujúceho obvineného.",
+"at": "2026-12-29"
+},
+"20261104170111-kolikova-maria": {
+"s": "Rečníčka kritizuje pána poslanca Gašpara, že sa po svojom vystúpení nechal počuť a nie je prítomný v sále. Rečníčka pýta sa, či pán poslanec Gašpar necítí hanbu, keď sa zúčastňuje na prerokovaní novele trestného procesu, ktorá je zrejme určená pre neho. Navrhuje, aby pán poslanec Gašpar priznal svoj konflikt záujmov.",
+"at": "2026-12-29"
+},
+"20261104165905-mikulec-roman": {
+"s": "Rečník kritizuje Tibora Gašpara, že sa vygrcia a porozpráva bludy. Navrhuje, aby sa zaoberali pravdou o jeho činoch, ako napríklad o majetkových pomeroch a nezákonných odposluchoch. Pýta sa, či vládna koalícia si spomenula na prípady, kedy policajti pod vedením Tibora Gašpara dávali do áut dôkazy a zatvárali ľudí.",
+"at": "2026-12-29"
+},
+"20261104165355-marcinkova-vladimira": {
+"s": "Rečníčka kritizuje postup podpredsedu parlamentu, ktorý sa podľa nej nevhodne obhajuje v kauze, v ktorej je obžalovaný. Navrhuje, aby splnil povinnosť oznamuť osobný záujem v súvislosti s novou legislatívou, ako mu ukladá ústavný zákon, a pýta sa, prečo nereaguje na takéto základné povinnosti.",
+"at": "2026-12-29"
+},
+"20261104163045-gaspar-tibor": {
+"s": "Rečník kritizuje systém spravodlivosti a tvrdí, že bol zneužitý z politického motívu. Navrhuje, aby sa pozornosť venovala osudom ľudí, ktorým bolo zasiahnuté do základných ľudských práv, ako je prípad Lintnera, ktorý bol väznený šesť mesiacov na základe klamstiev kajúcnikov. Pýta sa, či tieto prípady vôbec nič nehovoria poslancom a či sa chcú diskutovať o zneužívaní systému.",
+"at": "2026-12-29"
+},
+"20261104162823-spisiak-jaroslav": {
+"s": "Rečník tvrdí, že nikoho nedehonestoval a kritizuje vyhlásenia iných poslancov. Navrhuje, aby sa zmenil systém použitia výpovedí kajúcnikov v trestnom konaní, pretože súčasné právne predpisy sú nepoužiteľné a môžu viesť k absurditám. Pýta sa, či iní poslanci stretli kajúcnika a či chápu komplikovanosť tejto problematiky.",
+"at": "2026-12-29"
+},
+"20261104162614-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že systém kajúcnikov nefunguje tak, ako jej kolegovia tvrdia. Kritizuje ich za ignorovanie rozsudkov súdov a tvorbu nenávistnej politiky, a pýta sa, či si predstavili, že by sa takéto porušenia práv mohli stať aj im.",
+"at": "2026-12-29"
+},
+"20261104162208-sipos-michal": {
+"s": "Rečník tvrdí, že novely zavedené počas vlády Roberta Fica sú v prospech zločinu. Navrhuje, aby sa minister spravodlivosti Boris Susko nezaoberal presadzovaním zákonov, ktoré by mohli pomôcť Tiborovi Gašparovi, ale kritizuje jeho úsilie ako snahu pomôcť Gašparovi a Ficovi. Pýta sa, koho Tibor Gašpar bol policajným prezidentom, a tvrdí, že bol prezidentom Fica a Smeru.",
+"at": "2026-12-29"
+},
+"20261104161819-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona a tvrdí, že pomáha obžalovanému Tiborovi Gašparovi. Navrhuje, aby minister pozrel video, ktoré dokazuje, že jej systém kajúcnikov bol označený za faul. Pýta sa, čo ešte potrebujú ako dôkaz, že zákony sú vytvorené na pomoc trestne stíhaným osobám.",
+"at": "2026-12-29"
 }
 }
