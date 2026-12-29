@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-29": 12
+"2026-12-29": 24
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3403,6 +3403,54 @@
 },
 "20261104161819-kolikova-maria": {
 "s": "Rečníčka kritizuje návrh zákona a tvrdí, že pomáha obžalovanému Tiborovi Gašparovi. Navrhuje, aby minister pozrel video, ktoré dokazuje, že jej systém kajúcnikov bol označený za faul. Pýta sa, čo ešte potrebujú ako dôkaz, že zákony sú vytvorené na pomoc trestne stíhaným osobám.",
+"at": "2026-12-29"
+},
+"20261104161612-susko-boris": {
+"s": "Rečník tvrdí, že novelizácia nemá za cieľ pomôcť konkrétnym osobám a navrhuje, aby sa veci uviedli na pravú mieru. Navrhuje, aby sa zabezpečil právny štát a zamedzenie zneužívania trestného práva, a kritizuje názor, že málo ľudí bude chcieť byť spolupracujúcou osobou, pretože návrh zákona zachováva výhody ako upustenie od potrestania alebo zníženie trestu.",
+"at": "2026-12-29"
+},
+"20261104161408-jakab-julius": {
+"s": "Rečník pýta sa, čo dobré urobili ministri vo vláde pre ľudí. Kritizuje novelizáciu Trestného zákona a daňových zákonov, ktoré podľa neho neprišli ľuďom na pomoc. Navrhuje, aby sa zmenili zákony na zníženie cien potravin, energií a palív, ako bolo sľúbené pred voľbami.",
+"at": "2026-12-29"
+},
+"20261104161202-mikulec-roman": {
+"s": "Rečník kritizuje predkladanú novelu Trestného zákona, tvrdí, že je v podstate nepoužiteľná v praxi, najmä čo sa týka spolupracujúcich obvinených. Navrhuje, aby sa zohľadnil názor Ústavného súdu, ktorý už v minulosti deklaroval, že podobné zmeny sú protiústavné. Pýta sa, či táto novela nie je predkladaná len preto, aby pomohla konkrétnym osobám.",
+"at": "2026-12-29"
+},
+"20261104160817-bihariova-irena": {
+"s": "Rečníčka kritizuje navrhnutú úpravu a pýta sa, ako sa má postupovať v prípade, keď kajúcnik vypovedá voči jednému spolupáchateľovi, ale odmietne vypovedať voči druhému. Navrhuje, aby sa túto otázku preskúmala, pretože môže viesť k absurdným situáciám, keď súd musí vydať jeden rozsudok pre všetkých spolupáchateľov, ale kajúcnikova výpoveď môže byť použitá len voči jednému z nich.",
+"at": "2026-12-29"
+},
+"20261104160614-gregorova-greta": {
+"s": "Rečníčka tvrdí, že vláda zneužíva princípy demokracie a kritizuje vládnú koalíciu za to, že si prepisuje zákony vo vlastný prospech. Navrhuje, aby sa učil odstrašujúci príklad z ich konania na právnických fakultách.",
+"at": "2026-12-29"
+},
+"20261104160408-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že je potrebné zjednodušiť trestné konanie a posilniť práva obetí trestných činov. Navrhuje, aby sa urobili zmeny v oblasti trestného práva, kritizuje však ministerstvo spravodlivosti, že nerobí dostatočné úsilie na zlepšenie postavenia obetí.",
+"at": "2026-12-29"
+},
+"20261104160202-marcinkova-vladimira": {
+"s": "Rečníčka kritizuje nedodržiavanie pravidiel v parlamente, konkrétne ústavného zákona o ochrane verejného záujmu pri výkone funkcií verejných funkcionárov. Navrhuje, aby sa poslanci, ktorí sú v konflikte záujmov, verejne prihlásili k tomu, predtým ako sa bude o veci hlasovať alebo vystupovať, a pýta sa, prečo to niektorí poslanci, ako pán Gašpar, nerobia.",
+"at": "2026-12-29"
+},
+"20261104160006-jurik-beata": {
+"s": "Rečníčka tvrdí, že novela je šitá na mieru pre Tibora Gašpara a kritizuje ministra a obžalovaného podpredsedu za ich postoj k tejto novele. Navrhuje, aby sa pozornosť sústredila na skutočné dôvody tejto novely, a pýta sa, či je náhoda, že sa touto novelou snaží o ochranu Tibora Gašpara.",
+"at": "2026-12-29"
+},
+"20261104145031-spisiak-jaroslav": {
+"s": "Rečník tvrdí, že novela bola predložená predovšetkým preto, aby pomohla obžalovaným v kauze Očistec. Navrhuje, aby táto novela bola stiahnutá, pretože nie je dôležitá práve teraz a môže byť demotivujúca pre potenciálnych páchateľov. Kritizuje novú koncepciu využívania spolupracujúcich osôb, ktorá sa líši od doterajšej v tom, že výhody sa poskytujú až po ukončení súdneho procesu. Pýta sa, či je táto novela naozaj potrebná pre boj s organizovaným zločinom.",
+"at": "2026-12-29"
+},
+"20261104144739-susko-boris": {
+"s": "Rečník tvrdí, že návrh zákona má chrániť ľudí pred zločincami, ktorí krivo obviňujú iných. Navrhuje, aby poslanci vysvetlili, ako môže návrh zákona pomôcť Tiborovi Gašparovi, a kritizuje ich za to, že nepodali žiadne konkrétné dôvody. Pýta sa, ako môže návrh zákona ovplyvniť existujúce súdne konania.",
+"at": "2026-12-29"
+},
+"20261104144328-dusenka-igor": {
+"s": "Rečník kritizuje návrhy zákona, ktoré skončili na Ústavnom súde s výsledkom protiústavné. Navrhuje, aby sa zmenil systém odškodňovania kajúcnikov, ale tvrdí, že navrhnuté zmeny sú formou zastrašovania a môžu vyústiť do umlčania kajúcnikov. Pýta sa, čo kajúcnici dostanú za svoje výpovede, keďže benefity, ktoré existujú dnes, sú vzaté preč.",
+"at": "2026-12-29"
+},
+"20261104144127-plavakova-lucia": {
+"s": "Rečníčka kritizuje ministra spravodlivosti, že sa ponáhľal s predložením novej verzie zákona, ktorý by mohol pomôcť podpredsedovi Tiborovi Gašparovi. Navrhuje, aby minister zanalyzoval rozhodnutie Ústavného súdu a skonfrontoval ho s predloženým zákonom. Pýta sa, prečo minister nepočkal na rozhodnutie Ústavného súdu a či ide skutočne o spravodlivosť, alebo len o pomoc Tiborovi Gašparovi.",
 "at": "2026-12-29"
 }
 }

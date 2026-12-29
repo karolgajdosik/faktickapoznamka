@@ -151,13 +151,13 @@
  ],
  "bills": [
   {
-   "title": "Návrh poslancov Národnej rady Slovenskej republiky Pavla ĽUPTÁKA, Romana MALATINCA, Ivana ŠEVČÍKA a Miroslava RADAČOVSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 30/2019 Z. z. o hazardných hrách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov (Navrhovatelia vzali listom z 9. septembra 2025 svoj návrh zákona späť.)",
-   "tlac": "932",
-   "state": "Uzavretá úloha",
-   "delivered": "2025-08-21",
    "approved": null,
+   "category": "Novela zákona",
+   "delivered": "2025-08-21",
    "sponsors": "P. Ľupták, R. Malatinec, M. Radačovský, I. Ševčík",
-   "category": "Novela zákona"
+   "state": "Uzavretá úloha",
+   "title": "Návrh poslancov Národnej rady Slovenskej republiky Pavla ĽUPTÁKA, Romana MALATINCA, Ivana ŠEVČÍKA a Miroslava RADAČOVSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 30/2019 Z. z. o hazardných hrách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov (Navrhovatelia vzali listom z 9. septembra 2025 svoj návrh zákona späť.)",
+   "tlac": "932"
   }
  ],
  "amendments": [],
@@ -190,5 +190,6 @@
   "obligations": [],
   "userId": "Miroslav.Radacovsky"
  },
- "at": "2026-12-22T00:16:15+00:00"
+ "at": "2026-12-29T05:34:34+00:00",
+ "ok": true
 }
