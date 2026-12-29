@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-29": 36
+"2026-12-29": 48
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3499,6 +3499,54 @@
 },
 "20261104111617-plavakova-lucia": {
 "s": "Rečníčka kritizuje neexistenciu informačnej kampane k rekodifikácii Občianskeho zákonníka a pýta sa, prečo minister nemá čas sa tejto veci venovať. Navrhuje, aby sa venoval informovaniu ľudí, pretože to ovplyvňuje dennodenné fungovanie právnych vzťahov na Slovensku. Rečníčka tiež kritizuje ministra za jeho útoky na iných a tvrdí, že on nerozumie rozdielu medzi kritikou konkrétnych krokov a podnecovaním nenávisti.",
+"at": "2026-12-29"
+},
+"20261104110635-stevulova-zuzana": {
+"s": "Rečníčka kritizuje ministra spravodlivosti Boris Suska a jeho prácu, najmä jeho návrhy zákonov, ktoré môžu poškodiť právny systém na Slovensku. Navrhuje, aby sa pozornosť venovala problémom, ako je násilie na ženách a deťoch, ktoré minister neřeší. Pýta sa, či je v poriadku, aby sa exkluzívne schémy presadzovali v prospech konkrétnych sudcov Najvyššieho súdu, a či to nie je v rozpore s ústavou.",
+"at": "2026-12-29"
+},
+"20261104110420-kolikova-maria": {
+"s": "Rečníčka tvrdí, že zákon dláždi cestu korupcii a kritizuje súčasnú vládnú koalíciu za stav zdravotníctva počas pandémie. Navrhuje, aby sa zodpovednosť za tragické úmrtia vo väzniciach a problémy vo zdravotníctve nesla súčasná vládna koalícia, a pýta sa, prečo sa z ľudí robia terče a šíria bludy.",
+"at": "2026-12-29"
+},
+"20261104110240-sabo-michal": {
+"s": "Rečník kritizuje premiéra Fica a jeho tlačovú konferenciu, kde sa opäť sťažoval na svojich koaličných partnerov a opozíciu. Navrhuje, aby sa vláda zaoberala skutočnými problémami obyvateľov, ako je napríklad odpadové hospodárstvo a vodovodné zásobovanie, namiesto toho, aby sa sústredila na výčitky a kritiku.",
+"at": "2026-12-29"
+},
+"20261104110035-dostal-ondrej": {
+"s": "Rečník tvrdí, že vládny návrh novely zákona o sudcoch a prísediacich nie je najhorším návrhom zákona v oblasti spravodlivosti. Navrhuje, aby sa pozornosť sústredila na väčšie problémy, ako je deformovanie trestného zákona a procesu. Kritizuje prístup vlády k spravodlivosti, pýta sa, či jej ide o zabezpečenie spravodlivosti alebo o pomoc konkrétnym ľuďom.",
+"at": "2026-12-29"
+},
+"20261104105830-bajo-holeckova-martina": {
+"s": "Rečníčka kritizuje ministra za jeho status, v ktorom sa usmieva nad situáciou, keď je niekto vystavený nenávisti. Pýta sa, či by sa minister usmieval, keby bola jeho blízka osoba vystavená podobnému zaútočenie. Navrhuje, aby minister zodpovedal za svoje konanie a vysvetlil, čo má s obžalobou a väzbou.",
+"at": "2026-12-29"
+},
+"20261104105630-spisiak-jaroslav": {
+"s": "Rečník kritizuje ministra spravodlivosti za výroky proti pani Kolíkovej a tvrdí, že sa jedná o dezinformačnú schému. Navrhuje, aby minister vysvetlil, že nemá právomoci na konanie, ktoré mu bola vytknutá. Rečník tiež pýta sa, prečo by mala byť pani Kolíková zodpovedná za víchrice a ťahy proti sudcom, ktoré sa udiali za vlády Smeru.",
+"at": "2026-12-29"
+},
+"20261104105339-stachura-peter": {
+"s": "Rečník tvrdí, že bola katastrofálna situácia počas druhej vlny pandémie, keď bolo vyše 4000 pacientov s covidom v nemocnici. Navrhuje, aby sa zodpovednosť za úmrtia počas pandémie rozdelila medzi viacerých, a pýta sa, kto z nich je zodpovedný za smrť konkrétnych ľudí, ako bol pán Krivočenko.",
+"at": "2026-12-29"
+},
+"20261104103236-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý podľa nej vytvára priestor pre korupciu a odstraňuje bariéry, ktoré by ju mali zamedziť. Navrhuje, aby sa zákony vytvárali tak, aby zamedzili korupcii a aby sa vyšetrovali podozrenia z nej. Pýta sa, prečo sa odstraňujú bariéry pre korupciu a prečo sa šíria nepravdy a nenávisť v spoločnosti.",
+"at": "2026-12-29"
+},
+"20261104102919-kolikova-maria": {
+"s": "Rečníčka tvrdí, že sudkyne a sudcovia, ktorí prejdú z Najvyššieho súdu na Najvyšší správny súd, budú mať na sebe stigmu. Kritizuje ministerstvo spravodlivosti, že bola ochotná umožniť túto cestu, a navrhuje, aby sa výberové konanie uskutočnilo. Pýta sa, ako bude s týmto výberovým konaním, pretože to nie je úplne jasné.",
+"at": "2026-12-29"
+},
+"20261104102213-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý podľa nej prináša adresnú pomoc konkrétnym sudcom a sudkyniam. Navrhuje, aby minister spravodlivosti Boris Susko povedal, ktorí konkrétni sudcovia chcú túto schému využiť, a tvrdí, že táto schéma je exkluzívna a bude sa vzťahovať len na niektorých sudcov Najvyššieho súdu. Pýta sa, prečo by mal byť schválený zákon, ktorý vytvára výnimočné postavenie pre niektorých sudcov.",
+"at": "2026-12-29"
+},
+"20261104101758-hlina-alojz": {
+"s": "Rečník tvrdí, že súdny systém nehľadá spravodlivosť, ale procesný nedostatok. Navrhuje, aby sa zmenil systém, ktorý umožňuje, aby procesné nedostatky prevážili nad spravodlivosťou, a kritizuje súčasný stav, v ktorom umierajú ľudia a nedožijú sa spravodlivosti. Pýta sa, čo sa stalo so súdnictvom a kam sa dostala spravodlivosť.",
+"at": "2026-12-29"
+},
+"20261104101351-dusenka-igor": {
+"s": "Rečník kritizuje ministerstvo a ministra Suska za ich spôsob obsadzovania súdov. Navrhuje, aby sa zasadil o dovolenie sudcov na Ústavný súd, kde chýbajú sudcovia, namiesto toho, aby sa vmiešal do obsadzovania iných súdov. Pýta sa, prečo sa ministerstvo takýmto spôsobom montuje do obsadzovania súdov, kde nie je žiadané.",
 "at": "2026-12-29"
 }
 }
