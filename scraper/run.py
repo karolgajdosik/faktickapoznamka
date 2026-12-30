@@ -58,7 +58,7 @@ def main():
     for sess in todo:
         ids = nrsr.session_vote_ids(sess, TERM)
         entry = check["sessions"].setdefault(str(sess), {"nrsr": 0, "skipped": []})
-        entry["nrsr"] = len(ids)
+        if ids: entry["nrsr"] = len(ids)   # an empty answer is a hiccup of nrsr.sk, keep the last known count
         new = [i for i in ids if i not in known]
         print(f"session {sess}: {len(ids)} votes, {len(new)} new", flush=True)
         for vid in new:
@@ -76,7 +76,7 @@ def main():
         if saved >= a.max: break
         if sess not in latest: done.add(sess)
         meta["sessionsDone"] = sorted(done)
-    # The list of a session on nrsr.sk can miss votes (66th session, 8. 12. 2026: 78 votes on 11 approved laws). Vote pages
+    # The list of a session on nrsr.sk can miss votes (61st session, December 2026: 78 votes). Vote pages
     # are numbered in one row, so the empty places between recent votes are opened directly.
     today = datetime.date.today()
     tried = check.get("gaps", {})
@@ -90,6 +90,20 @@ def main():
         store(v, mps, newest=False); known.add(vid); tried.pop(vid, None); saved += 1
         print(f"{vid} (not in the list): {v['title'][:70]}", flush=True)
     check["gaps"] = {i: d for i, d in tried.items() if d > (today - datetime.timedelta(days=60)).isoformat()}
+    # nrsr.sk published 54 votes of 8. 12. 2026 named only "Hlasovanie", without the bill. Look once a week if the name was added.
+    asked = check.get("nameless", {})
+    names = nameless_ids(VOTES, asked, today)
+    for vid in names[:60]:
+        r = nrsr.get({"sid": "schodze/hlasovanie/hlasklub", "ID": vid})
+        if not r.ok:
+            if nrsr.is_challenge(r.url, r.text): break
+            continue
+        asked[vid] = today.isoformat()
+        v = parse.parse_vote(r.text, vid)
+        if v and v["datetime"] and v["title"].strip() != "Hlasovanie":
+            store(v, mps, newest=False); asked.pop(vid); print(f"{vid} (name added): {v['title'][:70]}", flush=True)
+    if names: print(f"nameless votes: {len(names)} checked")
+    check["nameless"] = {i: d for i, d in asked.items() if d > (today - datetime.timedelta(days=60)).isoformat()}
     save(mps, meta)
     if json.dumps(check, sort_keys=True) != check_before:   # write only on change
         check_f.write_text(json.dumps(check, ensure_ascii=False, indent=1, sort_keys=True))
@@ -136,6 +150,15 @@ def gap_ids(folder, skipped, tried, today, days=45) -> list[str]:
     for lo, hi in zip(reversed(ids[:-1]), reversed(ids[1:])):
         if json.loads((folder / f"{hi}.json").read_text())["datetime"][:10] < since: break
         out += [str(i) for i in range(lo + 1, hi) if str(i) not in skipped and tried.get(str(i), "") <= again]
+    return out
+
+def nameless_ids(folder, asked, today, days=90) -> list[str]:
+    """Votes of the last months that nrsr.sk published without a name; each is asked again after a week."""
+    since, again = ((today - datetime.timedelta(days=d)).isoformat() for d in (days, 7)); out = []
+    for p in sorted(folder.glob("*.json"), key=lambda p: -int(p.stem)):
+        v = json.loads(p.read_text())
+        if v["datetime"][:10] < since: break
+        if v["title"].strip() == "Hlasovanie" and asked.get(p.stem, "") <= again: out.append(p.stem)
     return out
 
 def live_sessions(regular: list[int], programme=None, today=None) -> list[int]:
