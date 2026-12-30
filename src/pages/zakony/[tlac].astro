@@ -22,8 +22,8 @@ const top = [...bySpeaker.values()].sort((a, b) => b.sec - a.sec).slice(0, 10);
 const maxSec = top[0]?.sec || 1;
 const P = lawProcess.get(l.tlac);
 const AI = (lawSummaries as Record<string, { s: string | null; src?: string }>)[l.tlac];
-const OV = (overene as Record<string, { s: string; zz: string; od: string; viac: boolean; overene?: boolean }>)[l.tlac];
-const zzUrl = OV && `https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/${OV.zz.split("/")[1]}/${OV.zz.split("/")[0]}/`;
+const OV = (overene as Record<string, { s: string; zz?: string; od?: string; viac?: boolean; overene?: boolean; pozn?: string; poznUrl?: string }>)[l.tlac];
+const zzUrl = OV?.zz && `https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/${OV.zz.split("/")[1]}/${OV.zz.split("/")[0]}/`;
 const gestorId = P?.gestor ? committees.find((c) => c.name === P.gestor)?.id : undefined;
 const n = l.votes.length, fv = l.finalVote;
 const desc = `${clip(lawShort(l.title), 150)}, ${l.kind.toLowerCase()}, tlač ${l.tlac}. Stav v NR SR: ${l.status}${fv ? `, za ${fv.counts.Z}, proti ${fv.counts.P}, zdržalo sa ${fv.counts["?"]}` : ""}. ${n} ${plural(n, "hlasovanie", "hlasovania", "hlasovaní")}, priebeh čítaní, rozprava a ako hlasovali poslanci.`;
@@ -37,7 +37,8 @@ const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=zakony/cpt&ZakZborID=13&C
   {(OV || AI?.s) && (
     <div class="panel pad law-ai">
       <p><span class="ai" title={OV?.overene ? "Zhrnutie vytvorila umelá inteligencia podľa znenia v Zbierke zákonov. Rozhoduje oficiálny text." : "Zhrnutie vytvorila umelá inteligencia z dôvodovej správy navrhovateľa. Môže obsahovať nepresnosti; rozhoduje oficiálny text."}>AI zhrnutie</span> {OV?.s ?? AI.s}</p>
-      {OV && <p><span>{OV.viac ? "Prvé ustanovenia sú účinné od" : "Účinnosť od"} {fmtShort(OV.od)}, podľa zákona</span> <a href={zzUrl} rel="noopener">{OV.zz} Z. z.</a></p>}
+      {OV?.zz && OV.od && <p><span>{OV.viac ? "Prvé ustanovenia sú účinné od" : "Účinnosť od"} {fmtShort(OV.od)}, podľa zákona</span> <a href={zzUrl} rel="noopener">{OV.zz} Z. z.</a></p>}
+      {OV?.pozn && <p><strong>{OV.pozn}</strong>{OV.poznUrl && <> <a href={OV.poznUrl}>Podrobnosti</a></>}</p>}
       {OV?.overene
         ? <small>Zhrnutie vychádza zo schváleného znenia v Zbierke zákonov. Vytvorila ho umelá inteligencia, rozhoduje oficiálny text.</small>
         : <small>Jednoduchou rečou z dokumentu „{AI?.src || "Dôvodová správa"}“, ktorý predložil navrhovateľ. Vytvorila umelá inteligencia a môže obsahovať nepresnosti, rozhoduje <a href={nrsr} rel="noopener">oficiálny text na nrsr.sk</a>.{l.status === "schválený" && <> <span>Zhrnutie opisuje pôvodný návrh. Poslanci ho mohli pred schválením zmeniť, napríklad sumy alebo termíny.</span></>}</small>}
