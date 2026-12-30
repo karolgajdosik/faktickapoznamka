@@ -34,7 +34,7 @@ const top = data.map((d) => ({ r: d.r, n: d.list.length })).sort((a, b) => b.n -
   {outsideSk.length > 0 && <p class="muted">Bez uvedeného kraja: {outsideSk.map((m) => m.name).join(", ")}.</p>}
 </Base>
 <style>
-  .tmap { display: grid; grid-template-columns: repeat(7, 1fr); grid-template-rows: repeat(4, minmax(4.2rem, auto)); gap: .4rem; margin: 1.5rem 0 2rem; max-width: 56rem; }
+  .tmap { display: grid; grid-template-columns: repeat(7, 1fr); grid-template-rows: repeat(4, minmax(4.2rem, auto)); gap: .4rem; margin: 1.5rem 0 2rem; max-width: max(56rem, 56vw); }
   .tmap a { display: flex; flex-direction: column; justify-content: space-between; padding: .5rem .6rem; border-radius: .6rem; text-decoration: none; color: var(--text);
     background: color-mix(in oklab, var(--accent, #338ced) calc(var(--a) * 55%), var(--bg-2, transparent)); border: 1px solid var(--line); min-width: 0; }
   .tmap b { font-size: var(--step--1); overflow: hidden; text-overflow: ellipsis; }

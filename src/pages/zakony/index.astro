@@ -11,10 +11,12 @@ const lastLaw = votes.find((v) => isFinal(v) && v.passed);
     <h1>Zákony a návrhy</h1>
     <p class="meta-line">{laws.length.toLocaleString("sk-SK")} parlamentných tlačí s hlasovaním v IX. volebnom období. Pri každej je priebeh čítaní, všetky hlasovania a rozprava.</p>
   </Pas>
+  <div class="lp-links">
   <a class="panel pad lp-link" href="/co-sa-meni/"><b>Čo sa mení od nového roka</b><span>Nové sumy a pravidlá zo zákonov a kto za ne hlasoval</span></a>
   <a class="panel pad lp-link" href="/zakony/v-procese/"><b>Zákony v procese</b><span>Čo sa práve pripravuje: prvé čítanie, výbory, záverečné hlasovanie a podpis</span></a>
   <a class="panel pad lp-link" href="/zakony/v-priprave/"><b>Zákony v príprave</b><span>Ešte pred parlamentom: pripomienkové konanie na Slov-Lexe</span></a>
   <a class="panel pad lp-link" href="/vlada/"><b>Rokovania vlády</b><span>Program a uznesenia vlády, odkiaľ prichádzajú vládne návrhy zákonov</span></a>
+  </div>
 
   <form class="fx" role="search">
     <label class="fx-search">

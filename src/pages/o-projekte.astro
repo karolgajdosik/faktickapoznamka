@@ -96,7 +96,7 @@ const faq = [
 </script>
 
 <style>
-  .ab-hero { padding: 0 0 1rem; max-width: 52rem; }
+  .ab-hero { padding: 0 0 1rem; max-width: max(52rem, 60vw); }
   .lead { font-size: var(--step-1); color: var(--muted); line-height: 1.5; max-width: 40rem; margin: 0; }
   .ab-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; margin: 2rem 0 1rem; }
   @media (max-width: 44rem) { .ab-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -106,7 +106,7 @@ const faq = [
   .ab-stats div { display: flex; flex-direction: column-reverse; }
   .ab-upd { display: flex; align-items: center; gap: .5rem; font-size: var(--step--1); color: var(--muted); margin: 0; }
   .ab-upd .dot { width: .55rem; height: .55rem; border-radius: 50%; background: var(--za); box-shadow: 0 0 0 4px color-mix(in srgb, var(--za) 20%, transparent); }
-  .ab-sec { margin-top: 3rem; max-width: 52rem; }
+  .ab-sec { margin-top: 3rem; max-width: max(52rem, 60vw); }
   .ab-sec h2 { font-size: var(--step-2); margin: 0 0 .5rem; letter-spacing: -.02em; }
   .ab-flow { list-style: none; counter-reset: s; padding: 0; margin: 1.25rem 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
   @media (max-width: 52rem) { .ab-flow { grid-template-columns: 1fr 1fr; } }
