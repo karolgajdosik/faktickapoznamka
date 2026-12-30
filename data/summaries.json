@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-30": 36
+"2026-12-30": 48
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3739,6 +3739,54 @@
 },
 "20261016151415-mesterova-zuzana": {
 "s": "Rečníčka kritizuje závery ministra o spôsobilosti 11 sudcov Najvyššieho súdu. Pýta sa, na akom základe minister došiel k záveru, že tieto osoby nie sú dostatočne spôsobilé na výkon svojich funkcií, a navrhuje, aby minister vysvetlil, ako bol tento záver získaný.",
+"at": "2026-12-30"
+},
+"20261016151211-kolikova-maria": {
+"s": "Rečníčka tvrdí, že existuje zhoda v tom, že previerky sudcov majú zmysel. Navrhuje, aby sa našla spoločná pozícia v tejto otázke, pretože aj opozícia v roku 2014 hlasovala za ústavný zákon o sudcovskej spôsobilosti, ktorý zahŕňal previerky. Kritizuje skutočnosť, že Ústavný súd zhodil túto časť zákona zo stola, a pýta sa, či by sa nemali nájsť spoločné základy pre aplikáciu takejto previerky v súdnictve.",
+"at": "2026-12-30"
+},
+"20261016151004-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh ministra spravodlivosti a pýta sa, prečo by mali byť sudcovia presunutí na Najvyšší správny súd, keď sa podľa ministra nedokázali dostatočne osvojiť občianske a obchodné právo. Navrhuje, aby sa kvalita súdnictva na Najvyššom súde riešila iným spôsobom, než len presunom sudcov bez výberového konania.",
+"at": "2026-12-30"
+},
+"20261016150345-mesterova-zuzana": {
+"s": "Rečníčka kritizuje ministra spravodlivosti za jeho návrh zákona a tvrdí, že dôvody, ktorými sa minister snaží ospravedlniť tento návrh, sú neprimerané. Navrhuje, aby sa preverila kvalifikácia sudcov, ktorí nemajú dostatočnú prax v oblasti občianskeho a obchodného práva, a pýta sa, či týchto sudcov by malo byť vôbec povolené pôsobiť v sudcovskom stave.",
+"at": "2026-12-30"
+},
+"20261016150129-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že minister uviedol, že sudcovia sa museli prekvalifikovať na iné oblasti práva. Navrhuje, aby sudcovia prešli previerkami sudcovskej spôsobilosti, kritizuje osobitný režim pre sudcov Najvyššieho správneho súdu. Pýta sa, prečo by mali byť zrušené previerky sudcovskej spôsobilosti, keďže sudcovia sa venujú aj disciplinárnemu konaniu.",
+"at": "2026-12-30"
+},
+"20261016145539-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh na vypustenie podmienky sudcovskej spôsobilosti a pýta sa, či niekto z kolegov Najvyššieho súdu vôbec prešiel takouto previerkou. Navrhuje, aby sa zistilo, ktorí kolegovia sa budú uchádzať o miesto na Najvyššom správnom súde a či majú záujem prejsť takouto previerkou.",
+"at": "2026-12-30"
+},
+"20261016143834-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý umožňuje prechod sudcov z Najvyššieho súdu na Najvyšší správny súd bez absolvovania previerok sudcovskej spôsobilosti. Rečníčka tvrdí, že na takýto osobitný režim nie je žiaden dôvod a že je v rozpore s ústavou, ktorá zaručuje rovnaký prístup k verejným funkciám. Rečníčka pýta sa, čo je verejný záujem, ktorý vedie ministra spravodlivosti k vytvoreniu takéhoto zvýhodnenia pre sudcov Najvyššieho súdu.",
+"at": "2026-12-30"
+},
+"20261016143628-mesterova-zuzana": {
+"s": "Rečníčka tvrdí, že návrhy zákonov by sa nemali vykladať izolovane, ale v kontexte ich predkladania a úmyslov ich predkladateľov. Kritizuje predkladateľov, že ich návrhy sú často protiústavné a že sa nepostavia k tomu, čo im Ústavný súd vytkne, a navrhuje, aby sa zabezpečila transparentnosť pri obsadzovaní najvyšších súdov. Pýta sa, prečo by sa mali robíť zmeny, keď súčasné riešenie funguje.",
+"at": "2026-12-30"
+},
+"20261016143246-kolikova-maria": {
+"s": "Rečníčka tvrdí, že diskusia môže priniesť nové pohľady a možnosť stretu názorov. Navrhuje, aby sa pozreli na údaje z návrhu zákona a kritizuje tvrdenie, že sudcovia, ktorí neprešli na Najvyšší správny súd, sú menejcenní. Pýta sa, prečo títo sudcovia nepodali žiadosť o prechod na Najvyšší správny súd počas päťročného obdobia.",
+"at": "2026-12-30"
+},
+"20261016143041-vanco-branislav": {
+"s": "Rečník kritizuje ministra za nedôveryhodnú odpoveď a tvrdí, že minister neposkytol dostatok informácií. Navrhuje, aby sa uskutočnila previerka sudcov pred ich prestupom na iný súd, aby sa zabezpečila čistota justície.",
+"at": "2026-12-30"
+},
+"20261016142835-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona a pýta sa, či sa týmto spôsobom dá doplniť skladba sudcov na Najvyššom súde. Navrhuje, aby sa pozrelo na doterajšiu prax Najvyššieho správneho súdu, kde sa nenájdza veľa zrušených rozhodnutí Ústavným súdom. Tvrdí, že názor ministra nemá oporu v realite.",
+"at": "2026-12-30"
+},
+"20261016141837-susko-boris": {
+"s": "Rečník tvrdí, že návrh zákona nevznikol na ministerstve, ale po konzultáciách s Najvyšším súdom. Navrhuje, aby sa posilnil Najvyšší správny súd odborníkmi v správnom práve, ktorí pôsobili na Najvyššom súde a majú dlhoročnú rozhodovaciu prax. Kritizuje súčasný model obsadzovania Najvyššieho správneho súdu ľuďmi zvonka a pýta sa, prečo by sudcovia, ktorí prešli kariérnym postupom, mali znovu prechádzať preskúmaním sudcovskej spôsobilosti pri prechode z Najvyššieho súdu na Najvyšší správny súd.",
+"at": "2026-12-30"
+},
+"20261016141617-kolikova-maria": {
+"s": "Rečníčka tvrdí, že je potrebné diskutovať o kritériách pre justíciu a poukazuje na zhodu v rámci opozície a koalície, že sudcovská spôsobilosť je dobrá. Navrhuje, aby sa pozornosť sústredila na to, prečo niektorí sudcovia nemohli túto spôsobilosť prejsť, a pýta sa, či je problém v zákonе alebo v ľuďoch, ktorých sa to týka.",
 "at": "2026-12-30"
 }
 }
