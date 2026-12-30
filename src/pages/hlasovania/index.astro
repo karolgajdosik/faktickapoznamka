@@ -1,5 +1,7 @@
 ---
 import { safeJson } from "../../lib/safejson";
+import Pas from "../../components/Pas.astro";
+import { byVote } from "../../lib/pas";
 import Base from "../../layouts/Base.astro";
 import VoteList from "../../components/VoteList.astro";
 import { votes, sessions } from "../../lib/data";
@@ -7,8 +9,10 @@ const recent = votes.slice(0, 40);
 const years = [...new Set(votes.map((v) => v.datetime.slice(0, 4)))].sort().reverse();
 ---
 <Base title="Hlasovania v NR SR: ako hlasovali poslanci" description="Všetky hlasovania Národnej rady SR s filtrom podľa typu, výsledku, obdobia, schôdze a toho, ako hlasoval klub.">
-  <h1>Hlasovania</h1>
-  <p class="meta-line">Všetkých {votes.length.toLocaleString("sk-SK")} hlasovaní IX. volebného obdobia. Filtrujte podľa typu, výsledku, obdobia alebo toho, ako hlasoval klub.</p>
+  <Pas scene={byVote(votes[0])}>
+    <h1>Hlasovania</h1>
+    <p class="meta-line">Všetkých {votes.length.toLocaleString("sk-SK")} hlasovaní IX. volebného obdobia. Filtrujte podľa typu, výsledku, obdobia alebo toho, ako hlasoval klub.</p>
+  </Pas>
 
   <form class="fx" id="fx" role="search">
     <label class="fx-search">

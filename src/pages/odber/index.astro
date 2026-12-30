@@ -1,11 +1,14 @@
 ---
+import Pas from "../../components/Pas.astro";
 import Base from "../../layouts/Base.astro";
 import Odber from "../../components/Odber.astro";
 ---
 <Base title="Týždeň v parlamente e-mailom" description="Každý pondelok e-mailom: čo parlament schválil, najtesnejšie hlasovania, kto chýbal a novinky o poslancoch, ktorých sledujete.">
-  <h1>Týždeň v parlamente e-mailom</h1>
+  <Pas>
+    <h1>Týždeň v parlamente e-mailom</h1>
+    <p class="meta-line">Bezplatný prehľad každý pondelok ráno, keď parlament v predchádzajúcom týždni rokoval.</p>
+  </Pas>
   <div class="panel pad od-state" id="od-state" hidden></div>
-  <p class="meta-line">Bezplatný prehľad každý pondelok ráno, keď parlament v predchádzajúcom týždni rokoval.</p>
   <ul class="od-what">
     <li>čo parlament schválil a ktoré zákony prešli záverečným hlasovaním,</li>
     <li>hlasovania, o ktorých rozhodlo pár hlasov,</li>

@@ -1,4 +1,6 @@
 ---
+import Pas from "../../components/Pas.astro";
+import { byVote } from "../../lib/pas";
 import Base from "../../layouts/Base.astro";
 import Odber from "../../components/Odber.astro";
 import { weeks, weekLabel } from "../../lib/weeks";
@@ -7,8 +9,10 @@ const years = [...new Set(weeks.map((w) => w.year))];
 const latest = weeks[0];
 ---
 <Base title="Týždeň v parlamente" description="Zhrnutie každého rokovacieho týždňa NR SR: čo prešlo, záverečné hlasovania o zákonoch, najtesnejšie výsledky, kto chýbal a kto hlasoval proti klubu." ogImage={latest ? `/og/tyzden/${latest.key}.png` : undefined}>
-  <h1>Týždeň v parlamente</h1>
-  <p class="meta-line">Zhrnutie každého týždňa, v ktorom Národná rada hlasovala. Vzniká automaticky z oficiálnych záznamov.</p>
+  <Pas scene={byVote(latest?.finals[0] ?? latest?.votes[0], "Posledný týždeň v parlamente")}>
+    <h1>Týždeň v parlamente</h1>
+    <p class="meta-line">Zhrnutie každého týždňa, v ktorom Národná rada hlasovala. Vzniká automaticky z oficiálnych záznamov.</p>
+  </Pas>
   {latest && (
     <a class="panel pad wk-latest" href={`/tyzden/${latest.key}/`}>
       <small>Posledný týždeň</small>

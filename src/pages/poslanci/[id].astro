@@ -1,4 +1,7 @@
 ---
+import Pas from "../../components/Pas.astro";
+import Ava from "../../components/Ava.astro";
+import { mine } from "../../lib/pas";
 import Base from "../../layouts/Base.astro";
 import MpCard from "../../components/MpCard.astro";
 import VoteList from "../../components/VoteList.astro";
@@ -16,7 +19,10 @@ const desc = `${m.name}${m.club && m.club !== NEZ ? `, ${m.club}` : ""}${current
 const history = votes.filter((v) => v.votes[m.id]).slice(0, 30);
 ---
 <Base index ogImage={`/og/poslanec/${m.id}.png`} title={`${m.name}: hlasovania a účasť v NR SR`} description={desc} crumbs={[["Poslanci", "/poslanci/"]]} ld={[mpLd(m, current, photo(m.id))]}>
-  <MpCard m={m} />
+  <Pas scene={mine(m)}>
+    <div class="who"><Ava m={m} size="xl" /><div><p class="meta-line pas-k">Poslanec NR SR, IX. volebné obdobie</p><h1>{m.name}</h1><p>{m.club}</p></div></div>
+  </Pas>
+  <MpCard m={m} plain />
   <MpExtra m={m} />
   <MpTrend id={m.id} />
   <MpTemy id={m.id} />
@@ -24,3 +30,7 @@ const history = votes.filter((v) => v.votes[m.id]).slice(0, 30);
   <VoteList items={history} />
   <p><a class="more" href={`https://www.nrsr.sk/web/Default.aspx?sid=poslanci/poslanec&PoslanecID=${m.id}`} rel="noopener">Profil na nrsr.sk</a></p>
 </Base>
+<style>
+  .who { display: flex; align-items: center; gap: 1.3rem; } .who p { margin: 0; } .who h1 { margin: .1rem 0 .3rem; }
+  @media (max-width: 800px) { .who { gap: 1rem; } .who :global(.ava.xl) { --s: 5rem; } .who h1 { font-size: 1.7rem; } }
+</style>

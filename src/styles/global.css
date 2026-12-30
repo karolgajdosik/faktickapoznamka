@@ -802,3 +802,17 @@ html.i18n-wait body { visibility: hidden; }
 .video-okno button:focus-visible { outline: 3px solid #fff; }
 .video-okno [role=status] { position: absolute; left: 16px; right: 16px; top: 72px; margin: 0; text-align: center; color: #fff; font-size: 16px; font-weight: 600; text-shadow: 0 1px 6px #000; }
 @media (prefers-reduced-motion: reduce) { .videa-pas img, .videa-pas .hraj { transition: none; } }
+
+/* MP card under the page header, which already shows the photo and name */
+.card-head.plain { grid-template-columns: 1fr; padding: 1.2rem 1.6rem; }
+@media (max-width: 60rem) { .card-head.plain { padding: 1.1rem; } }
+
+/* The hall is always dark, in both themes, like the page headers */
+.tma { color-scheme: dark; color: var(--text); background: radial-gradient(90% 90% at 50% 40%, #0d2c48 0, #04101b 78%);
+  --bg: #0c111d; --bg-2: #111827; --panel: #151d2e; --panel-2: #1b2539;
+  --line: #243049; --line-2: #2f3d5a;
+  --text: #e7ecf5; --muted: #93a0b7; --faint: #5f6c85;
+  --accent: #8ab4ff; --accent-ink: #0c111d;
+  --za: #3ccf91; --proti: #f2616d; --zdrzal: #f5b947; --nehlasoval: #8a96ab; --nepritomny: #3a4762;
+  --glow: 0 0 0 1px var(--line), 0 10px 30px -12px rgba(0,0,0,.6);
+  --club-0: #338ced; --club-1: #e76624; --club-2: #00a888; --club-3: #d28e05; --club-4: #e24d8b; --club-5: #9887ef; --club-6: #0aac23; }

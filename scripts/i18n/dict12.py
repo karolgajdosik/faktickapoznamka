@@ -96,6 +96,24 @@ for row in [
  ("Rozsvietili ste {n} zo {n} kresiel", "You lit {n} of {n} seats", "Sie haben {n} von {n} Sitzen erleuchtet", "{n} széket világított ki a {n}-ből", "Zapalono {n} ze {n} foteli"), ("Správne odpovede: {n} zo {n}", "Right answers: {n} of {n}", "Richtige Antworten: {n} von {n}", "Jó válaszok: {n} / {n}", "Dobre odpowiedzi: {n} z {n}"),
  ("Vedomostný kvíz, nie test názorov", "A knowledge quiz, not a test of opinions", "Ein Wissensquiz, kein Meinungstest", "Tudáskvíz, nem véleményteszt", "Quiz wiedzy, nie test poglądów"),
  ("Otázky sú o pravidlách parlamentu, zákonoch a číslach z nášho webu. Nikoho nepriraďujú k strane a odpovede nikam neposielame. Každá správna odpoveď rozsvieti {n} kresiel, za všetkých šesť svieti celá sála. Pri odhade stačí trafiť sa do {n} %.", "The questions cover the rules of parliament, laws and figures from our site. They match no one with a party and answers are not sent anywhere. Each right answer lights {n} seats; all six light the whole hall. An estimate within {n}% counts.", "Die Fragen betreffen Regeln des Parlaments, Gesetze und Zahlen unserer Website. Sie ordnen niemanden einer Partei zu, Antworten werden nicht gesendet. Jede richtige Antwort erleuchtet {n} Sitze, alle sechs den ganzen Saal. Bei der Schätzung genügen {n} % Genauigkeit.", "A kérdések a parlament szabályairól, törvényekről és oldalunk számairól szólnak. Senkit sem rendelnek párthoz, a válaszokat nem küldjük el. Minden jó válasz {n} széket világít ki, mind a hat az egész termet. A becslésnél {n}% eltérés belefér.", "Pytania dotyczą zasad parlamentu, ustaw i liczb z naszej strony. Nikogo nie przypisują do partii, a odpowiedzi nigdzie nie wysyłamy. Każda dobra odpowiedź zapala {n} foteli, wszystkie sześć całą salę. Przy szacowaniu wystarczy dokładność {n}%."),
+ # page headers
+ ("Posledný schválený zákon", "Last law passed", "Zuletzt verabschiedetes Gesetz", "Utoljára elfogadott törvény", "Ostatnio uchwalona ustawa"),
+ ("Posledné záverečné hlasovanie", "Last final vote", "Letzte Schlussabstimmung", "Legutóbbi zárószavazás", "Ostatnie głosowanie końcowe"),
+ ("poslanci s návrhom v procese", "MPs with a bill in progress", "Abgeordnete mit laufendem Entwurf", "folyamatban lévő javaslattal rendelkező képviselők", "posłowie z projektem w toku"),
+ ("hovorili na poslednej schôdzi", "spoke at the last session", "sprachen in der letzten Sitzung", "felszólaltak a legutóbbi ülésen", "przemawiali na ostatnim posiedzeniu"),
+ ("Hlasovanie na schôdzi", "A vote at the session", "Eine Abstimmung der Sitzung", "Szavazás az ülésen", "Głosowanie na posiedzeniu"),
+ ("Posledný týždeň v parlamente", "The last week in parliament", "Die letzte Woche im Parlament", "Az utolsó hét a parlamentben", "Ostatni tydzień w parlamencie"),
+ ("Záverečné hlasovanie v tomto týždni", "A final vote of this week", "Eine Schlussabstimmung dieser Woche", "A hét egyik zárószavazása", "Głosowanie końcowe w tym tygodniu"),
+ ("Hlasovanie v tomto týždni", "A vote of this week", "Eine Abstimmung dieser Woche", "A hét egyik szavazása", "Głosowanie w tym tygodniu"),
+ ("predsedovia výborov", "committee chairs", "Ausschussvorsitzende", "bizottsági elnökök", "przewodniczący komisji"),
+ ("Svietia členovia výboru", "The committee members are lit", "Die Ausschussmitglieder leuchten", "A bizottság tagjai világítanak", "Świecą członkowie komisji"),
+ ("iné príjmy uviedlo {n} z {n}", "{n} of {n} declared other income", "{n} von {n} gaben weitere Einkünfte an", "{n} / {n} képviselő jelölt meg egyéb jövedelmet", "inne dochody podało {n} z {n}"),
+ ("koneční užívatelia výhod", "beneficial owners", "wirtschaftliche Eigentümer", "tényleges tulajdonosok", "beneficjenci rzeczywiści"),
+ ("podali interpeláciu", "submitted an interpellation", "stellten eine Interpellation", "interpellációt nyújtottak be", "złożyli interpelację"),
+ ("najvyššia účasť {n} %", "highest attendance {n}%", "höchste Anwesenheit {n} %", "legmagasabb részvétel {n}%", "najwyższa frekwencja {n}%"),
+ ("najnižšia účasť {n} %", "lowest attendance {n}%", "niedrigste Anwesenheit {n} %", "legalacsonyabb részvétel {n}%", "najniższa frekwencja {n}%"),
+ ("prišli ako náhradníci", "came in as substitutes", "kamen als Ersatz", "pótképviselőként érkeztek", "weszli jako zastępcy"),
+ ("dnešní poslanci, ktorí hovorili", "current MPs who spoke", "heutige Abgeordnete, die sprachen", "mai képviselők, akik felszólaltak", "obecni posłowie, którzy przemawiali"),
 ]:
     k, *v = row
     if k.endswith(_S): v = [x + _S for x in v]

@@ -1,5 +1,7 @@
 ---
 // Full transcript of one session day: the page Pagefind indexes for full-text search.
+import Pas from "../../../components/Pas.astro";
+import { gold } from "../../../lib/pas";
 import Base from "../../../layouts/Base.astro";
 import Ava from "../../../components/Ava.astro";
 import { speechesBySession, dayKey, fmtDate, fmtDay, fmtTime, fmtClock, fmtDur, mpById, speakerLabel, type Speech, lawHref } from "../../../lib/data";
@@ -16,9 +18,11 @@ const { n, items } = Astro.props as { n: number; items: Speech[] };
 const total = items.reduce((a, x) => a + x.dur, 0);
 ---
 <Base title={`Rozprava v NR SR ${fmtDate(items[0].start)}, ${n}. schôdza`} description={`Prepis rozpravy v Národnej rade SR, ${fmtDate(items[0].start)}, ${n}. schôdza: ${items.length} vystúpení, kto hovoril a k čomu, s odkazom na video.`} crumbs={[["Schôdze", "/schodze/"], [`${n}. schôdza`, `/schodze/${n}/`]]} index>
-  <p class="meta-line"><a href={`/schodze/${n}/`}>{n}. schôdza</a></p>
-  <h1 data-pagefind-meta="title">Rozprava, {fmtDay(items[0].start)}</h1>
-  <p class="meta-line" data-pagefind-ignore>{items.length} vystúpení, {fmtDur(total)}. Prepisy zverejňuje NR SR; neautorizované časti môžu obsahovať chyby.</p>
+  <Pas scene={gold((m) => items.some((x) => x.mpId === m.id), "dnešní poslanci, ktorí hovorili")}>
+    <p class="meta-line pas-k"><a href={`/schodze/${n}/`}>{n}. schôdza</a></p>
+    <h1 data-pagefind-meta="title">Rozprava, {fmtDay(items[0].start)}</h1>
+    <p class="meta-line" data-pagefind-ignore>{items.length} vystúpení, {fmtDur(total)}. Prepisy zverejňuje NR SR; neautorizované časti môžu obsahovať chyby.</p>
+  </Pas>
   <span data-pagefind-filter="typ" hidden>Prepis rozpravy</span>
   <span data-pagefind-meta={`date:${items[0].start.slice(0, 10)}`} hidden></span>
   <div class="transcript">

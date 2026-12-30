@@ -6,8 +6,9 @@ import SpeechList from "./SpeechList.astro";
 import FollowButton from "./FollowButton.astro";
 import EmbedButton from "./EmbedButton.astro";
 import { voteHeadline, voteContext, mpTalk, fmtDur, talk, mpStats, clubColor, initials, age, pct, voteById, fmtShort, shortTitle, mps, currentIds, LABEL, cls, type Mp } from "../lib/data";
-interface Props { m: Mp }
-const { m } = Astro.props;
+/** plain: the page header already shows the photo, name and club */
+interface Props { m: Mp; plain?: boolean }
+const { m, plain = false } = Astro.props;
 const s = mpStats(m.id);
 const a = age(m.born);
 const rebels = s.rebels.slice(-12).reverse().map((id) => voteById.get(id)!).filter(Boolean);
@@ -16,12 +17,12 @@ const t = mpTalk(m.id);
 const votesOf = (hl: string) => `/hlasovania/?mp=${m.id}&hl=${hl}`, talks = `/poslanci/${m.id}/vystupenia/`;
 ---
 <article class="panel" style={`--club:${clubColor(m.club)};overflow:hidden`}>
-  <header class="card-head">
-    <Ava m={m} size="xl" />
+  <header class:list={["card-head", { plain }]}>
+    {!plain && <Ava m={m} size="xl" />}
     <div>
-      <div class="ttl">Poslanec NR SR, IX. volebné obdobie</div>
+      {!plain && <><div class="ttl">Poslanec NR SR, IX. volebné obdobie</div>
       <h1 style="margin:.1rem 0 .35rem">{m.name}</h1>
-      <span class="club"><i aria-hidden="true"></i>{m.club}</span>
+      <span class="club"><i aria-hidden="true"></i>{m.club}</span></>}
       <div class="card-acts"><FollowButton id={m.id} name={m.name} />{currentIds.has(m.id) && <a class="rss" href={`/porovnanie/?a=${m.id}`}>Porovnať</a>}</div>
       {currentIds.has(m.id) && <EmbedButton kind="poslanec" id={m.id} title={m.name} />}
       <dl class="facts">

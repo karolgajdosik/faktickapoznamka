@@ -1,4 +1,6 @@
 ---
+import Pas from "../components/Pas.astro";
+import { gold } from "../lib/pas";
 import Base from "../layouts/Base.astro";
 import Ava from "../components/Ava.astro";
 import { REGIONS, regionMps, outsideSk } from "../lib/extra";
@@ -9,10 +11,13 @@ const data = REGIONS.map((r) => { const list = regionMps(r); const clubs = new M
   const att = list.length ? list.reduce((a, m) => a + (mpStats(m.id).attendance ?? 0), 0) / list.length : null;
   return { r, list, clubs: [...clubs.entries()].sort((a, b) => b[1] - a[1]), att }; });
 const max = Math.max(...data.map((d) => d.list.length), 1);
+const top = data.map((d) => ({ r: d.r, n: d.list.length })).sort((a, b) => b.n - a.n)[0];
 ---
 <Base title="Poslanci NR SR podľa krajov" description="Odkiaľ pochádzajú poslanci NR SR: počet poslancov s bydliskom v každom kraji a ich kluby.">
-  <h1>Poslanci podľa krajov</h1>
-  <p class="meta-line">Podľa bydliska uvedeného na nrsr.sk. Slovensko je jeden volebný obvod, takže poslanci nezastupujú kraje formálne.</p>
+  <Pas scene={gold((m) => m.region === top.r, `${top.r} kraj: ${top.n}`)}>
+    <h1>Poslanci podľa krajov</h1>
+    <p class="meta-line">Podľa bydliska uvedeného na nrsr.sk. Slovensko je jeden volebný obvod, takže poslanci nezastupujú kraje formálne.</p>
+  </Pas>
   <div class="tmap" role="list">
     {data.map((d) => { const [c, r, h] = pos[d.r]; return (
       <a role="listitem" href={`#${d.r}`} style={`grid-column:${c};grid-row:${r}/span ${h};--a:${0.15 + 0.85 * d.list.length / max}`}>

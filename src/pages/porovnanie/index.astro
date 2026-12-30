@@ -1,14 +1,15 @@
 ---
 // Two MPs side by side: how often they vote alike, and every comparable figure as a butterfly bar.
 // Everything runs in the browser from /porovnanie/data.json; the pair lives in the URL (?a=&b=) so it can be shared.
+import Pas from "../../components/Pas.astro";
+import { byClub as pasClub } from "../../lib/pas";
 import Base from "../../layouts/Base.astro";
 ---
 <Base title="Porovnanie poslancov" description="Porovnajte dvoch poslancov NR SR: ako často hlasujú rovnako, účasť, rozprava, návrhy zákonov a majetkové priznania.">
-  <header class="cp-head">
+  <Pas scene={pasClub()}>
     <h1>Porovnanie poslancov</h1>
     <p class="meta-line">Vyberte dvoch poslancov. Odkaz na porovnanie môžete poslať ďalej.</p>
-  </header>
-
+  </Pas>
   <div class="cp-pick" id="cp-pick">
     {["a", "b"].map((k) => (
       <div class="cp-side" data-side={k}>
@@ -205,7 +206,6 @@ import Base from "../../layouts/Base.astro";
 </script>
 
 <style is:global>
-  .cp-head { margin-bottom: 1.25rem; }
   .cp-pick { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
   .cp-side { display: grid; gap: .6rem; min-width: 0; }
   .cp-card { display: flex; align-items: center; gap: .9rem; padding: 1rem; border-radius: var(--r); background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--club); min-height: 6rem; }

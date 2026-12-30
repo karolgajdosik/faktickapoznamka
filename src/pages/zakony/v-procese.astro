@@ -1,8 +1,11 @@
 ---
 // Bills currently moving through parliament, as a board by stage of the legislative process (state from nrsr.sk).
+import Pas from "../../components/Pas.astro";
+import { gold } from "../../lib/pas";
 import Base from "../../layouts/Base.astro";
 import { laws, fmtShort, shortTitle, plural, type Law } from "../../lib/data";
-import { lawProcess } from "../../lib/extra";
+import { zzByTlac } from "../../lib/zbierka";
+import { lawProcess, mpExtra } from "../../lib/extra";
 
 const now = Date.now(), day = 864e5;
 const deadline = (texts: string[]) => {
@@ -25,17 +28,20 @@ for (const l of laws) {
   if (/^(Evidencia|Stanovisko)/.test(p.state)) { if (l.status === "v procese") cols[0].items.push(c); }
   else if (/II\. čítanie|Rokovanie (gestorského )?výboru/.test(p.state)) { if (age < 365) cols[1].items.push(c); else stalled++; }
   else if (/Rokovanie NR SR|III\. čítanie/.test(p.state)) { if (age < 365) cols[2].items.push(c); else stalled++; }
-  else if (p.state === "Redakcia" && !p.zbierka && l.finalVote?.passed && age < 45) cols[3].items.push(c);
+  else if (p.state === "Redakcia" && !p.zbierka && !zzByTlac.get(l.tlac) && l.finalVote?.passed && age < 45) cols[3].items.push(c);
 }
 for (const c of cols) c.items.sort((a, b) => (a.due ?? "9").localeCompare(b.due ?? "9") || b.l.last.localeCompare(a.l.last));
 const total = cols.reduce((s, c) => s + c.items.length, 0);
 const who = (s: string | null) => !s ? "" : /^vláda/.test(s) ? s.replace(/^vláda \((.*)\)$/, "vláda · $1") : /^poslanci/.test(s) ? "poslanci" : s;
 const fmtD = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("sk-SK", { day: "numeric", month: "numeric", year: "numeric", timeZone: "UTC" });
+const inProc = new Set(cols.flatMap((c) => c.items.map((x) => x.l.tlac)));
 ---
 <Base title="Zákony v procese: čo prerokúva NR SR" crumbs={[["Zákony", "/zakony/"]]} description={`Čo sa práve pripravuje v NR SR: ${total} návrhov zákonov podľa fázy legislatívneho procesu, s výbormi a lehotami.`}>
-  <p class="meta-line"><a href="/zakony/">Zákony a návrhy</a></p>
-  <h1>Zákony v procese</h1>
-  <p class="meta-line">{total} {plural(total, "návrh", "návrhy", "návrhov")}, o ktorých parlament už rokoval a ešte nie sú hotové. Stav podľa nrsr.sk, obnovuje sa denne.</p>
+  <Pas scene={gold((m) => !!mpExtra.get(m.id)?.bills.some((b) => b.tlac && inProc.has(b.tlac)), "poslanci s návrhom v procese")}>
+    <p class="meta-line pas-k"><a href="/zakony/">Zákony a návrhy</a></p>
+    <h1>Zákony v procese</h1>
+    <p class="meta-line">{total} {plural(total, "návrh", "návrhy", "návrhov")}, o ktorých parlament už rokoval a ešte nie sú hotové. Stav podľa nrsr.sk, obnovuje sa denne.</p>
+  </Pas>
 
   <nav class="lp-tabs" aria-label="Fázy">
     {cols.map((c) => <a href={`#${c.key}`}>{c.title} <b>{c.items.length}</b></a>)}

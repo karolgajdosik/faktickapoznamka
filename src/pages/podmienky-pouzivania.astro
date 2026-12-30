@@ -1,11 +1,14 @@
 ---
 // Podmienky používania webu a aplikácie (Google Play ich od obchodníka vyžaduje pri každej appke). Text schválil majiteľ 28. 12. 2026.
+import Pas from "../components/Pas.astro";
 import Base from "../layouts/Base.astro";
 ---
 <Base title="Podmienky používania" description="Podmienky používania stránky a aplikácie Faktická poznámka: kto ich prevádzkuje, odkiaľ sú údaje a za čo zodpovedáme.">
-  <article class="pv">
+  <Pas>
     <h1>Podmienky používania</h1>
     <p class="lead">Čo od webu a mobilnej aplikácie môžete čakať, odkiaľ sú údaje a kto za službu zodpovedá.</p>
+  </Pas>
+  <article class="pv">
 
     <section>
       <h2>Kto službu poskytuje</h2>
@@ -67,7 +70,7 @@ import Base from "../layouts/Base.astro";
 </Base>
 
 <style>
-  .pv { max-width: 46rem; margin: 0 auto; }
+  .pv { max-width: 46rem; }
   .pv h1 { margin-bottom: .5rem; }
   .pv .lead { font-size: var(--step-1); color: var(--muted, inherit); margin: 0 0 1.5rem; }
   .pv section { padding: 1.25rem 0; border-top: 1px solid var(--line, #ddd); }

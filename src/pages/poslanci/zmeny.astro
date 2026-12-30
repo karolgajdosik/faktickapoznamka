@@ -1,12 +1,16 @@
 ---
+import Pas from "../../components/Pas.astro";
+import { gold } from "../../lib/pas";
 import Base from "../../layouts/Base.astro";
 import { changes } from "../../lib/extra";
 import { mpById, fmtShort } from "../../lib/data";
 ---
 <Base title="Zmeny v zložení parlamentu: náhradníci a mandáty" crumbs={[["Poslanci", "/poslanci/"]]} description="Náhradníci, zánik a uplatnenie mandátov poslancov NR SR v IX. volebnom období.">
-  <p class="meta-line"><a href="/poslanci/">Sála</a></p>
-  <h1>Zmeny v zložení parlamentu</h1>
-  <p class="meta-line">Kto nastúpil ako náhradník, komu mandát zanikol alebo sa neuplatňuje (napríklad pri vstupe do vlády). Zdroj: nrsr.sk.</p>
+  <Pas scene={gold((m) => changes.some((c) => c.mpId === m.id && /náhradník/i.test(c.status ?? "")), "prišli ako náhradníci")}>
+    <p class="meta-line pas-k"><a href="/poslanci/">Sála</a></p>
+    <h1>Zmeny v zložení parlamentu</h1>
+    <p class="meta-line">Kto nastúpil ako náhradník, komu mandát zanikol alebo sa neuplatňuje (napríklad pri vstupe do vlády). Zdroj: nrsr.sk.</p>
+  </Pas>
   {changes.length === 0 ? <p class="empty">Údaje sa práve načítavajú.</p> : (
   <ol class="chg">
     {changes.map((c) => { const m = c.mpId ? mpById.get(c.mpId) : undefined; const name = c.mp.replace(/\s*\(.*\)$/, "").split(", ").reverse().join(" "); return (

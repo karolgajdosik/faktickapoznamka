@@ -1,5 +1,6 @@
 ---
 import Ukaz from "../../components/Ukaz.astro";
+import Pas from "../../components/Pas.astro";
 import Base from "../../layouts/Base.astro";
 import Hall from "../../components/Hall.astro";
 import ViewToggle from "../../components/ViewToggle.astro";
@@ -19,9 +20,11 @@ const clubKey = (n: string) => `klub-${clubs.findIndex((c) => c.name === n)}`;
 const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=${v.id}`;
 ---
 <Base title={voteTitle(v)} description={voteDescription(v)} crumbs={v.tlac && lawByTlac.has(v.tlac) ? [["Zákony", "/zakony/"], [`Tlač ${v.tlac}`, `/zakony/${v.tlac}/`]] : [["Hlasovania", "/hlasovania/"]]} ogImage={`/og/hlasovanie/${v.id}.png`}>
-  <p class="meta-line">{fmtDate(v.datetime)}, {fmtTime(v.datetime)}{v.session && <>, <a href={`/schodze/${v.session}/`}>{v.session}. schôdza</a></>}{v.number && <>, hlasovanie č. {v.number}</>}</p>
-  <h1 style="font-size:var(--step-2);max-width:60ch">{voteWhat(v)}</h1>
-  <p class="lawline">{v.tlac && lawByTlac.has(v.tlac) ? <a href={`/zakony/${v.tlac}/`}>{v.title}</a> : v.title}</p>
+  <Pas long>
+    <p class="meta-line pas-k">{fmtDate(v.datetime)}, {fmtTime(v.datetime)}{v.session && <>, <a href={`/schodze/${v.session}/`}>{v.session}. schôdza</a></>}{v.number && <>, hlasovanie č. {v.number}</>}</p>
+    <h1>{voteWhat(v)}</h1>
+    <p class="lawline">{v.tlac && lawByTlac.has(v.tlac) ? <a href={`/zakony/${v.tlac}/`}>{v.title}</a> : v.title}</p>
+  </Pas>
   <EmbedButton kind="hlasovanie" id={v.id} title={voteWhat(v)} />
   <div class="hero" style="margin-top:1.5rem">
     <div class="panel pad intro">
@@ -44,7 +47,7 @@ const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlaskl
         </div>
       </div>
     </div>
-    <div class="panel latest">
+    <div class="panel latest tma">
       <div style="display:flex;justify-content:flex-end;margin-bottom:.4rem"><ViewToggle /></div>
       <Hall votes={v.votes} clubsAt={v.clubs} id="vote-hall" intro label="Rozloženie hlasov v sále" />
       <div class="legend">{CODES.map((c) => <span><i class={`dot v-${cls(c)}`}></i>{LABEL[c]}</span>)}<span>Kreslo a okraj = farba klubu</span></div>

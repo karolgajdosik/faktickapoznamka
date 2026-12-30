@@ -1,0 +1,27 @@
+---
+// Dark page header shared by the whole site. With a scene, the 150 seats of the hall show the data of the page
+// (three.js loads only when the header is visible); without it, a plain band for texts and details.
+import "../styles/stage.css";
+import type { Scene } from "../lib/pas";
+interface Props { scene?: Scene; long?: boolean }
+const { scene, long = false } = Astro.props;
+// palette + one character per seat keeps thousands of pages small
+const pal = scene ? [...new Set(scene.c)] : [];
+const code = scene?.c.map((c) => pal.indexOf(c).toString(36)).join("");
+---
+<section class:list={["pas", { hall: scene, long }]} data-pal={scene && pal.join(",")} data-c={code}>
+  {scene && <canvas aria-hidden="true"></canvas>}
+  <div class="pas-in"><div class="pas-box">
+    <slot />
+    {scene && (scene.cap || scene.leg.length > 0) && <div class="pas-leg" data-pagefind-ignore>{scene.cap && <b>{scene.cap}</b>}{scene.leg.map(([c, l]) => <span><i style={`background:${c}`}></i>{l}</span>)}</div>}
+  </div></div>
+</section>
+{scene && <script>
+  const el = document.querySelector<HTMLElement>(".pas.hall");
+  const save = (navigator as { connection?: { saveData?: boolean } }).connection?.saveData;
+  if (el && !save) import("../lib/sala3d").then(({ startSala }) => {
+    const pal = el.dataset.pal!.split(",").map((c) => parseInt(c.slice(1), 16));
+    startSala(el, el.querySelector("canvas")!, true)([...el.dataset.c!].map((x) => pal[parseInt(x, 36)]), 4);
+    el.classList.add("ready");
+  }).catch(() => {});
+</script>}

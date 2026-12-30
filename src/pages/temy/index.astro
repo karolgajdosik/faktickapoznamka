@@ -1,4 +1,6 @@
 ---
+import Pas from "../../components/Pas.astro";
+import { byClub as pasClub } from "../../lib/pas";
 import Base from "../../layouts/Base.astro";
 import { TEMY, votesByTema } from "../../lib/temy";
 import { isFinal, plural } from "../../lib/data";
@@ -6,8 +8,10 @@ const rows = TEMY.map((t) => { const vs = votesByTema.get(t.slug)!; const fin = 
 const max = rows[0]?.n || 1;
 ---
 <Base title="Hlasovania NR SR podľa tém" description="Ako hlasuje Národná rada SR v jednotlivých oblastiach: zdravotníctvo, dane, školstvo, justícia, bezpečnosť a ďalšie.">
-  <h1>Hlasovania podľa tém</h1>
-  <p class="meta-line">Tému určujeme podľa názvu návrhu, nie umelou inteligenciou. Jedno hlasovanie môže patriť do viacerých tém; procedurálne hlasovania nemajú žiadnu.</p>
+  <Pas scene={pasClub()}>
+    <h1>Hlasovania podľa tém</h1>
+    <p class="meta-line">Tému určujeme podľa názvu návrhu, nie umelou inteligenciou. Jedno hlasovanie môže patriť do viacerých tém; procedurálne hlasovania nemajú žiadnu.</p>
+  </Pas>
   <ul class="tm-grid">
     {rows.map(({ t, n, laws }) => (
       <li><a class="panel pad" href={`/temy/${t.slug}/`}>

@@ -2,6 +2,7 @@
 // Bills before they reach parliament: the government's interministerial comment procedure on Slov-Lex.
 import Tile from "../../components/Tile.astro";
 import Ukaz from "../../components/Ukaz.astro";
+import Pas from "../../components/Pas.astro";
 import Base from "../../layouts/Base.astro";
 import { shortTitle, plural } from "../../lib/data";
 import { drafts, draftsAt, isOpen, daysLeft, fmtDate } from "../../lib/gov";
@@ -20,9 +21,11 @@ const sections = [
 ];
 ---
 <Base title="Zákony v príprave a pripomienkovanie" crumbs={[["Zákony", "/zakony/"]]} description={`Čo pripravuje vláda: ${open.length} návrhov v pripomienkovom konaní na Slov-Lexe, termíny na pripomienky a hromadné pripomienky verejnosti.`}>
-  <p class="meta-line"><a href="/zakony/">Zákony a návrhy</a></p>
-  <h1>Zákony v príprave</h1>
-  <p class="meta-line">Zákony, nariadenia a vyhlášky ešte predtým, ako prídu do parlamentu: medzirezortné pripomienkové konanie podľa <a href="https://www.slov-lex.sk/elegislativa/legislativne-procesy" rel="noopener">Slov-Lexu</a>.{draftsAt && ` Aktualizované ${fmtDate(draftsAt)}.`}</p>
+  <Pas>
+    <p class="meta-line pas-k"><a href="/zakony/">Zákony a návrhy</a></p>
+    <h1>Zákony v príprave</h1>
+    <p class="meta-line">Zákony, nariadenia a vyhlášky ešte predtým, ako prídu do parlamentu: medzirezortné pripomienkové konanie podľa <a href="https://www.slov-lex.sk/elegislativa/legislativne-procesy" rel="noopener">Slov-Lexu</a>.{draftsAt && ` Aktualizované ${fmtDate(draftsAt)}.`}</p>
+  </Pas>
 
   {drafts.length === 0 ? <p class="empty">Údaje zo Slov-Lexu sa práve načítavajú.</p> : (<>
   <dl class="tiles" style="margin-top:1.25rem">

@@ -1,4 +1,6 @@
 ---
+import Pas from "../components/Pas.astro";
+import { byClub as pasClub } from "../lib/pas";
 import Base from "../layouts/Base.astro";
 import { speechTotals } from "../lib/stats";
 import { votes, mps, laws, meta } from "../lib/data";
@@ -26,9 +28,11 @@ const faq = [
 ];
 ---
 <Base title="O projekte" description="Čo je faktická poznámka, odkiaľ berie dáta, ako počíta štatistiky a ako nás kontaktovať.">
-  <section class="ab-hero">
+  <Pas scene={pasClub()}>
     <h1>Parlament, ktorému sa dá rozumieť</h1>
     <p class="lead">Faktická poznámka prehľadne ukazuje, ako hlasujú a čo hovoria poslanci Národnej rady SR. Nezávisle, bez reklám, s otvoreným kódom a dátami.</p>
+  </Pas>
+  <section class="ab-hero">
     <dl class="ab-stats">
       <div class="go"><dt>hlasovaní</dt><dd><a href="/hlasovania/">{nf(votes.length)}</a></dd></div>
       <div class="go"><dt>vystúpení v rozprave</dt><dd><a href="/statistiky/#rebricky-spk">{nf(speechTotals.count)}</a></dd></div>
@@ -92,8 +96,7 @@ const faq = [
 </script>
 
 <style>
-  .ab-hero { padding: clamp(1.5rem, 5vw, 3.5rem) 0 1rem; max-width: 52rem; }
-  .ab-hero h1 { font-size: clamp(2rem, 5.5vw, 3.4rem); line-height: 1.05; letter-spacing: -.03em; margin: 0 0 1rem; }
+  .ab-hero { padding: 0 0 1rem; max-width: 52rem; }
   .lead { font-size: var(--step-1); color: var(--muted); line-height: 1.5; max-width: 40rem; margin: 0; }
   .ab-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; margin: 2rem 0 1rem; }
   @media (max-width: 44rem) { .ab-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
