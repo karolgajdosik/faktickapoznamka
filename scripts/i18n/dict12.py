@@ -120,3 +120,16 @@ for row in [
     if k not in _have: E([k], *v)
 for w, en, de, hu, pl in [("deň", "day", "Tag", "nap", "dzień"), ("dni", "days", "Tage", "nap", "dni"), ("dní", "days", "Tage", "nap", "dni")]:
     E([f"Číslo {{n}}/{{n}} Z. z. Od podania ubehlo {{n}} {w}."], f"Number {{n}}/{{n}} Coll. {{n}} {en} after submission.", f"Nummer {{n}}/{{n}}. {{n}} {de} nach der Einbringung.", f"{{n}}/{{n}}. szám. {{n}} {hu} a benyújtás után.", f"Numer {{n}}/{{n}}. {{n}} {pl} od wniesienia.")
+
+# ---- podnet na zlepšenie (/podnet/ a pás na konci stránok)
+E("Nahlásiť podnet", "Send feedback", "Feedback senden", "Visszajelzés küldése", "Wyślij uwagę")
+E("Nahlásiť podnet – faktická poznámka", "Send feedback – faktická poznámka", "Feedback senden – faktická poznámka", "Visszajelzés küldése – faktická poznámka", "Wyślij uwagę – faktická poznámka")
+E("Čo máme zlepšiť?", "What should we improve?", "Was sollen wir verbessern?", "Mit javítsunk?", "Co mamy poprawić?")
+E("Chýba tu niečo alebo niečo nesedí?", "Is something missing or incorrect?", "Fehlt etwas oder stimmt etwas nicht?", "Hiányzik vagy hibás valami?", "Czegoś brakuje lub coś się nie zgadza?")
+E("O čo ide", "What is it about", "Worum geht es", "Miről van szó", "Czego dotyczy")
+E("Nápad na zlepšenie", "Idea for improvement", "Verbesserungsidee", "Fejlesztési ötlet", "Pomysł na ulepszenie")
+E("Niečo nefunguje", "Something does not work", "Etwas funktioniert nicht", "Valami nem működik", "Coś nie działa")
+E("Nesprávny údaj", "Incorrect data", "Falsche Angabe", "Hibás adat", "Błędna informacja")
+E("Niečo iné", "Something else", "Etwas anderes", "Valami más", "Coś innego")
+E("Váš podnet", "Your feedback", "Ihr Feedback", "Visszajelzés", "Twoja uwaga")
+E("Odoslať podnet", "Send", "Absenden", "Küldés", "Wyślij")
