@@ -54,3 +54,17 @@ for n in ["Ján Vzorový", "MUDr. Eva Vzorová", "MUDr. EVA VZOROVÁ", "Mgr. Eva
 for n in ["Mesto Trenčín", "Obec Krásna Ves", "Univerzita Karlova", "SLOVAKIA TRAVEL", "VODOHOSPODÁRSKA VÝSTAVBA, ŠTÁTNY PODNIK", "Trenčín región", "Danone s.r.o.", "MBB a.s.", "NŠC", "Slovenská televízia a rozhlas",
           "Creative Industry Košice, n. o.", "MGP, spol. s r.o.", "Fond na podporu umenia", "Mesto Dolný Kubín"]:
     assert gov.public_party(n) == n, n
+
+# A session that stays open next to newer ones is still re-read.
+import datetime, run
+prog = [{"n": 67, "when": "15. 12. 2026"}, {"n": 64, "when": "16. 11. 2026 - NÁVRH BOL VZATÝ SPÄŤ"}, {"n": 61, "when": "15. 9. 2026 -"},
+        {"n": 60, "when": "1. - 3. 9. 2026"}, {"n": 11, "when": "9. 4. 2024 - ZRUŠENÁ -"}]
+assert run.live_sessions([11, 60, 61, 64, 66, 67], prog, datetime.date(2026, 12, 30)) == [61, 66, 67]
+assert run.live_sessions([60, 61, 64, 66, 67], prog, datetime.date(2026, 9, 10)) == [60, 61, 66, 67]
+
+# Votes missing from the list of a session are looked up by their number; an empty number waits a week.
+import json, pathlib, tempfile
+with tempfile.TemporaryDirectory() as d:
+    for i, day in ((1, "2026-10-01"), (5, "2026-12-01"), (9, "2026-12-08")): (pathlib.Path(d) / f"{i}.json").write_text(json.dumps({"datetime": day + "T10:00:00"}))
+    got = run.gap_ids(pathlib.Path(d), {"6"}, {"7": "2026-12-29", "8": "2026-12-20"}, datetime.date(2026, 12, 30))
+    assert got == ["8", "2", "3", "4"], got

@@ -5,7 +5,7 @@ grid on nrsr.sk and download only the ones we don't have yet.
 Usage: python scraper/run.py            # newest sessions only (hourly)
        python scraper/run.py --all      # every session of the term (backfill)
 """
-import argparse, json, pathlib, sys, datetime, time
+import argparse, json, pathlib, re, sys, datetime, time
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import nrsr, parse
 
@@ -44,7 +44,7 @@ def main():
     known = {p.stem for p in VOTES.glob("*.json")}
     done = set(meta.get("sessionsDone", []))
     regular = [s for s in sessions if s < 1000]
-    latest = regular[-2:]  # an ongoing session + the previous one
+    latest = live_sessions(regular)
     todo = [s for s in sessions if a.all and s not in done or s in latest or s not in done and s > max(done or {0})]
     # what nrsr.sk lists per session, for the data check in watchdog.py (votes without per-MP data are recorded as skipped)
     check_f = DATA / "check.json"
@@ -69,16 +69,27 @@ def main():
             if not v or not v["datetime"]:
                 if r.ok and vid not in entry["skipped"]: entry["skipped"].append(vid)
                 print(f"{vid}: no per-MP data (secret or non-electronic vote?)", flush=True); continue
-            for pid, m in v.pop("_mps").items():
-                display, sn = parse.sort_name(m["rawName"])
-                mps[pid] = {**mps.get(pid, {}), "id": pid, "name": display, "sortName": sn, "club": m["club"]}
-            (VOTES / f"{vid}.json").write_text(json.dumps(v, ensure_ascii=False, indent=1))
+            store(v, mps)
             known.add(vid); saved += 1
             print(f"{vid}: {v['title'][:70]}", flush=True)
             if saved % 50 == 0: save(mps, meta)
         if saved >= a.max: break
         if sess not in latest: done.add(sess)
         meta["sessionsDone"] = sorted(done)
+    # The list of a session on nrsr.sk can miss votes (66th session, 8. 12. 2026: 78 votes on 11 approved laws). Vote pages
+    # are numbered in one row, so the empty places between recent votes are opened directly.
+    today = datetime.date.today()
+    tried = check.get("gaps", {})
+    for vid in gap_ids(VOTES, {i for e in check["sessions"].values() for i in e["skipped"]}, tried, today)[:max(0, min(150, a.max - saved))]:
+        r = nrsr.get({"sid": "schodze/hlasovanie/hlasklub", "ID": vid})
+        if not r.ok:
+            if nrsr.is_challenge(r.url, r.text): break
+            continue
+        v = parse.parse_vote(r.text, vid)
+        if not v or not v["datetime"]: tried[vid] = today.isoformat(); continue
+        store(v, mps, newest=False); known.add(vid); tried.pop(vid, None); saved += 1
+        print(f"{vid} (not in the list): {v['title'][:70]}", flush=True)
+    check["gaps"] = {i: d for i, d in tried.items() if d > (today - datetime.timedelta(days=60)).isoformat()}
     save(mps, meta)
     if json.dumps(check, sort_keys=True) != check_before:   # write only on change
         check_f.write_text(json.dumps(check, ensure_ascii=False, indent=1, sort_keys=True))
@@ -112,6 +123,37 @@ def main():
     if stale:
         save(mps, meta); print(f"profiles refreshed: {len(stale)}")
 
+def store(v: dict, mps: dict, newest: bool = True):
+    for pid, m in v.pop("_mps").items():
+        display, sn = parse.sort_name(m["rawName"])
+        if newest or pid not in mps: mps[pid] = {**mps.get(pid, {}), "id": pid, "name": display, "sortName": sn, "club": m["club"]}
+    (VOTES / f"{v['id']}.json").write_text(json.dumps(v, ensure_ascii=False, indent=1))
+
+def gap_ids(folder, skipped, tried, today, days=45) -> list[str]:
+    """Unused vote numbers between two neighbouring votes of the last weeks; an empty page is tried again after a week."""
+    since, again = ((today - datetime.timedelta(days=d)).isoformat() for d in (days, 7))
+    ids = sorted(int(p.stem) for p in folder.glob("*.json")); out = []
+    for lo, hi in zip(reversed(ids[:-1]), reversed(ids[1:])):
+        if json.loads((folder / f"{hi}.json").read_text())["datetime"][:10] < since: break
+        out += [str(i) for i in range(lo + 1, hi) if str(i) not in skipped and tried.get(str(i), "") <= again]
+    return out
+
+def live_sessions(regular: list[int], programme=None, today=None) -> list[int]:
+    """Sessions still worth re-reading: the last two and every older one that is open or ended in the last 14 days.
+    A long session can run next to newer ones: the 61st (from 15. 9. 2026) was still voting in December, after the 66th opened."""
+    f = DATA / "extra" / "program.json"
+    if programme is None: programme = json.loads(f.read_text()) if f.exists() else []
+    today = today or datetime.date.today()
+    out = set(regular[-2:])
+    for p in programme:
+        w = p.get("when", "")
+        if p.get("n") not in regular or re.search("ZRUŠ|SPÄŤ", w, re.I): continue
+        days = re.findall(r"(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})", w)
+        if not days: continue
+        last = datetime.date(int(days[-1][2]), int(days[-1][1]), int(days[-1][0]))
+        if (today - last).days <= (200 if w.rstrip().endswith("-") else 14): out.add(p["n"])
+    return sorted(out)
+
 def scrape_speeches(sessions: list[int], meta: dict, minutes: float):
     """Debate transcripts per session. Texts appear days after the speech (authorisation),
     so the newest sessions are re-read on every run; older ones once."""
@@ -119,7 +161,7 @@ def scrape_speeches(sessions: list[int], meta: dict, minutes: float):
     deadline = time.time() + minutes * 60
     done = set(meta.get("speechSessionsDone", []))
     regular = [s for s in sessions if s < 1000]
-    latest = regular[-2:]
+    latest = live_sessions(regular)
     todo = latest[::-1] + [s for s in reversed(regular) if s not in done and s not in latest]
     for sess in todo:
         if time.time() > deadline: break
