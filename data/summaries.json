@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-29": 60
+"2026-12-30": 12
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3596,5 +3596,53 @@
 "20261103181820-gluck-richard": {
 "s": "Rečník kritizuje zasahovanie vládnej moci do integrity sudcov a tvrdí, že vláda chce rozložiť právny štát. Navrhuje, aby sa vzala ohľad na rozhodnutie Najvyššieho súdu v kauze Davida Lintnera, ktorý bol nezákonne stíhaný a väznený. Pýta sa, prečo vláda nevyužila podobné rozhodnutia v minulosti, keď sa vyskytol podobný problém.",
 "at": "2026-12-29"
+},
+"20261103181502-mikulec-roman": {
+"s": "Rečník kritizuje ministra spravodlivosti a tvrdí, že je neschopný, lebo sa nevenuje problémom, ale prinášaniu nových zákonov, aby pomohol svojim obžalovaným kolegom. Navrhuje, aby sa minister venoval veciam, ktorým sa mal venovať, a kritizuje jeho vedenie Najvyššieho správneho súdu, kde bola zrušená IT sekcia a sťahovanie súdu v Petržalke bolo vykonané v neporiadku.",
+"at": "2026-12-30"
+},
+"20261103175436-stevulova-zuzana": {
+"s": "Rečníčka kritizuje ministra spravodlivosti Borisa Suska za vytvorenie exkluzívnej schémy pre presun sudcov Najvyššieho súdu na Najvyšší správny súd, ktorá by bola protiústavná a papalášska. Navrhuje, aby minister vysvetlil, prečo sa túto schému rozhodol vytvoriť a ktorí konkrétni sudcovia sa do nej môžu prihlásiť. Pýta sa, prečo minister nechce povedať, o koho ide a prečo sa túto schému rozhodol vytvoriť.",
+"at": "2026-12-30"
+},
+"20261103174343-drucker-tomas": {
+"s": "Rečník ďakuje za odborné pohľady a návrhy a kritizuje niektoré názory. Navrhuje, aby sa diskutovalo o veciach vo výbore a pýta sa, čo sa urobilo v minulosti, aby sa zvrátila situácia. Rečník tvrdí, že jeho vláda urobila významné zmeny v oblasti vzdelávania, ako napríklad organizovanie workshopov a webinárov pre riaditeľov a učiteľov.",
+"at": "2026-12-30"
+},
+"20261103173627-vasecka-richard": {
+"s": "Rečník tvrdí, že riaditeľ školy má najpresnejšie a najvýstižnejšie informácie o školstve. Navrhuje, aby sa jeho poznatky zapracovali do práce výboru a ministerstva. Kritizuje súčasný stav, kedy je náročné zohnať riaditeľa školy, a pýta sa, či sa rodičia a ministerstvo môžu dohodnúť na spolupráci v oblasti výchovy a vzdelávania detí.",
+"at": "2026-12-30"
+},
+"20261103173424-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že vzdelávanie detí z marginalizovaných rómskych komunít by malo byť prioritou. Navrhuje, aby sa tejto téme venoval premiér, a pýta sa, či by sa o tejto téme zaujímali poslanci Smeru. Rečníčka kritizuje prístup Roberta Fica k tejto veci a navrhuje, aby sa diskutovalo o dokumente Tresk 2, ktorý sa zaoberá touto témou.",
+"at": "2026-12-30"
+},
+"20261103163133-horecky-jan": {
+"s": "Rečník tvrdí, že legislatívne zmeny v školskom zákone sú kontraproduktívne a kritizuje častejšie zmeny v školskom zákone. Navrhuje, aby sa zmeny robili s výhľadom na dlhú trať a s ohľadom na tri hlavné priority: kurikulárnu reformu, duševné zdravie a inklúziu marginalizovaných skupín. Pýta sa, či je vhodné riešiť problémy v školskom systéme pomocou častých novelizácií a zdôrazňuje potrebu systémového prístupu a otvorenosti v školskom systéme.",
+"at": "2026-12-30"
+},
+"20261103162906-kosova-ingrid": {
+"s": "Rečníčka kritizuje rétoriku, ktorá obviňuje rómske deti a rodičov zneužívania sociálneho systému. Navrhuje, aby sa skúmala otázka, kto vlastne parazituje na kom, či sú to Rómovia, ktorí parazitujú na krajine, alebo či to je majorita, ktorá parazituje na Rómoch. Pýta sa, či majorita nerobí biznis z chudoby, najmä v školskom systéme, kde sa diagnostikujú deti, aby mohli existovať špeciálne školy.",
+"at": "2026-12-30"
+},
+"20261103162709-plavakova-lucia": {
+"s": "Rečníčka kritizuje situáciu rómskych detí na Slovensku a tvrdí, že namiesto pomoci sa tu vytvára priestor pre rasizmus a znemožňovanie prístupu k vzdelávaniu. Pýta sa, komu tým pomôže, a navrhuje, aby sa venovalo pomoci týmto deťom, aby mohli mať zabezpečené vzdelávanie.",
+"at": "2026-12-30"
+},
+"20261103155355-kosova-ingrid": {
+"s": "Rečníčka tvrdí, že nový školský zákon má mnoho paragrafov, ale často chýbajú ľudia a hrozí likvidácia malých škôl. Navrhuje, aby sa zákon nazval \"potenciálna reforma\", pretože zvonku vyzerá pekne, ale vo vnútri je často prázdno. Kritizuje systém, ktorý umožňuje opakované snahy o preraďovanie žiakov do špeciálnych škôl, najmä detí z marginalizovaných rómskych komunít. Pýta sa, či je možné, aby sa takýto systém zvrátil.",
+"at": "2026-12-30"
+},
+"20261103151928-gazovicova-tina": {
+"s": "Rečníčka kritizuje časté zmeny v školskom zákone, ktoré vytvárajú stres a chaos v školstve. Navrhuje, aby sa zmeny robili citlivo a s rozvahou, aby neboli nadbytočné a aby boli zrozumiteľné pre riaditeľov a učiteľov. Oceňuje niektoré pozitívne zmeny, ako napríklad výkonnostné zmluvy pre stredné školy a možnosť upraviť preferenciu žiaka pri prihláškach. Pýta sa, či niektoré zmeny sú naozaj nutné a či sú prospešné.",
+"at": "2026-12-30"
+},
+"20261103151050-drucker-tomas": {
+"s": "Rečník navrhuje novelu školského zákona, ktorá má optimalizovať sieť základných škôl a zvyšovať odbornú kvalitu škôl a vzdelávania. Navrhuje tiež úpravu pravidiel pre individuálne vzdelávanie, flexibilnosť úprav pri prijímacej skúške a zavádzanie ingerencie regionálneho úradu školskej správy. Rečník kritizuje súčasný stav a navrhuje zavedenie pedagogického asistenta a úpravu podmienok výkonu atestácií.",
+"at": "2026-12-30"
+},
+"20261103150033-nash-natalia": {
+"s": "Rečníčka tvrdí, že situáciu môže vyriešiť uvoľnenie peňazí pánom Hulíkovi, ktoré budú použité len na účely uvedené v zmluve o príspevku uznanému športu. Rečníčka kritizuje ministra Huliaka, že jeho záujem nie je chrániť verejný záujem, ale vyriešiť jeho osobný spor.",
+"at": "2026-12-30"
 }
 }
