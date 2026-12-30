@@ -70,5 +70,11 @@
     "nazov": "Nový Občiansky zákonník",
     "od": "2027-01-02T15:30:00+01:00",
     "dlzka": 31
+  },
+  {
+    "id": "rok-2027-v-parlamente",
+    "nazov": "Čo čaká parlament v roku 2027",
+    "od": "2027-01-01T15:30:00+01:00",
+    "dlzka": 31
   }
 ]
