@@ -1,5 +1,77 @@
 [
   {
+    "id": "dar-politickej-strane",
+    "nazov": "Dar politickej strane",
+    "od": "2027-02-12T15:30:00+01:00",
+    "dlzka": 26
+  },
+  {
+    "id": "priznanie-funkcionara",
+    "nazov": "Čo musí priznať verejný funkcionár",
+    "od": "2027-02-10T15:30:00+01:00",
+    "dlzka": 31
+  },
+  {
+    "id": "sudna-rada",
+    "nazov": "Súdna rada v 18 ľuďoch",
+    "od": "2027-02-08T15:30:00+01:00",
+    "dlzka": 25
+  },
+  {
+    "id": "strop-na-kampan",
+    "nazov": "Strop na kampaň",
+    "od": "2027-02-05T15:30:00+01:00",
+    "dlzka": 34
+  },
+  {
+    "id": "cesta-vyhlasky",
+    "nazov": "Cesta jednej vyhlášky",
+    "od": "2027-02-03T15:30:00+01:00",
+    "dlzka": 26
+  },
+  {
+    "id": "volit-zo-zahranicia",
+    "nazov": "Ako voliť zo zahraničia",
+    "od": "2027-02-01T15:30:00+01:00",
+    "dlzka": 26
+  },
+  {
+    "id": "ochranca-prav",
+    "nazov": "Kto je verejný ochranca práv",
+    "od": "2027-01-29T15:30:00+01:00",
+    "dlzka": 31
+  },
+  {
+    "id": "spytaj-sa-uradu",
+    "nazov": "Spýtaj sa úradu",
+    "od": "2027-01-27T15:30:00+01:00",
+    "dlzka": 31
+  },
+  {
+    "id": "prilepok-k-zakonu",
+    "nazov": "Prílepok k zákonu",
+    "od": "2027-01-25T15:30:00+01:00",
+    "dlzka": 27
+  },
+  {
+    "id": "kto-zastupi-prezidenta",
+    "nazov": "Kto zastúpi prezidenta",
+    "od": "2027-01-22T15:30:00+01:00",
+    "dlzka": 25
+  },
+  {
+    "id": "urna-pride-domov",
+    "nazov": "Urna, ktorá príde domov",
+    "od": "2027-01-20T15:30:00+01:00",
+    "dlzka": 29
+  },
+  {
+    "id": "dva-listky-v-obalke",
+    "nazov": "Dva lístky v jednej obálke",
+    "od": "2027-01-18T15:30:00+01:00",
+    "dlzka": 27
+  },
+  {
     "id": "hlasovaci-preukaz",
     "nazov": "Hlasovací preukaz",
     "od": "2027-01-13T15:30:00+01:00",
