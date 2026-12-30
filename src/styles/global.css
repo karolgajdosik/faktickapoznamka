@@ -9,6 +9,8 @@
   --glow: 0 0 0 1px var(--line), 0 10px 30px -12px rgba(0,0,0,.6);
   --font: "Public Sans Variable", system-ui, sans-serif;
   --r: 14px; --r-sm: 8px;
+  /* width of the page: 78rem on laptops, then grows with the window */
+  --w: max(78rem, min(92vw, 136rem));
   --step--2: .75rem; --step--1: .875rem; --step-0: 1rem; --step-1: 1.2rem; --step-2: 1.55rem; --step-3: 2.2rem; --step-4: 3.2rem;
 }
 :root[data-theme="light"] {
@@ -45,7 +47,7 @@ h3 { font-size: var(--step-1); font-weight: 700; }
 p { max-width: 68ch; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: -999px; } .skip:focus { left: 1rem; top: 1rem; background: var(--panel); padding: .5rem 1rem; z-index: 50; }
-.wrap { max-width: 78rem; margin: 0 auto; padding: 0 1.25rem; }
+.wrap { max-width: var(--w); margin: 0 auto; padding: 0 1.25rem; }
 main.wrap { padding-top: 2rem; padding-bottom: 4rem; }
 .muted { color: var(--muted); }
 
@@ -356,7 +358,7 @@ details.day[open] > summary::before { transform: rotate(90deg); }
 @media (max-width: 40rem) { .talkbars a { grid-template-columns: 8rem 1fr 4rem; } .speeches > li { grid-template-columns: 1fr; gap: .4rem; } .sp-time { flex-direction: row; gap: .6rem; } }
 
 /* hall sizing: never taller than the viewport, centred on wide screens */
-.wide-wrap { max-width: 112rem !important; }
+.wide-wrap { max-width: max(112rem, var(--w)) !important; }
 .stage { display: flex; flex-direction: column; }
 .stage .hall { width: 100%; max-width: calc((100vh - 15rem) * 1000 / 560); min-width: 0; margin: 0 auto; }
 .stage .legend { justify-content: center; }
@@ -707,7 +709,7 @@ kbd { font: 600 .7rem var(--font); color: var(--muted); border: 1px solid var(--
 
 /* ---------- display settings: size, contrast, motion, theme, language ---------- */
 .a11y-btn span { font-weight: 800; font-size: .85rem; letter-spacing: -.02em; color: var(--text); }
-.a11y { width: min(24rem, calc(100vw - 1.5rem)); margin: 4.2rem max(.75rem, calc((100vw - 78rem) / 2 + 1.25rem)) auto auto; padding: 0; border: 1px solid var(--line-2); border-radius: 1.1rem;
+.a11y { width: min(24rem, calc(100vw - 1.5rem)); margin: 4.2rem max(.75rem, calc((100vw - var(--w)) / 2 + 1.25rem)) auto auto; padding: 0; border: 1px solid var(--line-2); border-radius: 1.1rem;
   background: var(--panel); color: var(--text); box-shadow: 0 30px 80px -24px rgba(0,0,0,.55); max-height: calc(100vh - 5rem); overflow-y: auto; }
 .a11y[open] { animation: kIn .16s ease-out; }
 .a11y::backdrop { background: rgba(10, 14, 24, .3); }
@@ -816,3 +818,20 @@ html.i18n-wait body { visibility: hidden; }
   --za: #3ccf91; --proti: #f2616d; --zdrzal: #f5b947; --nehlasoval: #8a96ab; --nepritomny: #3a4762;
   --glow: 0 0 0 1px var(--line), 0 10px 30px -12px rgba(0,0,0,.6);
   --club-0: #338ced; --club-1: #e76624; --club-2: #00a888; --club-3: #d28e05; --club-4: #e24d8b; --club-5: #9887ef; --club-6: #0aac23; }
+
+/* ---------- wide windows: slightly larger type, long lists in columns, wider bars; reading text keeps its line length ---------- */
+@media (min-width: 1700px) { html { font-size: 106.25%; } }
+@media (min-width: 2200px) { html { font-size: 112.5%; } }
+@media (min-width: 1600px) {
+  main :is(.votes, .laws, .speeches, .pj-list, .dr-list, #vl):is(ul, ol) { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 42rem), 1fr)); column-gap: 3rem; align-items: start; }
+  main :is(.laws, .speeches, .pj-list, .dr-list):is(ul, ol) { column-gap: 1rem; }
+  main :is(.chg, .vy, .rows, .wk-laws, .ip-list, .gv-items, .rebels, .firms):is(ul, ol) { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 34rem), 1fr)); column-gap: 3rem; align-items: start; }
+  main .votes > .fx-day { grid-column: 1 / -1; }
+  .timeline li { grid-template-columns: 3.5rem minmax(0, 1fr) minmax(8rem, 26rem) auto; column-gap: 2rem; }
+  .tr:has(> header) { display: grid; grid-template-columns: 17rem minmax(0, 1fr); column-gap: 2rem; align-items: start; } .tr > * { grid-column: 2; } .tr > header { grid-column: 1; grid-row: 1 / span 40; }
+  .tr p { max-width: 95ch; }
+  .lp-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+  main .tm-grid.tm-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .card-body .tiles { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  main .pv.pv { max-width: none; columns: 2; column-gap: 5rem; } main .pv > section { break-inside: avoid; } main .pv > .pv-toc { column-span: all; }
+}

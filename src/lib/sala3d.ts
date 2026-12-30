@@ -54,7 +54,7 @@ export function startSala(stage: HTMLElement, canvas: HTMLCanvasElement, band = 
   const size = () => {
     W = canvas.clientWidth; H = canvas.clientHeight; if (!W || !H) return;
     R.setSize(W, H, false); cam.aspect = W / H; const m = W <= 800; cam.fov = band ? (m ? 26 : 25) : m ? 44 : 36;
-    if (band) cam.setViewOffset(W, H, m ? 0 : -Math.min(W, 1400) * .23, 0, W, H);
+    if (band) cam.setViewOffset(W, H, m ? 0 : -Math.min(W * .23, 320 + (W - 1400) * .16), 0, W, H);
     else if (m) cam.setViewOffset(W, H, 0, H * .24, W, H); else cam.setViewOffset(W, H, -W * .2, 0, W, H);
     cam.updateProjectionMatrix(); wake();
   };
