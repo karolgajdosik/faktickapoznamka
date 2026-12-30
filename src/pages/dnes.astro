@@ -83,7 +83,7 @@ const passed = dayVotes.filter((v) => v.passed).length;
   const box = document.getElementById("dn-next")!;
   if (last !== today && (running || next)) {
     box.hidden = false;
-    if (running) { document.getElementById("dn-next-k")!.textContent = "Prebieha schôdza"; document.getElementById("dn-next-b")!.textContent = `${running.n}. schôdza (od ${fmt(running.start)})`; document.getElementById("dn-next-s")!.textContent = "V dňoch rokovania tu uvidíte aktuálny bod, hlasovania a vystúpenia."; }
+    if (running) { document.getElementById("dn-next-k")!.textContent = "Neukončená schôdza"; document.getElementById("dn-next-b")!.textContent = `${running.n}. schôdza (od ${fmt(running.start)})`; document.getElementById("dn-next-s")!.textContent = "V dňoch rokovania tu uvidíte aktuálny bod, hlasovania a vystúpenia."; }
     else if (next) { const d = Math.round((Date.parse(next.start) - Date.parse(today)) / 864e5); document.getElementById("dn-next-k")!.textContent = "Najbližšia schôdza"; document.getElementById("dn-next-b")!.textContent = `${next.n}. schôdza: ${fmt(next.start)}`; document.getElementById("dn-next-s")!.textContent = d === 1 ? "zajtra" : `o ${d} dní`; }
   }
 </script>
