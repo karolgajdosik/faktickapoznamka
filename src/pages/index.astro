@@ -61,7 +61,7 @@ const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).se
             <Tile label="Priemerná účasť" href="/statistiky/#rebricky-att" accent>{pct(avgAtt)}</Tile>
           </dl>
         </div>
-        <article class="panel latest">
+        <article class="panel latest tma">
           <p class="when">Posledné hlasovanie, {fmtDate(latest.datetime)} o {fmtTime(latest.datetime)}</p>
           <h2><a href={`/hlasovania/${latest.id}/`}>{shortTitle(voteHeadline(latest), 140)}</a>{voteContext(latest) && <small class="ctx" style="display:block;margin-top:.3rem;font-weight:500">{shortTitle(voteContext(latest)!, 150)}</small>}</h2>
           <Hall votes={latest.votes} clubsAt={latest.clubs} id="home-hall" intro />

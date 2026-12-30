@@ -1,8 +1,10 @@
 ---
+import Pas from "../../components/Pas.astro";
+import { gold } from "../../lib/pas";
 import Base from "../../layouts/Base.astro";
 import SessionCard from "../../components/SessionCard.astro";
 import SessionCalendar from "../../components/SessionCalendar.astro";
-import { sessions, votes } from "../../lib/data";
+import { sessions, votes, speechesBySession, isChairing } from "../../lib/data";
 import { program, harmonogram } from "../../lib/extra";
 const known = new Set(sessions.map((s) => s.n));
 const lastKnown = Math.max(0, ...sessions.map((s) => s.n));
@@ -19,10 +21,13 @@ const range = (a: string, b: string) => { const x = dd(a), y = dd(b);
 const isPlenary = (l: string) => !l || /schôdz|NR SR|národn|plén|rokovan/i.test(l) && !/výbor/i.test(l);
 const planned = harmonogram.terms.filter((t) => t.to >= today && isPlenary(t.label)).slice(0, 6);
 const daysTo = (iso: string) => Math.round((Date.parse(iso) - Date.parse(today)) / 864e5);
+const spoke = new Set((speechesBySession.get(Math.max(0, ...speechesBySession.keys())) ?? []).filter((x) => !isChairing(x)).map((x) => x.mpId));
 ---
 <Base title="Schôdze NR SR: termíny a hlasovania" description="Schôdze Národnej rady SR v IX. volebnom období: rokovacie dni, hlasovania a účasť.">
-  <h1>Schôdze</h1>
-  <p class="meta-line">IX. volebné obdobie: {sessions.length} schôdzí, {votes.length} hlasovaní. Stĺpčeky ukazujú jednotlivé hlasovania: výška je účasť, farba výsledok.</p>
+  <Pas scene={gold((m) => spoke.has(m.id), "hovorili na poslednej schôdzi")}>
+    <h1>Schôdze</h1>
+    <p class="meta-line">IX. volebné obdobie: {sessions.length} schôdzí, {votes.length} hlasovaní. Stĺpčeky ukazujú jednotlivé hlasovania: výška je účasť, farba výsledok.</p>
+  </Pas>
   {(upcoming.length > 0 || planned.length > 0) && (
     <section class="panel pad cal" aria-labelledby="cal-h">
       <h2 id="cal-h">Najbližšie termíny</h2>

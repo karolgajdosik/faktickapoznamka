@@ -15,3 +15,27 @@ main.wrap:has(> .fs:first-child) { padding-top: 0; }
   .fs-in { justify-content: flex-end; padding-bottom: 20px; } .fs-box { width: 100%; } .fs h1 { margin-bottom: 12px; } .fs-note { margin: 6px 0 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .fs canvas { transition: none; } }
+
+/* Header band of every other page (components/Pas.astro); same colours as the stage above */
+main.wrap:has(> .pas:first-child) { padding-top: 0; }
+.pas { position: relative; width: 100vw; margin: 0 0 1.75rem calc(50% - 50vw); overflow: hidden; isolation: isolate; color: #eef4fc; color-scheme: dark; background: radial-gradient(70% 150% at 74% 40%, #0d2c48 0, #04101b 72%); }
+.pas canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity .8s; }
+.pas.ready canvas { opacity: 1; }
+.pas.hall::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, #04101b 0, #04101bcc 34%, transparent 56%); }
+.pas-in { position: relative; z-index: 2; max-width: 78rem; margin: 0 auto; padding: 1.9rem 1.25rem 1.8rem; display: flex; align-items: center; }
+.pas.hall .pas-in { min-height: 330px; }
+.pas-box { width: 100%; } .pas.hall .pas-box { max-width: 33rem; }
+.pas h1 { color: #fff; margin: 0 0 .7rem; font-size: clamp(2rem, 3.9vw, 3rem); line-height: 1.06; letter-spacing: -.035em; max-width: 24ch; }
+.pas.long h1 { font-size: clamp(1.4rem, 2.3vw, 1.95rem); line-height: 1.18; letter-spacing: -.025em; max-width: 62ch; }
+.pas .pas-box p { margin: 0 0 .5rem; max-width: 62ch; color: #c3d3e6; font-size: 1rem; }
+.pas .pas-box p.pas-k { margin-bottom: .5rem; color: #a3b8d1; }
+.pas a:not([class]) { color: #8cc4ff; }
+.pas-leg { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-top: .9rem; font-size: var(--step--1); font-weight: 600; color: #d5e2f1; }
+.pas-leg b { flex-basis: 100%; color: #6fb6ff; font-weight: 700; } .pas-leg i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; }
+@media (max-width: 800px) {
+  .pas { margin-bottom: 1.25rem; }
+  .pas-in { padding-block: 1.3rem 1.25rem; } .pas.hall .pas-in { min-height: 0; padding-top: 190px; }
+  .pas.hall canvas { height: 215px; }
+  .pas.hall::after { background: linear-gradient(180deg, transparent 130px, #04101b 212px); }
+}
+@media (prefers-reduced-motion: reduce) { .pas canvas { transition: none; } }

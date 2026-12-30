@@ -11,7 +11,7 @@ import { lawShort } from "../../lib/seo";
 type Item = { zz: string; hlasovanie: string; nazov: string; kratko: string; text: string; z?: number; na?: number; j?: string; nove?: string; male?: string };
 const items = (data.polozky as Item[]).filter((p) => voteById.has(p.hlasovanie));
 const nf = (x: number) => x.toLocaleString("sk-SK", { minimumFractionDigits: x % 1 ? 2 : 0 });
-const LAB: [Code, string, string][] = [["Z", "za", "#3ddc97"], ["P", "proti", "#ff6b78"], ["?", "zdržalo sa", "#7fa6ff"], ["N", "nehlasovalo", "#9aa4b6"], ["0", "neprítomných", "#4d6f92"]];
+const LAB: [Code, string, string][] = [["Z", "za", "#3ddc97"], ["P", "proti", "#ff6b78"], ["?", "zdržalo sa", "#f5b947"], ["N", "nehlasovalo", "#9aa4b6"], ["0", "neprítomných", "#4d6f92"]];
 // seats as in the hall elsewhere on the site: clubs by size from the left, votes together inside a club
 const order = "Z?NP0", ci = new Map(clubs.map((c, i) => [c.name, i]));
 const seats = (v: Vote) => Object.entries(v.votes).map(([id, c]) => ({ c, k: ci.get(v.clubs?.[id] ?? mpById.get(id)?.club ?? "") ?? 99 }))

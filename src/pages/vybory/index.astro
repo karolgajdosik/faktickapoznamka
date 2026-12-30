@@ -1,4 +1,6 @@
 ---
+import Pas from "../../components/Pas.astro";
+import { gold } from "../../lib/pas";
 import Base from "../../layouts/Base.astro";
 import { committees } from "../../lib/extra";
 import { mpById, clubColor, photo, initials, type Mp } from "../../lib/data";
@@ -16,8 +18,10 @@ const tiles = committees.map((c) => {
 const SHOW = 6;
 ---
 <Base title="Výbory NR SR: členovia a predsedovia" description="Výbory Národnej rady SR: predsedovia, členovia a zloženie podľa poslaneckých klubov.">
-  <h1>Výbory</h1>
-  <p class="meta-line">Výbory pripravujú návrhy zákonov pred hlasovaním v pléne. Zloženie podľa nrsr.sk.</p>
+  <Pas scene={gold((m) => tiles.some((t) => t.chair?.m.id === m.id), "predsedovia výborov")}>
+    <h1>Výbory</h1>
+    <p class="meta-line">Výbory pripravujú návrhy zákonov pred hlasovaním v pléne. Zloženie podľa nrsr.sk.</p>
+  </Pas>
   {tiles.length === 0 ? <p class="empty">Údaje o výboroch sa práve načítavajú.</p> : (
   <ul class="cgrid">
     {tiles.map(({ c, chair, rest, subs, clubs, total }) => (

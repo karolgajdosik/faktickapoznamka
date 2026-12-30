@@ -1,4 +1,6 @@
 ---
+import Pas from "../../components/Pas.astro";
+import { byClub as pasClub } from "../../lib/pas";
 import Base from "../../layouts/Base.astro";
 import { tables } from "../../lib/opendata";
 import { meta, votes } from "../../lib/data";
@@ -16,8 +18,10 @@ const datasets = [{ "@type": "Dataset", name: "Hlasovania poslancov Národnej ra
 const nf = (n: number) => n.toLocaleString("sk-SK");
 ---
 <Base title="Otvorené dáta o NR SR (CSV, Excel)" ld={datasets} description="Stiahnite si dáta o NR SR: poslanci, hlasovania, hlasy každého poslanca, zákony, majetkové priznania a vystúpenia v rozprave vo formáte CSV a Excel.">
-  <h1>Otvorené dáta</h1>
-  <p class="lead od-lead">Všetko, čo vidíte na stránke, si môžete stiahnuť a spracovať po svojom. Dáta sa obnovujú spolu so stránkou, naposledy {new Date(meta.updatedAt).toLocaleString("sk-SK", { timeZone: "Europe/Bratislava", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}.</p>
+  <Pas scene={pasClub()}>
+    <h1>Otvorené dáta</h1>
+    <p class="lead od-lead">Všetko, čo vidíte na stránke, si môžete stiahnuť a spracovať po svojom. Dáta sa obnovujú spolu so stránkou, naposledy {new Date(meta.updatedAt).toLocaleString("sk-SK", { timeZone: "Europe/Bratislava", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}.</p>
+  </Pas>
 
   <a class="panel pad od-xlsx" href="/data/faktickapoznamka.xlsx" download>
     <b>Všetko v jednom Excel súbore</b>

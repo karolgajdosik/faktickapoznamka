@@ -1,13 +1,17 @@
 ---
 // Search: instant matches for MPs, prints and committees (local data), then full-text results
 // from the Pagefind index grouped by kind (transcripts, laws, MPs, sessions, committees).
+import Pas from "../components/Pas.astro";
+import { byClub as pasClub } from "../lib/pas";
 import Base from "../layouts/Base.astro";
 const ideas = ["rozpočet", "zdravotníctvo", "konsolidácia", "Trestný zákon", "RTVS", "dane", "školstvo", "energie"];
 ---
 <Base title="Hľadať" description="Vyhľadávanie v prepisoch rozpravy, zákonoch, poslancoch, schôdzach a výboroch NR SR.">
-  <section class="sx-hero">
+  <Pas scene={pasClub()}>
     <h1>Hľadať v parlamente</h1>
     <p class="meta-line">Prepisy rozpravy, zákony, poslanci, schôdze a výbory na jednom mieste.</p>
+  </Pas>
+  <section class="sx-hero">
     <form class="sx-box" id="sx-form" role="search" action="/hladat/" method="get">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <label class="sr-only" for="sx-q">Hľadať</label>
@@ -148,8 +152,7 @@ const ideas = ["rozpočet", "zdravotníctvo", "konsolidácia", "Trestný zákon"
 </script>
 
 <style>
-  .sx-hero { padding: clamp(1rem, 5vw, 3.5rem) 0 .5rem; max-width: 46rem; margin: 0 auto; text-align: center; }
-  .sx-hero .meta-line { margin-left: auto; margin-right: auto; }
+  .sx-hero { padding: .5rem 0; max-width: 46rem; margin: 0 auto; text-align: center; }
   .sx-ideas > div { justify-content: center; }
   @media (max-width: 44rem) { .sx-hero { text-align: left; } .sx-ideas > div { justify-content: flex-start; } }
   .sx-browse { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .6rem; max-width: 60rem; margin: 2.5rem auto 1rem; }
@@ -171,7 +174,6 @@ const ideas = ["rozpočet", "zdravotníctvo", "konsolidácia", "Trestný zákon"
     .sx-side .sx-tabs { flex-direction: row; overflow-x: auto; }
     .sx-side .sx-tabs :global(.fx-chip) { border-color: var(--line-2); background: var(--panel); border-radius: 999px; }
   }
-  .sx-hero h1 { margin-bottom: .3rem; }
   .sx-box { position: relative; text-align: left; display: flex; align-items: center; gap: .7rem; height: 3.6rem; margin-top: 1.25rem; padding: 0 .6rem 0 1.2rem; border-radius: 1.2rem; background: var(--panel); border: 1px solid var(--line-2);
     box-shadow: 0 18px 40px -26px rgba(0, 0, 0, .55); }
   .sx-box:focus-within { border-color: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent), 0 18px 40px -26px rgba(0, 0, 0, .55); }

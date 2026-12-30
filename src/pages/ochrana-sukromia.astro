@@ -1,4 +1,5 @@
 ---
+import Pas from "../components/Pas.astro";
 import Base from "../layouts/Base.astro";
 // Operator identification. Fill in the name (or organisation and IČO) of the person responsible for the site.
 const OPERATOR = { name: "IT Future s. r. o.", address: "Černyševského 10, 851 01 Bratislava – Petržalka, IČO 52 966 593, DIČ 2121234544, zapísaná v Obchodnom registri Mestského súdu Bratislava III, oddiel Sro, vložka č. 144477/B", email: "kontakt@faktickapoznamka.sk" };
@@ -18,9 +19,11 @@ const sections = [
 ];
 ---
 <Base title="Ochrana súkromia a prevádzkovateľ" description="Kto prevádzkuje faktickú poznámku, aké údaje spracúva, na akom právnom základe a aké máte práva.">
-  <article class="pv">
+  <Pas>
     <h1>Ochrana súkromia a prevádzkovateľ</h1>
     <p class="lead">Faktická poznámka zverejňuje verejné údaje o činnosti poslancov Národnej rady SR. Návštevníkov nesleduje: nepoužíva cookies, reklamu ani profilovanie, len anonymné súhrnné počty návštev.</p>
+  </Pas>
+  <article class="pv">
     <nav class="pv-toc" aria-label="Obsah">
       {sections.map(([id, t]) => <a href={`#${id}`}>{t}</a>)}
     </nav>
@@ -114,7 +117,7 @@ const sections = [
 </Base>
 
 <style>
-  .pv { max-width: 46rem; margin: 0 auto; }
+  .pv { max-width: 46rem; }
   .pv h1 { margin-bottom: .5rem; }
   .pv .lead { font-size: var(--step-1); color: var(--muted, inherit); margin: 0 0 1.5rem; }
   .pv-toc { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 2rem; }

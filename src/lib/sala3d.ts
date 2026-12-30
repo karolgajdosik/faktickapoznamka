@@ -1,11 +1,11 @@
 // The plenary hall in 3D with 150 figures; each can be repainted (votes on "Čo sa mení", lights in the quiz).
 import * as T from "three";
 
-export const VOTE_COL: Record<string, number> = { Z: 0x3ddc97, P: 0xff6b78, "?": 0x7fa6ff, N: 0x9aa4b6, "0": 0x3a5f86 };
+export const VOTE_COL: Record<string, number> = { Z: 0x3ddc97, P: 0xff6b78, "?": 0xf5b947, N: 0x9aa4b6, "0": 0x3a5f86 };
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/** Fills the canvas of the stage; returns paint(colours, delay in ms per seat). Throws without WebGL. */
-export function startSala(stage: HTMLElement, canvas: HTMLCanvasElement) {
+/** Fills the canvas of the stage (band = low page header); returns paint(colours, delay in ms per seat). Throws without WebGL. */
+export function startSala(stage: HTMLElement, canvas: HTMLCanvasElement, band = false) {
   const R = new T.WebGLRenderer({ canvas, antialias: true, alpha: true });
   R.setPixelRatio(Math.min(devicePixelRatio, 2));
   const cam = new T.PerspectiveCamera(36, 1, .1, 200), hall = new T.Scene();
@@ -52,9 +52,10 @@ export function startSala(stage: HTMLElement, canvas: HTMLCanvasElement) {
 
   let W = 1, H = 1, born = 0, seen = true, queued = false, moving = true;
   const size = () => {
-    W = stage.clientWidth; H = stage.clientHeight; if (!W || !H) return;
-    R.setSize(W, H, false); cam.aspect = W / H; const m = W <= 800; cam.fov = m ? 44 : 36;
-    if (m) cam.setViewOffset(W, H, 0, H * .24, W, H); else cam.setViewOffset(W, H, -W * .2, 0, W, H);
+    W = canvas.clientWidth; H = canvas.clientHeight; if (!W || !H) return;
+    R.setSize(W, H, false); cam.aspect = W / H; const m = W <= 800; cam.fov = band ? (m ? 26 : 25) : m ? 44 : 36;
+    if (band) cam.setViewOffset(W, H, m ? 0 : -Math.min(W, 1400) * .23, 0, W, H);
+    else if (m) cam.setViewOffset(W, H, 0, H * .24, W, H); else cam.setViewOffset(W, H, -W * .2, 0, W, H);
     cam.updateProjectionMatrix(); wake();
   };
   const wake = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
@@ -69,12 +70,13 @@ export function startSala(stage: HTMLElement, canvas: HTMLCanvasElement) {
       for (const p of parts) { p.setColorAt(i, now[i]); p.instanceColor!.needsUpdate = true; }
     }
     const a = calm ? 0 : Math.sin(t / 1000 * .16) * .2;
-    cam.position.set(Math.sin(a) * 23, m ? 16 : 13, m ? 30 : 23); cam.lookAt(m ? 0 : .4, m ? .6 : .7, -3.8);
+    if (band) { cam.position.set(Math.sin(a) * 23, 13, m ? 25 : 23); cam.lookAt(0, .9, -4.2); }
+    else { cam.position.set(Math.sin(a) * 23, m ? 16 : 13, m ? 30 : 23); cam.lookAt(m ? 0 : .4, m ? .6 : .7, -3.8); }
     R.render(hall, cam); if (!calm || moving) wake();
   }
   new IntersectionObserver((e) => { seen = e[0].isIntersecting; if (seen) wake(); }).observe(stage);
   document.addEventListener("visibilitychange", wake);
-  new ResizeObserver(size).observe(stage); size();
+  new ResizeObserver(size).observe(canvas); size();
   return (colours: number[], perSeat = 7) => {
     born = performance.now();
     for (let i = 0; i < N; i++) { goal[i].set(colours[i] ?? 0x16324c); wait[i] = calm ? 0 : perSeat * i; }

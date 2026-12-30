@@ -1,6 +1,8 @@
 ---
 // MPs as beneficial owners of public-sector partners (RPVS) and those firms' contracts with the state (CRZ),
 // plus functions in companies and organisations they list in their asset declarations.
+import Pas from "../components/Pas.astro";
+import { gold } from "../lib/pas";
 import Base from "../layouts/Base.astro";
 import Ava from "../components/Ava.astro";
 import { mps, mpById, clubColor } from "../lib/data";
@@ -17,8 +19,10 @@ const roles = mps.map((m) => ({ m, r: (mpExtra.get(m.id)?.declaration?.roles ?? 
   .sort((a, b) => b.r.length - a.r.length || a.m.sortName.localeCompare(b.m.sortName, "sk"));
 ---
 <Base title="Prepojenia poslancov na firmy" description="Poslanci NR SR ako koneční užívatelia výhod firiem v RPVS, zmluvy týchto firiem so štátom v CRZ a funkcie vo firmách z majetkových priznaní.">
-  <h1>Prepojenia poslancov na firmy</h1>
-  <p class="meta-line">Firmy a organizácie, pri ktorých <a href="https://rpvs.gov.sk/" rel="noopener">Register partnerov verejného sektora</a> uvádza poslanca ako konečného užívateľa výhod, ich zmluvy s verejným sektorom podľa <a href="https://www.crz.gov.sk/" rel="noopener">CRZ</a> a funkcie vo firmách, ktoré poslanci uvádzajú v majetkových priznaniach.{firmsAt && ` Aktualizované ${fmtDate(firmsAt)}.`}</p>
+  <Pas scene={gold((m) => owners.some((o) => o.m.id === m.id), "koneční užívatelia výhod")}>
+    <h1>Prepojenia poslancov na firmy</h1>
+    <p class="meta-line">Firmy a organizácie, pri ktorých <a href="https://rpvs.gov.sk/" rel="noopener">Register partnerov verejného sektora</a> uvádza poslanca ako konečného užívateľa výhod, ich zmluvy s verejným sektorom podľa <a href="https://www.crz.gov.sk/" rel="noopener">CRZ</a> a funkcie vo firmách, ktoré poslanci uvádzajú v majetkových priznaniach.{firmsAt && ` Aktualizované ${fmtDate(firmsAt)}.`}</p>
+  </Pas>
 
   <section class="pj-sec">
     <h2>Koneční užívatelia výhod <span>{owners.length}</span></h2>

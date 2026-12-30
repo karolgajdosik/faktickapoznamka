@@ -1,11 +1,14 @@
 ---
+import Pas from "../components/Pas.astro";
 import Base from "../layouts/Base.astro";
 import FollowedList from "../components/FollowedList.astro";
 import Odber from "../components/Odber.astro";
 ---
 <Base title="Sledujem" description="Poslanci, ktorých sledujete: ich posledné vystúpenia a hlasovania proti klubu.">
-  <h1>Sledujem</h1>
-  <p class="meta-line">Zoznam je uložený iba v tomto prehliadači.</p>
+  <Pas>
+    <h1>Sledujem</h1>
+    <p class="meta-line">Zoznam je uložený iba v tomto prehliadači.</p>
+  </Pas>
   <div style="margin-top:1.25rem"><FollowedList always /></div>
   <section class="rss-box push-box" id="push-box" hidden>
     <h2>Upozornenia v prehliadači</h2>

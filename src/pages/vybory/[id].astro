@@ -1,4 +1,6 @@
 ---
+import Pas from "../../components/Pas.astro";
+import { lit } from "../../lib/pas";
 import Base from "../../layouts/Base.astro";
 import Ava from "../../components/Ava.astro";
 import { committees } from "../../lib/extra";
@@ -13,9 +15,11 @@ const byClub = new Map<string, number>(); for (const x of members) byClub.set(x.
 const gestor = laws.filter((l) => lawProcess.get(l.tlac)?.gestor === c.name).sort((a, b) => b.last.localeCompare(a.last)).slice(0, 40);
 ---
 <Base title={c.name} crumbs={[["Výbory", "/vybory/"]]} description={`${c.name}: ${members.length} členov, zloženie podľa klubov a návrhy zákonov, pri ktorých je gestorským výborom.`} index>
-  <p class="meta-line"><a href="/vybory/">Výbory</a></p>
-  <h1 style="font-size:var(--step-2)">{c.name}</h1>
-  <p class="clubs">{[...byClub.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => <span class="club" style={`--club:${clubColor(k)}`}><i aria-hidden="true"></i>{k} {n}</span>)}</p>
+  <Pas scene={lit((m) => members.some((x) => x.m.id === m.id), "Svietia členovia výboru")}>
+    <p class="meta-line pas-k"><a href="/vybory/">Výbory</a></p>
+    <h1>{c.name}</h1>
+    <p class="clubs">{[...byClub.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => <span class="club" style={`--club:${clubColor(k)}`}><i aria-hidden="true"></i>{k} {n}</span>)}</p>
+  </Pas>
   <ul class="mem">
     {members.map((x) => (
       <li><a href={`/poslanci/${x.m.id}/`} style={`--club:${clubColor(x.m.club)}`}><Ava m={x.m} /><span>{x.m.name}<small>{x.m.club}</small></span>{x.role !== "člen" && <em>{x.label}</em>}</a></li>
