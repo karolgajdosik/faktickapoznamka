@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T13:37:41+00:00",
+ "at": "2026-12-30T14:16:13+00:00",
  "items": [
   {
    "id": "LP/2026/719",
@@ -2711,7 +2711,7 @@
     "Správne právo"
    ],
    "changed": "2026-12-16",
-   "detailAt": "2026-12-30T13:37:41+00:00"
+   "detailAt": "2026-12-30T14:16:13+00:00"
   },
   {
    "id": "LP/2026/437",
@@ -3511,6 +3511,31 @@
    ],
    "changed": "2026-12-21",
    "detailAt": "2026-12-28T15:04:21+00:00"
+  },
+  {
+   "id": "LP/2026/62",
+   "url": "https://www.slov-lex.sk/elegislativa/legislativne-procesy/LP/2026/62",
+   "mass": [],
+   "comments": null,
+   "kind": "Nariadenie vlády Slovenskej republiky",
+   "title": "Návrh nariadenia vlády Slovenskej republiky, ktorým sa vyhlasuje Tatranský národný park, jeho zóny a ochranné pásmo",
+   "stage": "Spracovanie predkladateľom",
+   "stageCode": "SPRACOVANIE_PREDKLADATEL",
+   "commentTo": "2026-02-23",
+   "uuid": "77e5416f-6c65-4714-92c6-8b301a8240da",
+   "submitter": "Ministerstvo životného prostredia Slovenskej republiky",
+   "submitterShort": "MŽPSR",
+   "commentFrom": "2026-02-13",
+   "short": true,
+   "shortReason": "Predkladaný materiál je súčasťou míľnika „Nadobudnutie účinnosti a začatie uplatňovania vládnych vyhlášok, ktorými sa zriaďujú národné parky, ich zóny a chránené územia“ v rámci Plánu obnovy a odolnosti Slovenskej republiky s termínom plnenia v 1. štvrťrokom 2026. V prípade nenaplnenia predmetného míľnika hrozia štátu značné hospodárske škody.",
+   "finished": false,
+   "resultNrsr": null,
+   "deptNumber": "9486/2026-1.8.1",
+   "areas": [
+    "Životné prostredie"
+   ],
+   "changed": "2026-12-30",
+   "detailAt": "2026-12-30T14:16:11+00:00"
   },
   {
    "id": "LP/2026/17",
