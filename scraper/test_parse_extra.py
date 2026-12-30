@@ -68,6 +68,8 @@ with tempfile.TemporaryDirectory() as d:
     for i, day in ((1, "2026-10-01"), (5, "2026-12-01"), (9, "2026-12-08")): (pathlib.Path(d) / f"{i}.json").write_text(json.dumps({"datetime": day + "T10:00:00"}))
     got = run.gap_ids(pathlib.Path(d), {"6"}, {"7": "2026-12-29", "8": "2026-12-20"}, datetime.date(2026, 12, 30))
     assert got == ["8", "2", "3", "4"], got
+    for i, day, title in ((20, "2026-06-01", "Hlasovanie"), (21, "2026-12-08", "Hlasovanie"), (22, "2026-12-08", "Zákon (tlač 1)"), (23, "2026-12-08", "Hlasovanie")): (pathlib.Path(d) / f"{i}.json").write_text(json.dumps({"datetime": day + "T10:00:00", "title": title}))
+    assert run.nameless_ids(pathlib.Path(d), {"23": "2026-12-29"}, datetime.date(2026, 12, 30)) == ["21"]
 
 # Collection of Laws: dates set by the law itself, and laws matched with bills.
 import zbierka as zb
