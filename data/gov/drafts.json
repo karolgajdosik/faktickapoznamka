@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T06:37:20+00:00",
+ "at": "2026-12-30T07:41:40+00:00",
  "items": [
   {
    "id": "LP/2026/719",
@@ -1355,8 +1355,8 @@
    "comments": null,
    "kind": "Opatrenie",
    "title": "Návrh opatrenia Národnej banky Slovenska z ... 2026 o predkladaní hlásení veriteľom poskytujúcim spotrebiteľské úvery",
-   "stage": "Pred vyhlásením v Zbierke zákonov SR",
-   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
    "commentTo": "2026-11-27",
    "uuid": "c7218835-fda1-4936-a765-cd17c1e1f62f",
    "submitter": "Národná banka Slovenska",

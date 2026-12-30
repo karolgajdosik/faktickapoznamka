@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-30": 24
+"2026-12-30": 36
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3691,6 +3691,54 @@
 },
 "20261103140335-luptak-pavel": {
 "s": "Rečník tvrdí, že cieľom návrhu zákona je upraviť časové podmienky doplatenia prostriedkov zo štátneho rozpočtu prijímateľom verejných prostriedkov po obnovení spôsobilosti. Navrhuje, aby sa pevný dátum 30. novembra nahrádil jednorazovou 45-dňovou lehotou počítanou od straty spôsobilosti prijímateľa verejných prostriedkov alebo jej dočasného pozastavenia.",
+"at": "2026-12-30"
+},
+"20261103115352-stevulova-zuzana": {
+"s": "Rečníčka kritizuje ministra spravodlivosti, že chce urobiť výnimku pre niekoľkých sudcov, ktorí sa chcú presunúť na Najvyšší správny súd bez preverenia ich sudcovskej spôsobilosti. Rečníčka tvrdí, že táto schéma je špeciálnym režimom pre konkrétnych sudcov a pýta sa, prečo by mal byť vytváraný takýto osobitný režim pre nich.",
+"at": "2026-12-30"
+},
+"20261103115132-kolikova-maria": {
+"s": "Rečníčka kritizuje ministra za jeho vystúpenie, v ktorom sa opakoval a nepredložil žiadne dôvody. Navrhuje, aby minister zohľadnil sudcovskú spôsobilosť pri presune medzi rôznymi súdmi, nie len pri vstupe do systému. Tvrdí, že ministerov návrh zákona obsahuje chyby a nesúvisí so skutočnosťou.",
+"at": "2026-12-30"
+},
+"20261103114733-susko-boris": {
+"s": "Rečník tvrdí, že Najvyšší správny súd sa neobsadzoval štandardnými výberovými konaniami. Navrhuje, aby sa neopakovali už prednesené dôvody, a kritizuje výberové konania ako farizejstvo. Pýta sa, prečo by sa mali vykonávať osobitné previerky spôsobilosti sudcov na Najvyššom súde a Najvyššom správnom súde.",
+"at": "2026-12-30"
+},
+"20261103114537-stevulova-zuzana": {
+"s": "Rečníčka kritizuje ministra spravodlivosti, že v dôvodovej správe neuvedol dôvody, prečo je potrebný výnimočný režim pre sudcov Najvyššieho súdu. Navrhuje, aby minister vysvětlil, pre koho je tento režim určený, a pýta sa, či ide o dve konkrétné sudkyne Najvyššieho súdu.",
+"at": "2026-12-30"
+},
+"20261103114341-marcinkova-vladimira": {
+"s": "Rečníčka tvrdí, že vládna koalícia chce umiestniť sudcu na Najvyšší správny súd bez previerky sudcovskej spôsobilosti. Navrhuje, aby sa preverovali majetky verejných funkcionárov, vrátane členov vlády a predsedu, aby sa zistilo, či môžu zdokladovať pôvod svojich majetkov. Pýta sa, kto má motiváciu rušiť preverovanie v justícii a kritizuje snahu o zmenu pravidiel za pochodu.",
+"at": "2026-12-30"
+},
+"20261103112358-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý umožňuje skupine sudcov na Najvyššom súde prejsť na Najvyšší správny súd bez riadneho otvoreného výberového konania a bez previerky sudcovskej spôsobilosti. Navrhuje, aby sa zachovala procedúra previerky sudcovskej spôsobilosti, ktorú sama vládna koalícia predtým navrhla, aby sa zabránilo korupcii v justícii. Pýta sa, prečo pán minister chce obísť túto procedúru, keď sama vládna koalícia predtým zdôrazňovala jej dôležitosť.",
+"at": "2026-12-30"
+},
+"20261103112111-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že parlament vytvára špeciálny režim pre niektorých sudcov bez zákonného dôvodu. Navrhuje, aby sa presun sudcov z Najvyššieho súdu na Najvyšší správny súd robil podľa platných právnych predpisov, a nie pomocou špeciálnej schémy. Kritizuje ministra spravodlivosti, ktorý podľa nej chce poslať na Najvyšší správny súd sudcov, ktorí sa nedokázali osvojiť novú agendu.",
+"at": "2026-12-30"
+},
+"20261016153359-vanco-branislav": {
+"s": "Rečník kritizuje návrh zákona, ktorý umožňuje sudcom a sudkyňam na Najvyššom súde prejsť na Najvyšší správny súd bez výberového konania a previerky spôsobilosti. Rečník tvrdí, že je v absolútnom verejnom záujme, aby sudcovia a sudkyne boli preverení, či nemajú kontakty s organizovaným zločinom alebo závadovými osobami. Rečník navrhuje, aby sa previerky spôsobilosti sprísnili a aby aj sudcovia, ktorí prechádzajú z jedného súdu na druhý, museli podstúpiť túto previerku. Rečník pýta sa, prečo minister spravodlivosti neodpovedá na otázky, prečo by sudcovia na Najvyššom súde mali byť výnimkou z tejto previerky.",
+"at": "2026-12-30"
+},
+"20261016153031-kolikova-maria": {
+"s": "Rečníčka tvrdí, že 11 sudcov na Najvyššom súde sa rozhodlo neísť na Najvyšší správny súd počas piatich rokov. Navrhuje, aby sa zohľadnili výberové konania, ktoré robila Súdna rada a výberová komisia na Najvyššom súde. Kritizuje, že niekto, kto sa cíti doma v správnom súdnictve, môže mať problém s prejednávaním v konaní Najvyššieho správneho súdu. Pýta sa, prečo by sa malo vyhnúť výberovému konaniu a sudcovskej spôsobilosti.",
+"at": "2026-12-30"
+},
+"20261016152826-stevulova-zuzana": {
+"s": "Rečníčka tvrdí, že minister spravodlivosti sa v dôvodovej správe odvoláva na pozitívny vplyv presunutia sudcov Najvyššieho súdu na Najvyšší správny súd. Navrhuje, aby sa zohľadnil fakt, že Ústavný súd zrušil podmienku 10-ročnej praxe ako protiústavnú, a kritizuje ministra za spochybňovanie schopností sudcov osvojiť si novú špecializáciu. Pýta sa, či zostávajú nejaké objektívne dôvody pre zmenu výberu sudcov na Najvyšší správny súd.",
+"at": "2026-12-30"
+},
+"20261016151636-dusenka-igor": {
+"s": "Rečník tvrdí, že návrh zákona o sudcoch a prísediacich je dôležitý, pretože sa týka Najvyššieho správneho súdu, ktorý preskúmava úradné rozhodnutia a poskytuje ochranu občanom. Navrhuje, aby sa zachovala súčasná forma výberu sudcov, ktorá zahrňuje overenie sudcovskej spôsobilosti, aby sa zabránilo možnému ovplyvňovaniu sudcov. Kritizuje ministra Suska, že chce meniť túto formu výberu a dosadiť sudcov, ktorí sa päť rokov nezaoberali správneho súdnictvom. Pýta sa, prečo minister chce takto postupovať, keď je možné diskutovať o zjemnení nárokov na sudcov.",
+"at": "2026-12-30"
+},
+"20261016151415-mesterova-zuzana": {
+"s": "Rečníčka kritizuje závery ministra o spôsobilosti 11 sudcov Najvyššieho súdu. Pýta sa, na akom základe minister došiel k záveru, že tieto osoby nie sú dostatočne spôsobilé na výkon svojich funkcií, a navrhuje, aby minister vysvetlil, ako bol tento záver získaný.",
 "at": "2026-12-30"
 }
 }
