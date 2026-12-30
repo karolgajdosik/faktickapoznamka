@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-30": 48
+"2026-12-30": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3787,6 +3787,54 @@
 },
 "20261016141617-kolikova-maria": {
 "s": "Rečníčka tvrdí, že je potrebné diskutovať o kritériách pre justíciu a poukazuje na zhodu v rámci opozície a koalície, že sudcovská spôsobilosť je dobrá. Navrhuje, aby sa pozornosť sústredila na to, prečo niektorí sudcovia nemohli túto spôsobilosť prejsť, a pýta sa, či je problém v zákonе alebo v ľuďoch, ktorých sa to týka.",
+"at": "2026-12-30"
+},
+"20261016141236-vanco-branislav": {
+"s": "Rečník tvrdí, že návrh zákona bol predložený kvôli 11 ľuďom, no je otázne, či všetci títo ľudia majú záujem prestúpiť na Najvyšší správny súd. Rečník kritizuje ministra, že robí zákon pre pár ľudí, ktorí sa nechceli zúčastniť výberového konania, a pýta sa, pre koho minister robí túto zmenu.",
+"at": "2026-12-30"
+},
+"20261016140834-stevulova-zuzana": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý umožňuje osobitný režim prechodu sudcov Najvyššieho súdu na Najvyšší správny súd. Navrhuje, aby minister vysvetlil dôvody tohto osobitného režimu, pretože sa jej zdá nezvyčajný a neodôvodnený. Pýta sa, čo je skutočným dôvodom tohto návrhu a komu je určený.",
+"at": "2026-12-30"
+},
+"20261016134241-kolikova-maria": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý umožňuje preloženie sudcov Najvyššieho súdu na Najvyšší správny súd bez podstupenia testu sudcovskej spôsobilosti. Pýta sa, prečo je potrebný tento návrh zákona, keď Najvyšší správny súd môže vybrať najlepších sudcov cez otvorené výberové konanie. Navrhuje, aby Súdna rada vyhodnotila sudcovskú spôsobilosť tých, čo chcú ísť na Najvyšší správny súd, ako to robila pri každom, kto išiel na Najvyšší správny súd. Rečníčka tiež tvrdí, že návrh zákona obchádza niektoré podmienky, ktorými by museli títo sudcovia prejsť, a pýta sa, prečo minister spravodlivosti chce",
+"at": "2026-12-30"
+},
+"20261016132329-huliak-rudolf": {
+"s": "Rečník tvrdí, že kauza Slovenský futbalový zväz bola vyvolaná tým, že ľudia v tomto športe nemajú vyplatené výplaty. Navrhuje novelu zákona, ktorá by umožnila odobrať spôsobilosť Slovenskému futbalovému zväzu a použiť 10 miliónov € na financovanie klubov, rozhodcov, trénerov a mládeže. Kritizuje Slovenský futbalový zväz za to, že nie je solventný a že jeho manažéri nedostali výplaty pol roka. Pýta sa, akým spôsobom je potom solventný Slovenský futbalový zväz a prečo ľudia nemajú vyplatené výplaty.",
+"at": "2026-12-30"
+},
+"20261016132108-procko-jozef": {
+"s": "Rečník tvrdí, že ministerstvo športu dáva prácu príbuzným a straníkom. Navrhuje, aby poslanci rozmýšľali, či zákon spĺňa kritériá skráteného legislatívneho konania a kritizuje fungovanie ministerstva športu. Pýta sa, či pán Huliak ako minister zabezpečuje kvalitu športu na Slovensku.",
+"at": "2026-12-30"
+},
+"20261016131641-dusenka-igor": {
+"s": "Rečník tvrdí, že vládna koalícia prekonáva rekordy v skrátenom legislatívnom konaní a navrhuje, aby sa riešila situácia ministra Huliaka so Slovenským futbalovým zväzom. Rečník kritizuje skrátené legislatívne konanie a pýta sa, čo sa zmenilo za posledné dva mesiace, aby sa tento postup stal nutné.",
+"at": "2026-12-30"
+},
+"20261016131126-procko-jozef": {
+"s": "Rečník tvrdí, že kontrolór môže byť na chybe, ak napríklad nevypýta si veci, ktoré si má vypýtať. Navrhuje, aby sa zákon prerokoval normálne, a kritizuje skrátené legislatívne konanie. Pýta sa, ako môže kontrolór nekontrolovať, a tvrdí, že tento zákon nemá opodstatnenie sa prerokovať v parlamente.",
+"at": "2026-12-30"
+},
+"20261016130303-nash-natalia": {
+"s": "Rečníčka kritizuje skrátený legislatívny proces a tvrdí, že v dôvodovej správe neboli uvedené žiadne zákonné dôvody pre jeho použitie. Navrhuje, aby sa rešpektovali zákony a ľudia, a pýta sa, či je slušné používať zástupné dôvody pre skrátené legislatívne konanie.",
+"at": "2026-12-30"
+},
+"20261016125507-mesterova-zuzana": {
+"s": "Rečníčka kritizuje návrh skráteného legislatívneho konania, ktorý neobsahuje dôvody, ktoré vyžaduje zákon. Navrhuje, aby predkladateľ návrhu uviedol konkrétne dôvody, prečo žiada skrátené legislatívne konanie, a pýta sa, či je slušné ignorovať zákonné podmienky a predkladateľa návrhu.",
+"at": "2026-12-30"
+},
+"20261016125013-janckulik-igor": {
+"s": "Rečník tvrdí, že sa chce vyjadriť k diskusii o futbale a uviesť veci na pravú mieru. Navrhuje, aby sa politika robila o obsahu a nie o ľuďoch, ktorí to predkladajú, a kritizuje vyštekovanie pána ministra.",
+"at": "2026-12-30"
+},
+"20261016124646-nash-natalia": {
+"s": "Rečníčka kritizuje ministra športu za jeho grobiansky chod a vyjadrovanie sa. Navrhuje, aby sa minister začal chovať slušne, keďže sa vyjadruje o slušnosti. Rečníčka tiež pýta sa, prečo minister už nevyslovuje jej meno a používa iné označení.",
+"at": "2026-12-30"
+},
+"20261016123632-procko-jozef": {
+"s": "Rečník kritizuje ministra Huliaka za jeho arogantné správanie a vulgárny jazyk. Navrhuje, aby sa minister prihlásil faktickou a reagoval na kritiku. Rečník tiež pýta sa, či je spravodlivé, že koaličný poslanec je okamžite vylúčený, kým opozičný poslanec môže pokračovať v rozprave bez problémov.",
 "at": "2026-12-30"
 }
 }
