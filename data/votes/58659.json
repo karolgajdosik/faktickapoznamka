@@ -3,9 +3,9 @@
  "session": 66,
  "number": 85,
  "datetime": "2026-12-08T11:30:00+01:00",
- "title": "Hlasovanie",
- "detail": null,
- "tlac": null,
+ "title": "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 1460) - tretie čítanie.",
+ "detail": "Hlasovanie o návrhu zákona ako o celku.",
+ "tlac": "1460",
  "passed": false,
  "counts": {
   "Z": 78,
