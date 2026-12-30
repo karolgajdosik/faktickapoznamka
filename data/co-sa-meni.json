@@ -1,0 +1,12 @@
+{
+ "od": "2027-01-01",
+ "polozky": [
+  { "zz": "328/2026", "hlasovanie": "58771", "nazov": "Príspevok pri narodení dieťaťa", "kratko": "Narodenie dieťaťa", "z": 829.86, "na": 1000, "j": "€", "text": "Platí pre prvé až tretie dieťa. Pri štvrtom a ďalšom stúpne zo 151,37 na 200 eur." },
+  { "zz": "149/2026", "hlasovanie": "58196", "nazov": "Príspevok na pohreb", "kratko": "Pohreb", "z": 200, "na": 250, "j": "€", "text": "Suma sa zvyšuje o 50 eur." },
+  { "zz": "315/2026", "hlasovanie": "58617", "nazov": "Prídavok na dieťa", "kratko": "Prídavok na dieťa", "z": 25, "na": 26, "j": "rokov", "text": "O rok sa posúva najvyšší vek dieťaťa, na ktoré sa prídavok vypláca." },
+  { "zz": "244/2026", "hlasovanie": "58252", "nazov": "Minimálne výživné", "kratko": "Minimálne výživné", "z": 30, "na": 100, "j": "%", "text": "Najnižšie výživné už nebude 30 % zo sumy životného minima na dieťa, ale celá táto suma." },
+  { "zz": "338/2026", "hlasovanie": "58776", "nazov": "Rodičia štyroch a viac detí", "kratko": "Štyri a viac detí", "nove": "Nová daňová úľava", "male": "nová úľava na dani", "text": "Nezdaniteľná časť základu dane bude 160-násobok životného minima. Týka sa rodičov, ktorí majú deti v osobnej starostlivosti." },
+  { "zz": "312/2026", "hlasovanie": "58572", "nazov": "Voľby zo zahraničia", "kratko": "Voľby zo zahraničia", "nove": "Hlasovanie na ambasáde", "male": "aj na ambasáde", "text": "Voliči v zahraničí budú môcť hlasovať na zastupiteľských úradoch. O zápis treba požiadať elektronicky." },
+  { "zz": "272/2026", "hlasovanie": "58499", "nazov": "Psy a mačky", "kratko": "Psy a mačky", "nove": "Predaj len z jedného vrhu", "male": "prísnejší predaj", "text": "Bez preukazu o pôvode možno predať mláďatá najviac z jedného vrhu za rok." }
+ ]
+}

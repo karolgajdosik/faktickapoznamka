@@ -68,3 +68,14 @@ with tempfile.TemporaryDirectory() as d:
     for i, day in ((1, "2026-10-01"), (5, "2026-12-01"), (9, "2026-12-08")): (pathlib.Path(d) / f"{i}.json").write_text(json.dumps({"datetime": day + "T10:00:00"}))
     got = run.gap_ids(pathlib.Path(d), {"6"}, {"7": "2026-12-29", "8": "2026-12-20"}, datetime.date(2026, 12, 30))
     assert got == ["8", "2", "3", "4"], got
+
+# Collection of Laws: dates set by the law itself, and laws matched with bills.
+import zbierka as zb
+row = lambda d, by: f'<tr class="effectivenessHistoryItem" data-vyhlasene="0" data-ucinnostod="{d}" data-ucinnostdo=""><td class="title">2.</td><td class="title"><a href="x.html"><span>x</span></a></td><td>{by}</td></tr>'
+assert zb.parse_history(row("2027-01-01", "") + row("2027-07-01", '<a href="../1/">12/2027&nbsp;Z.&nbsp;z.</a>')) == ["2027-01-01"]
+assert zb.parse_law("<b>Dátum schválenia:</b> 08.12.2026 <b>Dátum vyhlásenia:</b> 18.12.2026") == {"schvaleny": "2026-12-08", "vyhlaseny": "2026-12-18"}
+assert zb.parse_year('<a href="1/">Zákon o vode</a><a href="2/">Vyhláška o vode</a><a href="3/">Stavebný zákon</a>') == {1: "Zákon o vode", 3: "Stavebný zákon"}
+laws = {f"{n}/2026": {"nazov": t, "schvaleny": "2026-12-08"} for n, t in ((10, "Zákon, ktorým sa mení zákon č. 1/2003 Z. z. o dani z príjmov"), (11, "Zákon, ktorým sa mení zákon č. 1/2003 Z. z. o dani z príjmov"), (12, "Zákon o oficiálnej štatistike"))}
+bills = [{"tlac": t, "day": "2026-12-08", "title": n} for t, n in (("90", "Návrh na vydanie zákona, ktorým sa mení zákon č. 1/2003 Z. z. o dani z príjmov (tlač 90)"), ("91", "Vládny návrh zákona o oficiálnej štatistike (tlač 91) - tretie čítanie."))]
+assert zb.pair(laws, bills, {}) == {"91": "12/2026"}, "two laws with one title on the same day stay unmatched"
+assert zb.pair(laws, bills, {"90": "11/2026"}) == {"90": "11/2026", "91": "12/2026"}

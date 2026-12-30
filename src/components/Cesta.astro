@@ -1,0 +1,57 @@
+---
+// "Cesta zákona": the steps of one bill as a list and, where WebGL runs, as a road in 3D.
+import { cesta, poslednyKrok, type Step } from "../lib/zbierka";
+import { fmtShort, type Law } from "../lib/data";
+interface Props { l: Law }
+const steps: Step[] = cesta(Astro.props.l), last = poslednyKrok(steps);
+const gate = (s: Step) => (s.end ? "end" : s.state);
+---
+{steps.length > 0 && (
+  <section class="cz" id="cesta" data-cesta data-last={last} aria-labelledby="cz-h">
+    <div class="cz-txt">
+      <h2 id="cz-h">Cesta zákona</h2>
+      <ol>{steps.map((s, i) => (
+        <li><button type="button" class={gate(s)} data-gate={gate(s)} aria-pressed={i === last ? "true" : "false"}><i></i><b>{s.label}</b><span>{s.date ? fmtShort(s.date) : s.state === "wait" ? "zatiaľ nie" : ""}</span></button>
+          <p hidden={i !== last}>{s.note && <span>{s.note}</span>} {s.href && <a href={s.href}>{s.link ?? (s.href.startsWith("/hlasovania/") ? "Kto ako hlasoval" : "Zákon na Slov-Lexe")}</a>}</p></li>))}
+      </ol>
+    </div>
+    <div class="cz-stage" aria-hidden="true"><canvas></canvas>{steps.map((s) => <span class="cz-lb">{s.label}</span>)}</div>
+  </section>
+)}
+<script>
+  const root = document.querySelector<HTMLElement>("[data-cesta]");
+  if (root) {
+    const btn = [...root.querySelectorAll<HTMLButtonElement>("ol button")], lab = [...root.querySelectorAll<HTMLElement>(".cz-lb")], stage = root.querySelector<HTMLElement>(".cz-stage")!;
+    let focus3d: ((i: number) => void) | undefined;
+    const pick = (i: number) => { btn.forEach((b, j) => { b.setAttribute("aria-pressed", String(i === j)); (b.nextElementSibling as HTMLElement).hidden = i !== j; lab[j].classList.toggle("on", i === j); }); focus3d?.(i); };
+    btn.forEach((b, i) => b.addEventListener("click", () => pick(i)));
+    const last = +root.dataset.last!; lab[last].classList.add("on");
+    const saver = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+    // three.js loads only when the path comes into view
+    if (saver) root.classList.add("flat");
+    else new IntersectionObserver((e, io) => { if (!e.some((x) => x.isIntersecting)) return; io.disconnect();
+      import("../lib/cesta3d").then((m) => { focus3d = m.startCesta(stage, stage.querySelector("canvas")!, btn.map((b) => b.dataset.gate as "done"), lab, last); root.classList.add("ready"); }).catch(() => root.classList.add("flat"));
+    }, { rootMargin: "200px" }).observe(root);
+  }
+</script>
+<style>
+  .cz { display: grid; grid-template-columns: minmax(0, 25rem) minmax(0, 1fr); margin-top: 1.25rem; border-radius: var(--r); overflow: hidden; color: #eef4fc; color-scheme: dark; background: radial-gradient(90% 90% at 70% 45%, #0d2c48 0, #04101b 72%); }
+  .cz-txt { padding: 1.5rem; }
+  .cz h2 { color: #fff; margin: 0 0 1rem; }
+  .cz ol { display: grid; gap: .25rem; margin: 0; padding: 0; list-style: none; }
+  .cz button { width: 100%; display: grid; grid-template-columns: 1.1rem minmax(0, 1fr) auto; gap: .75rem; align-items: center; min-height: 48px; padding: .5rem .85rem; border: 0; border-radius: 12px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+  .cz button:hover { background: #0d2740; } .cz button[aria-pressed="true"] { background: #143252; }
+  .cz i { width: 14px; height: 14px; border-radius: 50%; background: var(--c, #6fb6ff); box-shadow: 0 0 14px var(--c, #6fb6ff); }
+  .cz .end { --c: #ffd27a; } .cz .stop { --c: #ff6b78; }
+  .cz .wait i { background: none; border: 2px solid #4d6f92; box-shadow: none; } .cz .wait b { color: #a3b8d1; }
+  .cz button span { color: #a3b8d1; }
+  .cz li p { margin: .4rem .85rem .7rem 2.7rem; color: #c3d3e6; font-size: var(--step--1); overflow-wrap: anywhere; }
+  .cz a { color: #8cc4ff; }
+  .cz-stage { position: relative; min-height: 27rem; } .cz canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .8s; }
+  .cz.ready canvas { opacity: 1; }
+  .cz-lb { position: absolute; left: 0; top: 0; padding: .3rem .65rem; border-radius: 9px; background: #04101bd9; border: 1px solid #2a4c6d; font-size: 14px; font-weight: 700; white-space: nowrap; pointer-events: none; visibility: hidden; }
+  .cz.ready .cz-lb { visibility: visible; } .cz-lb.on { background: #ffd27a; color: #1b1300; border-color: #ffd27a; }
+  .cz.flat { grid-template-columns: minmax(0, 1fr); } .cz.flat .cz-stage { display: none; }
+  @media (max-width: 860px) { .cz { grid-template-columns: minmax(0, 1fr); } .cz-stage { min-height: 21rem; order: -1; } .cz-lb { font-size: 12px; padding: .2rem .45rem; } .cz-txt { padding: 1rem; } }
+  @media (prefers-reduced-motion: reduce) { .cz canvas { transition: none; } }
+</style>
