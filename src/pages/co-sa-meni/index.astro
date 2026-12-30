@@ -1,0 +1,90 @@
+---
+// What changes on 1 January: hand-picked laws (data/co-sa-meni.json, checked in the Collection of Laws) with their votes
+// in the hall, and all effective dates of the laws of that year.
+import Base from "../../layouts/Base.astro";
+import "../../styles/stage.css";
+import data from "../../../data/co-sa-meni.json";
+import { safeJson } from "../../lib/safejson";
+import { zakony, zzUrl } from "../../lib/zbierka";
+import { voteById, mpById, clubs, fmtDate, lawByTlac, clip, plural, type Code, type Vote } from "../../lib/data";
+import { lawShort } from "../../lib/seo";
+type Item = { zz: string; hlasovanie: string; nazov: string; kratko: string; text: string; z?: number; na?: number; j?: string; nove?: string; male?: string };
+const items = (data.polozky as Item[]).filter((p) => voteById.has(p.hlasovanie));
+const nf = (x: number) => x.toLocaleString("sk-SK", { minimumFractionDigits: x % 1 ? 2 : 0 });
+const LAB: [Code, string, string][] = [["Z", "za", "#3ddc97"], ["P", "proti", "#ff6b78"], ["?", "zdržalo sa", "#7fa6ff"], ["N", "nehlasovalo", "#9aa4b6"], ["0", "neprítomných", "#4d6f92"]];
+// seats as in the hall elsewhere on the site: clubs by size from the left, votes together inside a club
+const order = "Z?NP0", ci = new Map(clubs.map((c, i) => [c.name, i]));
+const seats = (v: Vote) => Object.entries(v.votes).map(([id, c]) => ({ c, k: ci.get(v.clubs?.[id] ?? mpById.get(id)?.club ?? "") ?? 99 }))
+  .sort((a, b) => a.k - b.k || order.indexOf(a.c) - order.indexOf(b.c)).map((x) => x.c).join("");
+const year = data.od.slice(0, 4), before = String(+year - 1);
+const pool = zakony.filter((z) => z.cislo.endsWith(`/${before}`));
+const dates = [...new Set(pool.flatMap((z) => z.ucinny))].filter((d) => d >= data.od).sort().map((d) => ({ d, laws: pool.filter((z) => z.ucinny.includes(d)) }));
+const max = Math.max(1, ...dates.map((x) => x.laws.length));
+const name = (n: string) => clip(lawShort(n.replace(/^Zákon\b/, "Návrh zákona")).replace(/^Návrh zákona/, "Zákon"), 150);
+---
+<Base title={`Čo sa mení od 1. januára ${year}`} description={`Nové sumy a pravidlá od 1. januára ${year} podľa zákonov v Zbierke zákonov: príspevok pri narodení dieťaťa, príspevok na pohreb, výživné, prídavky, voľby zo zahraničia. Pri každom vidíte, kto ako hlasoval.`} ogImage="/og/co-sa-meni.png" index>
+  <section class="fs" id="fs" data-seats={safeJson(items.map((p) => seats(voteById.get(p.hlasovanie)!)))}>
+    <canvas aria-hidden="true"></canvas>
+    <div class="fs-in"><div class="fs-box">
+      <p class="fs-k">{`Od 1. januára ${year}`}</p>
+      <h1>Čo sa mení od nového roka</h1>
+      <div aria-live="polite">{items.map((p, i) => { const v = voteById.get(p.hlasovanie)!; return (
+        <article data-item hidden={i > 0}>
+          <h2>{p.nazov}</h2>
+          <p class="big">{p.nove ? <b class="t">{p.nove}</b> : <><s><span class="sr-only">Predtým </span>{nf(p.z!)} <span>{p.j}</span></s> <b data-from={p.z} data-to={p.na}><span class="num">{nf(p.na!)}</span> <span>{p.j}</span></b></>}</p>
+          <p class="fs-note">{p.text}</p>
+          <p class="sc">{LAB.filter(([c]) => v.counts[c] > 0).map(([c, l, k]) => <span><i style={`background:${k}`}></i>{`${v.counts[c]} ${l}`}</span>)}</p>
+          <p class="src"><a href={`/hlasovania/${v.id}/`}>Kto ako hlasoval</a> · {v.tlac && lawByTlac.has(v.tlac) && <><a href={`/zakony/${v.tlac}/#cesta`}>Cesta zákona</a> · </>}<a href={zzUrl(p.zz)} rel="noopener">{`Zákon ${p.zz} Z. z.`}</a></p>
+        </article>); })}</div>
+    </div></div>
+  </section>
+  <div class="pick" id="pick" role="group" aria-label="Vyberte zmenu">{items.map((p, i) => (
+    <button type="button" aria-pressed={i ? "false" : "true"}><b>{p.kratko}</b>{p.male ? <span>{p.male}</span> : <span class="ch">{nf(p.z!)} <em aria-label="na">→</em> {nf(p.na!)} <span>{p.j}</span></span>}</button>))}</div>
+
+  <section>
+    <div class="section-head"><h2>Kedy začnú platiť zákony z roku {before}</h2></div>
+    <p class="muted">Koľko zákonov zo Zbierky zákonov začne v daný deň platiť, celé alebo sčasti. Kliknutím na deň otvoríte ich zoznam.</p>
+    <div class="cal">{dates.map((x) => (
+      <details id={`od-${x.d}`}><summary><span>{fmtDate(x.d)}</span><i style={`width:${Math.max(3.5, x.laws.length / max * 100)}%`}><b>{x.laws.length}</b></i></summary>
+        <ul>{x.laws.map((z) => { const t = z.tlace.filter((t) => lawByTlac.has(t)).pop(); return <li><a href={t ? `/zakony/${t}/` : zzUrl(z.cislo)}>{name(z.nazov)}</a> <span class="muted">{z.cislo} Z. z.</span></li>; })}</ul></details>))}</div>
+  </section>
+  <p class="muted">Sumy a dátumy sú z vyhlásených znení v Zbierke zákonov (Slov-Lex), nie z pôvodných návrhov. Hlasovania sú z údajov NR SR. Rozhoduje oficiálne znenie zákona.</p>
+  <a class="panel pad home-week" href="/kviz/"><small>Kvíz o parlamente</small><b>Rozsvieťte sálu</b><span>Šesť otázok o parlamente, za každú správnu odpoveď svieti ďalších 25 kresiel</span></a>
+</Base>
+<script>
+  const stage = document.getElementById("fs")!, seats = JSON.parse(stage.dataset.seats!) as string[];
+  const items = [...stage.querySelectorAll<HTMLElement>("[data-item]")], btn = [...document.querySelectorAll<HTMLButtonElement>("#pick button")];
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let cur = 0, anim = 0, paint: ((i: number) => void) | undefined;
+  const nf = (x: number) => x.toLocaleString(document.documentElement.lang || "sk");
+  function count(el: HTMLElement) {
+    const b = el.querySelector<HTMLElement>("[data-to]"), n = b?.querySelector(".num"); if (!b || !n || calm) return;
+    const from = +b.dataset.from!, to = +b.dataset.to!, t0 = performance.now();
+    const step = (t: number) => { const p = Math.min(1, Math.max(0, (t - t0) / 900)); n.textContent = nf(Math.round(from + (to - from) * (1 - (1 - p) ** 3))); if (p < 1) anim = requestAnimationFrame(step); };
+    anim = requestAnimationFrame(step);
+  }
+  function show(i: number) {
+    cancelAnimationFrame(anim); const old = items[cur].querySelector<HTMLElement>("[data-to]"); if (old) old.querySelector(".num")!.textContent = nf(+old.dataset.to!);
+    cur = i; items.forEach((x, j) => (x.hidden = j !== i)); btn.forEach((b, j) => b.setAttribute("aria-pressed", String(j === i))); count(items[i]); paint?.(i);
+  }
+  btn.forEach((b, i) => b.addEventListener("click", () => { show(i); if (stage.getBoundingClientRect().top < 0) stage.scrollIntoView({ behavior: calm ? "auto" : "smooth" }); }));
+  import("../../lib/sala3d").then((m) => { const f = m.startSala(stage, stage.querySelector("canvas")!); paint = (i) => f([...seats[i]].map((c) => m.VOTE_COL[c])); paint(cur); stage.classList.add("ready"); }).catch(() => {});
+</script>
+<style>
+  .fs h2 { margin: 0 0 2px; font-size: 1.2rem; font-weight: 700; color: inherit; letter-spacing: 0; }
+  .big { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; margin: 0; letter-spacing: -.04em; line-height: 1.05; }
+  .big s { color: #8198b3; font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 600; text-decoration-thickness: 2px; }
+  .big b { font-size: clamp(2.9rem, 6.6vw, 5.25rem); font-weight: 800; color: #ffd27a; } .big b.t { font-size: clamp(1.9rem, 3.8vw, 2.9rem); letter-spacing: -.03em; }
+  .sc { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 6px; font-weight: 700; } .sc i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 7px; }
+  .src { margin: 0; color: #a3b8d1; font-size: var(--step--1); }
+  .pick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 1rem 0 2.5rem; }
+  .pick button { font: inherit; color: inherit; cursor: pointer; text-align: left; padding: 14px; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); display: grid; gap: 4px; align-content: start; transition: border-color .2s, transform .2s; }
+  .pick button:hover { transform: translateY(-2px); border-color: var(--accent); } .pick button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: var(--panel-2); }
+  .pick b { font-size: 1.1rem; letter-spacing: -.02em; line-height: 1.15; } .pick span { color: var(--muted); font-size: var(--step--1); line-height: 1.35; } .pick em { font-style: normal; }
+  .cal { display: grid; gap: 6px; margin: 1rem 0 1.5rem; }
+  .cal summary { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); gap: 14px; align-items: center; min-height: 44px; cursor: pointer; list-style: none; border-radius: 8px; } .cal summary::-webkit-details-marker { display: none; } .cal summary:hover { background: var(--panel); }
+  .cal i { display: block; min-width: 38px; border-radius: 8px; background: linear-gradient(90deg, #1c5a94, #6fb6ff); color: #04101b; font-style: normal; text-align: right; padding: 4px 11px; }
+  .cal ul { margin: .4rem 0 1rem; padding: 0 0 0 1.2rem; display: grid; gap: .4rem; max-width: 80ch; } .cal li a { overflow-wrap: anywhere; }
+  @media (max-width: 800px) { .pick { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cal summary { grid-template-columns: 8.5rem minmax(0, 1fr); font-size: var(--step--1); } .cal i { padding-inline: 8px; } }
+  @media (prefers-reduced-motion: reduce) { .pick button { transition: none; } }
+</style>

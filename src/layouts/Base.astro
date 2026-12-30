@@ -104,6 +104,8 @@ const nav = [["/poslanci/", "Sála"], ["/zakony/", "Zákony"], ["/schodze/", "Sc
     <a href="/sledujem/">Sledujem</a>
     <a href="/dnes/">Dnes v parlamente</a>
     <a href="/tyzden/">Týždeň v parlamente</a>
+    <a href="/co-sa-meni/">Čo sa mení od nového roka</a>
+    <a href="/kviz/">Kvíz o parlamente</a>
     <a href="/zakony/v-procese/">Zákony v procese</a>
     <a href="/zakony/v-priprave/">Zákony v príprave (Slov-Lex)</a>
     <a href="/vlada/">Rokovania vlády</a>
@@ -234,7 +236,7 @@ const nav = [["/poslanci/", "Sála"], ["/zakony/", "Zákony"], ["/schodze/", "Sc
     const SECTIONS: [string, string, string][] = [["/poslanci/", "Sála", "poslanci sala"], ["/zakony/", "Zákony a návrhy", "zakony navrhy tlace"], ["/hlasovania/", "Hlasovania", "hlasovania"],
       ["/schodze/", "Schôdze a kalendár", "schodze kalendar program"], ["/vybory/", "Výbory", "vybory"], ["/majetok/", "Majetkové priznania", "majetok priznania prijmy"],
       ["/statistiky/", "Štatistiky", "statistiky rebricky"], ["/kraje/", "Poslanci podľa krajov", "kraje regiony"], ["/poslanci/zmeny/", "Zmeny v zložení parlamentu", "zmeny nahradnici mandat"],
-      ["/sledujem/", "Sledovaní poslanci", "sledujem oblubeni"], ["/o-projekte/", "O projekte a metodika", "o projekte metodika kontakt"]];
+      ["/co-sa-meni/", "Čo sa mení od nového roka", "co sa meni novy rok januar zmeny sumy"], ["/kviz/", "Kvíz o parlamente", "kviz hra otazky"], ["/sledujem/", "Sledovaní poslanci", "sledujem oblubeni"], ["/o-projekte/", "O projekte a metodika", "o projekte metodika kontakt"]];
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
     const norm = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
     let data: D | null = null, items: { href: string; html: string }[] = [], sel = 0;

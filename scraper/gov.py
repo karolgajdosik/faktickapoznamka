@@ -1,4 +1,5 @@
 """Data from outside parliament, refreshed gradually within a time budget:
+  data/zbierka.json     laws of this term in the Collection of Laws (Slov-Lex, see zbierka.py)
   data/gov/drafts.json  bills in the interministerial comment procedure (Slov-Lex)
   data/gov/vlada.json   government meetings: programme, materials, resolutions (rokovania.gov.sk)
   data/gov/firmy.json   MPs as beneficial owners of public-sector partners (RPVS) and those firms' contracts (CRZ)
@@ -354,12 +355,21 @@ def strany(deadline):
     if out: wr(f, {"at": iso(NOW()), "reports": out})
     print(f"strany: {len(out)} annual reports", flush=True)
 
+# ---------------------------------------------------------------- Collection of Laws
+def zbierka(deadline):
+    import zbierka as z
+    def get(url):
+        r = http("GET", url)
+        if not r or not r.ok: return None
+        r.encoding = "utf-8"; return r.text
+    z.update(get, lambda: time.time() < deadline)
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--minutes", type=float, default=10)
-    ap.add_argument("--only", default="drafts,vlada,firmy,strany"); a = ap.parse_args()
+    ap.add_argument("--only", default="zbierka,drafts,vlada,firmy,strany"); a = ap.parse_args()
     start = time.time(); budget = a.minutes * 60
     parts = [p for p in a.only.split(",") if p]
-    share = {"drafts": .25, "vlada": .3, "firmy": .3, "strany": .15}
+    share = {"zbierka": .1, "drafts": .25, "vlada": .3, "firmy": .3, "strany": .15}
     for name in parts:
         dl = min(start + budget, time.time() + budget * share.get(name, .25))
         try: globals()[name](dl)

@@ -3,6 +3,8 @@ import Tile from "../../components/Tile.astro";
 import Base from "../../layouts/Base.astro";
 import Timeline from "../../components/Timeline.astro";
 import SpeechList from "../../components/SpeechList.astro";
+import Cesta from "../../components/Cesta.astro";
+import { zzByTlac } from "../../lib/zbierka";
 import { lawProcess, committees } from "../../lib/extra";
 import lawSummaries from "../../../data/lawsummaries.json";
 // Kontrola proti vyhlásenému zneniu v Zbierke zákonov: zhrnutia vznikajú z návrhu, ktorý sa mohol pri schvaľovaní zmeniť.
@@ -21,6 +23,8 @@ for (const x of real) { const e = bySpeaker.get(x.speaker) ?? { label: speakerLa
 const top = [...bySpeaker.values()].sort((a, b) => b.sec - a.sec).slice(0, 10);
 const maxSec = top[0]?.sec || 1;
 const P = lawProcess.get(l.tlac);
+// nrsr.sk says "Redakcia" for weeks after a law was published
+const vZbierke = zzByTlac.get(l.tlac)?.cislo ?? P?.zbierka;
 const AI = (lawSummaries as Record<string, { s: string | null; src?: string }>)[l.tlac];
 const OV = (overene as Record<string, { s: string; zz?: string; od?: string; viac?: boolean; overene?: boolean; pozn?: string; poznUrl?: string }>)[l.tlac];
 const zzUrl = OV?.zz && `https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/${OV.zz.split("/")[1]}/${OV.zz.split("/")[0]}/`;
@@ -44,6 +48,7 @@ const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=zakony/cpt&ZakZborID=13&C
         : <small>Jednoduchou rečou z dokumentu „{AI?.src || "Dôvodová správa"}“, ktorý predložil navrhovateľ. Vytvorila umelá inteligencia a môže obsahovať nepresnosti, rozhoduje <a href={nrsr} rel="noopener">oficiálny text na nrsr.sk</a>.{l.status === "schválený" && <> <span>Zhrnutie opisuje pôvodný návrh. Poslanci ho mohli pred schválením zmeniť, napríklad sumy alebo termíny.</span></>}</small>}
     </div>
   )}
+  <Cesta l={l} />
   <dl class="tiles" style="margin-top:1.25rem">
     <Tile label="Stav v NR SR" href={l.finalVote ? `/hlasovania/${l.finalVote.id}/` : P ? "#proces" : "#hlasovania"} accent={l.status === "schválený"} color={l.status === "schválený" ? "var(--za)" : l.status === "neschválený" ? "var(--proti)" : undefined}>{l.status}</Tile>
     <Tile label="Hlasovaní" href="#hlasovania">{l.votes.length}</Tile>
@@ -57,11 +62,11 @@ const nrsr = `https://www.nrsr.sk/web/Default.aspx?sid=zakony/cpt&ZakZborID=13&C
     <section class="panel pad proc" id="proces">
       <h2>Legislatívny proces podľa nrsr.sk</h2>
       <dl class="facts">
-        <div><dt>Stav</dt><dd>{P.state}{P.stateNote && <span class="muted"> ({P.stateNote})</span>}</dd></div>
+        <div><dt>Stav</dt><dd>{vZbierke && !P.zbierka ? "Zákon vyšiel v Zbierke zákonov" : <>{P.state}{P.stateNote && <span class="muted"> ({P.stateNote})</span>}</>}</dd></div>
         {P.submitter && <div><dt>Navrhovateľ</dt><dd>{P.submitter}</dd></div>}
         {P.delivered && <div><dt>Doručený</dt><dd>{fmtShort(P.delivered)}</dd></div>}
         {P.gestor && <div><dt>Gestorský výbor</dt><dd>{gestorId ? <a href={`/vybory/${gestorId}/`}>{P.gestor}</a> : P.gestor}</dd></div>}
-        {P.zbierka && <div><dt>Zbierka zákonov</dt><dd><a href={`https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/${P.zbierka.split("/")[1]}/${P.zbierka.split("/")[0]}/`} rel="noopener">{P.zbierka} Z. z.</a></dd></div>}
+        {vZbierke && <div><dt>Zbierka zákonov</dt><dd><a href={`https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/${vZbierke.split("/")[1]}/${vZbierke.split("/")[0]}/`} rel="noopener">{vZbierke} Z. z.</a></dd></div>}
         {P.returnedByPresident && <div><dt>Prezident</dt><dd>zákon vrátil na opätovné prerokovanie</dd></div>}
       </dl>
       {P.stages.length > 0 && (
