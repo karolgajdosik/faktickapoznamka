@@ -1,0 +1,22 @@
+{
+ "state": "Redakcia",
+ "stateNote": "NZ postúpil do redakcie",
+ "delivered": "2026-12-10",
+ "submitter": "vláda (Ministerstvo spravodlivosti SR)",
+ "gestor": "Ústavnoprávny výbor NR SR",
+ "returnedByPresident": true,
+ "zbierka": null,
+ "stages": [
+  {
+   "stage": "II. čítanie",
+   "text": "NZ bol prerokovaný na 61. schôdzi NR SR dňa 15. 12. 2026.",
+   "result": "NZ postúpil do III. čítania."
+  },
+  {
+   "stage": "III. čítanie",
+   "text": "NZ bol prerokovaný na 61. schôdzi NR SR, uznesenie číslo 1839 zo dňa 15. 12. 2026",
+   "result": "NZ postupuje do redakcie."
+  }
+ ],
+ "at": "2026-12-30T16:18:28+00:00"
+}
