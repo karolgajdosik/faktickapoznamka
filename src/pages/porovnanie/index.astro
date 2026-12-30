@@ -182,7 +182,7 @@ import Base from "../../layouts/Base.astro";
 
   // suggested pairs: most alike across clubs, most different, two club leaders by speaking time
   (() => {
-    let bestX: [number, P, P] = [-1, people[0], people[0]], worst: [number, P, P] = [2, people[0], people[0]];
+    let bestX: [number, P, P] = [-1, people[0], people[0]], worst: [number, P, P] = [Infinity, people[0], people[0]];
     for (let i = 0; i < N; i++) for (let j = i + 1; j < N; j++) {
       const v = res.tri[i * N - (i * (i + 1)) / 2 + (j - i - 1)]; if (v < 0) continue;
       const p = people[i], q = people[j];

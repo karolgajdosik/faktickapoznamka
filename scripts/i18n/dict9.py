@@ -74,7 +74,7 @@ for sk, en, de, hu, pl in [
     ("Posledný rokovací deň", "Last sitting day", "Letzter Sitzungstag", "Utolsó ülésnap", "Ostatni dzień obrad"),
     ("Práve rokuje", "In session now", "Tagt gerade", "Most ülésezik", "Właśnie obraduje"),
     ("Pozrieť živý prenos na tv.nrsr.sk", "Watch the live stream on tv.nrsr.sk", "Livestream auf tv.nrsr.sk ansehen", "Élő közvetítés a tv.nrsr.sk oldalon", "Oglądaj transmisję na tv.nrsr.sk"),
-    ("Prebieha schôdza", "Session in progress", "Sitzung läuft", "Ülésszak folyamatban", "Trwa posiedzenie"),
+    ("Neukončená schôdza", "Session not yet closed", "Sitzung noch nicht beendet", "Még le nem zárt ülésszak", "Posiedzenie jeszcze niezakończone"),
     ("Najbližšia schôdza", "Next session", "Nächste Sitzung", "Következő ülésszak", "Najbliższe posiedzenie"),
     ("Vystúpení", "Speeches", "Redebeiträge", "Felszólalások", "Wystąpień"),
     ("Vystúpenia v rozprave", "Speeches in debate", "Redebeiträge", "Felszólalások a vitában", "Wystąpienia w debacie"),
