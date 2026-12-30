@@ -3,9 +3,9 @@
  "session": 66,
  "number": 102,
  "datetime": "2026-12-08T11:45:00+01:00",
- "title": "Hlasovanie",
- "detail": null,
- "tlac": null,
+ "title": "Vládny návrh zákona o nových psychoaktívnych látkach a o zmene a doplnení niektorých zákonov (tlač 1463) - druhé čítanie.",
+ "detail": "Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 23.",
+ "tlac": "1463",
  "passed": true,
  "counts": {
   "Z": 142,

@@ -3,9 +3,9 @@
  "session": 66,
  "number": 99,
  "datetime": "2026-12-08T11:42:00+01:00",
- "title": "Hlasovanie",
- "detail": null,
- "tlac": null,
+ "title": "Vládny návrh zákona o ochrane osobných údajov v trestnej oblasti  (tlač 1452) - druhé čítanie.",
+ "detail": "Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 37.",
+ "tlac": "1452",
  "passed": true,
  "counts": {
   "Z": 77,

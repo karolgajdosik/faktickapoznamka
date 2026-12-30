@@ -3,9 +3,9 @@
  "session": 66,
  "number": 112,
  "datetime": "2026-12-08T11:55:00+01:00",
- "title": "Hlasovanie",
- "detail": null,
- "tlac": null,
+ "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 139/1998 Z. z. o omamných látkach, psychotropných látkach a prípravkoch v znení neskorších predpisov (tlač 1465) - tretie čítanie.",
+ "detail": "Hlasovanie o návrhu zákona ako o celku.",
+ "tlac": "1465",
  "passed": true,
  "counts": {
   "Z": 141,

@@ -3,9 +3,9 @@
  "session": 66,
  "number": 134,
  "datetime": "2026-12-08T12:15:00+01:00",
- "title": "Hlasovanie",
- "detail": null,
- "tlac": null,
+ "title": "Vládny návrh zákona o energetickej efektívnosti a o zmene a doplnení niektorých zákonov (tlač 1475) - druhé čítanie.",
+ "detail": "Hlasovanie o pristúpení k tretiemu čítaniu ihneď.",
+ "tlac": "1475",
  "passed": true,
  "counts": {
   "Z": 77,

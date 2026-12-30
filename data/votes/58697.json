@@ -3,9 +3,9 @@
  "session": 66,
  "number": 123,
  "datetime": "2026-12-08T12:05:00+01:00",
- "title": "Hlasovanie",
- "detail": null,
- "tlac": null,
+ "title": "Vládny návrh zákona o kybernetickej bezpečnosti produktov s digitálnymi prvkami  a o zmene a doplnení niektorých zákonov (zákon o kybernetickej odolnosti) (tlač 1450) - druhé čítanie.",
+ "detail": "Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 24.",
+ "tlac": "1450",
  "passed": true,
  "counts": {
   "Z": 76,

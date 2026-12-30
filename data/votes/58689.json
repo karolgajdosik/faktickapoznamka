@@ -3,9 +3,9 @@
  "session": 66,
  "number": 115,
  "datetime": "2026-12-08T11:57:00+01:00",
- "title": "Hlasovanie",
- "detail": null,
- "tlac": null,
+ "title": "Vládny návrh zákona, ktorým sa mení zákon č. 442/2004 Z. z. o súkromných veterinárnych lekároch, o Komore veterinárnych lekárov Slovenskej republiky a o zmene a doplnení zákona č. 488/2002 Z. z. o veterinárnej starostlivosti a o zmene niektorých zákonov v znení neskorších predpisov v znení neskorších predpisov (tlač 1415) - tretie čítanie.",
+ "detail": "Hlasovanie o návrhu zákona ako o celku.",
+ "tlac": "1415",
  "passed": true,
  "counts": {
   "Z": 78,
