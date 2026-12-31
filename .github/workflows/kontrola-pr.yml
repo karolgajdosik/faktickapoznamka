@@ -33,6 +33,9 @@ jobs:
           python -m compileall -q scraper scripts
           python scraper/test_parse.py
           python scraper/test_parse_extra.py
+          python scraper/test_strazca_poklesu.py
+          python scraper/test_watchdog.py
+          node --check tests/e2e.mjs
       - uses: actions/setup-node@v7
         with:
           node-version: 22
