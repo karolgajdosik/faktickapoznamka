@@ -31,6 +31,18 @@ const FUNKCIE = [
     await navrhy.nth(1).click();
     await p.waitForFunction(() => /\d/.test(document.getElementById('cp-pct').textContent));
   }],
+  ['Kvíz: desať otázok až po výsledok', async (p) => {
+    await stranka(p, '/kviz/');
+    await p.locator('.qz.ready [data-a=start]').first().click();
+    for (let i = 0; i < 10; i++) {
+      const go = p.locator('[data-ans] .rng .go');
+      await (await go.count() ? go : p.locator('[data-ans] > button').first()).click();
+      await p.locator('[data-a=dalej]').click();
+    }
+    const v = await p.locator('[data-res]').textContent();
+    over(/zo 150 kresiel/.test(v), `výsledok: ${v}`);
+    return v;
+  }],
   ['Môj poslanec podľa obce', async (p) => {
     await p.goto(BASE + '/moj-poslanec/');
     await p.fill('#mp-q', 'Prievidza');

@@ -5,8 +5,8 @@ import { meta, live } from "../lib/data";
 import { versionInfo } from "../lib/build";
 import { siteLd, crumbsLd } from "../lib/seo";
 import Siete from "../components/Siete.astro";
-interface Props { title?: string; description?: string; wide?: boolean; ogImage?: string; index?: boolean; /** Trail for search results without "Úvod": [name, path]; the last step is this page. */ crumbs?: [string, string][]; ld?: Record<string, unknown>[] }
-const { title, description = "Ako hlasujú poslanci Národnej rady SR. Nezávislá, neoficiálna stránka s otvorenými dátami.", wide = false, ogImage = "/og/default.png", index = false, crumbs, ld = [] } = Astro.props;
+interface Props { title?: string; description?: string; wide?: boolean; ogImage?: string; index?: boolean; /** Trail for search results without "Úvod": [name, path]; the last step is this page. */ crumbs?: [string, string][]; ld?: Record<string, unknown>[]; /** Path of the page this one repeats (shared quiz results). */ canonical?: string; noindex?: boolean }
+const { title, description = "Ako hlasujú poslanci Národnej rady SR. Nezávislá, neoficiálna stránka s otvorenými dátami.", wide = false, ogImage = "/og/default.png", index = false, crumbs, ld = [], canonical, noindex = false } = Astro.props;
 const full = title ? `${title} – faktická poznámka` : "Ako hlasujú poslanci NR SR – faktická poznámka";
 const path = Astro.url.pathname;
 const graph = path === "/" ? [...siteLd(), ...ld] : title && !path.startsWith("/navrh/") && !path.startsWith("/404") ? [crumbsLd([...(crumbs ?? []), [title, path]]), ...ld] : ld;
@@ -32,7 +32,8 @@ const nav = [["/poslanci/", "Sála"], ["/zakony/", "Zákony"], ["/schodze/", "Sc
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="alternate" type="application/rss+xml" title="faktická poznámka – hlasovania" href="/rss.xml" />
   <meta name="theme-color" content="#0c111d" />
-  <link rel="canonical" href={new URL(path, "https://faktickapoznamka.sk")} />
+  <link rel="canonical" href={new URL(canonical ?? path, "https://faktickapoznamka.sk")} />
+  {noindex && <meta name="robots" content="noindex" />}
   {graph.length > 0 && <script is:inline type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")} />}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -238,7 +239,7 @@ const nav = [["/poslanci/", "Sála"], ["/zakony/", "Zákony"], ["/schodze/", "Sc
     const SECTIONS: [string, string, string][] = [["/poslanci/", "Sála", "poslanci sala"], ["/zakony/", "Zákony a návrhy", "zakony navrhy tlace"], ["/hlasovania/", "Hlasovania", "hlasovania"],
       ["/schodze/", "Schôdze a kalendár", "schodze kalendar program"], ["/vybory/", "Výbory", "vybory"], ["/majetok/", "Majetkové priznania", "majetok priznania prijmy"],
       ["/statistiky/", "Štatistiky", "statistiky rebricky"], ["/kraje/", "Poslanci podľa krajov", "kraje regiony"], ["/poslanci/zmeny/", "Zmeny v zložení parlamentu", "zmeny nahradnici mandat"],
-      ["/co-sa-meni/", "Čo sa mení od nového roka", "co sa meni novy rok januar zmeny sumy"], ["/kviz/", "Kvíz o parlamente", "kviz hra otazky"], ["/sledujem/", "Sledovaní poslanci", "sledujem oblubeni"], ["/o-projekte/", "O projekte a metodika", "o projekte metodika kontakt"]];
+      ["/co-sa-meni/", "Čo sa mení od nového roka", "co sa meni novy rok januar zmeny sumy"], ["/kviz/", "Kvíz o parlamente a poslancoch", "kviz hra otazky poslanci"], ["/sledujem/", "Sledovaní poslanci", "sledujem oblubeni"], ["/o-projekte/", "O projekte a metodika", "o projekte metodika kontakt"]];
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
     const norm = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
     let data: D | null = null, items: { href: string; html: string }[] = [], sel = 0;

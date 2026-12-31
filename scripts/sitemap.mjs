@@ -11,7 +11,7 @@ const walk = (d) => {
   }
 };
 walk("dist");
-for (let i = urls.length - 1; i >= 0; i--) if (/^\/(navrh|vlozit|sledujem)\//.test(urls[i])) urls.splice(i, 1);   // design previews, the iframe card (noindex) and the visitor's own list stay out of search
+for (let i = urls.length - 1; i >= 0; i--) if (/^\/(navrh|vlozit|sledujem|kviz\/vyzva)\//.test(urls[i])) urls.splice(i, 1);   // design previews, the iframe card (noindex), shared quiz results and the visitor's own list stay out of search
 const prio = (u) => (u === "/" ? "1.0" : /^\/(poslanci|zakony|hlasovania|schodze|statistiky)\/$/.test(u) ? "0.9" : /^\/poslanci\/\d+\/$/.test(u) ? "0.8" : "0.5");
 urls.sort((a, b) => a.split("/").length - b.split("/").length || a.localeCompare(b, "sk", { numeric: true }));
 // lastmod only where the data say when the page last changed. A page about one vote or day is fixed once it happened;

@@ -21,7 +21,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          sparse-checkout: tests
+          sparse-checkout: |
+            tests
+            scripts
+            data
+            public
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
@@ -32,6 +36,9 @@ jobs:
       - name: Preklikanie webu
         working-directory: tests
         run: node e2e.mjs
+      - name: Kvíz, nezávislý prepočet odpovedí živého webu
+        if: ${{ !cancelled() }}
+        run: python3 scripts/test_kviz.py https://faktickapoznamka.sk/kviz/
       - name: Snímky chýb
         if: failure()
         uses: actions/upload-artifact@v7

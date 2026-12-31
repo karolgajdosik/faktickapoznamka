@@ -1,0 +1,10 @@
+---
+// The link people share with their result: the same quiz with a challenge and a preview picture of that result (11 pages, not in search).
+import Base from "../../../layouts/Base.astro";
+import Kviz from "../../../components/Kviz.astro";
+export const getStaticPaths = () => Array.from({ length: 11 }, (_, n) => ({ params: { n: String(n) } }));
+const n = +Astro.params.n!;
+---
+<Base title={`Rozsvietená sála: ${n * 15} zo 150 kresiel. Kto rozsvieti viac?`} description="Desať otázok o poslancoch, hlasovaniach a pravidlách Národnej rady. Zahrajte si ten istý kvíz a skúste výsledok prekonať." ogImage={`/og/vyzva/${n}.png`} canonical="/kviz/" noindex>
+  <Kviz vyzva={n} />
+</Base>

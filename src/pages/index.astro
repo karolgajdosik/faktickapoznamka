@@ -4,6 +4,7 @@ import Base from "../layouts/Base.astro";
 import Hall from "../components/Hall.astro";
 import Ava from "../components/Ava.astro";
 import Videa from "../components/Videa.astro";
+import KvizPas from "../components/KvizPas.astro";
 import FollowedList from "../components/FollowedList.astro";
 import VoteBar from "../components/VoteBar.astro";
 import Timeline from "../components/Timeline.astro";
@@ -72,6 +73,8 @@ const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).se
         </article>
       </section>
 
+      <KvizPas />
+
       <a class="panel pad home-week" href="/co-sa-meni/">
         <small>Od 1. januára 2027</small>
         <b>Čo sa mení od nového roka</b>
@@ -97,12 +100,6 @@ const talkers = ranked((id) => mpTalk(id).seconds).filter((m) => mpTalk(m.id).se
         <small>Monolit · celé volebné obdobie v 3D</small>
         <b>Každé hlasovanie každého kresla od októbra 2023 v jednom objekte</b>
         <span>Prejdite časom, nájdite svojho poslanca a pozrite sa, kde sa kluby lámali</span>
-      </a>
-
-      <a class="panel pad home-week" href="/kviz/">
-        <small>Kvíz o parlamente</small>
-        <b>Rozsvieťte sálu</b>
-        <span>Šesť otázok o parlamente, za každú správnu odpoveď svieti ďalších 25 kresiel</span>
       </a>
 
       <div class="section-head"><h2>Poslanci v číslach</h2><a href="/poslanci/">Celá sála</a></div>

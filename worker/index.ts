@@ -1,6 +1,6 @@
 /// <reference types="@cloudflare/workers-types" />
 // Static assets are served directly by Cloudflare (free, not counted as Worker requests).
-// This Worker runs only for paths with no matching file: the www redirect and the newsletter API.
+// This Worker runs only for paths with no matching file: the www redirect, the newsletter API and the quiz counter.
 //
 // Newsletter (double opt-in, GDPR):
 //   POST /api/odber            {email, follows?, web?}  → stores a pending subscription, e-mails a confirmation link
@@ -149,6 +149,35 @@ async function pushDelete(req: Request, env: Env) {
   return json({ ok: true });
 }
 
+// Anonymous counter of the quiz: how many games were started (first answer), finished and shared in a month. Only these sums are stored:
+// no IP addresses, identifiers or answers. KV: kviz:<YYYY-MM> = {"/kviz": [started, finished, shared otherwise, started from a friend's link, Facebook, Instagram]}.
+// Same shape as mestovcislach.sk/api/kviz, so the control centre reads both the same way.
+const UDALOSTI = ["start", "koniec", "zdielanie", "vyzva", "facebook", "instagram"];
+const ROBOT = /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|curl|wget|python|go-http/i;
+const mesiac = (posun = 0) => { const d = new Date(); d.setUTCDate(1); d.setUTCMonth(d.getUTCMonth() + posun); return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Bratislava", year: "numeric", month: "2-digit" }).format(d); };
+async function kvizZapis(req: Request, env: Env) {
+  const kv = env.ODBER, nic = new Response(null, { status: 204 }); if (!kv) return json({ ok: false }, 503);
+  let host = ""; try { host = new URL(req.headers.get("origin") ?? req.headers.get("referer") ?? "").hostname; } catch { /* no origin */ }
+  if (host !== new URL(req.url).hostname || ROBOT.test(req.headers.get("user-agent") ?? "")) return nic;
+  let d: { u?: string; k?: string }; try { d = JSON.parse((await req.text()).slice(0, 200)); } catch { return json({ ok: false }, 400); }
+  const i = UDALOSTI.indexOf(d?.u ?? ""); if (i < 0 || d.k !== "/kviz") return json({ ok: false }, 400);
+  // the free plan has 1,000 KV writes a day shared with the newsletter: the counter stops at 300 a day
+  const key = `kviz:${mesiac()}`, den = new Date().toISOString().slice(0, 10), t = (await kv.get<{ "/kviz"?: number[]; d?: [string, number] }>(key, "json")) ?? {};
+  const n = t.d?.[0] === den ? t.d[1] : 0; if (n >= 300) return nic;
+  const r = t["/kviz"] ?? []; while (r.length < UDALOSTI.length) r.push(0); r[i]++;
+  await kv.put(key, JSON.stringify({ "/kviz": r, d: [den, n + 1] }), { expirationTtl: 800 * 86400 }); // two events at the same moment may lose one, fine for a rough count
+  return nic;
+}
+async function kvizSucty(url: URL, env: Env) {
+  if (!env.ODBER) return json({ ok: false }, 503);
+  const out: Record<string, unknown> = {};
+  for (let i = 0, n = Math.min(12, Math.max(1, Number(url.searchParams.get("mesiace")) || 3)); i < n; i++) {
+    const m = mesiac(-i), r = (await env.ODBER.get<{ "/kviz"?: number[] }>(`kviz:${m}`, "json"))?.["/kviz"] ?? [], x = (k: number) => r[k] ?? 0;
+    out[m] = { spustene: x(0), dohrane: x(1), zdielane: x(2) + x(4) + x(5), siete: { facebook: x(4), instagram: x(5), inak: x(2) }, vyzvy: x(3), kvizov: x(0) ? 1 : 0, druhy: x(0) ? { parlament: [x(0), x(1)] } : {}, top: x(0) ? [["/kviz", x(0), x(1)]] : [] };
+  }
+  return new Response(JSON.stringify({ ok: true, mesiace: out }), { headers: { "content-type": "application/json; charset=utf-8", "cache-control": "public, max-age=300" } });
+}
+
 export default {
   async scheduled(event: ScheduledController, env: Env, ctx: ExecutionContext) {
     ctx.waitUntil(Promise.all(due(new Date(event.scheduledTime)).map((wf) => dispatch(env, wf))));
@@ -160,6 +189,7 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
     if (url.pathname === "/api/odber" && req.method === "POST") return subscribe(req, env);
+    if (url.pathname === "/api/kviz") return req.method === "POST" ? kvizZapis(req, env) : kvizSucty(url, env);
     if (url.pathname === "/api/push/key") return pushKey(env);
     if (url.pathname === "/api/push" && req.method === "POST") return pushSave(req, env);
     if (url.pathname === "/api/push" && req.method === "DELETE") return pushDelete(req, env);
