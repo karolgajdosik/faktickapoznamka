@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T09:48:23+00:00",
+ "at": "2026-12-31T10:39:54+00:00",
  "items": [
   {
    "id": "LP/2026/719",
@@ -2372,8 +2372,8 @@
    "comments": null,
    "kind": "Opatrenie",
    "title": "Návrh opatrenia Národnej banky Slovenska z ... 2026 o miere nákladov na držbu použiteľných vlastných zdrojov a o absolútnej spodnej hranici minimálnej kapitálovej požiadavky na solventnosť pre poisťovne, na ktoré sa neuplatňuje osobitný režim a pre zaisťovne, pobočky zahraničných poisťovní a pobočky zahraničných zaisťovní",
-   "stage": "Pred vyhlásením v Zbierke zákonov SR",
-   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
    "commentTo": "2026-10-30",
    "uuid": "4f8effb4-f923-42bb-ac08-e8df4e463fa3",
    "submitter": "Národná banka Slovenska",
