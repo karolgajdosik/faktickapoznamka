@@ -1,0 +1,20 @@
+name: Letecké snímky pre prelety (jednorazové)
+on:
+  push:
+    branches: [claude/project-thread-f779fp]
+permissions: { contents: read }
+jobs:
+  opravnenia:
+    runs-on: ubuntu-latest
+    env:
+      T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Čo kľúč dovolí (vypíše len stav, nie hodnoty)
+        run: |
+          curl -s -o p.json -w 'pages %{http_code}\n' -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/pages/projects"
+          jq -r '.success, (.result|length?)' p.json
+          curl -s -o w.json -w 'workers %{http_code}\n' -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/workers/scripts"
+          jq -r '.success, (.result|length?)' w.json
+          curl -s -o s.json -w 'subdomena %{http_code}\n' -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/workers/subdomain"
+          jq -r '.success, (.result.subdomain|if . then (if test("karol|gajd";"i") then "obsahuje meno" else "bez mena" end) else "chyba" end)' s.json
