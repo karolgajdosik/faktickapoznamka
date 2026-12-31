@@ -1,0 +1,56 @@
+---
+// The quiz "Rozsvieťte sálu": ten questions, every right answer lights 15 of the 150 seats. After an answer the hall shows the facts
+// themselves (who voted how, who is from the region). Questions: src/lib/kviz.ts, the game: src/lib/kviz-hra.ts.
+import "../styles/stage.css";
+import "../styles/kviz.css";
+import { mesacne, nazovMesiaca } from "../lib/kviz";
+import { safeJson } from "../lib/safejson";
+interface Props { /** right answers of the friend who sent the link */ vyzva?: number }
+const { vyzva } = Astro.props, sady = mesacne();
+const LEG: [string, string][] = [["Z", "Za"], ["P", "Proti"], ["?", "Zdržal sa"], ["N", "Nehlasoval"], ["0", "Neprítomný"]];
+---
+<section class="fs qz" id="kviz" data-stav="uvod" data-vyzva={vyzva}>
+  <canvas aria-hidden="true"></canvas>
+  <div class="fs-in"><div class="fs-box">
+    <div class="qz-uvod">
+      <p class="fs-k">Kvíz na <span data-mesiac={safeJson(Object.fromEntries(Object.keys(sady).map((m) => [m, nazovMesiaca(m)])))}>{nazovMesiaca(Object.keys(sady)[0])}</span></p>
+      {vyzva === undefined ? <h1>Rozsvieťte sálu</h1> : <h1>Vyrovnáte výzvu?</h1>}
+      {vyzva !== undefined && <p class="qz-vyzva"><b>{vyzva * 15}</b> <span>zo 150 kresiel rozsvietil človek, ktorý vám poslal tento kvíz.</span></p>}
+      <p class="fs-note">Desať otázok o poslancoch, hlasovaniach a pravidlách parlamentu. Každá správna odpoveď rozsvieti 15 kresiel.</p>
+      <button type="button" class="go" data-a="start">Začať kvíz</button>
+    </div>
+    <div class="qz-hra">
+      <div class="qz-lista"><div class="qz-body" aria-hidden="true">{Array.from({ length: 10 }, () => <i></i>)}</div><p data-pos></p></div>
+      <p class="fs-k" data-tema></p>
+      <h2 tabindex="-1" data-q></h2>
+      <div class="qz-karta" data-karta hidden><img alt="" width="400" height="400" hidden /><div><b data-meno translate="no"></b><span data-text translate="no"></span><small data-pod></small></div></div>
+      <div class="ans" data-ans></div>
+      <div class="fb" aria-live="polite"><p data-fb hidden></p></div>
+      <p class="qz-leg" data-leg hidden>{LEG.map(([c, t]) => <span data-c={c}><i></i>{t}</span>)}</p>
+      <button type="button" class="go" data-a="dalej" hidden>Ďalšia otázka</button>
+    </div>
+    <div class="qz-koniec">
+      <p class="fs-k">Výsledok</p>
+      <h2 tabindex="-1" data-res></h2>
+      <p class="fs-note" data-res2></p>
+      <p class="qz-zdiel">Ukážte výsledok známym</p>
+      <div class="qz-akcie">
+        <button type="button" class="go fb-btn" data-a="facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3A21 21 0 0 0 14.4 4.2c-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z"/></svg>Facebook</button>
+        <button type="button" class="go ig-btn" data-a="instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Instagram</button>
+        <button type="button" class="go alt" data-a="poslat">Poslať v správe</button>
+        <button type="button" class="go alt" data-a="obrazok">Stiahnuť obrázok</button>
+        <button type="button" class="go alt" data-a="start">Hrať znova</button>
+      </div>
+      <p class="fs-note" role="status" data-pozn hidden></p>
+    </div>
+    <noscript><p class="fs-note">Kvíz potrebuje zapnutý JavaScript.</p></noscript>
+  </div></div>
+  <img class="qz-obr" alt="" width="1080" height="1350" hidden />
+</section>
+<section class="qz-prehlad" id="kviz-prehlad" hidden><h2>Vaše odpovede</h2><ol></ol></section>
+<script type="application/json" id="kviz-data" set:html={safeJson(sady)} />
+<section style="margin-top:2rem">
+  <h2>Vedomostný kvíz, nie test názorov</h2>
+  <p class="muted">Otázky o poslancoch a hlasovaniach sa počítajú z oficiálnych údajov Národnej rady a menia sa každý mesiac. Pýtame sa na poslancov zo všetkých klubov, len na overiteľné fakty z ich funkcie, nikdy nie na stranu. Nikoho nehodnotíme. Vaše odpovede nikam neposielame, počítame len to, koľko kvízov sa spustilo, dohralo a zdieľalo. Kreslá v sále sú zoradené podľa klubov, nie podľa skutočného zasadacieho poriadku.</p>
+</section>
+<script>import { hra } from "../lib/kviz-hra"; hra();</script>

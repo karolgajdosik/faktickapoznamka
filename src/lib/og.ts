@@ -56,6 +56,14 @@ export function hallSvg(opts: { ids: string[]; votes?: Record<string, Code>; clu
   }).join("");
 }
 
+/** The hall of the quiz: the first `lit` of 150 seats shine. */
+export function svetla(lit: number, x: number, y: number, w: number) {
+  const n = 150, rows = 7, RO = w / 2, CX = x + RO, CY = y + RO, rad = Array.from({ length: rows }, (_, i) => .36 + .64 * i / (rows - 1)), sum = rad.reduce((a, b) => a + b, 0), per = rad.map((r) => Math.floor(n * r / sum));
+  let rest = n - per.reduce((a, b) => a + b, 0); for (let i = rows - 1; rest > 0; i--, rest--) per[i]++;
+  const s = rad.flatMap((r, i) => Array.from({ length: per[i] }, (_, k) => ({ a: Math.PI * (1 - k / (per[i] - 1)), r }))).sort((p, q) => q.a - p.a || p.r - q.r);
+  return s.map((p, i) => { const cx = (CX + RO * p.r * Math.cos(p.a)).toFixed(1), cy = (CY - RO * p.r * Math.sin(p.a)).toFixed(1), k = RO * .042; return i < lit ? `<circle cx="${cx}" cy="${cy}" r="${(k * 1.75).toFixed(1)}" fill="#ffd27a" opacity=".16"/><circle cx="${cx}" cy="${cy}" r="${k.toFixed(1)}" fill="#ffd27a"/>` : `<circle cx="${cx}" cy="${cy}" r="${k.toFixed(1)}" fill="#1d3a56"/>`; }).join("");
+}
+
 export function frame(inner: string) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Public Sans">
   <rect width="1200" height="630" fill="${C.bg}"/>

@@ -1,0 +1,25 @@
+---
+// Invitation to the quiz on the home page: the hall lights up seat by seat, one of this month's questions as a taste.
+import { svetla } from "../lib/og";
+import { mesacne, nazovMesiaca } from "../lib/kviz";
+const sady = mesacne(), m = Object.keys(sady)[0], o = sady[m].find((x) => x.id.startsWith("h-fakt")) ?? sady[m].find((x) => x.k === "m" && !x.text)!;
+const kresla = svetla(150, 0, 0, 500).replace(/<circle [^>]*opacity[^>]*>/g, "").split("/>").filter(Boolean).map((c, i) => `${c} style="--i:${i}"/>`).join("");
+---
+<a class="kvp" href="/kviz/">
+  <svg viewBox="-14 -14 528 278" aria-hidden="true" set:html={kresla} />
+  <span class="kvp-t">
+    <small>Kvíz na <span>{nazovMesiaca(m)}</span></small>
+    <b>Rozsvieťte sálu</b>
+    <span>{o.q}</span>
+    <em>Začať kvíz</em>
+  </span>
+</a>
+<style is:global>
+  .kvp { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 38%); align-items: center; gap: 1rem 2.5rem; margin-top: 1.5rem; padding: 1.6rem 2.2rem; overflow: hidden; border-radius: 22px; text-decoration: none; color: #eef4fc; color-scheme: dark; background: radial-gradient(60% 130% at 80% 60%, #123f62 0, #04101b 78%); }
+  .kvp svg { order: 2; width: 100%; height: auto; display: block; } .kvp circle { animation: kvp 7s calc(var(--i) * 18ms) infinite; }
+  @keyframes kvp { 0%, 4% { fill: #1d3a56; } 12%, 88% { fill: #ffd27a; } 96%, 100% { fill: #1d3a56; } }
+  .kvp-t { display: grid; justify-items: start; gap: .35rem; } .kvp small { color: #6fb6ff; font-size: var(--step-0); font-weight: 700; } .kvp b { font-size: clamp(1.9rem, 3.4vw, 3rem); line-height: 1.05; letter-spacing: -.035em; } .kvp-t > span { color: #c3d3e6; font-size: 1.1rem; max-width: 34ch; }
+  .kvp em { margin-top: .7rem; padding: .75rem 1.5rem; border-radius: 14px; background: #ffd27a; color: #1b1300; font-style: normal; font-weight: 800; } .kvp:hover em { background: #ffdf9e; } .kvp:focus-visible { outline: 3px solid #8cc4ff; outline-offset: 3px; }
+  @media (max-width: 640px) { .kvp { grid-template-columns: 1fr; padding: 1.3rem 1.25rem; } .kvp svg { order: 0; } .kvp em { width: 100%; text-align: center; } }
+  @media (prefers-reduced-motion: reduce) { .kvp circle { animation: none; } }
+</style>
