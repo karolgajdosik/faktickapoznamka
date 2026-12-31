@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T22:10:43+00:00",
+ "at": "2026-12-31T05:49:21+00:00",
  "items": [
   {
    "id": "LP/2026/719",
@@ -333,8 +333,8 @@
    "comments": null,
    "kind": "Opatrenie",
    "title": "Návrh opatrenia Národnej banky Slovenska z ... 2027, ktorým sa mení a dopĺňa opatrenie Národnej banky Slovenska z 5. decembra 2023 č. 9/2023 o registri bankových úverov a záruk.",
-   "stage": "Pripomienkové konanie",
-   "stageCode": "MPK",
+   "stage": "Vyhodnotenie pripomienkového konania",
+   "stageCode": "VYHODNOTENIE_MPK",
    "commentTo": "2026-12-30",
    "uuid": "b4bfcafd-7e9b-4dc0-9685-4f4891798997",
    "submitter": "Národná banka Slovenska",
@@ -1071,7 +1071,7 @@
     "Pošta"
    ],
    "changed": "2026-12-21",
-   "detailAt": "2026-12-24T05:40:52+00:00"
+   "detailAt": "2026-12-31T05:49:21+00:00"
   },
   {
    "id": "LP/2026/621",

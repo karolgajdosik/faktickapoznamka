@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-30": 60
+"2026-12-31": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3836,5 +3836,53 @@
 "20261016123632-procko-jozef": {
 "s": "Rečník kritizuje ministra Huliaka za jeho arogantné správanie a vulgárny jazyk. Navrhuje, aby sa minister prihlásil faktickou a reagoval na kritiku. Rečník tiež pýta sa, či je spravodlivé, že koaličný poslanec je okamžite vylúčený, kým opozičný poslanec môže pokračovať v rozprave bez problémov.",
 "at": "2026-12-30"
+},
+"20261215174430-gaspar-tibor": {
+"s": "Rečník tvrdí, že dnešné konanie je technická otázka, ktorá nadväzuje na predchádzajúce rozhodnutie o skutkovej podstate prikrmovania. Kritizuje opozíciu za osobné útoky a nadávky, pýta sa, či ich reakcia nie je pod vplyvom alkoholu alebo iných návykových látok. Navrhuje, aby sa opozícia spravila zdravejšie a pokojnejšie, a želá im pokojné Vianoce a šťastný nový rok.",
+"at": "2026-12-31"
+},
+"20261215172210-galko-lubomir": {
+"s": "Rečník kritizuje poznámku, ktorá bola vyhlásená o tom, že niekto by mal ísť pracovať do Kauflandu alebo Lidla. Navrhuje, aby sa takouto poznámkou nestaval ľudí na nižšie pozície, lebo práca v týchto obchodoch je zodpovedná a cenná. Tvrdí, že možno tretina poslancov by túto prácu nedokázala vykonávať.",
+"at": "2026-12-31"
+},
+"20261215170806-hlina-alojz": {
+"s": "Rečník kritizuje spôsob, akým bola prijatá určitá rozhodnutie v parlamente, najmä v noci a len o jeden hlas. Navrhuje, aby sa vzalo ohľad na adventnú náladu a aby sa robili zmeny. Pýta sa, čo sa stane v budúcnosti, najmä 8. marca, a či sa niekto bude pokúšať o niečo nové.",
+"at": "2026-12-31"
+},
+"20261215170407-jakab-julius": {
+"s": "Rečník kritizuje vládu SMER-u, HLAS-u a SNS za jej kroky v roku 2026, najmä za prikrmovanie sa na úkor ľudí. Navrhuje, aby sa pozornosť sústredila na problémy obyvateľov, ktorí boli zodraní z kože vysokými danami a poplatkami. Rečník pýta sa, prečo vláda mení trestné zákony, keď sama má členov, ktorí sú obvinení z korupcie.",
+"at": "2026-12-31"
+},
+"20261215165828-procko-jozef": {
+"s": "Rečník tvrdí, že koalícia opäť zareže schôdzu a návrhy opozície nepôjdu, kritizuje ich za ponáhľanie sa na Vianoce. Navrhuje, aby sa riešili prípady ľudí, ktorí boli prikrmovaní, a pýta sa, prečo sa nepodávajú trestné oznámenia na týchto ľudí.",
+"at": "2026-12-31"
+},
+"20261215164340-pala-gabriel": {
+"s": "Rečník kritizuje návrh troch poslancov, ktorý bol pridaný k zákonu o restoratívnej justícii, a tvrdí, že bol to chybný krok. Navrhuje, aby sa zákon opravil a aby sa zamestnali skutočné problémy spoločnosti, ako je napríklad problém s vodou na Domaši alebo vzdelávanie marginalizovaných skupín rómskych na východe. Pýta sa, aký signál sa vyslal do éteru pre mladých ľudí, keď sa premiér správa urážlivo.",
+"at": "2026-12-31"
+},
+"20261215163207-kolikova-maria": {
+"s": "Rečníčka kritizuje vládnú koalíciu za zrušenie trestného činu prikrmovania a navrhuje, aby sa zaoberala pomocou obetiam domáceho násilia. Pýta sa, prečo premiér osobitne vystupuje nenávistným spôsobom a či to nie je známkou toho, že koná v mene niekoho iného. Rečníčka tiež tvrdí, že zákon o restoratívnej justícii bol zašpinený právna úpravou imunity pre sudcov a navrhuje, aby sa zaoberala záujmami Slovenska.",
+"at": "2026-12-31"
+},
+"20261215160851-caucik-marian": {
+"s": "Rečník kritizuje postup vlády a koalície pri zrušení trestného činu prikrmovania a následnom jeho obnovení. Navrhuje, aby sa zodpovedajúci členovia vlády a poslanci vysvetlili, prečo bolo treba konať v sobotu nad ránom a prečo sa nebola využitá možnosť zaradiť prezidentovo veto na rokovanie. Pýta sa, či sa dá všetko, čo sa stalo, vysvetliť obyčajnou neschopnosťou, a tvrdí, že spôsob, akým sa rozhodovalo, zostane rovnako nezodpovedný.",
+"at": "2026-12-31"
+},
+"20261215160221-matejickova-zuzana": {
+"s": "Rečníčka pýta sa, kedy sa jej kolegyňa stala jediným držiteľom pravdy a spravodlivosti. Navrhuje, aby sa jej kolegyňa vyjadrila aj k prípadu Ľubomíra Krivočenka, ktorého práva boli porušené počas väzby. Kritizuje, že sa jej kolegyňa nezastala aj ľudí, ktorí zomreli za záhadných okolností, ako bola Darina Juhásová.",
+"at": "2026-12-31"
+},
+"20261215155840-krupa-juraj": {
+"s": "Rečník kritizuje opozičný postup a tvrdí, že nemajú konkrétné dôkazy. Navrhuje, aby predložili faktické dôkazy a dokázali svoje tvrdenia, inak sa bude zdávať, že sa len vyhrážajú a hovoria nepravdy.",
+"at": "2026-12-31"
+},
+"20261215155657-lucansky-adam": {
+"s": "Rečník kritizuje postup štátu pri získavaní luxusných vozidiel bezplatne od súkromnej spoločnosti, ktorá neskôr získala lukratívne zákazky bez výberového konania. Navrhuje, aby sa preskúmali podmienky týchto zmlúv a aby sa zabezpečilo, že štát nemohol získať vozidlá výhodnejšie. Pýta sa, či tento postup nie je príkladom prikrmovania a či by sa mal kvalifikovať ako trestný čin.",
+"at": "2026-12-31"
+},
+"20261215154931-krupa-juraj": {
+"s": "Rečník kritizuje poslednú Ficovu vládu za krivenie právneho štátu a za porušovanie morálky a etiky v politike. Navrhuje, aby sa vláda zaoberala problémom korupcie a prikrmovania, ktorý je podľa neho bežný na Slovensku, ale nie na Západe, kde sa za takéto delikty politikmi odstúpi z funkcie. Pýta sa, či vláda rozumie princípu právneho štátu a či si uvedomuje, že jej konanie je nekultúrne a v rozpore s demokratickými hodnotami.",
+"at": "2026-12-31"
 }
 }
