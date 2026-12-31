@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T08:50:03+00:00",
+ "at": "2026-12-31T09:48:23+00:00",
  "items": [
   {
    "id": "LP/2026/719",
@@ -429,8 +429,8 @@
    "comments": null,
    "kind": "Nariadenie vlády Slovenskej republiky",
    "title": "Návrh nariadenia vlády Slovenskej republiky, ktorým sa vyhlasuje chránený areál Zemplínska šírava a jeho ochranné pásmo",
-   "stage": "Vyhodnotenie pripomienkového konania",
-   "stageCode": "VYHODNOTENIE_MPK",
+   "stage": "Spracovanie predkladateľom",
+   "stageCode": "SPRACOVANIE_PREDKLADATEL",
    "commentTo": "2026-12-22",
    "uuid": "761dd860-9b0f-42d7-8c64-5341c4f8a055",
    "submitter": "Ministerstvo životného prostredia Slovenskej republiky",
@@ -752,8 +752,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Vyhláška Štatistického úradu Slovenskej republiky z ... 2026, ktorou sa ustanovuje údajová základňa",
-   "stage": "Spracovanie predkladateľom",
-   "stageCode": "SPRACOVANIE_PREDKLADATEL",
+   "stage": "Pred vyhlásením v Zbierke zákonov SR",
+   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
    "commentTo": "2026-11-27",
    "uuid": "aadb1df8-922d-42a7-9a49-256f764bf7ed",
    "submitter": "Štatistický úrad Slovenskej republiky",
@@ -802,8 +802,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Vyhláška Štatistického úradu Slovenskej republiky z ... 2026, ktorou sa upravujú podrobnosti o postupe člena národného štatistického systému pri poskytovaní a ochrane dôverných štatistických údajov na vedecký účel",
-   "stage": "Rokovanie poradných orgánov vlády SR",
-   "stageCode": "ROKOVANIE_POV",
+   "stage": "Pred vyhlásením v Zbierke zákonov SR",
+   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
    "commentTo": "2026-11-26",
    "uuid": "ce76c524-eafa-4412-8553-dbe818619804",
    "submitter": "Štatistický úrad Slovenskej republiky",
@@ -829,8 +829,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Vyhláška Štatistického úradu Slovenskej republiky z ... 2026, ktorou sa vydáva Štatistický pracovný program na roky 2027 až 2029",
-   "stage": "Spracovanie predkladateľom",
-   "stageCode": "SPRACOVANIE_PREDKLADATEL",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
    "commentTo": "2026-11-27",
    "uuid": "96a73b9d-ec1b-40aa-b467-7b97a91f0023",
    "submitter": "Štatistický úrad Slovenskej republiky",
@@ -854,8 +854,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Vyhláška Štatistického úradu Slovenskej republiky z ... 2026 o nadobúdaní osobitného kvalifikačného predpokladu na vykonávanie úloh oficiálnej štatistiky iným členom národného štatistického systému",
-   "stage": "Rokovanie poradných orgánov vlády SR",
-   "stageCode": "ROKOVANIE_POV",
+   "stage": "Pred vyhlásením v Zbierke zákonov SR",
+   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
    "commentTo": "2026-11-25",
    "uuid": "44a3d502-2b33-4e59-82c2-c1a741948455",
    "submitter": "Štatistický úrad Slovenskej republiky",
@@ -1674,8 +1674,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Vyhláška Štatistického úradu Slovenskej republiky z ... 2026, ktorou sa vydáva Program štátnych štatistických zisťovaní na roky 2027 až 2029",
-   "stage": "Rokovanie poradných orgánov vlády SR",
-   "stageCode": "ROKOVANIE_POV",
+   "stage": "Proces ukončený",
+   "stageCode": "PROCES_UKONCENY",
    "commentTo": "2026-11-20",
    "uuid": "c8c28be3-37b6-4786-a049-61d30fa6a7bb",
    "submitter": "Štatistický úrad Slovenskej republiky",
@@ -2909,7 +2909,7 @@
     "Daňové právo"
    ],
    "changed": "2026-12-17",
-   "detailAt": "2026-12-24T09:37:44+00:00"
+   "detailAt": "2026-12-31T09:48:22+00:00"
   },
   {
    "id": "LP/2026/365",
@@ -3435,7 +3435,7 @@
     "Obchodné spoločnosti a družstvá"
    ],
    "changed": "2026-12-17",
-   "detailAt": "2026-12-24T09:37:45+00:00"
+   "detailAt": "2026-12-31T09:48:23+00:00"
   },
   {
    "id": "LP/2026/124",
