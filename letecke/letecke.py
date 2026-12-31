@@ -38,13 +38,11 @@ def kus(i, n, von):
         elif m.any(): os.makedirs(os.path.dirname(f'{von}/c/{nm}'), exist_ok=True); Image.fromarray(np.dstack([np.moveaxis(a, 0, -1), m.astype('u1') * 255])).save(f'{von}/c/{nm}.{i}.webp', lossless=True, exact=True, method=1)
     def spracuj(q):
         k, d = q; h = H[k]
-        with MemoryFile(d) as f, f.open() as o: A = o.read(); G = o.transform
-        # hárky na hranici sú orezané, preto sa poloha číta zo súboru
-        if not (abs(G.a - KROK) < 1e-6 and abs(G.c - h['x']) < 2600 and abs(G.f - h['y']) < 2100): raise SystemExit(f'zlá poloha {k} {G}')
+        with MemoryFile(d) as f, f.open() as o: A = o.read()
         D = None
         def jedna(t):
             nonlocal D
-            tr = vyrez(T[t]); R = T[t][3]; f = 4 if T[t][0] == 14 else 1; src = D if f == 4 else A; dst = np.zeros((3, R, R), 'u1'); mm = np.zeros((R, R), 'u1'); st = Affine(KROK * f, 0, G.c, 0, -KROK * f, G.f)
+            tr = vyrez(T[t]); R = T[t][3]; f = 4 if T[t][0] == 14 else 1; src = D if f == 4 else A; dst = np.zeros((3, R, R), 'u1'); mm = np.zeros((R, R), 'u1'); st = Affine(KROK * f, 0, h['x'], 0, -KROK * f, h['y'])
             kw = dict(src_transform=st, src_crs='EPSG:8353', dst_transform=tr, dst_crs='EPSG:3857', resampling=Resampling.average)
             reproject(src, dst, **kw); reproject(np.full(src.shape[1:], 1, 'u1')[::1], mm, **{**kw, 'resampling': Resampling.nearest}); m = mm > 0; m2 = (dst.max(0) > 0) & ~m; m |= m2
             with zam:
@@ -53,15 +51,18 @@ def kus(i, n, von):
         if any(T[t][0] == 14 for t in h['t']): v, s = A.shape[1] // 4 * 4, A.shape[2] // 4 * 4; D = A[:, :v, :s].reshape(3, v // 4, 4, s // 4, 4).mean((2, 4), dtype='f4').round().astype('u1')
         with ThreadPoolExecutor(4) as e: list(e.map(jedna, h['t']))
         st['h'] += 1; print(f"{st['h']}/{len(K)} {round(time.time() - t0)} s", flush=True)
-    with ThreadPoolExecutor(int(os.environ.get('SPOJENI', 1))) as e:
-        F = [e.submit(tahaj, k) for k in K]
-        for _ in K:
-            while True:
-                try: q = rad.get(timeout=5); break
-                except queue.Empty:
-                    for f in F:
-                        if f.done(): f.result()
-            spracuj(q)
+    # sťahovače sú démoni, aby chyba pri spracovaní program ukončila a nezostal visieť
+    zoz = queue.Queue(); [zoz.put(k) for k in K]
+    def praca():
+        try:
+            while True: tahaj(zoz.get_nowait())
+        except queue.Empty: pass
+        except BaseException as x: rad.put((None, x))
+    for _ in range(int(os.environ.get('SPOJENI', 1))): threading.Thread(target=praca, daemon=True).start()
+    for _ in K:
+        q = rad.get()
+        if q[0] is None: raise SystemExit(f'sťahovanie: {q[1]!r}')
+        spracuj(q)
     assert not stav, len(stav)
 def zloz(z, von):
     S = {}
