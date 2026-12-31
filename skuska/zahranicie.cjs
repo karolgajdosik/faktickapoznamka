@@ -13,3 +13,4 @@ const { chromium } = require('playwright');
     console.log([...new Set(ch)].slice(0, 8)); await c.close(); }
   await b.close(); process.exit(zle ? 1 : 0); })();
 // fotky idú aj do logu
+//
