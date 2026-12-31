@@ -14,3 +14,4 @@ const { chromium } = require('playwright');
   await b.close(); process.exit(zle ? 1 : 0); })();
 // fotky idú aj do logu
 //
+//

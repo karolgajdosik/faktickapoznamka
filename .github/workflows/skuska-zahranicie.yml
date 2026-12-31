@@ -9,12 +9,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      MIESTA: '[["/kosicky-kraj/kosice/kosice/",1100,620,false,true],["/nitriansky-kraj/nove-zamky/sturovo/",1100,620,false,true],["/trnavsky-kraj/dunajska-streda/samorin/",1100,620,false,true],["/kosicky-kraj/trebisov/kralovsky-chlmec/",1100,620,false,true],["/presovsky-kraj/bardejov/bardejov/",1100,620,false,true],["/zilinsky-kraj/cadca/cadca/",390,780,true,true]]'
+      MIESTA: '[["/kosice/",1100,620,false,true],["/nitriansky-kraj/nove-zamky/sturovo/",1100,620,false,true],["/trnavsky-kraj/dunajska-streda/samorin/",1100,620,false,true],["/kosicky-kraj/trebisov/kralovsky-chlmec/",1100,620,false,true],["/presovsky-kraj/bardejov/bardejov/",1100,620,false,true],["/zilinsky-kraj/cadca/cadca/",390,780,true,true]]'
       WEB: https://01130179.mestovcislach.pages.dev
     steps:
       - uses: actions/checkout@v7
       - run: cd skuska && npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null && mkdir -p foto && curl -s https://mestovcislach.sk/cdn-cgi/trace | grep loc && node zahranicie.cjs
-      - run: cd skuska/foto && for f in *.jpg; do echo "FOTO $f $(base64 -w0 $f)"; done
+      - if: always()
+        run: cd skuska/foto && for f in *.jpg; do echo "FOTO $f $(base64 -w0 $f)"; done
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: foto, path: skuska/foto, retention-days: 7 }
