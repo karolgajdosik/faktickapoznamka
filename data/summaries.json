@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-31": 44
+"2026-12-31": 60
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3931,6 +3931,30 @@
 },
 "20261215144809-jurik-beata": {
 "s": "Rečníčka tvrdí, že trio legislatívnych čertíkov ohrozovalo milióny z Plánu obnovy. Navrhuje, aby sa pozornosť sústredila na správanie sa Tibora Gašpara a kritizuje jeho pokojné a spokojné správanie sa po jeho víťazstve. Pýta sa, ako sa zachová pán prezident v súvislosti s týmto problémom.",
+"at": "2026-12-31"
+},
+"20261215144604-dej-david": {
+"s": "Rečník tvrdí, že v programovom vyhlásení vlády nenašiel žiaduce body, ako napríklad zrušenie trestného činu prikrmovania. Navrhuje, aby sa vláda zdržala predkladania pozmeňujúcich návrhov, ktoré by mohli spôsobiť značné hospodárske škody. Pýta sa, či sa vláda dohodla na tom, že už nebude predkladať žiadne ďalšie legislatívne návrhy do konca volebného obdobia.",
+"at": "2026-12-31"
+},
+"20261215143403-plavakova-lucia": {
+"s": "Rečníčka kritizuje kolegov za ich postup pri novelizácii trestného činu prikrmovania, ktorý ohrozil 450 miliónov €. Navrhuje, aby sa zasadili o systémové a komplexné legislatívne riešenie, namiesto účelovej zmeny zákona. Pýta sa, čo je systémové a komplexné na tom, ako sa zo dňa na deň zmenila skutková podstata trestného činu.",
+"at": "2026-12-31"
+},
+"20261215143033-sipos-michal": {
+"s": "Rečník kritizuje vládných poslancov za neúctu k legislatívnemu procesu a za prispôsobovanie zákonov vlastným záujmom. Navrhuje, aby sa zákony tvorili v súlade s pravidlami a procesmi, a pýta sa, prečo vládni poslanci takto konajú.",
+"at": "2026-12-31"
+},
+"20261215142826-jurik-beata": {
+"s": "Rečníčka tvrdí, že prezident volá po komplexnej a odbornej analýze požiadaviek a odporúčaní medzinárodných a európskych inštitúcií vo vzťahu k zmenám trestnoprávnej úpravy. Pýta sa, či koalícia považuje svoje predchádzajúce vystúpenie za komplexnú a odbornú analýzu, a kritizuje, že opozícia bola vystavená osobným útokom.",
+"at": "2026-12-31"
+},
+"20261215142636-dej-david": {
+"s": "Rečník kritizuje postup koalície a tvrdí, že stačilo by prelomiť veto prezidenta, aby bola situácia vyriešená. Navrhuje, aby zákony boli posudzované rovnakým kritériom, bez ohľadu na to, kto ich predkladá, a pýta sa, ako sa prezident postaví k tejto situácii ďalej.",
+"at": "2026-12-31"
+},
+"20261215141131-dostal-ondrej": {
+"s": "Rečník kritizuje postup prezidenta republiky pri vetovaní zákonov a pýta sa na dôvody rozdielov v jeho rozhodovaní. Navrhuje, aby sa prezident riadil konzistentnými kritériami pri rozhodovaní o tom, či zákon vetoval alebo nie. Tvrdí, že prezident postupoval rozdielne pri rozhodovaní o zrušení voľby poštou a o zrušení trestného činu prikrmovania, a to napriek tomu, že oba zákony môžu mať podobné dôsledky.",
 "at": "2026-12-31"
 }
 }

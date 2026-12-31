@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T06:43:58+00:00",
+ "at": "2026-12-31T07:44:02+00:00",
  "items": [
   {
    "id": "LP/2026/719",
@@ -2884,7 +2884,7 @@
     "Pracovné právo"
    ],
    "changed": "2026-12-17",
-   "detailAt": "2026-12-24T07:38:04+00:00"
+   "detailAt": "2026-12-31T07:44:01+00:00"
   },
   {
    "id": "LP/2026/369",
@@ -2984,7 +2984,7 @@
     "Účtovníctvo"
    ],
    "changed": "2026-12-17",
-   "detailAt": "2026-12-24T07:38:05+00:00"
+   "detailAt": "2026-12-31T07:44:02+00:00"
   },
   {
    "id": "LP/2026/357",
@@ -3519,8 +3519,8 @@
    "comments": null,
    "kind": "Nariadenie vlády Slovenskej republiky",
    "title": "Návrh nariadenia vlády Slovenskej republiky, ktorým sa vyhlasuje Tatranský národný park, jeho zóny a ochranné pásmo",
-   "stage": "Pred vyhlásením v Zbierke zákonov SR",
-   "stageCode": "PRED_VYHLASENIM_V_ZBIERKE",
+   "stage": "Vyhlásené v Zbierke zákonov SR",
+   "stageCode": "VYHLASENE_V_ZBIERKE",
    "commentTo": "2026-02-23",
    "uuid": "77e5416f-6c65-4714-92c6-8b301a8240da",
    "submitter": "Ministerstvo životného prostredia Slovenskej republiky",
