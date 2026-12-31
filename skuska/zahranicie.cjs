@@ -12,3 +12,4 @@ const { chromium } = require('playwright');
     } catch (e) { zle++; console.log('ZLE', meno, e.message.slice(0, 200)); await p.screenshot({ path: `foto/${meno}-zle.jpg`, type: 'jpeg' }); }
     console.log([...new Set(ch)].slice(0, 8)); await c.close(); }
   await b.close(); process.exit(zle ? 1 : 0); })();
+// fotky idú aj do logu

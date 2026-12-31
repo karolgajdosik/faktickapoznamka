@@ -13,6 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: cd skuska && npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null && mkdir -p foto && curl -s https://mestovcislach.sk/cdn-cgi/trace | grep loc && node zahranicie.cjs
+      - run: cd skuska/foto && for f in *.jpg; do convert "$f" -resize 700x -quality 60 m.jpg; echo "FOTO $f $(base64 -w0 m.jpg)"; rm m.jpg; done
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: foto, path: skuska/foto, retention-days: 7 }
