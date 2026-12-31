@@ -6,3 +6,4 @@ __pycache__/
 .env*
 .dev.vars
 .og-cache/
+tests/test-chyba-*.png

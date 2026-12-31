@@ -9,7 +9,7 @@ name: Automatická oprava chýb
 # Pokus o opravu toho istého workflowu najviac raz za 20 hodín.
 on:
   workflow_run:
-    workflows: ["Deploy", "Týždeň v parlamente – e-mail odberateľom", "Týždenné štatistiky návštevnosti", "Update data and deploy"]
+    workflows: ["Deploy", "Nočný test webu", "Týždeň v parlamente – e-mail odberateľom", "Týždenné štatistiky návštevnosti", "Update data and deploy"]
     types: [completed]
     branches: [main]
 
