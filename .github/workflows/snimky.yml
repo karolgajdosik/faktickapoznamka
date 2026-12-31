@@ -2,6 +2,7 @@ name: Letecké snímky pre prelety (jednorazové)
 on:
   push:
     branches: [claude/project-thread-f779fp]
+    paths: ["letecke/**"]
 permissions: { contents: read }
 concurrency: { group: letecke-snimky, cancel-in-progress: false }
 jobs:
