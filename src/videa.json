@@ -1,5 +1,41 @@
 [
   {
+    "id": "ako-sa-stat-sudcom",
+    "nazov": "Ako sa stať sudcom",
+    "od": "2027-02-26T15:30:00+01:00",
+    "dlzka": 25
+  },
+  {
+    "id": "noc-scitania",
+    "nazov": "Noc, keď sa sčítavajú hlasy",
+    "od": "2027-02-24T15:30:00+01:00",
+    "dlzka": 26
+  },
+  {
+    "id": "zbierka-zakonov",
+    "nazov": "Čo je Zbierka zákonov",
+    "od": "2027-02-22T15:30:00+01:00",
+    "dlzka": 25
+  },
+  {
+    "id": "styri-kruzky",
+    "nazov": "Štyri krúžky na lístku",
+    "od": "2027-02-19T15:30:00+01:00",
+    "dlzka": 27
+  },
+  {
+    "id": "hlasovanie-podla-mien",
+    "nazov": "Hlasovanie podľa mien",
+    "od": "2027-02-17T15:30:00+01:00",
+    "dlzka": 26
+  },
+  {
+    "id": "co-robi-prokurator",
+    "nazov": "Čo robí prokurátor",
+    "od": "2027-02-15T15:30:00+01:00",
+    "dlzka": 23
+  },
+  {
     "id": "dar-politickej-strane",
     "nazov": "Dar politickej strane",
     "od": "2027-02-12T15:30:00+01:00",
