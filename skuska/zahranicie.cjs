@@ -15,3 +15,4 @@ const { chromium } = require('playwright');
 // fotky idú aj do logu
 //
 //
+//

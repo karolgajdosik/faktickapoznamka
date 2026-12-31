@@ -9,8 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      MIESTA: '[["/kosice/",1100,620,false,true],["/nitriansky-kraj/nove-zamky/sturovo/",1100,620,false,true],["/trnavsky-kraj/dunajska-streda/samorin/",1100,620,false,true],["/kosicky-kraj/trebisov/kralovsky-chlmec/",1100,620,false,true],["/presovsky-kraj/bardejov/bardejov/",1100,620,false,true],["/zilinsky-kraj/cadca/cadca/",390,780,true,true]]'
-      WEB: https://01130179.mestovcislach.pages.dev
+      MIESTA: '[["/kosice/",1100,620,false,true],["/presovsky-kraj/presov/presov/",1521,696,false,true],["/trnavsky-kraj/dunajska-streda/samorin/",390,780,true,true],["/zilinsky-kraj/turcianske-teplice/mosovce/",1280,700,false,false]]'
     steps:
       - uses: actions/checkout@v7
       - run: cd skuska && npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null && mkdir -p foto && curl -s https://mestovcislach.sk/cdn-cgi/trace | grep loc && node zahranicie.cjs
