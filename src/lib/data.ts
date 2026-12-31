@@ -43,7 +43,8 @@ export const votes = allVotes.filter((v) => !isPresence(v))
   .sort((a, b) => b.datetime.localeCompare(a.datetime) || Number(b.id) - Number(a.id));
 export const voteById = new Map(votes.map((v) => [v.id, v]));
 
-const mpList = mpsJson as Mp[];
+// nrsr.sk writes the region of some MPs as "Prešovský", of others as "Prešovský kraj"; one form, so nobody is missing from their region
+const mpList = (mpsJson as Mp[]).map((m) => (m.region ? { ...m, region: m.region.replace(/\s+kraj$/, "") } : m));
 export const mpById = new Map(mpList.map((m) => [m.id, m]));
 /** Current members = those listed in the most recent vote. */
 export const currentIds = new Set(Object.keys(votes[0]?.votes ?? {}));
