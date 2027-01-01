@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2027-01-01": 22
+"2027-01-01": 36
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -4003,6 +4003,54 @@
 },
 "20261215123349-vanco-branislav": {
 "s": "Rečník kritizuje koalíciu, že chce opäť amnestovať svojich ľudí a zabezpečiť im beztrestnosť. Navrhuje, aby sa zabezpečilo, že osoby, ktoré sa dopustili trestných činov, budú stíhané a odsúdené. Pýta sa, či poslanci nemajú hanbu, keď hlasujú za veci, ktoré sú v rozpore so spravodlivosťou a záujmami Slovenska.",
+"at": "2027-01-01"
+},
+"20261215123158-dej-david": {
+"s": "Rečník tvrdí, že nechce zamýšľať sa nad tým, čo by mohli pokaziť, ale chce ľuďom dodať nádej. Navrhuje, aby sa pozreli na opatrenia v Tresku 2, ktoré môžu pomôcť ľuďom, ako napríklad zdostupniť bývanie a naštartovať ekonomiku. Kritizuje aktuálnu politickú situáciu a pýta sa, či táto vláda má víziu pre krajinu.",
+"at": "2027-01-01"
+},
+"20261215123003-plavakova-lucia": {
+"s": "Rečníčka kritizuje zrušenie obednej prestávky a tvrdí, že koalícia prináša škodlivé návrhy zákonov. Navrhuje, aby sa riešili problémy ľudí na Slovensku, a pýta sa, čo všetko ešte chcú pokaziť alebo komu ešte odoberieme nejaké práva.",
+"at": "2027-01-01"
+},
+"20261215121713-dej-david": {
+"s": "Rečník kritizuje vládu a koalíciu za ich konanie a rozhodnutia, ktoré podľa neho spôsobujú hospodárske škody a problémy krajine. Navrhuje, aby sa vláda sústredila na riešenie problémov ľudí, ako napríklad obce Koláčkov, ktorá potrebuje pomoc, namiesto toho, aby sa snažila zachrániť svoju väčšinu a moc. Rečník tiež pýta sa, prečo vláda robí takéto rozhodnutia a či sa vôbec zaoberá potrebami ľudí.",
+"at": "2027-01-01"
+},
+"20261215121500-mesterova-zuzana": {
+"s": "Rečníčka tvrdí, že jej strana sa verejne zastala aj jej, ale nebude vyvracať jej výroky, pretože ich považuje za účelové. Navrhuje, aby sa pani Matejíčková nepodieľala na činnosti strany, ktorej je členkou, ak myslí svoje slová vážne, a aby apelovala na svojich kolegov, aby nezneužívali inštitúciu na očistenie svojho mena. Kritizuje premiéra za jeho údajné klamstvá a zavádzanie počas pandémie covidu.",
+"at": "2027-01-01"
+},
+"20261215121256-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že digitalizácia umožňuje presne zaznamenať udalosti z minulej doby. Kritizuje, že kolegyne z opozičných strán sa v minulosti nestavili na jej stranu, keď bola urážaná. Navrhuje, aby sa kolegyne pozreli do vlastných radov a skúmali podozrenia okolo niektorých osôb. Pýta sa, ako môžu tvrdiť, že nie sú žiadne problémy, keď existujú verejné správy o porušeniach práv a justičných omyloch.",
+"at": "2027-01-01"
+},
+"20261215120739-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že prioritou vládnej koalície je zabezpečiť amnestiu sebe a svojim blízkym. Navrhuje, aby sa poslanci zamerali na verejný záujem, ktorý sa však podľa nej v parlamente už nevyskytuje. Kritizuje osobné záujmy niektorých politikov, ako sú Tibor Gašpar, Robert Fico a ďalší.",
+"at": "2027-01-01"
+},
+"20261215120533-kleinert-dana": {
+"s": "Rečníčka tvrdí, že jej nočný protest v podobe štrikovania bol úspešný, pretože ukázal kontrast medzi záujmami vládnych poslancov a prácou pre ľudí. Navrhuje, aby sa občania pokojne protestovali proti neprávostiam, a kritizuje smeráčov za to, že sa vysmievali ľuďom, ktorí pracujú.",
+"at": "2027-01-01"
+},
+"20261215120335-stevulova-zuzana": {
+"s": "Rečníčka kritizuje vládnú koalíciu za to, že sa zaoberá pomocou obvineným a obžalovaným, ale nie rómskym deťom, ktorých práva sú porušované. Navrhuje, aby parlament rokoval o opatreniach na odstránenie diskriminácii rómskych deti pri zaraďovaní do špeciálnych škôl, ako to uznal Súdny dvor Európskej únie.",
+"at": "2027-01-01"
+},
+"20261215115728-marcinkova-vladimira": {
+"s": "Rečníčka kritizuje vládnú koalíciu za to, ako využívajú peniaze daňových poplatníkov. Navrhuje, aby sa pozreli na realitu života ľudí na Slovensku, ktorí sa musia zbierať na lieky a terapie. Tvrdí, že vládna koalícia sa zaoberá len záujmami korupčníkov a nie riešeniami problémov obyvateľov.",
+"at": "2027-01-01"
+},
+"20261215115316-plavakova-lucia": {
+"s": "Rečníčka kritizuje spôsob, akým bol znefunkčnený návrh zákona o prikrmovaní. Pýta sa, prečo bol tento návrh tak rýchlo znefunkčnený a tvrdí, že jeden z dôvodov bol spôsob, akým hlasoval poslanec Ferenčák. Navrhuje, aby sa Tibor Gašpar zodpovedal za svoje konanie v parlamente, keďže jeho postup bol v rozpore s rokovacím poriadkom.",
+"at": "2027-01-01"
+},
+"20261215113539-mesterova-zuzana": {
+"s": "Rečníčka kritizuje vládnucu koalíciu za rušenie trestných činov a konaní, aby získala podporu poslancov. Navrhuje, aby sa vládna koalícia rozpadla a išla do predčasných volieb, namiesto toho, aby sa uchýlila k vzájomným dohôdám a špekuláciám. Tvrdí, že premiér stratil schopnosť vyjednávať a rokovať s poslancami a že jeho vedenie štátu je lúpežnícke. Pýta sa, či takto má vyzerať činnosť Národnej rady a či takto majú vyzerať priority tých, ktorí vládnu.",
+"at": "2027-01-01"
+},
+"20261212061515-recnik-neznamy": {
+"s": "Rečník navrhuje, aby sa hlasovalo o jednotlivých bodoch návrhu zákona a o pozmeňujúcich návrhu. Navrhuje tiež, aby sa otvorila rozprava v rámci tretieho čítania a kritizuje niektorých poslancov za nepochopenie dôvodov podania pozmeňujúceho návrhu.",
 "at": "2027-01-01"
 }
 }
