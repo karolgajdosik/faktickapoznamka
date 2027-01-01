@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T22:03:59+00:00",
+ "at": "2027-01-01T05:33:12+00:00",
  "items": [
   {
    "id": "LP/2026/719",
@@ -81,8 +81,8 @@
    "comments": null,
    "kind": "Vyhláška",
    "title": "Návrh vyhlášky Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky, ktorou sa mení vyhláška Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 22/2011 Z. z., ktorou sa vykonávajú niektoré ustanovenia zákona č. 544/2010 Z. z. o dotáciách v pôsobnosti Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky v znení neskorších predpisov",
-   "stage": "Pripomienkové konanie",
-   "stageCode": "MPK",
+   "stage": "Vyhodnotenie pripomienkového konania",
+   "stageCode": "VYHODNOTENIE_MPK",
    "commentTo": "2026-12-31",
    "uuid": "45c2c6ae-5352-4894-bcbb-a1b303a3f2f1",
    "submitter": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky",
@@ -257,8 +257,8 @@
    "comments": null,
    "kind": "Opatrenie",
    "title": "Návrh opatrenia Národnej banky Slovenska z ... 2027, ktorým sa ustanovuje spôsob preukazovania splnenia podmienok na udelenie predchádzajúceho súhlasu Národnej banky Slovenska",
-   "stage": "Pripomienkové konanie",
-   "stageCode": "MPK",
+   "stage": "Vyhodnotenie pripomienkového konania",
+   "stageCode": "VYHODNOTENIE_MPK",
    "commentTo": "2026-12-31",
    "uuid": "a970b9a6-4b9d-4165-b8dd-bde0f5601363",
    "submitter": "Národná banka Slovenska",

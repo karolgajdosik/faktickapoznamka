@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-31": 60
+"2027-01-01": 22
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3956,5 +3956,53 @@
 "20261215141131-dostal-ondrej": {
 "s": "Rečník kritizuje postup prezidenta republiky pri vetovaní zákonov a pýta sa na dôvody rozdielov v jeho rozhodovaní. Navrhuje, aby sa prezident riadil konzistentnými kritériami pri rozhodovaní o tom, či zákon vetoval alebo nie. Tvrdí, že prezident postupoval rozdielne pri rozhodovaní o zrušení voľby poštou a o zrušení trestného činu prikrmovania, a to napriek tomu, že oba zákony môžu mať podobné dôsledky.",
 "at": "2026-12-31"
+},
+"20261215140649-hanuliakova-jana": {
+"s": "Rečníčka tvrdí, že dôležité je to, aké výsledky jednotliví poslanci dosahujú a ako sa zapájajú do diskusie. Navrhuje, aby sa diskutovalo o podstatných veciach, ako sú problémy rómskych komunít, infraštruktúra, zdravotníctvo a školstvo. Kritizuje fakt, že sa v noci diskutuje o pomoci korupčníkom.",
+"at": "2027-01-01"
+},
+"20261215135335-dubovicky-richard": {
+"s": "Rečník kritizuje vládnú koalíciu za to, že sa zaoberá zákonmi, ktoré pomôžu len určitej skupine ľudí, a navrhuje, aby sa venovali zákonom, ktoré by reálne pomohli ľuďom. Rečník pýta sa, aké sú pohnútky za týmto postupom a tvrdí, že prezident vrátil veto zákona, ktorý mohol spôsobiť hospodárske škody vo výške 450 miliónov €.",
+"at": "2027-01-01"
+},
+"20261215135117-kleinert-dana": {
+"s": "Rečníčka tvrdí, že základné umelecké školy rozvíjajú talenty napriek štátu a vládam Roberta Fica. Navrhuje, aby sa občania nebáli protestovať nenásilným spôsobom, keď majú zlé pracovné podmienky, a kritizuje koalíciu za jej postoj k tejto problematike.",
+"at": "2027-01-01"
+},
+"20261215134724-cavojova-marcela": {
+"s": "Rečníčka kritizuje štrikovanie počas nočného rokovania v parlamente a pýta sa, či by bolo príjemné, keby zamestnankyne parlamentu štrikovali počas organizačných zasadnutí. Navrhuje, aby sa takéto záľuby vykonávali doma po pracovnej dobe.",
+"at": "2027-01-01"
+},
+"20261215134518-hanuliakova-jana": {
+"s": "Rečníčka kritizuje postup opozičného poslanca, ktorý sa smial počas rozpravy o problémoch ľudí na Slovensku. Navrhuje, aby sa zúčastnil rokovania v obci Koláčkov, kde môže vidieť ľudské tragédie. Pýta sa, prečo opozičný poslanec zosmiešňuje ich činnosť, ktorá je podľa nej dobrá a konštruktívna.",
+"at": "2027-01-01"
+},
+"20261215134230-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že predchádzajúce vystúpenie bolo snahou o vyvinenie sa pred voličmi. Navrhuje, aby sa poslanci riadili rokovacím poriadkom a rešpektovali názory iných. Kritizuje provokatívne správanie sa niektorých poslancov a pýta sa, či sú ochotní dodržiavať zákony a etiku.",
+"at": "2027-01-01"
+},
+"20261215133832-gregorova-greta": {
+"s": "Rečníčka kritizuje vládnú koalíciu za riešenie problému, ktorý si sama vyrobila. Navrhuje, aby sa energia vložila do hospodárskho rastu a rozvoja talentov. Pýta sa, koľko zákonov bola schválených za posledné dva týždne a zdôrazňuje, že väčšina ľudí je alergická na slovné spojenie \"zmena trestného zákona\".",
+"at": "2027-01-01"
+},
+"20261215133646-srobova-veronika": {
+"s": "Rečníčka kritizuje koalíciu za to, ako využila energiu, čas a peniaze daňových poplatníkov počas troch rokov. Navrhuje, aby sa venovala riešeniu skutočných problémov ľudí, a pýta sa, čo koalícia dokázala za tri roky, keď malo byť jej cieľom zlepšiť život v krajine.",
+"at": "2027-01-01"
+},
+"20261215133509-sabo-michal": {
+"s": "Rečník kritizuje vládu za nedostatok času na riešenie skutočných problémov Slovenska. Navrhuje, aby sa venoval väčšiu pozornosť problémom, ako je nedostatok vody v jednotlivých obciach, a pýta sa, prečo vláda nevyužíva prostriedky z Environmentálneho fondu na riešenie tejto situácie.",
+"at": "2027-01-01"
+},
+"20261215131723-kleinert-dana": {
+"s": "Rečníčka kritizuje vládnú koalíciu za predkladanie zákona, ktorý by amnestoval kriminálne činy politikov. Navrhuje, aby sa zaoberali skutočnými problémami Slovenska, ako je chudoba, zdravotníctvo a životné prostredie. Pýta sa, prečo sa vláda nezaoberá potrebami ľudí a prečo sa musí zaoberať amnestiou pre politikov. Rečníčka tiež tvrdí, že vláda márni čas a peniaze ľudí a že je potrebné čeliť tejto arogancii.",
+"at": "2027-01-01"
+},
+"20261215124738-spisiak-jaroslav": {
+"s": "Rečník tvrdí, že pojem \"prikrmovanie\" štátnych úradníkov a policajtov vznikol v Rusku v 19. storočí, kde ľudia poskytovali policajtom výhody, aby si zabezpečili ich ochranu. Navrhuje, aby sa do trestného zákona zakomponoval paragraf o prikrmovaní, pretože korupčné správanie sa často deje tak, aby sa to ani nedalo dokázať. Kritizuje súčasnú situáciu, kde korupcia môže byť zlegalizovaná, a pýta sa, či je možné stíhať tých, ktorí sa dopúšťajú korupcie, keď sa to deje tak, aby sa to ani nedalo dokázať.",
+"at": "2027-01-01"
+},
+"20261215123349-vanco-branislav": {
+"s": "Rečník kritizuje koalíciu, že chce opäť amnestovať svojich ľudí a zabezpečiť im beztrestnosť. Navrhuje, aby sa zabezpečilo, že osoby, ktoré sa dopustili trestných činov, budú stíhané a odsúdené. Pýta sa, či poslanci nemajú hanbu, keď hlasujú za veci, ktoré sú v rozpore so spravodlivosťou a záujmami Slovenska.",
+"at": "2027-01-01"
 }
 }
