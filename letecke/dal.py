@@ -23,7 +23,9 @@ with ThreadPoolExecutor(6) as e: D = {t: (a, b, m) for t, a, b, m in e.map(zakla
 # farebný prevod podľa blízkych dlaždíc, kde sú obe snímky (priemer a rozptyl jednotlivých farieb)
 S = {t: (m.sum(), a[m].sum(0), (a[m] ** 2).sum(0), b[m].sum(0), (b[m] ** 2).sum(0)) for t, (a, b, m) in D.items() if m.sum() > 2000}
 def farba(t):
-    a, b, m = D[t]; w = [(1 / (1 + (t[0] - u[0]) ** 2 + (t[1] - u[1]) ** 2), s) for u, s in S.items() if abs(t[0] - u[0]) < 5 and abs(t[1] - u[1]) < 5]
+    a, b, m = D[t]; w = [(1 / (1 + (t[0] - u[0]) ** 2 + (t[1] - u[1]) ** 2), s) for u, s in S.items()]; blizke = [q for q in w if q[0] > 1 / 34]
+    if not blizke: print('ďaleko od snímok', t, flush=True)
+    w = blizke or w  # celkom vzdialená dlaždica: farby podľa všetkých, bližšie vážia viac
     n, a1, a2, b1, b2 = (sum(q * s[k] for q, s in w) for k in range(5)); ma, mb = a1 / n, b1 / n; sa, sb = np.sqrt(np.maximum(a2 / n - ma ** 2, 1)), np.sqrt(np.maximum(b2 / n - mb ** 2, 1))
     o = (a - ma) * np.clip(sb / sa, .5, 1.3) + mb; o[m] = b[m]; p = f'{W}/12/{t[0]}/{t[1]}.webp'; os.makedirs(os.path.dirname(p), exist_ok=True); Image.fromarray(np.clip(o, 0, 249).astype('u1')).save(p, quality=62, method=5)
 with ThreadPoolExecutor(4) as e: list(e.map(farba, D))
