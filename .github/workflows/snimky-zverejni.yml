@@ -1,0 +1,48 @@
+name: Letecké snímky pre prelety, nahratie do úložiska (jednorazové)
+on:
+  push:
+    branches: [claude/project-thread-f779fp]
+    paths: ["letecke-zverejni/**"]
+permissions: { contents: read, actions: read }
+concurrency: { group: letecke-zverejni, cancel-in-progress: false }
+env:
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+jobs:
+  nahraj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v7
+      - id: k
+        run: echo "krok=$(cat letecke-zverejni/krok.txt)" >> "$GITHUB_OUTPUT"; df -h / | tail -1
+      - name: Založiť úložiská (len s licenciou)
+        if: steps.k.outputs.krok == 'zaloz'
+        run: |
+          mkdir p; cp letecke/_headers letecke/licencia.txt p/
+          for i in 2 3 4 5; do
+            npx --yes wrangler@4 pages project create mesto-snimky-$i --production-branch main
+            npx --yes wrangler@4 pages deploy p --project-name mesto-snimky-$i --branch main --commit-dirty=true
+            sleep 15; curl -sI https://mesto-snimky-$i.pages.dev/licencia.txt | head -12; curl -s https://mesto-snimky-$i.pages.dev/licencia.txt | head -3
+          done
+      - if: steps.k.outputs.krok == 'nahraj'
+        uses: actions/download-artifact@v8
+        with: { path: casti, pattern: "zvysok-*", run-id: 53044163610, github-token: "${{ github.token }}" }
+      - if: steps.k.outputs.krok == 'nahraj'
+        uses: actions/download-artifact@v8
+        with: { path: w, name: snimky-spolu, run-id: 52999452356, github-token: "${{ github.token }}" }
+      - name: Spojiť, doplniť okolie, skontrolovať a rozdeliť
+        if: steps.k.outputs.krok == 'nahraj'
+        run: |
+          pip install -q numpy pillow
+          for d in casti/*/w; do [ -d "$d" ] && cp -rlf "$d/." w/; done
+          python letecke/letecke.py zloz casti w
+          python letecke/dal.py w
+          python letecke/kontrola.py w
+          python letecke-zverejni/rozdel.py w sklady; df -h / | tail -1
+      - name: Nahrať
+        if: steps.k.outputs.krok == 'nahraj'
+        run: |
+          for i in 2 3 4 5; do
+            for k in 1 2 3; do npx --yes wrangler@4 pages deploy sklady/$i --project-name mesto-snimky-$i --branch main --commit-dirty=true && break; [ $k = 3 ] && exit 1; sleep 30; done
+          done
