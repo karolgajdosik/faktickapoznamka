@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      MIESTA: '[["/presov/",1521,696,false,true],["/zilinsky-kraj/martin/martin/",390,780,true,true]]'
+      MIESTA: '[["/trenciansky-kraj/myjava/polianka/",1521,696,false,true],["/bratislava/mestske-casti/devin/",390,780,true,true],["/nitriansky-kraj/levice/pukanec/",390,780,true,true],["/kosicky-kraj/spisska-nova-ves/spisske-vlachy/",1521,696,false,true],["/kosice/mestske-casti/barca/",1521,696,false,true],["/presovsky-kraj/humenne/lieskovec/",390,780,true,true]]'
     steps:
       - uses: actions/checkout@v7
       - run: cd skuska && npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null && mkdir -p foto && curl -s https://mestovcislach.sk/cdn-cgi/trace | grep loc && node zahranicie.cjs
