@@ -46,6 +46,13 @@ def merge_activity(pid, old, loaders, now):
     if not failed: out["ok"] = True   # every page loaded: empty parts are really empty
     return out, failed
 
+def merge_changes(old: list[dict], new: list[dict]) -> list[dict]:
+    """Changes in the house, IX. term, newest first. The list is paged from the newest record, so a read that ended early
+    lacks the oldest ones: known records from the last day it reached and before are kept."""
+    last = min(c["date"] for c in new)
+    both = new + [c for c in old if c["date"] <= last]
+    return sorted((c for c in {json.dumps(c, sort_keys=True): c for c in both}.values() if c["date"] >= "2023-10-25"), key=lambda c: c["date"], reverse=True)
+
 def merge_committees(old, new):
     """Committees that failed to load today keep yesterday's members."""
     return [c for _, c in sorted({**{c["id"]: c for c in old}, **{c["id"]: c for c in new}}.items())]
@@ -163,10 +170,9 @@ def main():
             name = (BeautifulSoup(h, "lxml").find("h1") or BeautifulSoup("<h1/>", "lxml").h1).get_text(" ", strip=True)
             if name: comms.append({"id": cid, "name": name, "members": P.parse_committee(h)})
         if comms: wr(X / "committees.json", merge_committees(rd(X / "committees.json", []), comms))
-        ch = nrsr.paginate(url("poslanci/zmeny"), P.parse_changes, max_pages=20)
-        if ch:
-            uniq = [c for c in {json.dumps(c, sort_keys=True): c for c in ch}.values() if c["date"] >= "2023-10-25"]  # IX. term only
-            wr(X / "changes.json", sorted(uniq, key=lambda c: c["date"], reverse=True))
+        try: ch = nrsr.paginate(url("poslanci/zmeny"), P.parse_changes, max_pages=60, strict=True)
+        except Exception as e: ch = []; print(f"::warning::changes in the house not read, keeping the known ones: {e!r}"[:300], flush=True)
+        if ch: wr(X / "changes.json", merge_changes(rd(X / "changes.json", []), ch))
         meta["globalAt"] = iso(NOW()); wr(X / "meta.json", meta)
         print(f"global: {len(comms)} committees, {len(ch)} changes", flush=True)
 

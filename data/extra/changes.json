@@ -2098,5 +2098,61 @@
   "mpId": "767",
   "status": "Mandát vykonávaný",
   "reason": "Zložil sľub poslanca."
+ },
+ {
+  "date": "2023-10-25",
+  "mp": "Szalay, Tomáš (SaS)",
+  "mpId": "1147",
+  "status": "Mandát vykonávaný",
+  "reason": "Zložil sľub poslanca."
+ },
+ {
+  "date": "2023-10-25",
+  "mp": "Viskupič, Marián (SaS)",
+  "mpId": "991",
+  "status": "Mandát vykonávaný",
+  "reason": "Zložil sľub poslanca."
+ },
+ {
+  "date": "2023-10-25",
+  "mp": "Grendel, Gábor (SLOVENSKO)",
+  "mpId": "910",
+  "status": "Mandát vykonávaný",
+  "reason": "Zložil sľub poslanca."
+ },
+ {
+  "date": "2023-10-25",
+  "mp": "Blanár, Juraj (-)",
+  "mpId": "238",
+  "status": "Mandát vykonávaný",
+  "reason": "Zložil sľub poslanca."
+ },
+ {
+  "date": "2023-10-25",
+  "mp": "Lackovič, Marek (PS)",
+  "mpId": "1189",
+  "status": "Mandát náhradníka získaný",
+  "reason": "Nastúpil ako náhradník na zaniknutý mandát poslanca Národnej rady Slovenskej republiky Michala Wiezika (Rozhodnutie predsedu NR SR č. 3)."
+ },
+ {
+  "date": "2023-10-25",
+  "mp": "Krúpa, Juraj (SaS)",
+  "mpId": "1032",
+  "status": "Mandát náhradníka získaný",
+  "reason": "Nastúpil ako náhradník na zaniknutý mandát poslanca Národnej rady Slovenskej republiky Juraja Drobu (Rozhodnutie predsedu NR SR č. 4)."
+ },
+ {
+  "date": "2023-10-25",
+  "mp": "Jakab, Július (SLOVENSKO)",
+  "mpId": "1188",
+  "status": "Mandát náhradníka získaný",
+  "reason": "Nastúpil ako náhradník na zaniknutý mandát poslanca Národnej rady Slovenskej republiky Jozefa Viskupiča (Rozhodnutie predsedu NR SR č. 1)."
+ },
+ {
+  "date": "2023-10-25",
+  "mp": "Krátky, Rastislav (KDH)",
+  "mpId": "1190",
+  "status": "Mandát náhradníka získaný",
+  "reason": "Nastúpil ako náhradník na zaniknutý mandát poslankyne Národnej rady Slovenskej republiky Eriky Jurinovej (Rozhodnutie predsedu NR SR č. 2)."
  }
 ]
