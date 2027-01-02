@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2027-01-02": 12
+"2027-01-02": 24
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -4195,6 +4195,54 @@
 },
 "20261211210359-caucik-marian": {
 "s": "Rečník kritizuje navrhovaný zákon, ktorý oslabuje trestný čin prijatia a poskytnutia nenáležitej výhody, a navrhuje, aby Národná rada nepokračovala v jeho prerokovávaní. Rečník tvrdí, že návrh zákona komplikuje dokazovanie úmyslu verejného činiteľa nechať sa ovplyvniť a znižuje maximálne tresty pri najzávažnejších prípadoch. Rečník pýta sa, prečo má byť najzávažnejšie prikrmovanie politikov po novom potrestané miernejšie.",
+"at": "2027-01-02"
+},
+"20261211210025-gaspar-tibor": {
+"s": "Rečník kritizuje poslanca Hlinu a pýta sa, či ho nevyrušilo štrikovanie poslankyne Kleiner počas jeho vystúpenia. Navrhuje, aby sa poslanci ukľudnili a dodržiavali poriadok v sále. Rečník tiež kritizuje spôsob, akým poslanec Hlina používal ceruzku, a tvrdí, že jeho vystúpenie zodpovedá jeho vlastnému podnikateľskému profilu.",
+"at": "2027-01-02"
+},
+"20261211204757-hlina-alojz": {
+"s": "Rečník kritizuje návrh zákona a tvrdí, že vytvára precedens, ktorý môže umožniť korupciu. Navrhuje, aby sa úmysel získať výhodu musel preukázať aj v prípade krádeže. Pýta sa, prečo sa zákon zaoberá len prikrmoľovaním verejných činiteľov a nie aj prikrmoľovaním iných osôb.",
+"at": "2027-01-02"
+},
+"20261211204237-jakab-julius": {
+"s": "Rečník kritizuje uznesenie vlády č. 31 z roku 2026, ktoré sa týka Národnej protikorupčnej stratégie Slovenskej republiky. Tvrdí, že vláda vytvára prostredie nulového boja voči korupcii, a nie nulovej tolerancie, ako je uvedené v dokumente. Pýta sa, či poslanci koalície si uvedomujú, aké prostredie vytvárajú svojimi rozhodnutiami.",
+"at": "2027-01-02"
+},
+"20261211203646-dostal-ondrej": {
+"s": "Rečník kritizuje vládnú koalíciu za zrušenie jedného z protikorupčných trestných činov a následné pokusy o jeho úpravu. Navrhuje, aby zmena Trestného zákona bola schválená v normálnom legislatívnom konaní, a nie v skrátenom legislatívnom konaní. Pýta sa, prečo vládna koalícia chce znefunkčniť jeden z antikorupčných trestných činov, a tvrdí, že takýto krok je v rozpore s odporúčaniami OECD.",
+"at": "2027-01-02"
+},
+"20261211203417-procko-jozef": {
+"s": "Rečník kritizuje vládu, že tri roky pri moci len intriguje a nerieši problémy. Navrhuje, aby sa zaoberala konkrétnymi prípadmi a ľudí, ktorí spáchali zločiny, zatvorila do basy, namiesto toho, aby sa len rozprávala o nich. Pýta sa, prečo niekto, kto spáchal daňový podvod, ešte nesedí v base.",
+"at": "2027-01-02"
+},
+"20261211203021-jakab-julius": {
+"s": "Rečník kritizuje vládu za zrušenie predchádzajúceho zákona a následné predloženie nového zákona v skrátenom legislatívnom konaní. Navrhuje, aby sa zákon preštudoval, pretože už počas diskusie sa objavili ďalšie chyby v navrhovanom znení. Rečník pýta sa, ako je možné, že vláda ohrozila stovky miliónov € a potom predložila opravu, ktorá je podľa neho totálne pokazená.",
+"at": "2027-01-02"
+},
+"20261211202827-grendel-gabor": {
+"s": "Rečník tvrdí, že vládna koalícia mohla zrušiť prikrmovanie inak a počkať si, kým príde platba z plánu obnovy. Navrhuje, aby sa vysvetlilo, prečo bolo nutné tak rýchlo zrušiť prikrmovanie a kritizuje vládnú koalíciu za ohrozenie peňazí z plánu obnovy. Pýta sa, či je to kvôli konkrétnym osobám, a požaduje odpoveď na túto kľúčovú otázku.",
+"at": "2027-01-02"
+},
+"20261211201617-procko-jozef": {
+"s": "Rečník kritizuje politikov, ktorí sa prikrmovali luxusnými dovolenkami, letenkami v biznis triede a luxusnými hotelmi. Navrhuje, aby sa verejnosť a kontrolné orgány venovali sledovaniu takýchto prípadov, ako je pobyt Roberta Fica v kaštieli vo Vinosadoch alebo nákup trezoru Tomášom Tarabom. Pýta sa, kto financoval cesty politikov a či nešlo o nenáležitú výhodu.",
+"at": "2027-01-02"
+},
+"20261211200256-procko-jozef": {
+"s": "Rečník kritizuje vládu a jej postup pri vykonávaní zákona, ktorý bol podľa neho nepotrebný. Navrhuje, aby sa zákon zrušil, pretože ho prezident nepodpísal. Pýta sa, prečo niektorí poslanci zmenili svoj názor a prečo stlačili gombíček pri hlasovaní.",
+"at": "2027-01-02"
+},
+"20261211195836-valasek-tomas": {
+"s": "Rečník tvrdí, že zákon nemá namierené do platnosti, pretože ho prezident vetoval a nie je predložený návrh na prelomenie veta. Navrhuje, aby sa zákon napravil, kritizuje vládnú koalíciu za predkladanie zákona, ktorý môže byť v rozpore s pravidlami Európskej komisie. Pýta sa, prečo sa rieši neexistujúci problém a prečo sú prítomní zamestnanci a novinári.",
+"at": "2027-01-02"
+},
+"20261211195633-luscikova-darina": {
+"s": "Rečníčka tvrdí, že poslanci vládnej koalície neuvedomujú si dôsledky svojich činov. Navrhuje, aby sa opäť zhodnotil celý proces a kritizuje vládnú koalíciu za predkladanie zákona, ktorý mal poskytnúť adresnú pomoc premiérovi, ministrovi vnútra a poslancovi. Pýta sa, ako môžu opravovať návrh zákona, aby bol nevykonateľný a znova doručili adresnú pomoc týmto osobám.",
+"at": "2027-01-02"
+},
+"20261211194557-kosova-ingrid": {
+"s": "Rečníčka kritizuje postup koalície v Národnej rade SR, tvrdí, že sa jedná o vrchol politickej drzosti a bezohľadnosti voči ľuďom krajiny. Navrhuje, aby sa vrátili k pôvodnému stavu zákona, ktorý bol predtým platný, a pýta sa, prečo sa koalícia snaží zakryť hanbu krytia kauz svojich ľudí.",
 "at": "2027-01-02"
 }
 }
