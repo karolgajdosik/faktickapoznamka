@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2027-01-01": 60
+"2027-01-02": 12
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -4148,5 +4148,53 @@
 "20261212001515-recnik-neznamy": {
 "s": "Rečník kritizuje predkladateľov novele Trestného zákona a tvrdí, že táto úprava bola predložená v rámci skráteného legislatívneho konania. Rečník pýta sa, pre koho je táto úprava predkladána a navrhuje, aby sa zodpovednosť za túto úpravu vyjasnila. Rečník tiež spomína prípad advokáta Krivočenka, ktorý bol väznený a neskôr zomrel na covid, a tvrdí, že zodpovednosť za jeho smrť nesie bývalá ministerka spravodlivosti Kolíková.",
 "at": "2027-01-01"
+},
+"20261212000015-gregorova-greta": {
+"s": "Rečníčka kritizuje rýchlosť vyjednávania s Európskou komisiou a pýta sa, prečo táto rýchlosť nie je aplikovaná aj v iných oblastiach, ako je dostupné bývanie alebo pomoc domácnostiam s vysokými cenami energií. Navrhuje, aby boli zverejnené písomné stanoviská k návrhu zákona, aby mohli byť preukázateľné skutočné dôvody takého rýchleho konania.",
+"at": "2027-01-02"
+},
+"20261211233403-plavakova-lucia": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý podľa nej znižuje účinnosť trestného činu prikrmovania a obmedzuje jeho uplatniteľnosť v praxi. Navrhuje, aby sa návrh zákona zrušil a aby sa schválilo veto prezidenta, ktoré by vyriešilo problém s Európskou komisiou a umožnilo prijať úpravu, ktorá má pomôcť ženám zažívajúcim násilie. Pýta sa, prečo sa návrh zákona predkladá teraz a prečo sa neponúka lepšie riešenie problému korupcie.",
+"at": "2027-01-02"
+},
+"20261211233140-kolikova-maria": {
+"s": "Rečníčka kritizuje zrušenie trestného činu a tvrdí, že bývalý premiér Róbert Fico presviedčal parlament o jeho zrušení, hoci bol sám preverovaný v súvislosti s týmto činem. Navrhuje, aby minister vysvětlil, prečo nemohol zmeniť právnu úpravu normálnym legislatívnym procesom a pýta sa, ako sa bude preukazovať úmysel ovplyvňovať funkciu.",
+"at": "2027-01-02"
+},
+"20261211232411-gazovicova-tina": {
+"s": "Rečníčka kritizuje návrh na zmenu definície trestného činu, tvrdí, že je účelový a nemá žiaden zmysel. Navrhuje, aby sa legislatívny proces nepremáhala a aby sa všetci relevantní subjekty mohli vyjadriť k návrhu. Pýta sa, či minister spravodlivosti vážne hovorí o predvídateľnosti práva, keď sa v noci rokujú o zmene trestného činu.",
+"at": "2027-01-02"
+},
+"20261211231829-kolikova-maria": {
+"s": "Rečníčka kritizuje rýchlosť legislatívneho procesu týkajúceho sa korupčného trestného činu a jeho zjemnenia, ktorý sa robí v noci. Navrhuje, aby sa legislatívny proces robil riadne a aby sa vyčúvali slovenskí vyšetrovatelia, sudcovia a akademici. Pýta sa, prečo sa to robí tak rýchlo a či ide o bruselský diktát, a tvrdí, že minister spravodlivosti sa dohaduje s Bruselom bez toho, aby sa zaoberal názorom slovenskej obce.",
+"at": "2027-01-02"
+},
+"20261211230905-susko-boris": {
+"s": "Rečník navrhuje zmenu a doplnenie Trestného zákona, aby sa zabezpečila jeho zrozumiteľnosť a predvídateľnosť. Tvrdí, že niektoré ustanovenia Trestného zákona sú nejasné a môžu byť zneužité na účelovú kriminalizáciu nepohodlných osôb, a preto navrhuje ich zmenu. Kritizuje tiež existujúce ustanovenia, ktoré neobstojia z hľadiska princípu legality, a navrhuje ich nahradenie novými ustanoveniami, ktoré viažu trestnú zodpovednosť na osobitný úmysel.",
+"at": "2027-01-02"
+},
+"20261211214451-gaspar-tibor": {
+"s": "Rečník kritizuje niektorých poslancov a navrhuje, aby vysvetlili svoje majetkové pomery, konkrétne nákup nehnuteľností. Pýta sa, či tieto nehnuteľnosti neboli kúpené pod cenu a či to nebolo nejaké prikrmovanie do budúcna.",
+"at": "2027-01-02"
+},
+"20261211214206-procko-jozef": {
+"s": "Rečník kritizuje prístup opozičných poslancov a tvrdí, že oni dávajú štátne peniaze svojim rodinám. Navrhuje, aby sa pozreli na svoje vlastné konanie, a pýta sa, či nie je hanba, keď sa dávajú štátne funkcie členom rodiny.",
+"at": "2027-01-02"
+},
+"20261211213455-procko-jozef": {
+"s": "Rečník kritizuje vystúpenie poslancov Takáča a Gašpara. Navrhuje, aby sa uznal prínos Alojza Hlinu, ktorý podľa neho dal prácu veľa ľuďom. Tvrdí, že vláda bráni podnikateľom v slobodnom podnikaní a zvýšila poplatky, dane a pokuty.",
+"at": "2027-01-02"
+},
+"20261211212317-vanco-branislav": {
+"s": "Rečník kritizuje návrh novely trestného zákona, ktorý podľa neho pomáha korupčníkom a zločincom. Navrhuje, aby poslanec Hlin podal trestné oznámenie a občianskoprávnu žalobu proti ministerovi Takáčovi. Rečník tvrdí, že návrh zákona je určený len pre ochranu 150 poslancov Národnej rady Slovenskej republiky a nie pre verejný záujem.",
+"at": "2027-01-02"
+},
+"20261211212054-jakab-julius": {
+"s": "Rečník kritizuje predchádzajúce vystúpenia, ktoré považuje za osobné útoky. Navrhuje, aby sa koalícia sústredila na boj proti korupcii, ktorej sa podľa neho dopúšťa. Tvrdí, že snaha o odvolanie generálneho prokurátora je len divadlom, aby sa odvrátila pozornosť od problémov v parlamente.",
+"at": "2027-01-02"
+},
+"20261211210359-caucik-marian": {
+"s": "Rečník kritizuje navrhovaný zákon, ktorý oslabuje trestný čin prijatia a poskytnutia nenáležitej výhody, a navrhuje, aby Národná rada nepokračovala v jeho prerokovávaní. Rečník tvrdí, že návrh zákona komplikuje dokazovanie úmyslu verejného činiteľa nechať sa ovplyvniť a znižuje maximálne tresty pri najzávažnejších prípadoch. Rečník pýta sa, prečo má byť najzávažnejšie prikrmovanie politikov po novom potrestané miernejšie.",
+"at": "2027-01-02"
 }
 }
