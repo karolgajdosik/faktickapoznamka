@@ -2,10 +2,12 @@
 import * as T from "three";
 
 export const VOTE_COL: Record<string, number> = { Z: 0x3ddc97, P: 0xff6b78, "?": 0xf5b947, N: 0x9aa4b6, "0": 0x3a5f86 };
+/** brightness from black (top) to white (seat): with additive blending the light disappears upwards */
+const fade = () => { const c = Object.assign(document.createElement("canvas"), { width: 4, height: 64 }), x = c.getContext("2d")!, g = x.createLinearGradient(0, 0, 0, 64); g.addColorStop(0, "#000"); g.addColorStop(1, "#fff"); x.fillStyle = g; x.fillRect(0, 0, 4, 64); return new T.CanvasTexture(c); };
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/** Fills the canvas of the stage (band = low page header); returns paint(colours, delay in ms per seat). Throws without WebGL. */
-export function startSala(stage: HTMLElement, canvas: HTMLCanvasElement, band = false) {
+/** Fills the canvas of the stage (band = low page header, wide = the whole hall beside the text, for the quiz); returns paint(colours, delay in ms per seat). Throws without WebGL. */
+export function startSala(stage: HTMLElement, canvas: HTMLCanvasElement, band = false, wide = false) {
   const R = new T.WebGLRenderer({ canvas, antialias: true, alpha: true });
   R.setPixelRatio(Math.min(devicePixelRatio, 2));
   const cam = new T.PerspectiveCamera(36, 1, .1, 200), hall = new T.Scene();
@@ -49,13 +51,15 @@ export function startSala(stage: HTMLElement, canvas: HTMLCanvasElement, band = 
     for (const p of parts) p.setColorAt(i, now[i]);
   });
   hall.add(body, head, chair);
+  // a cone of light above one seat (the MP a quiz question is about)
+  const beam = new T.Mesh(new T.CylinderGeometry(.2, .62, 5.4, 28, 1, true), new T.MeshBasicMaterial({ color: 0xfff1c9, map: fade(), transparent: true, opacity: 0, side: T.DoubleSide, depthWrite: false, blending: T.AdditiveBlending, fog: false })); beam.visible = false; hall.add(beam);
 
   let W = 1, H = 1, born = 0, seen = true, queued = false, moving = true;
   const size = () => {
     W = canvas.clientWidth; H = canvas.clientHeight; if (!W || !H) return;
-    R.setSize(W, H, false); cam.aspect = W / H; const m = W <= 800; cam.fov = band ? (m ? 26 : 25) : m ? 44 : 36;
+    R.setSize(W, H, false); cam.aspect = W / H; const m = W <= 800; cam.fov = band ? (m ? 26 : 25) : m ? (wide ? 49 : 44) : wide ? 2 * Math.atan(Math.max(.325, .7 / cam.aspect)) * 180 / Math.PI : 36;
     if (band) cam.setViewOffset(W, H, m ? 0 : -Math.min(W * .23, 320 + (W - 1400) * .16), 0, W, H);
-    else if (m) cam.setViewOffset(W, H, 0, H * .24, W, H); else cam.setViewOffset(W, H, -W * .2, 0, W, H);
+    else if (m) cam.setViewOffset(W, H, 0, H * .24, W, H); else cam.setViewOffset(W, H, -W * (wide ? .205 : .2), 0, W, H);
     cam.updateProjectionMatrix(); wake();
   };
   const wake = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
@@ -69,6 +73,7 @@ export function startSala(stage: HTMLElement, canvas: HTMLCanvasElement, band = 
       if (Math.abs(now[i].r - goal[i].r) + Math.abs(now[i].g - goal[i].g) + Math.abs(now[i].b - goal[i].b) < .004) now[i].copy(goal[i]);
       for (const p of parts) { p.setColorAt(i, now[i]); p.instanceColor!.needsUpdate = true; }
     }
+    if (beam.visible) (beam.material as T.MeshBasicMaterial).opacity = calm ? .3 : Math.min(1, el / 700) * (.27 + Math.sin(t / 420) * .06);
     const a = calm ? 0 : Math.sin(t / 1000 * .16) * .2;
     if (band) { cam.position.set(Math.sin(a) * 23, 13, m ? 25 : 23); cam.lookAt(0, .9, -4.2); }
     else { cam.position.set(Math.sin(a) * 23, m ? 16 : 13, m ? 30 : 23); cam.lookAt(m ? 0 : .4, m ? .6 : .7, -3.8); }
@@ -77,9 +82,21 @@ export function startSala(stage: HTMLElement, canvas: HTMLCanvasElement, band = 
   new IntersectionObserver((e) => { seen = e[0].isIntersecting; if (seen) wake(); }).observe(stage);
   document.addEventListener("visibilitychange", wake);
   new ResizeObserver(size).observe(canvas); size();
-  return (colours: number[], perSeat = 7) => {
+  const paint = (colours: number[], perSeat = 7, mark = -1) => {
     born = performance.now();
     for (let i = 0; i < N; i++) { goal[i].set(colours[i] ?? 0x16324c); wait[i] = calm ? 0 : perSeat * i; }
+    beam.visible = mark >= 0; if (mark >= 0) { const s = S[mark]; beam.position.set(Math.cos(s.a) * s.r, s.y + 3.3, -Math.sin(s.a) * s.r); (beam.material as T.MeshBasicMaterial).opacity = 0; }
     wake();
   };
+  /** The hall as a still picture (w × h) in its final colours, on a transparent ground: for the share image of the quiz. */
+  paint.snap = (w: number, h: number) => {
+    for (let i = 0; i < N; i++) { now[i].copy(goal[i]); for (const p of parts) p.setColorAt(i, now[i]); }
+    for (const p of parts) p.instanceColor!.needsUpdate = true;
+    const ratio = R.getPixelRatio(), out = Object.assign(document.createElement("canvas"), { width: w, height: h });
+    R.setPixelRatio(1); R.setSize(w, h, false); cam.clearViewOffset(); cam.aspect = w / h; cam.fov = 2 * Math.atan(.475 / cam.aspect) * 180 / Math.PI; cam.updateProjectionMatrix();
+    cam.position.set(0, 15, 24); cam.lookAt(0, .7, -4); beam.visible = false; R.render(hall, cam); const x = out.getContext("2d")!; x.drawImage(canvas, 0, 0);
+    const g = x.createLinearGradient(0, h * .72, 0, h); g.addColorStop(0, "#0000"); g.addColorStop(1, "#000"); x.globalCompositeOperation = "destination-out"; x.fillStyle = g; x.fillRect(0, h * .72, w, h * .28 + 1);
+    R.setPixelRatio(ratio); size(); return out;
+  };
+  return paint;
 }

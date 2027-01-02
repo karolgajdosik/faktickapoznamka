@@ -43,3 +43,5 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - name: Build webu
         run: npm run build
+      - name: Kvíz, nezávislý prepočet odpovedí
+        run: python scripts/test_kviz.py

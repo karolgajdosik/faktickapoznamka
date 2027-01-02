@@ -2,7 +2,7 @@
 "_meta": {
 "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 "daily": {
-"2026-12-31": 60
+"2027-01-02": 12
 }
 },
 "20261127152704-stevulova-zuzana": {
@@ -3956,5 +3956,245 @@
 "20261215141131-dostal-ondrej": {
 "s": "Rečník kritizuje postup prezidenta republiky pri vetovaní zákonov a pýta sa na dôvody rozdielov v jeho rozhodovaní. Navrhuje, aby sa prezident riadil konzistentnými kritériami pri rozhodovaní o tom, či zákon vetoval alebo nie. Tvrdí, že prezident postupoval rozdielne pri rozhodovaní o zrušení voľby poštou a o zrušení trestného činu prikrmovania, a to napriek tomu, že oba zákony môžu mať podobné dôsledky.",
 "at": "2026-12-31"
+},
+"20261215140649-hanuliakova-jana": {
+"s": "Rečníčka tvrdí, že dôležité je to, aké výsledky jednotliví poslanci dosahujú a ako sa zapájajú do diskusie. Navrhuje, aby sa diskutovalo o podstatných veciach, ako sú problémy rómskych komunít, infraštruktúra, zdravotníctvo a školstvo. Kritizuje fakt, že sa v noci diskutuje o pomoci korupčníkom.",
+"at": "2027-01-01"
+},
+"20261215135335-dubovicky-richard": {
+"s": "Rečník kritizuje vládnú koalíciu za to, že sa zaoberá zákonmi, ktoré pomôžu len určitej skupine ľudí, a navrhuje, aby sa venovali zákonom, ktoré by reálne pomohli ľuďom. Rečník pýta sa, aké sú pohnútky za týmto postupom a tvrdí, že prezident vrátil veto zákona, ktorý mohol spôsobiť hospodárske škody vo výške 450 miliónov €.",
+"at": "2027-01-01"
+},
+"20261215135117-kleinert-dana": {
+"s": "Rečníčka tvrdí, že základné umelecké školy rozvíjajú talenty napriek štátu a vládam Roberta Fica. Navrhuje, aby sa občania nebáli protestovať nenásilným spôsobom, keď majú zlé pracovné podmienky, a kritizuje koalíciu za jej postoj k tejto problematike.",
+"at": "2027-01-01"
+},
+"20261215134724-cavojova-marcela": {
+"s": "Rečníčka kritizuje štrikovanie počas nočného rokovania v parlamente a pýta sa, či by bolo príjemné, keby zamestnankyne parlamentu štrikovali počas organizačných zasadnutí. Navrhuje, aby sa takéto záľuby vykonávali doma po pracovnej dobe.",
+"at": "2027-01-01"
+},
+"20261215134518-hanuliakova-jana": {
+"s": "Rečníčka kritizuje postup opozičného poslanca, ktorý sa smial počas rozpravy o problémoch ľudí na Slovensku. Navrhuje, aby sa zúčastnil rokovania v obci Koláčkov, kde môže vidieť ľudské tragédie. Pýta sa, prečo opozičný poslanec zosmiešňuje ich činnosť, ktorá je podľa nej dobrá a konštruktívna.",
+"at": "2027-01-01"
+},
+"20261215134230-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že predchádzajúce vystúpenie bolo snahou o vyvinenie sa pred voličmi. Navrhuje, aby sa poslanci riadili rokovacím poriadkom a rešpektovali názory iných. Kritizuje provokatívne správanie sa niektorých poslancov a pýta sa, či sú ochotní dodržiavať zákony a etiku.",
+"at": "2027-01-01"
+},
+"20261215133832-gregorova-greta": {
+"s": "Rečníčka kritizuje vládnú koalíciu za riešenie problému, ktorý si sama vyrobila. Navrhuje, aby sa energia vložila do hospodárskho rastu a rozvoja talentov. Pýta sa, koľko zákonov bola schválených za posledné dva týždne a zdôrazňuje, že väčšina ľudí je alergická na slovné spojenie \"zmena trestného zákona\".",
+"at": "2027-01-01"
+},
+"20261215133646-srobova-veronika": {
+"s": "Rečníčka kritizuje koalíciu za to, ako využila energiu, čas a peniaze daňových poplatníkov počas troch rokov. Navrhuje, aby sa venovala riešeniu skutočných problémov ľudí, a pýta sa, čo koalícia dokázala za tri roky, keď malo byť jej cieľom zlepšiť život v krajine.",
+"at": "2027-01-01"
+},
+"20261215133509-sabo-michal": {
+"s": "Rečník kritizuje vládu za nedostatok času na riešenie skutočných problémov Slovenska. Navrhuje, aby sa venoval väčšiu pozornosť problémom, ako je nedostatok vody v jednotlivých obciach, a pýta sa, prečo vláda nevyužíva prostriedky z Environmentálneho fondu na riešenie tejto situácie.",
+"at": "2027-01-01"
+},
+"20261215131723-kleinert-dana": {
+"s": "Rečníčka kritizuje vládnú koalíciu za predkladanie zákona, ktorý by amnestoval kriminálne činy politikov. Navrhuje, aby sa zaoberali skutočnými problémami Slovenska, ako je chudoba, zdravotníctvo a životné prostredie. Pýta sa, prečo sa vláda nezaoberá potrebami ľudí a prečo sa musí zaoberať amnestiou pre politikov. Rečníčka tiež tvrdí, že vláda márni čas a peniaze ľudí a že je potrebné čeliť tejto arogancii.",
+"at": "2027-01-01"
+},
+"20261215124738-spisiak-jaroslav": {
+"s": "Rečník tvrdí, že pojem \"prikrmovanie\" štátnych úradníkov a policajtov vznikol v Rusku v 19. storočí, kde ľudia poskytovali policajtom výhody, aby si zabezpečili ich ochranu. Navrhuje, aby sa do trestného zákona zakomponoval paragraf o prikrmovaní, pretože korupčné správanie sa často deje tak, aby sa to ani nedalo dokázať. Kritizuje súčasnú situáciu, kde korupcia môže byť zlegalizovaná, a pýta sa, či je možné stíhať tých, ktorí sa dopúšťajú korupcie, keď sa to deje tak, aby sa to ani nedalo dokázať.",
+"at": "2027-01-01"
+},
+"20261215123349-vanco-branislav": {
+"s": "Rečník kritizuje koalíciu, že chce opäť amnestovať svojich ľudí a zabezpečiť im beztrestnosť. Navrhuje, aby sa zabezpečilo, že osoby, ktoré sa dopustili trestných činov, budú stíhané a odsúdené. Pýta sa, či poslanci nemajú hanbu, keď hlasujú za veci, ktoré sú v rozpore so spravodlivosťou a záujmami Slovenska.",
+"at": "2027-01-01"
+},
+"20261215123158-dej-david": {
+"s": "Rečník tvrdí, že nechce zamýšľať sa nad tým, čo by mohli pokaziť, ale chce ľuďom dodať nádej. Navrhuje, aby sa pozreli na opatrenia v Tresku 2, ktoré môžu pomôcť ľuďom, ako napríklad zdostupniť bývanie a naštartovať ekonomiku. Kritizuje aktuálnu politickú situáciu a pýta sa, či táto vláda má víziu pre krajinu.",
+"at": "2027-01-01"
+},
+"20261215123003-plavakova-lucia": {
+"s": "Rečníčka kritizuje zrušenie obednej prestávky a tvrdí, že koalícia prináša škodlivé návrhy zákonov. Navrhuje, aby sa riešili problémy ľudí na Slovensku, a pýta sa, čo všetko ešte chcú pokaziť alebo komu ešte odoberieme nejaké práva.",
+"at": "2027-01-01"
+},
+"20261215121713-dej-david": {
+"s": "Rečník kritizuje vládu a koalíciu za ich konanie a rozhodnutia, ktoré podľa neho spôsobujú hospodárske škody a problémy krajine. Navrhuje, aby sa vláda sústredila na riešenie problémov ľudí, ako napríklad obce Koláčkov, ktorá potrebuje pomoc, namiesto toho, aby sa snažila zachrániť svoju väčšinu a moc. Rečník tiež pýta sa, prečo vláda robí takéto rozhodnutia a či sa vôbec zaoberá potrebami ľudí.",
+"at": "2027-01-01"
+},
+"20261215121500-mesterova-zuzana": {
+"s": "Rečníčka tvrdí, že jej strana sa verejne zastala aj jej, ale nebude vyvracať jej výroky, pretože ich považuje za účelové. Navrhuje, aby sa pani Matejíčková nepodieľala na činnosti strany, ktorej je členkou, ak myslí svoje slová vážne, a aby apelovala na svojich kolegov, aby nezneužívali inštitúciu na očistenie svojho mena. Kritizuje premiéra za jeho údajné klamstvá a zavádzanie počas pandémie covidu.",
+"at": "2027-01-01"
+},
+"20261215121256-matejickova-zuzana": {
+"s": "Rečníčka tvrdí, že digitalizácia umožňuje presne zaznamenať udalosti z minulej doby. Kritizuje, že kolegyne z opozičných strán sa v minulosti nestavili na jej stranu, keď bola urážaná. Navrhuje, aby sa kolegyne pozreli do vlastných radov a skúmali podozrenia okolo niektorých osôb. Pýta sa, ako môžu tvrdiť, že nie sú žiadne problémy, keď existujú verejné správy o porušeniach práv a justičných omyloch.",
+"at": "2027-01-01"
+},
+"20261215120739-gazovicova-tina": {
+"s": "Rečníčka tvrdí, že prioritou vládnej koalície je zabezpečiť amnestiu sebe a svojim blízkym. Navrhuje, aby sa poslanci zamerali na verejný záujem, ktorý sa však podľa nej v parlamente už nevyskytuje. Kritizuje osobné záujmy niektorých politikov, ako sú Tibor Gašpar, Robert Fico a ďalší.",
+"at": "2027-01-01"
+},
+"20261215120533-kleinert-dana": {
+"s": "Rečníčka tvrdí, že jej nočný protest v podobe štrikovania bol úspešný, pretože ukázal kontrast medzi záujmami vládnych poslancov a prácou pre ľudí. Navrhuje, aby sa občania pokojne protestovali proti neprávostiam, a kritizuje smeráčov za to, že sa vysmievali ľuďom, ktorí pracujú.",
+"at": "2027-01-01"
+},
+"20261215120335-stevulova-zuzana": {
+"s": "Rečníčka kritizuje vládnú koalíciu za to, že sa zaoberá pomocou obvineným a obžalovaným, ale nie rómskym deťom, ktorých práva sú porušované. Navrhuje, aby parlament rokoval o opatreniach na odstránenie diskriminácii rómskych deti pri zaraďovaní do špeciálnych škôl, ako to uznal Súdny dvor Európskej únie.",
+"at": "2027-01-01"
+},
+"20261215115728-marcinkova-vladimira": {
+"s": "Rečníčka kritizuje vládnú koalíciu za to, ako využívajú peniaze daňových poplatníkov. Navrhuje, aby sa pozreli na realitu života ľudí na Slovensku, ktorí sa musia zbierať na lieky a terapie. Tvrdí, že vládna koalícia sa zaoberá len záujmami korupčníkov a nie riešeniami problémov obyvateľov.",
+"at": "2027-01-01"
+},
+"20261215115316-plavakova-lucia": {
+"s": "Rečníčka kritizuje spôsob, akým bol znefunkčnený návrh zákona o prikrmovaní. Pýta sa, prečo bol tento návrh tak rýchlo znefunkčnený a tvrdí, že jeden z dôvodov bol spôsob, akým hlasoval poslanec Ferenčák. Navrhuje, aby sa Tibor Gašpar zodpovedal za svoje konanie v parlamente, keďže jeho postup bol v rozpore s rokovacím poriadkom.",
+"at": "2027-01-01"
+},
+"20261215113539-mesterova-zuzana": {
+"s": "Rečníčka kritizuje vládnucu koalíciu za rušenie trestných činov a konaní, aby získala podporu poslancov. Navrhuje, aby sa vládna koalícia rozpadla a išla do predčasných volieb, namiesto toho, aby sa uchýlila k vzájomným dohôdám a špekuláciám. Tvrdí, že premiér stratil schopnosť vyjednávať a rokovať s poslancami a že jeho vedenie štátu je lúpežnícke. Pýta sa, či takto má vyzerať činnosť Národnej rady a či takto majú vyzerať priority tých, ktorí vládnu.",
+"at": "2027-01-01"
+},
+"20261212061515-recnik-neznamy": {
+"s": "Rečník navrhuje, aby sa hlasovalo o jednotlivých bodoch návrhu zákona a o pozmeňujúcich návrhu. Navrhuje tiež, aby sa otvorila rozprava v rámci tretieho čítania a kritizuje niektorých poslancov za nepochopenie dôvodov podania pozmeňujúceho návrhu.",
+"at": "2027-01-01"
+},
+"20261212060015-recnik-neznamy": {
+"s": "Rečník kritizuje vládu za jej rozhodnutia a návrhy zákonov, ktoré podľa neho nepomôžu ľuďom, ale iba vládnym politikom. Navrhuje, aby sa znížili platy manažérov v stratových podnikoch, ale aj platy členov vlády, ktorí si ich zdvojnásobili. Pýta sa, prečo vláda chce zverejniť účtovné doklady z kariet iba za posledný rok, keďže zákon vyžaduje ich uchovávanie po dobu 10 rokov.",
+"at": "2027-01-01"
+},
+"20261212054515-recnik-neznamy": {
+"s": "Rečník kritizuje odmeny, ktoré boli vyplatené v čase konsolidácie, a tvrdí, že niektorí ľudia si ich nezaslúžili. Navrhuje, aby sa riešila hospodárnosť a primerané odmeňovanie členov predstavenstva spoločnosti Slovenská pošta, ale zároveň sa pýta, prečo sa neřeší situácia vyše 9000 zamestnancov, ktorí pracujú v zlých podmienkach a nedostávajú ani minimálnu mzdu.",
+"at": "2027-01-01"
+},
+"20261212053015-recnik-neznamy": {
+"s": "Rečník kritizuje niektorých poslancov za ich vystúpenia a osobné invektívy. Navrhuje, aby sa debatovalo o podstatných veciach, namiesto osobných útokov. Pýta sa, či má zmysel debatovať s niekto, kto sa len snaží urážať iných.",
+"at": "2027-01-01"
+},
+"20261212051515-recnik-neznamy": {
+"s": "Rečník kritizuje predložené uznesenia, ktoré sa týkajú limitu odmien pre manažérov štátnych firiem a inštitúcií, ako aj výpisu z karty. Rečník tvrdí, že tieto uznesenia sú absolútnym politickým populizmom a že ich predkladatelia sa snažia zakryť svoje vlastné pochybenia. Rečník pýta sa, ako môže minister, ktorý bol zodpovedný za rozdávanie vysokých odmien svojim blízkym spolupracovníkom, teraz predkladať uznesenie, ktoré má za cieľ obmedziť odmeny. Rečník tiež kritizuje uznesenie o výpise z karty, ktoré podľa neho nie je ničím iným než snahou zakryť korupčné činy.",
+"at": "2027-01-01"
+},
+"20261212050015-recnik-neznamy": {
+"s": "Rečníčka kritizuje vládnú koalíciu za jej rozhodnutia a tvrdí, že sa o svoje členov postarala beztrestne. Navrhuje, aby sa pozornosť sústredila na hospodárnosť a transparentnosť pri nakladaní s verejnými financiami. Pýta sa, či niektorí členovia koalície budú ešte chcieť byť súčasťou vlády po tom, čo sa stalo.",
+"at": "2027-01-01"
+},
+"20261212044515-recnik-neznamy": {
+"s": "Rečník kritizuje vládnú koalíciu za riešenie trestného činu prikrmovania v noci a kritizuje ich za sebecké záujmy. Navrhuje, aby sa zmenil zákon tak, aby sa mohol efektívne vyšetrovať a trestať korupcia. Pýta sa, či bežným ľuďom nevadí, že sa vládní predstavitelia nechajú prikrmovať a znefunkčňujú trestný čin, ktorý sa týka výlučne verejných činiteľov.",
+"at": "2027-01-01"
+},
+"20261212043015-recnik-neznamy": {
+"s": "Rečník kritizuje legislatívu a navrhuje preskúmanie majetkov politikov. Navrhuje, aby bol schválený zákon o preukazovaní majetku politikov a aby sa pred voľbami 2027 zverejnili informácie o majetkoch politikov. Rečník tiež pýta sa, prečo niektorí politici fabulujú o zániku trestnosti a kritizuje ich za to, že nezrozumeli legislatívu.",
+"at": "2027-01-01"
+},
+"20261212041515-recnik-neznamy": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý podľa nej poškodzuje boj proti korupcii a pýta sa, prečo by mal byť schválený. Navrhuje, aby sa namiesto toho nerobil nič a zákon, ktorým bola ohrozená pena z plánu obnovy, by bol vrátený prezidentovi. Rečníčka tiež tvrdí, že Slovensko sa v rebríčku vnímania korupcie prepadá a že 93 % opýtaných považuje korupciu za vážny problém.",
+"at": "2027-01-01"
+},
+"20261212040015-recnik-neznamy": {
+"s": "Rečník kritizuje navrhovaný zákon, ktorý môže znefunkčniť trestný čin prikrmovania. Navrhuje, aby sa zachoval pôvodný znenie zákona, ktorý umožňuje efektívne vyšetrovanie a stíhanie korupčných činov. Pýta sa, v čí prospech sa robí táto zmena a či sa tým snaží chrániť konkrétni ľudia, ako napríklad pán Fico, ktorý je obvinený z prikrmovania.",
+"at": "2027-01-01"
+},
+"20261212034515-recnik-neznamy": {
+"s": "Rečník tvrdí, že sa cíti veľmi slobodne a uvoľnene, pretože môže hovoriť o veciach, ktoré iní nepoznajú. Navrhuje, aby sa preskúmali majetky všetkých poslancov a kritizuje niektorých kolegov za ich majetkové pomery. Pýta sa, či niektorí poslanci naozaj nepoznajú pojem hypotéka a úver, a vysvetľuje, ako fungujú hypotéky v bežnom živote.",
+"at": "2027-01-01"
+},
+"20261212033015-recnik-neznamy": {
+"s": "Rečníčka kritizuje návrh na zmenu trestného zákona a tvrdí, že je to účelová zmena, ktorá môže ochrániť niektorých poslancov pred trestnými problémami. Navrhuje, aby sa venovali skutočným problémom v krajine, ako je porušenie ľudských práv, a pýta sa, prečo sa urýchlene zaoberajú zmenou trestného činu prikrmovania.",
+"at": "2027-01-01"
+},
+"20261212031515-recnik-neznamy": {
+"s": "Rečníčka kritizuje vládu za urýchlené zaoberanie sa trestným činom prikrmovania a pýta sa, či je toto súčasťou dohody s Európskou komisiou. Navrhuje, aby minister Susko vysvetlil, prečo sa tak urýchlene zaoberajú týmto trestným činom. Rečníčka tiež tvrdí, že vláda ohrozila peniaze z plánu obnovy a teraz sa snaží ich zachrániť, a pýta sa, či je to naozaj dôvod pre urýchlené zaoberanie sa týmto trestným činom.",
+"at": "2027-01-01"
+},
+"20261212030015-recnik-neznamy": {
+"s": "Rečník kritizuje koalíciu za jej aroganciu a spôsob, akým sa správajú. Navrhuje, aby ministri príchodzali do parlamentu a odpovedali na otázky, namiesto toho, aby ich zastupovali iní. Pýta sa, či je rozpor v tom, že ministerstvo spravodlivosti obviňuje Máriu Kolíkovú zo zodpovednosti za smrť advokáta Krivočenka, kým štátny tajomník, ktorý bol v čase smrti na čele Zboru väzenskej a justičnej stráže, nie je za to zodpovedný.",
+"at": "2027-01-01"
+},
+"20261212024515-recnik-neznamy": {
+"s": "Rečníčka kritizuje vládnú koalíciu za spôsob, akým rieši novelu Trestného zákona, a pýta sa, či majú dohodnuté s prezidentom, ako budú postupovať v prípade vetá. Navrhuje, aby vládna koalícia vysvetlila, čo sa stane s vetom prezidenta a ako budú chrániť ženy a deti pred násilím. Rečníčka tiež tvrdí, že vládna koalícia nezohľadnila názory odborníkov a verejnosti pri tvorbe novely.",
+"at": "2027-01-01"
+},
+"20261212023015-recnik-neznamy": {
+"s": "Rečník kritizuje vystúpenie premiéra a tvrdí, že jeho cieľom bolo odviesť pozornosť od vlastných problémov. Navrhuje, aby sa orgánom činným v trestnom konaní venovali jeho osobným veciam, ako je životný štandard a využívanie luxusných výhod. Rečník tiež pýta sa, prečo premiér osobne prišiel do parlamentu a vystúpil, a tvrdí, že jeho cieľom bolo zakryť podstatu problému.",
+"at": "2027-01-01"
+},
+"20261212021515-recnik-neznamy": {
+"s": "Rečník kritizuje vládu a jej členov, tvrdí, že sa dopúšťajú trestných činov a že ich legislatíva je výsledkom ich osobných záujmov. Navrhuje, aby sa poslanci, ktorí sú pod vplyvom alkoholu, nevyjadrovali k návrhu zákona. Pýta sa, ako môžu vládni poslanci prijímať zákony, keď nie sú pri zmysloch.",
+"at": "2027-01-01"
+},
+"20261212020015-recnik-neznamy": {
+"s": "Rečník kritizuje vládnú koalíciu za zhoršenie slovensko-maďarských vzťahov a navrhuje vyhodenie Lexu Beneš z Trestného zákona. Tvrdí, že zlepšenie týchto vzťahov je v záujme vlády a že by to nemalo žiadne negatívne následky.",
+"at": "2027-01-01"
+},
+"20261212014515-recnik-neznamy": {
+"s": "Rečník kritizuje vládu za absenciu diskusie o opatreniach, ktoré by mohli pomôcť ľuďom a ekonomike. Navrhuje, aby sa legislatíva urobila poriadne a pýta sa, kedy sa bude rokovať o veciach, ktoré sú dôležité pre ľudí, ako je prístup k pitnej vode, zdravotná starostlivosť a boj proti korupcii. Rečník tiež tvrdí, že vláda sa bojí straty moci a preto sa snaží zmeniť trestný zákon, aby ochránila svojich členov.",
+"at": "2027-01-01"
+},
+"20261212013015-recnik-neznamy": {
+"s": "Rečník kritizuje premiéra, že sa stal premiérom vlád, ktoré nespôsobili rast krajiny, a že sa jeho vláda vyznačuje korupciou a trestnými konaniami. Rečník tiež pýta sa, prečo vláda mala pripravený návrh zákona, ktorý nereflektoval veto prezidenta, a tvrdí, že vláda skúša hranice Európskej komisie a trpezlivosť občanov. Rečník navrhuje, aby vláda zmenila svoj postup a začala sa venovať prorastovým opatreniam, ktoré by mohli zlepšiť situáciu v krajine.",
+"at": "2027-01-01"
+},
+"20261212011515-recnik-neznamy": {
+"s": "Rečník kritizuje premiéra za jeho vystúpenie, v ktorom údajne krivo obvinil poslankyňu Kolíkovú. Rečník navrhuje, aby sa z trestného zákona vyškrtnul paragraf o krivom obvinení, pretože inak by musel byť zodpovedný štátny tajomník, ktorý bol v čase smrti advokáta Krivočenka na čele Zboru väzenskej a justičnej stráže. Rečník tiež pýta sa, prečo premiér Fico nevyčítal štátnemu tajomníkovi zodpovednosť za smrť advokáta Krivočenka.",
+"at": "2027-01-01"
+},
+"20261212010015-recnik-neznamy": {
+"s": "Rečníčka kritizuje vládu za ohrozenie európskych prostriedkov a tvrdí, že vláda ruší trestné činy, aby sa vyholila podozreniam. Navrhuje, aby sa zverejnili dokumenty od Európskej komisie, ktoré sa týkajú tejto kauzy, a pýta sa, kto bol navrhovateľom zrušenia trestného činu prikrmovania.",
+"at": "2027-01-01"
+},
+"20261212004515-recnik-neznamy": {
+"s": "Rečník kritizuje vystúpenie premiéra a tvrdí, že nie je dostojné pre funkciu premiéra. Navrhuje, aby sa premiér držal faktov a nemal byť schopný obviniť niekoho bez dôkazov. Pýta sa, kto bol reálne stíhaný za trestný čin prikrmovania, a žiada poslankyňu Kolíkovú, aby sa vyjadrila k tejto veci.",
+"at": "2027-01-01"
+},
+"20261212003015-recnik-neznamy": {
+"s": "Rečník kritizuje vystúpenie Roberta Fica, ktoré považuje za jednu z najslabších réčí v histórii. Rečník tvrdí, že Fico sa snaží odviesť pozornosť od vlastných problémov a kritizuje jeho spôsoby a útoky na oponentov. Rečník navrhuje, aby sa Fico zameral na podstatné otázky, ako je napríklad otázka prikrmovania, a aby prestal šíriť nenávisť a strach. Rečník sa tiež pýta, či Fico potrebuje pomoc, a či by nemal odstúpiť z politiky.",
+"at": "2027-01-01"
+},
+"20261212001515-recnik-neznamy": {
+"s": "Rečník kritizuje predkladateľov novele Trestného zákona a tvrdí, že táto úprava bola predložená v rámci skráteného legislatívneho konania. Rečník pýta sa, pre koho je táto úprava predkladána a navrhuje, aby sa zodpovednosť za túto úpravu vyjasnila. Rečník tiež spomína prípad advokáta Krivočenka, ktorý bol väznený a neskôr zomrel na covid, a tvrdí, že zodpovednosť za jeho smrť nesie bývalá ministerka spravodlivosti Kolíková.",
+"at": "2027-01-01"
+},
+"20261212000015-gregorova-greta": {
+"s": "Rečníčka kritizuje rýchlosť vyjednávania s Európskou komisiou a pýta sa, prečo táto rýchlosť nie je aplikovaná aj v iných oblastiach, ako je dostupné bývanie alebo pomoc domácnostiam s vysokými cenami energií. Navrhuje, aby boli zverejnené písomné stanoviská k návrhu zákona, aby mohli byť preukázateľné skutočné dôvody takého rýchleho konania.",
+"at": "2027-01-02"
+},
+"20261211233403-plavakova-lucia": {
+"s": "Rečníčka kritizuje návrh zákona, ktorý podľa nej znižuje účinnosť trestného činu prikrmovania a obmedzuje jeho uplatniteľnosť v praxi. Navrhuje, aby sa návrh zákona zrušil a aby sa schválilo veto prezidenta, ktoré by vyriešilo problém s Európskou komisiou a umožnilo prijať úpravu, ktorá má pomôcť ženám zažívajúcim násilie. Pýta sa, prečo sa návrh zákona predkladá teraz a prečo sa neponúka lepšie riešenie problému korupcie.",
+"at": "2027-01-02"
+},
+"20261211233140-kolikova-maria": {
+"s": "Rečníčka kritizuje zrušenie trestného činu a tvrdí, že bývalý premiér Róbert Fico presviedčal parlament o jeho zrušení, hoci bol sám preverovaný v súvislosti s týmto činem. Navrhuje, aby minister vysvětlil, prečo nemohol zmeniť právnu úpravu normálnym legislatívnym procesom a pýta sa, ako sa bude preukazovať úmysel ovplyvňovať funkciu.",
+"at": "2027-01-02"
+},
+"20261211232411-gazovicova-tina": {
+"s": "Rečníčka kritizuje návrh na zmenu definície trestného činu, tvrdí, že je účelový a nemá žiaden zmysel. Navrhuje, aby sa legislatívny proces nepremáhala a aby sa všetci relevantní subjekty mohli vyjadriť k návrhu. Pýta sa, či minister spravodlivosti vážne hovorí o predvídateľnosti práva, keď sa v noci rokujú o zmene trestného činu.",
+"at": "2027-01-02"
+},
+"20261211231829-kolikova-maria": {
+"s": "Rečníčka kritizuje rýchlosť legislatívneho procesu týkajúceho sa korupčného trestného činu a jeho zjemnenia, ktorý sa robí v noci. Navrhuje, aby sa legislatívny proces robil riadne a aby sa vyčúvali slovenskí vyšetrovatelia, sudcovia a akademici. Pýta sa, prečo sa to robí tak rýchlo a či ide o bruselský diktát, a tvrdí, že minister spravodlivosti sa dohaduje s Bruselom bez toho, aby sa zaoberal názorom slovenskej obce.",
+"at": "2027-01-02"
+},
+"20261211230905-susko-boris": {
+"s": "Rečník navrhuje zmenu a doplnenie Trestného zákona, aby sa zabezpečila jeho zrozumiteľnosť a predvídateľnosť. Tvrdí, že niektoré ustanovenia Trestného zákona sú nejasné a môžu byť zneužité na účelovú kriminalizáciu nepohodlných osôb, a preto navrhuje ich zmenu. Kritizuje tiež existujúce ustanovenia, ktoré neobstojia z hľadiska princípu legality, a navrhuje ich nahradenie novými ustanoveniami, ktoré viažu trestnú zodpovednosť na osobitný úmysel.",
+"at": "2027-01-02"
+},
+"20261211214451-gaspar-tibor": {
+"s": "Rečník kritizuje niektorých poslancov a navrhuje, aby vysvetlili svoje majetkové pomery, konkrétne nákup nehnuteľností. Pýta sa, či tieto nehnuteľnosti neboli kúpené pod cenu a či to nebolo nejaké prikrmovanie do budúcna.",
+"at": "2027-01-02"
+},
+"20261211214206-procko-jozef": {
+"s": "Rečník kritizuje prístup opozičných poslancov a tvrdí, že oni dávajú štátne peniaze svojim rodinám. Navrhuje, aby sa pozreli na svoje vlastné konanie, a pýta sa, či nie je hanba, keď sa dávajú štátne funkcie členom rodiny.",
+"at": "2027-01-02"
+},
+"20261211213455-procko-jozef": {
+"s": "Rečník kritizuje vystúpenie poslancov Takáča a Gašpara. Navrhuje, aby sa uznal prínos Alojza Hlinu, ktorý podľa neho dal prácu veľa ľuďom. Tvrdí, že vláda bráni podnikateľom v slobodnom podnikaní a zvýšila poplatky, dane a pokuty.",
+"at": "2027-01-02"
+},
+"20261211212317-vanco-branislav": {
+"s": "Rečník kritizuje návrh novely trestného zákona, ktorý podľa neho pomáha korupčníkom a zločincom. Navrhuje, aby poslanec Hlin podal trestné oznámenie a občianskoprávnu žalobu proti ministerovi Takáčovi. Rečník tvrdí, že návrh zákona je určený len pre ochranu 150 poslancov Národnej rady Slovenskej republiky a nie pre verejný záujem.",
+"at": "2027-01-02"
+},
+"20261211212054-jakab-julius": {
+"s": "Rečník kritizuje predchádzajúce vystúpenia, ktoré považuje za osobné útoky. Navrhuje, aby sa koalícia sústredila na boj proti korupcii, ktorej sa podľa neho dopúšťa. Tvrdí, že snaha o odvolanie generálneho prokurátora je len divadlom, aby sa odvrátila pozornosť od problémov v parlamente.",
+"at": "2027-01-02"
+},
+"20261211210359-caucik-marian": {
+"s": "Rečník kritizuje navrhovaný zákon, ktorý oslabuje trestný čin prijatia a poskytnutia nenáležitej výhody, a navrhuje, aby Národná rada nepokračovala v jeho prerokovávaní. Rečník tvrdí, že návrh zákona komplikuje dokazovanie úmyslu verejného činiteľa nechať sa ovplyvniť a znižuje maximálne tresty pri najzávažnejších prípadoch. Rečník pýta sa, prečo má byť najzávažnejšie prikrmovanie politikov po novom potrestané miernejšie.",
+"at": "2027-01-02"
 }
 }
