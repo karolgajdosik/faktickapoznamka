@@ -34,6 +34,12 @@ assert extra.refresh_key({"at": "2026-12-22", "bills": []}) == "" and extra.refr
 assert extra.uniq([{"a": 1}, {"a": 2}, {"a": 1}]) == [{"a": 1}, {"a": 2}]
 assert [(c["id"], c["n"]) for c in extra.merge_committees([{"id": 2, "n": "old"}, {"id": 1, "n": "old"}], [{"id": 2, "n": "new"}])] == [(1, "old"), (2, "new")]
 
+# A list of changes that was not read to its end must not drop the oldest known records.
+c = lambda d, n: {"date": d, "mp": n}
+known = [c("2026-12-01", "A"), c("2024-05-05", "B"), c("2023-10-25", "C"), c("2023-10-25", "D")]
+assert extra.merge_changes(known, [c("2026-12-21", "E"), *known[:3]]) == [c("2026-12-21", "E"), *known]
+assert extra.merge_changes(known, [c("2026-12-01", "A2"), c("2022-01-01", "old term")]) == [c("2026-12-01", "A2")]
+
 # CRZ: the whole contract list is read across pages; a page that fails must not pass for a complete list.
 import types, gov
 def crz_page(ids, more):
